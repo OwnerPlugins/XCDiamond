@@ -37,16 +37,16 @@ if exists(init_file):
         with open(init_file, "r", encoding="utf-8") as f:
             content = f.read()
         match = re.search(
-            r"""^PluginLanguageDomain\s*=\s*["']([^"']+)["']""",
+            r"""^(?:PluginLanguageDomain|PLUGIN_DOMAIN)\s*=\s*["']([^"']+)["']""",
             content,
             re.MULTILINE,
         )
         if match:
             PLUGIN_NAME = match.group(1)
-            print("Detected PluginLanguageDomain = '{}'".format(PLUGIN_NAME))
+            print("Detected translation domain = '{}'".format(PLUGIN_NAME))
         else:
             print(
-                "__init__.py has no PluginLanguageDomain; using '{}'".format(PLUGIN_NAME))
+                "__init__.py has no PluginLanguageDomain/PLUGIN_DOMAIN; using '{}'".format(PLUGIN_NAME))
     except Exception as exc:
         print(
             "Warning reading __init__.py: {}; using '{}'".format(
@@ -562,7 +562,8 @@ def extract_python_strings():
     temp_pot = join(PLUGIN_DIR, "temp_python.pot")
     cmd = [
         "xgettext", "--no-wrap", "-L", "Python", "--from-code=UTF-8",
-        "-kpgettext:1c,2", "--add-comments=TRANSLATORS:",
+        "-k_", "-kN_", "-kngettext:1,2", "-kpgettext:1c,2",
+        "--add-comments=TRANSLATORS:",
         "-d", PLUGIN_NAME, "-s", "-o", temp_pot,
     ] + py_files
 
@@ -622,7 +623,7 @@ def update_pot_file(xml_strings, py_strings):
             f.write(header + "\n\n")
         else:
             f.write("# {} translations\n".format(PLUGIN_NAME))
-            f.write("# Copyright (C) 2025 Lululla Team\n")
+            f.write("# Copyright (C) 2026 Lululla Team\n")
             f.write(
                 "# This file is distributed under the same license as the package.\n")
             f.write('msgid ""\nmsgstr ""\n')
