@@ -12,15 +12,35 @@ from .help import open_help
 from . import _, ngettext, core
 from .net import run_async
 from .vodseries import GROUP, seasons_of, parse_episode
-from .ui import (T, XCDList, ImageLoader, scale_skin, footer, clock, merge_info, meta_line,
-                 BG, PANEL, TEXT, DIM, ACCENT, SEL, GOLD, C_DIM, C_GOLD, veil_path)
+from .ui import (
+    T,
+    XCDList,
+    ImageLoader,
+    scale_skin,
+    footer,
+    clock,
+    merge_info,
+    meta_line,
+    BG,
+    PANEL,
+    TEXT,
+    DIM,
+    ACCENT,
+    SEL,
+    GOLD,
+    C_DIM,
+    C_GOLD,
+    veil_path)
 
 
 def _backdrop_skin():
     # A semi-transparent eLabel does NOT blend on the receiver: it replaces the pixels and "punches"
-    # through to the TV video. A PNG with alphatest="blend" really blends with the background.
-    return ('<widget name="backdrop" position="0,0" size="1920,1080" zPosition="-2" />'
-            '<ePixmap pixmap="%s" position="0,0" size="1920,1080" alphatest="blend" zPosition="-1" />' % veil_path())
+    # through to the TV video. A PNG with alphatest="blend" really blends with
+    # the background.
+    return (
+        '<widget name="backdrop" position="0,0" size="1920,1080" zPosition="-2" />'
+        '<ePixmap pixmap="%s" position="0,0" size="1920,1080" alphatest="blend" zPosition="-1" />' %
+        veil_path())
 
 
 class _InfoScreen(Screen):
@@ -36,7 +56,11 @@ class _InfoScreen(Screen):
         self["bar_blue"] = Label("")
         self["key_blue"] = Label("")
         self.trailer_key = ""
-        self.logo = ImageLoader(self, "logo", transparent=True, on_show=self._logo_shown)
+        self.logo = ImageLoader(
+            self,
+            "logo",
+            transparent=True,
+            on_show=self._logo_shown)
         self.backdrop = ImageLoader(self, "backdrop")
         self.poster = ImageLoader(self, "poster", fallback="poster")
         self.onClose.append(self._closed)
@@ -44,9 +68,10 @@ class _InfoScreen(Screen):
     def _closed(self):
         self.alive = False
 
-    # ---------- title logo and trailer (shared by movies and series) ----------
+    # ---------- title logo and trailer (shared by movies and series) --------
     def _logo_shown(self):
-        self["title"].hide()            # the official logo is there: the written title is not needed
+        # the official logo is there: the written title is not needed
+        self["title"].hide()
 
     def _set_extras(self, info):
         if info.get("logo"):
@@ -66,12 +91,18 @@ class _InfoScreen(Screen):
         if getattr(self, "trailer_busy", False):
             return
         if not self.trailer_key:
-            self.session.open(MessageBox, T(_("TMDB has no trailer for this title.")), MessageBox.TYPE_INFO, timeout=4)
+            self.session.open(MessageBox,
+                              T(_("TMDB has no trailer for this title.")),
+                              MessageBox.TYPE_INFO,
+                              timeout=4)
             return
         from . import trailer
         if not trailer.available():
-            self.session.open(MessageBox, T(_("Trailers need yt-dlp.\n\nFrom Telnet:\nopkg update && opkg install python3-yt-dlp")),
-                              MessageBox.TYPE_INFO)
+            self.session.open(
+                MessageBox,
+                T(
+                    _("Trailers need yt-dlp.\n\nFrom Telnet:\nopkg update && opkg install python3-yt-dlp")),
+                MessageBox.TYPE_INFO)
             return
         self.trailer_busy = True
         self["key_blue"].setText(T(_("Trailer: please wait...")))
@@ -82,16 +113,27 @@ class _InfoScreen(Screen):
             self.trailer_busy = False
             if not self.alive:
                 return
-            url, error = result if isinstance(result, tuple) else (u"", u"%s" % result)
+            url, error = result if isinstance(
+                result, tuple) else (
+                u"", u"%s" %
+                result)
             self["key_blue"].setText(T(_("Trailer")))
             if not url:
-                self.session.open(MessageBox, T(_("Trailer not available.") + (u"\n\n" + error if error else u"")),
-                                  MessageBox.TYPE_INFO, timeout=8)
+                self.session.open(MessageBox, T( _("Trailer not available.") + (
+                    u"\n\n" + error if error else u"")), MessageBox.TYPE_INFO, timeout=8)
                 return
             from .player import XCDPlayer
-            self.session.open(XCDPlayer, [{"kind": "trailer", "id": key, "name": _("Trailer") + u"  \u2014  " + title,
-                                            "direct_url": url, "info": getattr(self, "info", None)}], 0)
-        run_async(trailer.resolve, (key,), callback=ready, errback=lambda e: ready((u"", u"%s" % e)))
+            self.session.open(XCDPlayer,
+                              [{"kind": "trailer",
+                                "id": key,
+                                "name": _("Trailer") + u"  \u2014  " + title,
+                                  "direct_url": url,
+                                  "info": getattr(self,
+                                                  "info",
+                                                  None)}],
+                              0)
+        run_async(trailer.resolve, (key,), callback=ready,
+                  errback=lambda e: ready((u"", u"%s" % e)))
 
     def toggle_fav(self):
         added = core.favorites.toggle(self.item)
@@ -105,7 +147,8 @@ class _InfoScreen(Screen):
 # Movies
 # ======================================================================
 class MovieScreen(_InfoScreen):
-    skin = scale_skin("""
+    skin = scale_skin(
+        """
     <screen name="XCDMovie" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="%(bg)s">
         %(backdrop)s
         <widget name="poster" position="80,120" size="460,690" alphatest="blend" zPosition="2" />
@@ -126,13 +169,17 @@ class MovieScreen(_InfoScreen):
         <widget name="source" position="80,830" size="460,36" font="Regular;22" halign="center" foregroundColor="%(dim)s" backgroundColor="%(bg)s" transparent="1" />
         %(clock)s
         %(footer)s
-    </screen>""" % dict(bg=BG, text=TEXT, dim=DIM, gold=GOLD, accent=ACCENT,
-                       backdrop=_backdrop_skin(), clock=clock(), footer=footer(labels=("key_red", "key_green", "key_yellow"))))
+    </screen>""" %
+        dict(
+            bg=BG, text=TEXT, dim=DIM, gold=GOLD, accent=ACCENT, backdrop=_backdrop_skin(), clock=clock(), footer=footer(
+                labels=(
+                    "key_red", "key_green", "key_yellow"))))
 
     def __init__(self, session, item, info=None):
         Screen.__init__(self, session)
         self._common_init(item)
-        self.pre_info = info        # data already found by the list (may be None)
+        # data already found by the list (may be None)
+        self.pre_info = info
         self["title"] = Label(T(item.get("name", "")))
         self["tagline"] = Label("")
         self["meta"] = Label("")
@@ -147,15 +194,28 @@ class MovieScreen(_InfoScreen):
         self["key_red"] = Label(T(_("Back")))
         self["key_green"] = Label(T(_("Play")))
         self["key_yellow"] = Label(self._fav_label())
-        self["actions"] = ActionMap(["OkCancelActions", "ColorActions", "DirectionActions", "XCDActions"], {
-            "ok": self.play, "green": self.play, "cancel": self.close, "red": self.close,
-            "yellow": self.toggle_fav, "blue": self.play_trailer, "menu": self.download_menu, "help": lambda: open_help(self.session, "details"),
-            "up": lambda: self["plot"].pageUp(), "down": lambda: self["plot"].pageDown(),
-        }, -1)
+        self["actions"] = ActionMap(["OkCancelActions",
+                                     "ColorActions",
+                                     "DirectionActions",
+                                     "XCDActions"],
+                                    {"ok": self.play,
+                                     "green": self.play,
+                                     "cancel": self.close,
+                                     "red": self.close,
+                                     "yellow": self.toggle_fav,
+                                     "blue": self.play_trailer,
+                                     "menu": self.download_menu,
+                                     "help": lambda: open_help(self.session,
+                                                               "details"),
+                                     "up": lambda: self["plot"].pageUp(),
+                                     "down": lambda: self["plot"].pageDown(),
+                                     },
+                                    -1)
         self.onLayoutFinish.append(self._load)
 
     def _load(self):
-        self._set_extras({})                 # no Trailer key until we know there is one
+        # no Trailer key until we know there is one
+        self._set_extras({})
         info = self.pre_info
         if info and info.get("ext"):
             # the list already has everything: show it now, no more requests
@@ -180,8 +240,11 @@ class MovieScreen(_InfoScreen):
         tm = {}
         if core.tmdb().enabled:
             try:
-                tm = core.tmdb().lookup("movie", xt.get("name") or it["name"],
-                                        xt.get("year") or it.get("year"), xt.get("tmdb") or it.get("tmdb"))
+                tm = core.tmdb().lookup(
+                    "movie",
+                    xt.get("name") or it["name"],
+                    xt.get("year") or it.get("year"),
+                    xt.get("tmdb") or it.get("tmdb"))
             except Exception:
                 tm = {}
         info = merge_info(xt, tm, it["name"])
@@ -196,7 +259,10 @@ class MovieScreen(_InfoScreen):
         self["title"].setText(T(info["title"]))
         tagline = info["tagline"]
         if info["original_title"] and info["original_title"] != info["title"]:
-            tagline = (u"%s  \u2014  %s" % (info["original_title"], tagline)) if tagline else info["original_title"]
+            tagline = (
+                u"%s  \u2014  %s" %
+                (info["original_title"],
+                 tagline)) if tagline else info["original_title"]
         self["tagline"].setText(T(tagline))
         self["meta"].setText(T(meta_line(info)))
         self["director"].setText(T(info["director"] or u"\u2014"))
@@ -222,13 +288,14 @@ class MovieScreen(_InfoScreen):
         def done(choice):
             if choice and self.alive:
                 core.add_download(self.session, self.item)
-        self.session.openWithCallback(done, ChoiceBox, title=T(self.item.get("name", u"")),
-                                      list=[(T(_("Add to downloads")), "download")])
+        self.session.openWithCallback(done, ChoiceBox, title=T(
+            self.item.get("name", u"")), list=[(T(_("Add to downloads")), "download")])
 
     def play(self):
         from .player import XCDPlayer
         item = dict(self.item)
-        item["info"] = getattr(self, "info", None)      # poster, plot and cast in the player too (INFO)
+        # poster, plot and cast in the player too (INFO)
+        item["info"] = getattr(self, "info", None)
         self.session.open(XCDPlayer, [item], 0)
 
 
@@ -236,7 +303,8 @@ class MovieScreen(_InfoScreen):
 # TV series
 # ======================================================================
 class SeriesScreen(_InfoScreen):
-    skin = scale_skin("""
+    skin = scale_skin(
+        """
     <screen name="XCDSeries" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="%(bg)s">
         %(backdrop)s
         <widget name="poster" position="60,50" size="260,390" alphatest="blend" zPosition="2" />
@@ -256,8 +324,11 @@ class SeriesScreen(_InfoScreen):
         <widget name="ep_title" position="1320,805" size="520,40" font="Regular;26" foregroundColor="%(text)s" backgroundColor="%(panel)s" transparent="1" />
         <widget name="ep_plot" position="1320,848" size="520,118" font="Regular;21" foregroundColor="%(dim)s" backgroundColor="%(panel)s" transparent="1" />
         %(footer)s
-    </screen>""" % dict(bg=BG, panel=PANEL, text=TEXT, dim=DIM, gold=GOLD, accent=ACCENT, sel=SEL,
-                       backdrop=_backdrop_skin(), clock=clock(), footer=footer(labels=("key_red", "key_green", "key_yellow"))))
+    </screen>""" %
+        dict(
+            bg=BG, panel=PANEL, text=TEXT, dim=DIM, gold=GOLD, accent=ACCENT, sel=SEL, backdrop=_backdrop_skin(), clock=clock(), footer=footer(
+                labels=(
+                    "key_red", "key_green", "key_yellow"))))
 
     def __init__(self, session, item, info=None):
         Screen.__init__(self, session)
@@ -280,13 +351,27 @@ class SeriesScreen(_InfoScreen):
         self["key_red"] = Label(T(_("Back")))
         self["key_green"] = Label(T(_("Play")))
         self["key_yellow"] = Label(self._fav_label())
-        self["actions"] = ActionMap(["OkCancelActions", "ColorActions", "DirectionActions", "XCDActions"], {
-            "ok": self.ok, "green": self.play, "cancel": self.back, "red": self.close,
-            "yellow": self.toggle_fav, "blue": self.play_trailer, "menu": self.download_menu, "help": lambda: open_help(self.session, "details"),
-            "up": lambda: self.move("up"), "down": lambda: self.move("down"),
-            "pageUp": lambda: self.move("pageUp"), "pageDown": lambda: self.move("pageDown"),
-            "left": lambda: self._set_focus("seasons"), "right": self._to_episodes,
-        }, -1)
+        self["actions"] = ActionMap(["OkCancelActions",
+                                     "ColorActions",
+                                     "DirectionActions",
+                                     "XCDActions"],
+                                    {"ok": self.ok,
+                                     "green": self.play,
+                                     "cancel": self.back,
+                                     "red": self.close,
+                                     "yellow": self.toggle_fav,
+                                     "blue": self.play_trailer,
+                                     "menu": self.download_menu,
+                                     "help": lambda: open_help(self.session,
+                                                               "details"),
+                                     "up": lambda: self.move("up"),
+                                     "down": lambda: self.move("down"),
+                                     "pageUp": lambda: self.move("pageUp"),
+                                     "pageDown": lambda: self.move("pageDown"),
+                                     "left": lambda: self._set_focus("seasons"),
+                                     "right": self._to_episodes,
+                                     },
+                                    -1)
         self.onLayoutFinish.append(self._load)
 
     # ------------------------------------------------------------------
@@ -309,16 +394,27 @@ class SeriesScreen(_InfoScreen):
 
     def _fetch(self):
         it = self.item
-        if it.get("kind") == GROUP:            # series found inside VOD: we already have the episodes
-            xt = {"name": it["name"], "plot": "", "tmdb": it.get("tmdb", ""), "year": it.get("year", ""),
-                  "poster": "", "backdrop": "", "seasons": seasons_of(it)}
+        if it.get(
+                "kind") == GROUP:            # series found inside VOD: we already have the episodes
+            xt = {
+                "name": it["name"],
+                "plot": "",
+                "tmdb": it.get(
+                    "tmdb",
+                    ""),
+                "year": it.get(
+                    "year",
+                    ""),
+                "poster": "",
+                "backdrop": "",
+                "seasons": seasons_of(it)}
         else:
             xt = core.client().series_info(it["id"])
         tm = {}
         if core.tmdb().enabled:
             try:
-                tm = core.tmdb().lookup("tv", xt.get("name") or it["name"], xt.get("year") or it.get("year"),
-                                        xt.get("tmdb") or it.get("tmdb"))
+                tm = core.tmdb().lookup("tv", xt.get("name") or it["name"], xt.get(
+                    "year") or it.get("year"), xt.get("tmdb") or it.get("tmdb"))
             except Exception:
                 tm = {}
         xt.setdefault("icon", it.get("icon"))
@@ -328,18 +424,22 @@ class SeriesScreen(_InfoScreen):
         if not self.alive:
             return
         xt, info = result
-        self.series_meta = info                      # for the player: series poster and cast
+        # for the player: series poster and cast
+        self.series_meta = info
         self.seasons = xt["seasons"]
         self.tmdb_id = info["tmdb"]
         self["title"].setText(T(info["title"]))
         meta = meta_line(info)
         n = info.get("seasons_count") or len(self.seasons)
         if n:
-            meta += u"   \u2022   " + ngettext("%d season", "%d seasons", n) % n
+            meta += u"   \u2022   " + \
+                ngettext("%d season", "%d seasons", n) % n
         self["meta"].setText(T(meta))
         plot = info["overview"] or _("Plot not available.")
-        self["plot"].setText(T(plot[:520] + (u"\u2026" if len(plot) > 520 else u"")))
-        self["cast"].setText(T((_("Cast:") + u"  " + info["cast"]) if info["cast"] else u""))
+        self["plot"].setText(
+            T(plot[:520] + (u"\u2026" if len(plot) > 520 else u"")))
+        self["cast"].setText(
+            T((_("Cast:") + u"  " + info["cast"]) if info["cast"] else u""))
         self.poster.load(info["poster"])
         self.backdrop.load(info["backdrop"])
         self.series_backdrop = info["backdrop"]
@@ -350,8 +450,9 @@ class SeriesScreen(_InfoScreen):
         if not nums:
             sl.set_entries([sl.entry(None, _("No episodes"), color=C_DIM)])
             return
-        sl.set_entries([sl.entry(n, _("Season %d") % n if n else _("Specials"),
-                                 _("%d ep.") % len(self.seasons[n]), right_w=100) for n in nums])
+        sl.set_entries([sl.entry(n, _("Season %d") %
+                                 n if n else _("Specials"), _("%d ep.") %
+                                 len(self.seasons[n]), right_w=100) for n in nums])
         self._fill_episodes()
 
     def _error(self, err):
@@ -361,7 +462,9 @@ class SeriesScreen(_InfoScreen):
     # ------------------------------------------------------------------
     def _season_poster(self, season):
         """Poster of the selected season (when TMDB has one), otherwise the series poster."""
-        poster = self.tm_seasons.get(season, {}).get("poster") or getattr(self, "series_poster", u"")
+        poster = self.tm_seasons.get(
+            season, {}).get("poster") or getattr(
+            self, "series_poster", u"")
         if poster:
             self.poster.load(poster)
 
@@ -374,16 +477,35 @@ class SeriesScreen(_InfoScreen):
         entries = []
         for ep in eps:
             t = tm.get(ep["episode"], {})
-            name = t.get("title") or _episode_title(ep, self.item.get("name", ""))
+            name = t.get("title") or _episode_title(
+                ep, self.item.get("name", ""))
             res = core.resume.get(ep) if core.cfg.resume.value else 0
-            right = (u"\u25b6 %d min" % (res // 60)) if res else _duration(ep.get("duration"))
-            entries.append(el.entry(ep, u"%02d   %s" % (ep["episode"], name), right, C_GOLD if res else C_DIM))
-        el.set_entries(entries or [el.entry(None, _("No episodes"), color=C_DIM)])
+            right = (
+                u"\u25b6 %d min" %
+                (res //
+                 60)) if res else _duration(
+                ep.get("duration"))
+            entries.append(
+                el.entry(
+                    ep, u"%02d   %s" %
+                    (ep["episode"], name), right, C_GOLD if res else C_DIM))
+        el.set_entries(
+            entries or [
+                el.entry(
+                    None,
+                    _("No episodes"),
+                    color=C_DIM)])
         self._show_episode()
         if season is not None and season not in self.tm_seasons and self.tmdb_id and core.tmdb().enabled:
             self.tm_seasons[season] = {}
-            run_async(core.tmdb().season, (self.tmdb_id, season),
-                      callback=lambda data: self._tm_season_ok(season, data), errback=lambda e: None)
+            run_async(
+                core.tmdb().season,
+                (self.tmdb_id,
+                 season),
+                callback=lambda data: self._tm_season_ok(
+                    season,
+                    data),
+                errback=lambda e: None)
 
     def _tm_season_ok(self, season, data):
         if not self.alive:
@@ -403,14 +525,21 @@ class SeriesScreen(_InfoScreen):
             self.still.clear()
             return
         t = self.tm_seasons.get(ep["season"], {}).get(ep["episode"], {})
-        title = u"S%02dE%02d  %s" % (ep["season"], ep["episode"],
-                                     t.get("title") or _episode_title(ep, self.item.get("name", "")))
+        title = u"S%02dE%02d  %s" % (ep["season"], ep["episode"], t.get(
+            "title") or _episode_title(ep, self.item.get("name", "")))
         self["ep_title"].setText(T(title))
         plot = t.get("overview") or ep.get("plot") or u""
-        extra = u"  \u2022  ".join(x for x in (t.get("air_date"), (u"\u2605 " + t["rating"]) if t.get("rating") else u"") if x)
-        self["ep_plot"].setText(T((extra + u"\n" if extra else u"") + plot[:260]))
-        # episode still: TMDB, then server, then series backdrop, then placeholder
-        self.still.load(t.get("still") or ep.get("image") or getattr(self, "series_backdrop", u""))
+        extra = u"  \u2022  ".join(
+            x for x in (
+                t.get("air_date"),
+                (u"\u2605 " + t["rating"]) if t.get("rating") else u"") if x)
+        self["ep_plot"].setText(
+            T((extra + u"\n" if extra else u"") + plot[:260]))
+        # episode still: TMDB, then server, then series backdrop, then
+        # placeholder
+        self.still.load(
+            t.get("still") or ep.get("image") or getattr(
+                self, "series_backdrop", u""))
 
     # ------------------------------------------------------------------
     def _set_focus(self, which):
@@ -444,20 +573,26 @@ class SeriesScreen(_InfoScreen):
 
     def _download_item(self, ep):
         tm = self.tm_seasons.get(ep["season"], {}).get(ep["episode"], {})
-        return dict(ep, series_name=_short_episode_name(self.item.get("name", ""), ""),
-                    title=tm.get("title") or _episode_title(ep, self.item.get("name", "")))
+        return dict(
+            ep, series_name=_short_episode_name(
+                self.item.get(
+                    "name", ""), ""), title=tm.get("title") or _episode_title(
+                ep, self.item.get(
+                    "name", "")))
 
     def download_menu(self):
         """MENU: put the episode or the whole season in the download panel."""
         from Screens.ChoiceBox import ChoiceBox
         ep = self["episodes"].current()
-        season = ep["season"] if ep else (self["seasons"].current() if self.seasons else None)
+        season = ep["season"] if ep else (
+            self["seasons"].current() if self.seasons else None)
         if season is None:
             return
         choices = []
         if ep and self.focus == "episodes":
             choices.append((T(_("Add this episode to the downloads")), "one"))
-        choices.append((T(_("Add the whole season %d to the downloads") % season), "season"))
+        choices.append(
+            (T(_("Add the whole season %d to the downloads") % season), "season"))
 
         def done(choice):
             if not choice or not self.alive:
@@ -466,10 +601,19 @@ class SeriesScreen(_InfoScreen):
                 core.add_download(self.session, self._download_item(ep))
             else:
                 eps = self.seasons.get(season, [])
-                added = sum(1 for e in eps if core.add_download(self.session, self._download_item(e), quiet=True))
-                self.session.open(MessageBox, T(_("%d episodes added to the downloads.\nOpen Home > Downloads to choose when.") % added),
-                                  MessageBox.TYPE_INFO, timeout=4)
-        self.session.openWithCallback(done, ChoiceBox, title=T(self.item.get("name", u"")), list=choices)
+                added = sum(
+                    1 for e in eps if core.add_download(
+                        self.session,
+                        self._download_item(e),
+                        quiet=True))
+                self.session.open(
+                    MessageBox, T(
+                        _("%d episodes added to the downloads.\nOpen Home > Downloads to choose when.") %
+                        added), MessageBox.TYPE_INFO, timeout=4)
+        self.session.openWithCallback(
+            done, ChoiceBox, title=T(
+                self.item.get(
+                    "name", u"")), list=choices)
 
     def play(self):
         ep = self["episodes"].current()
@@ -487,23 +631,32 @@ class SeriesScreen(_InfoScreen):
             e = dict(e)
             t = tm.get(e["episode"], {})
             e["subtitle"] = t.get("title") or _episode_title(e, series_name)
-            e["name"] = u"%s  \u2014  S%02dE%02d" % (short_series, e["season"], e["episode"])
+            e["name"] = u"%s  \u2014  S%02dE%02d" % (
+                short_series, e["season"], e["episode"])
             e["plot"] = t.get("overview") or e.get("plot") or u""
             e["image"] = t.get("still") or e.get("image") or u""
             e["info"] = getattr(self, "series_meta", None)
             e["series_name"] = short_series
-            e["icon"] = (e["info"] or {}).get("poster") or self.item.get("icon") or u""   # for "Continue watching"
+            e["icon"] = (e["info"] or {}).get("poster") or self.item.get(
+                "icon") or u""   # for "Continue watching"
             playlist.append(e)
         index = eps.index(ep) if ep in eps else 0
         from .player import XCDPlayer
-        self.session.openWithCallback(lambda *a: self.alive and self._after_play(), XCDPlayer, playlist, index,
-                                      self._remember_index)
+        self.session.openWithCallback(
+            lambda *a: self.alive and self._after_play(),
+            XCDPlayer,
+            playlist,
+            index,
+            self._remember_index)
 
     def _remember_index(self, index):
         self._last_index = index
 
     def _after_play(self):
-        index = getattr(self, "_last_index", self["episodes"].getSelectedIndex())
+        index = getattr(
+            self,
+            "_last_index",
+            self["episodes"].getSelectedIndex())
         self._fill_episodes()           # update the "resume" marks
         self["episodes"].moveToIndex(index)
         self._show_episode()
@@ -528,7 +681,10 @@ def _duration(text):
 def _episode_title(ep, series_name):
     """Readable episode title without TMDB: the server one or 'Episode N'."""
     import re
-    if parse_episode(ep.get("name", "")):        # "Mare Fuori 6 ep1", "S01E02"... carry no title
+    if parse_episode(
+        ep.get(
+            "name",
+            "")):        # "Mare Fuori 6 ep1", "S01E02"... carry no title
         return _("Episode %d") % ep.get("episode", 0)
     text = _short_episode_name(ep.get("name", ""), series_name)
     if not text or re.match(r"^(S\d+\s*E\d+|\d+)$", text.strip(), re.I):

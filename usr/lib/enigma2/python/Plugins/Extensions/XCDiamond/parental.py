@@ -12,7 +12,9 @@ import re
 
 from . import _
 
-_ADULT = re.compile(r"(\bxxx\b|\badult[ie]?\b|\badults?\b|\bfor adults\b|18\s*\+|\+\s*18|\bvm\s*18\b|\bporn\w*|\berotic\w*|\bhot\b|\bsexy\b|\bred light\b)", re.I)
+_ADULT = re.compile(
+    r"(\bxxx\b|\badult[ie]?\b|\badults?\b|\bfor adults\b|18\s*\+|\+\s*18|\bvm\s*18\b|\bporn\w*|\berotic\w*|\bhot\b|\bsexy\b|\bred light\b)",
+    re.I)
 WEAK_PINS = ("0000", "1111", "1234", "4321", "9999", "1212")
 
 
@@ -68,7 +70,8 @@ class Protection(object):
         if protected and not is_adult(cat.get("name")):
             b["manual"].append(k)
         elif not protected and is_adult(cat.get("name")):
-            b["free"].append(k)            # recognised automatically, but the user wants it free
+            # recognised automatically, but the user wants it free
+            b["free"].append(k)
         try:
             tmp = self.path + ".tmp"
             with open(tmp, "w") as f:
@@ -78,4 +81,5 @@ class Protection(object):
             pass
 
     def protected_ids(self, server, kind, categories):
-        return set(c.get("id") for c in categories if self.is_protected(server, kind, c))
+        return set(c.get("id")
+                   for c in categories if self.is_protected(server, kind, c))

@@ -40,11 +40,12 @@ def score(item_norm, query_norm, words):
         return 100
     if item_norm.startswith(query_norm):
         return 80
-    if (u" " + query_norm) in (u" " + item_norm):          # starts a word of the title
+    if (u" " + query_norm) in (u" " + item_norm):  # starts a word of the title
         return 60
     if query_norm in item_norm:
         return 40
-    if words and all(w in item_norm for w in words):      # all words, in any order
+    if words and all(
+            w in item_norm for w in words):      # all words, in any order
         return 20
     return 0
 
@@ -82,7 +83,8 @@ class History(object):
         query = (query or u"").strip()
         if not query:
             return
-        self.items = [query] + [x for x in self.items if x.lower() != query.lower()]
+        self.items = [query] + \
+            [x for x in self.items if x.lower() != query.lower()]
         self.items = self.items[:HISTORY_MAX]
         try:
             tmp = self.path + ".tmp"

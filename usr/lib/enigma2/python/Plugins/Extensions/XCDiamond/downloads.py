@@ -24,8 +24,15 @@ QUEUED, SCHEDULED, RUNNING, PAUSED, DONE, ERROR = "queued", "scheduled", "runnin
 
 
 def state_text(state):
-    return {QUEUED: _("In the list"), SCHEDULED: _("Scheduled"), RUNNING: _("Downloading"),
-            PAUSED: _("Stopped"), DONE: _("Completed"), ERROR: _("Error")}.get(state, state)
+    return {
+        QUEUED: _("In the list"),
+        SCHEDULED: _("Scheduled"),
+        RUNNING: _("Downloading"),
+        PAUSED: _("Stopped"),
+        DONE: _("Completed"),
+        ERROR: _("Error")}.get(
+        state,
+        state)
 
 
 def safe_name(text):
@@ -35,7 +42,11 @@ def safe_name(text):
 
 
 def default_folder():
-    for folder in ("/media/hdd/movie", "/media/usb/movie", "/media/hdd", "/media/usb"):
+    for folder in (
+        "/media/hdd/movie",
+        "/media/usb/movie",
+        "/media/hdd",
+            "/media/usb"):
         if os.path.isdir(folder):
             return folder
     return "/media/hdd/movie"
@@ -50,10 +61,15 @@ def free_bytes(folder):
 
 
 class DownloadManager(object):
-    def __init__(self, list_file, folder_getter=default_folder, can_start=None):
+    def __init__(
+            self,
+            list_file,
+            folder_getter=default_folder,
+            can_start=None):
         self.list_file = list_file
         self.folder_getter = folder_getter
-        self.can_start = can_start          # callable: False = wait (e.g. the only connection is in use)
+        # callable: False = wait (e.g. the only connection is in use)
+        self.can_start = can_start
         self.lock = threading.RLock()
         self.items = self._load()
         self.worker = None
@@ -97,9 +113,17 @@ class DownloadManager(object):
             if old:
                 return old, False
             name = safe_name(title)
-            entry = {"uid": uid, "url": url, "title": title, "file": name + "." + (ext or "mp4"),
+            entry = {"uid": uid,
+                     "url": url,
+                     "title": title,
+                     "file": name + "." + (ext or "mp4"),
                      "subfolder": safe_name(subfolder) if subfolder else u"",
-                     "state": QUEUED, "start_at": 0, "size": 0, "done": 0, "error": u"", "added": int(time.time())}
+                     "state": QUEUED,
+                     "start_at": 0,
+                     "size": 0,
+                     "done": 0,
+                     "error": u"",
+                     "added": int(time.time())}
             self.items.append(entry)
         self.save()
         return entry, True
@@ -136,7 +160,8 @@ class DownloadManager(object):
         with self.lock:
             it = self.find(uid)
             if it and it["state"] != RUNNING:
-                it["state"], it["start_at"], it["error"] = SCHEDULED, int(start_at), u""
+                it["state"], it["start_at"], it["error"] = SCHEDULED, int(
+                    start_at), u""
         self.save()
 
     def queue(self, uid):
@@ -172,7 +197,8 @@ class DownloadManager(object):
         with self.lock:
             if self.worker is not None and self.worker.is_alive():
                 return None
-            due = [it for it in self.items if it["state"] == SCHEDULED and it["start_at"] <= now]
+            due = [it for it in self.items if it["state"]
+                   == SCHEDULED and it["start_at"] <= now]
             if not due:
                 return None
             if self.can_start is not None and not self.can_start():
@@ -217,7 +243,8 @@ class DownloadManager(object):
             total = have + length if length else 0
             room = free_bytes(folder)
             if length and room >= 0 and room < length + 50 * 1024 * 1024:
-                raise IOError(_("not enough free space (%d MB free)") % (room // (1024 * 1024)))
+                raise IOError(_("not enough free space (%d MB free)") %
+                              (room // (1024 * 1024)))
             with self.lock:
                 it["size"], it["done"] = total, have
             last_save = time.time()
@@ -239,7 +266,9 @@ class DownloadManager(object):
         finally:
             resp.close()
         if total and it["done"] < total:
-            raise IOError(_("download interrupted at %d%%") % (100 * it["done"] // total))
+            raise IOError(
+                _("download interrupted at %d%%") %
+                (100 * it["done"] // total))
         os.rename(part, path)
         with self.lock:
             it["state"], it["size"] = DONE, it["done"]
@@ -249,7 +278,8 @@ class DownloadManager(object):
 def progress_text(it):
     mb = 1024 * 1024
     if it["size"]:
-        return u"%d%%  (%d / %d MB)" % (100 * it["done"] // it["size"], it["done"] // mb, it["size"] // mb)
+        return u"%d%%  (%d / %d MB)" % (100 * \
+                        it["done"] // it["size"], it["done"] // mb, it["size"] // mb)
     if it["done"]:
         return u"%d MB" % (it["done"] // mb)
     return u""

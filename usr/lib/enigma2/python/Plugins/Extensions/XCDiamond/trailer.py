@@ -17,14 +17,16 @@ import sys
 VERSION_TIMEOUT = 60
 RESOLVE_TIMEOUT = 150
 FORMAT_CHAIN = "18/22/best[ext=mp4][protocol^=http]/best"
-CLIENT_ATTEMPTS = (["--extractor-args", "youtube:player_client=android_vr"], [])
+CLIENT_ATTEMPTS = (
+    ["--extractor-args", "youtube:player_client=android_vr"], [])
 JS_RUNTIMES = (("node", "node"), ("bun", "bun"), ("quickjs", "qjs"))
 
 _cmd = {"ytdlp": None, "js": None}
 
 
 def _which(name):
-    for folder in (os.environ.get("PATH") or "/usr/bin:/bin:/usr/local/bin").split(os.pathsep):
+    for folder in (os.environ.get("PATH")
+                   or "/usr/bin:/bin:/usr/local/bin").split(os.pathsep):
         path = os.path.join(folder, name)
         if os.path.isfile(path) and os.access(path, os.X_OK):
             return path
@@ -33,7 +35,10 @@ def _which(name):
 
 def _run(cmd, timeout):
     """(returncode, stdout, stderr) as text; timeout on Python 3 only."""
-    proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    proc = subprocess.Popen(
+        cmd,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE)
     try:
         if sys.version_info[0] >= 3:
             out, err = proc.communicate(timeout=timeout)
@@ -43,7 +48,8 @@ def _run(cmd, timeout):
         proc.kill()
         proc.communicate()
         raise
-    return proc.returncode, out.decode("utf-8", "ignore"), err.decode("utf-8", "ignore")
+    return proc.returncode, out.decode(
+        "utf-8", "ignore"), err.decode("utf-8", "ignore")
 
 
 def _js_args():
@@ -69,15 +75,18 @@ def find_ytdlp():
         if os.path.exists(path) and [path] not in candidates:
             candidates.append([path])
     for python in ("/usr/bin/python3", "/usr/bin/python", sys.executable):
-        # inside Enigma2 sys.executable can be the enigma2 binary: only real python interpreters
-        if python and os.path.exists(python) and os.path.basename(python).startswith("python") \
-                and [python, "-m", "yt_dlp"] not in candidates:
+        # inside Enigma2 sys.executable can be the enigma2 binary: only real
+        # python interpreters
+        if python and os.path.exists(python) and os.path.basename(python).startswith(
+                "python") and [python, "-m", "yt_dlp"] not in candidates:
             candidates.append([python, "-m", "yt_dlp"])
     for cmd in candidates:
         try:
             code, out, _err = _run(cmd + ["--version"], VERSION_TIMEOUT)
             if code == 0:
-                print("[XCDiamond] yt-dlp: %s (%s)" % (" ".join(cmd), out.strip()))
+                print(
+                    "[XCDiamond] yt-dlp: %s (%s)" %
+                    (" ".join(cmd), out.strip()))
                 _cmd["ytdlp"] = cmd
                 return cmd
         except Exception as e:
@@ -102,7 +111,8 @@ def available():
 
 
 def _short_error(stderr):
-    lines = [line.strip() for line in (stderr or "").splitlines() if line.strip()]
+    lines = [line.strip()
+             for line in (stderr or "").splitlines() if line.strip()]
     errors = [line for line in lines if line.startswith("ERROR")]
     text = (errors or lines or ["unknown error"])[-1]
     return text.replace("ERROR: ", "")[:160]
@@ -110,18 +120,27 @@ def _short_error(stderr):
 
 def resolve(key):
     """Runs in a thread. YouTube key (or URL) -> (direct_url, error)."""
-    url = key if key.startswith(("http://", "https://")) else "https://www.youtube.com/watch?v=%s" % key
+    url = key if key.startswith(
+        ("http://", "https://")) else "https://www.youtube.com/watch?v=%s" % key
     ytdlp = find_ytdlp()
     if not ytdlp:
         return "", "yt-dlp is not installed"
-    base = ytdlp + ["-g", "--no-playlist", "--playlist-items", "1", "--no-warnings",
-                    "--socket-timeout", "20", "-f", FORMAT_CHAIN] + _js_args()
+    base = ytdlp + ["-g",
+                    "--no-playlist",
+                    "--playlist-items",
+                    "1",
+                    "--no-warnings",
+                    "--socket-timeout",
+                    "20",
+                    "-f",
+                    FORMAT_CHAIN] + _js_args()
     error = ""
     for extra in CLIENT_ATTEMPTS:
         try:
             code, out, err = _run(base + list(extra) + [url], RESOLVE_TIMEOUT)
         except Exception as e:
-            error = "yt-dlp timeout" if "imeout" in type(e).__name__ else str(e)
+            error = "yt-dlp timeout" if "imeout" in type(
+                e).__name__ else str(e)
             print("[XCDiamond] trailer: %s" % error)
             if error == "yt-dlp timeout":
                 break

@@ -23,11 +23,13 @@ from .net import http_get
 
 REPO = "OwnerPlugins/XCDiamond"
 BRANCH = "main"
-VERSION_URL = "https://raw.githubusercontent.com/%s/%s/version.json" % (REPO, BRANCH)
+VERSION_URL = "https://raw.githubusercontent.com/%s/%s/version.json" % (
+    REPO, BRANCH)
 REPO_URL = "https://github.com/%s" % REPO
 PREFIX = "usr/lib/enigma2/python/Plugins/Extensions/XCDiamond/"
 TMP_FILE = "/tmp/xcdiamond_update.tar.gz"
-STATE_FILE = "/tmp/xcdiamond/update.json"       # last check (redone after a reboot)
+# last check (redone after a reboot)
+STATE_FILE = "/tmp/xcdiamond/update.json"
 MAX_SIZE = 20 * 1024 * 1024
 
 
@@ -55,7 +57,12 @@ def check(local_version):
     if not raw:
         raise UpdateError(_("empty reply from GitHub"))
     try:
-        info = json.loads(raw.decode("utf-8", "replace") if isinstance(raw, bytes) else raw)
+        info = json.loads(
+            raw.decode(
+                "utf-8",
+                "replace") if isinstance(
+                raw,
+                bytes) else raw)
     except ValueError:
         raise UpdateError(_("invalid version.json"))
     if not isinstance(info, dict) or not info.get("version"):
@@ -106,18 +113,26 @@ def license_ok():
         return True
     box_id = license_box.read_box_id()
     result = license_box.license_status(box_id) if box_id else None
-    return bool(result and result.get("result") == "ok" and result.get("state") == "active")
+    return bool(result and result.get("result") ==
+                "ok" and result.get("state") == "active")
 
 
 def _check_members(tar):
     for m in tar.getmembers():
         name = m.name.lstrip("./")
-        if not name or name in ("usr", "usr/lib", "usr/lib/enigma2", "usr/lib/enigma2/python",
-                                "usr/lib/enigma2/python/Plugins", "usr/lib/enigma2/python/Plugins/Extensions",
-                                PREFIX.rstrip("/")):
+        if not name or name in (
+            "usr",
+            "usr/lib",
+            "usr/lib/enigma2",
+            "usr/lib/enigma2/python",
+            "usr/lib/enigma2/python/Plugins",
+            "usr/lib/enigma2/python/Plugins/Extensions",
+                PREFIX.rstrip("/")):
             continue
-        if not name.startswith(PREFIX) or ".." in name.split("/") or m.issym() or m.islnk() or m.isdev():
-            raise UpdateError(_("the package contains a misplaced file: %s") % name[:80])
+        if not name.startswith(PREFIX) or ".." in name.split(
+                "/") or m.issym() or m.islnk() or m.isdev():
+            raise UpdateError(
+                _("the package contains a misplaced file: %s") % name[:80])
 
 
 def install(info, progress=None, root="/"):
@@ -132,11 +147,14 @@ def install(info, progress=None, root="/"):
     data = http_get(url, timeout=60)
     if not data:
         raise UpdateError(_("empty download"))
-    if len(data) > MAX_SIZE or (info.get("size") and len(data) != int(info["size"])):
+    if len(data) > MAX_SIZE or (
+        info.get("size") and len(data) != int(
+            info["size"])):
         raise UpdateError(_("unexpected package size"))
     digest = hashlib.sha256(data).hexdigest()
     if not info.get("sha256") or digest != info["sha256"]:
-        raise UpdateError(_("sha256 check failed: damaged or different package"))
+        raise UpdateError(
+            _("sha256 check failed: damaged or different package"))
     with open(TMP_FILE, "wb") as f:
         f.write(data)
     if progress:
@@ -149,7 +167,10 @@ def install(info, progress=None, root="/"):
                 m.mode = (m.mode | 0o644) & 0o755
                 m.uid = m.gid = 0
             try:
-                tar.extractall(root, members=members, filter="fully_trusted")   # already checked above
+                tar.extractall(
+                    root,
+                    members=members,
+                    filter="fully_trusted")   # already checked above
             except TypeError:                                                     # older Python
                 tar.extractall(root, members=members)
     except tarfile.TarError as e:

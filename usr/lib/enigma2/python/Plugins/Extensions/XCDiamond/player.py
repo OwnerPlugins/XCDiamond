@@ -19,7 +19,14 @@ from .net import run_async
 from .epg import progress
 from .ui import T, ImageLoader, meta_line, scale_skin, new_timer, veil_path, PANEL, TEXT, DIM, GOLD, ACCENT
 
-INFO_WIDGETS = ("info_bg", "info_backdrop", "info_veil", "info_poster", "info_title", "info_meta", "info_text")
+INFO_WIDGETS = (
+    "info_bg",
+    "info_backdrop",
+    "info_veil",
+    "info_poster",
+    "info_title",
+    "info_meta",
+    "info_text")
 
 
 def _hm(ts):
@@ -32,7 +39,12 @@ def _fmt(secs):
     return ("%d:%02d:%02d" % (h, m, s)) if h else ("%d:%02d" % (m, s))
 
 
-class XCDPlayer(Screen, InfoBarBase, InfoBarSeek, InfoBarAudioSelection, InfoBarSubtitleSupport):
+class XCDPlayer(
+        Screen,
+        InfoBarBase,
+        InfoBarSeek,
+        InfoBarAudioSelection,
+        InfoBarSubtitleSupport):
     skin = scale_skin("""
     <screen name="XCDPlayer" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="#ff000000">
         <widget name="info_bg" position="60,80" size="1800,750" backgroundColor="%(panel)s" zPosition="-3" />
@@ -57,7 +69,8 @@ class XCDPlayer(Screen, InfoBarBase, InfoBarSeek, InfoBarAudioSelection, InfoBar
 
     def __init__(self, session, playlist, index=0, on_close_index=None):
         Screen.__init__(self, session)
-        # timers and bar state BEFORE InfoBarSeek: its __init__ already calls lockShow/unlockShow
+        # timers and bar state BEFORE InfoBarSeek: its __init__ already calls
+        # lockShow/unlockShow
         self._show_locks = 0
         self.shown_bar = True
         self.hide_timer = new_timer(self.hide_bar)
@@ -98,7 +111,9 @@ class XCDPlayer(Screen, InfoBarBase, InfoBarSeek, InfoBarAudioSelection, InfoBar
         self["actions"] = ActionMap(["XCDPlayerActions", "OkCancelActions"], {
             "ok": self.toggle_bar,
             "help": self.open_help,
-            "leave": self.leave,   # EXIT/STOP from the plugin keymap (not "cancel" too: it would fire twice)
+            # EXIT/STOP from the plugin keymap (not "cancel" too: it would fire
+            # twice)
+            "leave": self.leave,
             "info": self.toggle_info,
             "nextChannel": lambda: self.step(1),
             "prevChannel": lambda: self.step(-1),
@@ -107,7 +122,9 @@ class XCDPlayer(Screen, InfoBarBase, InfoBarSeek, InfoBarAudioSelection, InfoBar
             "back10": lambda: self.skip(-600), "fwd10": lambda: self.skip(600),
         }, -2)
         if not keymap_ok:   # without the plugin keymap EXIT must still work
-            self["exit_fallback"] = ActionMap(["OkCancelActions"], {"cancel": self.leave}, -2)
+            self["exit_fallback"] = ActionMap(
+                ["OkCancelActions"], {
+                    "cancel": self.leave}, -2)
 
         self._events = ServiceEventTracker(screen=self, eventmap={
             iPlayableService.evEOF: self._on_eof,
@@ -116,11 +133,13 @@ class XCDPlayer(Screen, InfoBarBase, InfoBarSeek, InfoBarAudioSelection, InfoBar
         self.tick_timer = new_timer(self._tick)
         self.seek_timer = new_timer(self._do_resume_seek)
         self.retry_timer = new_timer(self._reconnect)
-        self.retries = []                  # times of the last automatic reconnections (live)
+        # times of the last automatic reconnections (live)
+        self.retries = []
         self.paused_download = None        # download paused to free the connection
         self._resume_to = 0
         # Careful: onLayoutFinish takes screen methods only. OpenATV runs everything that is not
-        # a method (lambdas too) with exec() -> "exec() arg 1 must be a string".
+        # a method (lambdas too) with exec() -> "exec() arg 1 must be a
+        # string".
         self.onLayoutFinish.append(self._layout_done)
         self.onFirstExecBegin.append(self.start)
         self.onClose.append(self._closed)
@@ -135,30 +154,37 @@ class XCDPlayer(Screen, InfoBarBase, InfoBarSeek, InfoBarAudioSelection, InfoBar
         one of the two streams (and repeated double connections can get the account blocked):
         pause it while watching, restart it when the player closes."""
         it = self.item
-        if self.paused_download is None and it.get("kind") not in ("trailer", "download"):
+        if self.paused_download is None and it.get(
+                "kind") not in ("trailer", "download"):
             self.paused_download = core.pause_download_for_playback()
             if self.paused_download:
-                self.session.open(MessageBox, T(_("The download in progress is paused: your account allows only one "
-                                                  "connection. It restarts when you close the player.")),
-                                  MessageBox.TYPE_INFO, timeout=5)
+                self.session.open(
+                    MessageBox, T(
+                        _(
+                            "The download in progress is paused: your account allows only one "
+                            "connection. It restarts when you close the player.")), MessageBox.TYPE_INFO, timeout=5)
 
     def start(self):
         self._free_connection()
         it = self.item
-        saved = core.resume.get(it) if (core.cfg.resume.value and core.resume.supported(it)) else 0
+        saved = core.resume.get(it) if (
+            core.cfg.resume.value and core.resume.supported(it)) else 0
         if saved:
             def answer(yes):
                 self._resume_to = saved if yes else 0
                 self.play()
             self.session.openWithCallback(
-                answer, MessageBox, T(_("Resume from %s?") % _fmt(saved)), MessageBox.TYPE_YESNO, timeout=10, default=True)
+                answer, MessageBox, T(
+                    _("Resume from %s?") %
+                    _fmt(saved)), MessageBox.TYPE_YESNO, timeout=10, default=True)
         else:
             self._resume_to = 0
             self.play()
 
     def play(self):
         it = self.item
-        url = it.get("direct_url") or core.client().stream_url(it, core.cfg.live_format.value)   # trailer: direct link
+        url = it.get("direct_url") or core.client().stream_url(
+            it, core.cfg.live_format.value)   # trailer: direct link
         ref = eServiceReference(int(core.cfg.player.value), 0, url)
         ref.setName(T(it.get("name", "")))
         self.session.nav.playService(ref)
@@ -168,13 +194,17 @@ class XCDPlayer(Screen, InfoBarBase, InfoBarSeek, InfoBarAudioSelection, InfoBar
         if it.get("kind") == LIVE:
             self.thumb.load(it.get("icon"))
             self["subtitle"].setText("")
-            self["line3"].setText(T(_(u"INFO: guide   CH+/CH- or \u25b2\u25bc: channel   EXIT: exit")))
+            self["line3"].setText(
+                T(_(u"INFO: guide   CH+/CH- or \u25b2\u25bc: channel   EXIT: exit")))
             self._load_epg(it)
         else:
             info = it.get("info") or {}
-            self.thumb.load(it.get("image") or info.get("poster") or it.get("poster") or it.get("icon"))
-            self["subtitle"].setText(T(it.get("subtitle", "") or meta_line(info)))
-            self["line3"].setText(T(_(u"INFO: details   1/3: \u00b11 min   4/6: \u00b15 min   7/9: \u00b110 min   EXIT: exit")))
+            self.thumb.load(it.get("image") or info.get(
+                "poster") or it.get("poster") or it.get("icon"))
+            self["subtitle"].setText(
+                T(it.get("subtitle", "") or meta_line(info)))
+            self["line3"].setText(
+                T(_(u"INFO: details   1/3: \u00b11 min   4/6: \u00b15 min   7/9: \u00b110 min   EXIT: exit")))
         if self.info_open:
             self._fill_info()
         self.show_bar()
@@ -193,15 +223,25 @@ class XCDPlayer(Screen, InfoBarBase, InfoBarSeek, InfoBarAudioSelection, InfoBar
             now = int(time.time())
             current = [e for e in epg if e["start"] <= now < e["stop"]]
             following = [e for e in epg if e["start"] >= now]
-            self._set_epg(current[0] if current else None, following[0] if following else None)
-        run_async(core.client().short_epg, (it["id"], 3), callback=done, errback=lambda e: None)
+            self._set_epg(
+                current[0] if current else None,
+                following[0] if following else None)
+        run_async(
+            core.client().short_epg,
+            (it["id"],
+             3),
+            callback=done,
+            errback=lambda e: None)
 
     def _set_epg(self, cur, nxt):
         self.epg_now, self.epg_next = cur, nxt
         if cur:
-            self["subtitle"].setText(T(u"%s - %s   %s" % (_hm(cur["start"]), _hm(cur["stop"]), cur["title"])))
+            self["subtitle"].setText(
+                T(u"%s - %s   %s" % (_hm(cur["start"]), _hm(cur["stop"]), cur["title"])))
         if nxt:
-            self["line3"].setText(T(_("Next") + u"  %s   %s" % (_hm(nxt["start"]), nxt["title"])))
+            self["line3"].setText(T(_("Next") +
+                                    u"  %s   %s" %
+                                    (_hm(nxt["start"]), nxt["title"])))
         self._tick()
         if self.info_open:
             self._fill_info()
@@ -224,7 +264,8 @@ class XCDPlayer(Screen, InfoBarBase, InfoBarSeek, InfoBarAudioSelection, InfoBar
     def _tick(self):
         if self.item.get("kind") == LIVE:
             cur = self.epg_now
-            if cur and time.time() >= cur["stop"] and self.epg_next:   # programme over: move to the next
+            if cur and time.time(
+            ) >= cur["stop"] and self.epg_next:   # programme over: move to the next
                 return self._load_epg(self.item)
             if cur:
                 self["progress"].setValue(progress(cur))
@@ -235,7 +276,8 @@ class XCDPlayer(Screen, InfoBarBase, InfoBarSeek, InfoBarAudioSelection, InfoBar
             return
         p, ln = self._position()
         self["progress"].setValue(int(100 * p / ln) if ln else 0)
-        self["time"].setText(("%s / %s" % (_fmt(p), _fmt(ln))) if ln else _fmt(p))
+        self["time"].setText(("%s / %s" %
+                              (_fmt(p), _fmt(ln))) if ln else _fmt(p))
 
     def skip(self, secs):
         seek = self._service_seek()
@@ -271,7 +313,8 @@ class XCDPlayer(Screen, InfoBarBase, InfoBarSeek, InfoBarAudioSelection, InfoBar
 
     def _on_eof(self):
         if self.item.get("kind") == LIVE:
-            # live streams sometimes drop (server or network): reconnect by itself, but not in a loop
+            # live streams sometimes drop (server or network): reconnect by
+            # itself, but not in a loop
             now = time.time()
             self.retries = [t for t in self.retries if now - t < 120]
             if len(self.retries) < 5:
@@ -280,7 +323,8 @@ class XCDPlayer(Screen, InfoBarBase, InfoBarSeek, InfoBarAudioSelection, InfoBar
                 self.show_bar()
                 self.retry_timer.start(2000, True)
             else:
-                self["line3"].setText(T(_("The channel keeps stopping: try another channel or the m3u8 format in Settings.")))
+                self["line3"].setText(
+                    T(_("The channel keeps stopping: try another channel or the m3u8 format in Settings.")))
             return
         core.resume.clear(self.item)
         if core.cfg.autonext.value and self.index + 1 < len(self.playlist):
@@ -365,34 +409,41 @@ class XCDPlayer(Screen, InfoBarBase, InfoBarSeek, InfoBarAudioSelection, InfoBar
             if cur:
                 meta = u"%s - %s   \u2022   " % (_hm(cur["start"]), _hm(cur["stop"])) + \
                     _("%d min left") % (max(0, cur["stop"] - time.time()) // 60)
-                lines += [_("On air:") + u"  " + cur["title"], cur.get("desc") or u""]
+                lines += [_("On air:") + u"  " + cur["title"],
+                          cur.get("desc") or u""]
             if nxt:
-                lines += [u"", _("Next") + u"  %s:  %s" % (_hm(nxt["start"]), nxt["title"]), nxt.get("desc") or u""]
-            text = u"\n".join(line for line in lines if line is not None) or _("No guide for this channel.")
+                lines += [u"", _("Next") + u"  %s:  %s" %
+                          (_hm(nxt["start"]), nxt["title"]), nxt.get("desc") or u""]
+            text = u"\n".join(line for line in lines if line is not None) or _(
+                "No guide for this channel.")
         else:
             info = it.get("info") or {}
             title = info.get("title") or it.get("name", "")
-            poster = info.get("poster") or it.get("poster") or it.get("image") or it.get("icon")
+            poster = info.get("poster") or it.get(
+                "poster") or it.get("image") or it.get("icon")
             backdrop = info.get("backdrop") or u""
             meta = it.get("subtitle", "") if not info else meta_line(info)
             if it.get("subtitle") and info:
                 meta = it["subtitle"]
             lines = []
             if info.get("director"):
-                label = _("Created by:") if "season" in it else _("Director:")    # series have creators
+                label = _("Created by:") if "season" in it else _(
+                    "Director:")    # series have creators
                 lines.append(label + u"  " + info["director"])
             if info.get("cast"):
                 lines.append(_("Cast:") + u"  " + info["cast"])
             if lines:
                 lines.append(u"")
-            plot = it.get("plot") or info.get("overview") or _("Plot not available.")
+            plot = it.get("plot") or info.get(
+                "overview") or _("Plot not available.")
             lines.append(plot[:900])
             text = u"\n".join(lines)
         self["info_title"].setText(T(title))
         self["info_meta"].setText(T(meta))
         self["info_text"].setText(T(text))
         self.info_poster.load(poster)
-        self.info_backdrop.load(backdrop)        # TMDB backdrop behind the panel (not for live channels)
+        # TMDB backdrop behind the panel (not for live channels)
+        self.info_backdrop.load(backdrop)
 
     def leave(self, save=True):
         if self.info_open:                 # EXIT closes the INFO panel first
@@ -409,13 +460,19 @@ class XCDPlayer(Screen, InfoBarBase, InfoBarSeek, InfoBarAudioSelection, InfoBar
 
     def _reconnect(self):
         if self.alive and self.item.get("kind") == LIVE:
-            print("[XCDiamond] live stream stopped: reconnecting %s" % self.item.get("name"))
+            print(
+                "[XCDiamond] live stream stopped: reconnecting %s" %
+                self.item.get("name"))
             self.session.nav.stopService()
             self.play()
 
     def _closed(self):
         self.alive = False
-        for t in (self.hide_timer, self.tick_timer, self.seek_timer, self.retry_timer):
+        for t in (
+                self.hide_timer,
+                self.tick_timer,
+                self.seek_timer,
+                self.retry_timer):
             t.stop()
         if self.paused_download:
             core.resume_download(self.paused_download)

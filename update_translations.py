@@ -37,14 +37,33 @@ def main():
     if not os.path.isdir(LOCALE):
         os.makedirs(LOCALE)
     sources = sorted(glob.glob(os.path.join(HERE, "*.py")))
-    subprocess.check_call(["xgettext", "--language=Python", "--from-code=UTF-8",
-                           "--keyword=_", "--keyword=N_", "--keyword=ngettext:1,2",
-                           "--package-name=XC Diamond", "--no-location", "--sort-output",
-                           "-o", POT] + sources)
+    subprocess.check_call(["xgettext",
+                           "--language=Python",
+                           "--from-code=UTF-8",
+                           "--keyword=_",
+                           "--keyword=N_",
+                           "--keyword=ngettext:1,2",
+                           "--package-name=XC Diamond",
+                           "--no-location",
+                           "--sort-output",
+                           "-o",
+                           POT] + sources)
     print("Template updated: %s" % POT)
-    for po in glob.glob(os.path.join(LOCALE, "*", "LC_MESSAGES", DOMAIN + ".po")):
-        subprocess.check_call(["msgmerge", "--quiet", "--update", "--backup=none",
-                               "--no-location", "--sort-output", po, POT])
+    for po in glob.glob(
+        os.path.join(
+            LOCALE,
+            "*",
+            "LC_MESSAGES",
+            DOMAIN +
+            ".po")):
+        subprocess.check_call(["msgmerge",
+                               "--quiet",
+                               "--update",
+                               "--backup=none",
+                               "--no-location",
+                               "--sort-output",
+                               po,
+                               POT])
         subprocess.check_call(["msgfmt", "-o", po[:-3] + ".mo", po])
         print("Updated: %s" % po)
     return 0
