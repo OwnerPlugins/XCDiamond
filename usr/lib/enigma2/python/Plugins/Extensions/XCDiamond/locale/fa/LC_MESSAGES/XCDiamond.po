@@ -1,0 +1,1358 @@
+# fa translations
+# Copyright (C) 2026 Lululla Team
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: fa <ekekaz@gmail.com>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+
+msgid " or automatically within %d hours"
+msgstr " یا به طور خودکار ظرف %d ساعت"
+
+msgid "(empty)"
+msgstr "(خالی)"
+
+msgid "(one sub-bouquet for each category)"
+msgstr "(یک دسته گل برای هر دسته)"
+
+msgid "(set the TMDB key)"
+msgstr "(کلید TMDB را تنظیم کنید)"
+
+msgid "u201cXC Diamondu201d and start the import."
+msgstr "u201cXC Diamondu201d و وارد کردن را شروع کنید."
+
+msgid "%+d hour"
+msgstr "%+d ساعت"
+
+msgid "%+d hours"
+msgstr "%+d ساعت"
+
+msgid "%d categories"
+msgstr "%d دسته"
+
+msgid "%d categories chosen"
+msgstr "%d دسته انتخاب شد"
+
+msgid "%d channels, downloaded %s"
+msgstr "%d کانال، %s دانلود شده است"
+
+msgid "%d chosen"
+msgstr "%d انتخاب شد"
+
+msgid "%d ep."
+msgstr "%d ep."
+
+msgid ""
+"%d episodes added to the downloads.\n"
+"Open Home > Downloads to choose when."
+msgstr ""
+"%d قسمت به دانلودها اضافه شد.\n"
+"برای انتخاب زمان، صفحه اصلی > دانلودها را باز کنید."
+
+msgid "%d GB free"
+msgstr "%d گیگابایت رایگان"
+
+msgid "%d in the list"
+msgstr "%d در لیست"
+
+msgid "%d lists, %d items, %d channels with guide"
+msgstr "%d لیست، %d مورد، %d کانال با راهنما"
+
+msgid "%d min left"
+msgstr "%d دقیقه باقی مانده است"
+
+msgid "%d results"
+msgstr "%d نتیجه"
+
+msgid "%d seas. u2022 %d ep."
+msgstr "%d دریا. u2022 %d قسمت."
+
+msgid "%d servers   u2022   %d online"
+msgstr "%d سرور u2022 %d آنلاین"
+
+msgid "%d servers   u2022   checking %d/%d"
+msgstr "%d سرور u2022 %d/%d را بررسی می‌کند"
+
+msgid "%d titles   u2022   %s  (MENU)"
+msgstr "%d عنوان u2022 %s (MENU)"
+
+msgid ""
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+"Choose another server from the Servers menu."
+msgstr ""
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+" سرور دیگری را از منوی سرورها انتخاب کنید."
+
+msgid "Access denied"
+msgstr "دسترسی رد شد"
+
+msgid "Account"
+msgstr "حساب"
+
+msgid "active"
+msgstr "فعال"
+
+msgid "Active"
+msgstr "فعال"
+
+msgid "Add a server"
+msgstr "یک سرور اضافه کنید"
+
+msgid "Add the whole season %d to the downloads"
+msgstr "کل فصل %d را به دانلودها اضافه کنید"
+
+msgid "Add this episode to the downloads"
+msgstr "این قسمت را به دانلودها اضافه کنید"
+
+msgid "Add to downloads"
+msgstr "به دانلودها اضافه کنید"
+
+msgid "Added to favorites"
+msgstr "به علاقه مندی ها اضافه شد"
+
+msgid ""
+"Added to the downloads:\n"
+"%s\n"
+"\n"
+"Open Home > Downloads to choose when."
+msgstr ""
+"به دانلودها اضافه شد:\n"
+"%s\n"
+"\n"
+"برای انتخاب زمان، صفحه اصلی > دانلودها را باز کنید."
+
+msgid "Adult categories lock by themselves; others are protected from the list with MENU. The PIN is asked once per session."
+msgstr "دسته های بزرگسال به خودی خود قفل می شوند. دیگران از لیست با MENU محافظت می شوند. پین یک بار در هر جلسه درخواست می شود."
+
+msgid "All"
+msgstr "همه"
+
+msgid "All / none"
+msgstr "همه / هیچکدام"
+
+msgid ""
+"Already in the downloads:\n"
+"%s"
+msgstr ""
+"در حال حاضر در دانلودها:\n"
+"%s"
+
+msgid "At %s"
+msgstr "در %s"
+
+msgid "At the bottom"
+msgstr "در پایین"
+
+msgid "At the bottom of the list"
+msgstr "در انتهای لیست"
+
+msgid "At the top"
+msgstr "در بالا"
+
+msgid "At the top of the list"
+msgstr "در بالای لیست"
+
+msgid "Authorized"
+msgstr "مجاز"
+
+msgid "Auto activation"
+msgstr "فعال سازی خودکار"
+
+msgid "Automatic"
+msgstr "خودکار"
+
+msgid "Automatic is right almost always. If programmes are a few hours ahead or behind, correct it here (or with 7/8/9 in the channel list)."
+msgstr "خودکار تقریباً همیشه درست است. اگر برنامه ها چند ساعت جلوتر یا عقب هستند، آن را در اینجا تصحیح کنید (یا با 7/8/9 در لیست کانال)."
+
+msgid "Automatic server check"
+msgstr "بررسی خودکار سرور"
+
+msgid "Automatic update"
+msgstr "به روز رسانی خودکار"
+
+msgid "Automatic update of the bouquets"
+msgstr "به روز رسانی خودکار دسته گل ها"
+
+msgid "Automatic update: %s"
+msgstr "به روز رسانی خودکار: %s"
+
+msgid "Back"
+msgstr "برگشت"
+
+msgid "Banned"
+msgstr "ممنوع شد"
+
+msgid "Bouquet moved: %s."
+msgstr "دسته گل منتقل شد: %s."
+
+msgid "Bouquet options"
+msgstr "گزینه های دسته گل"
+
+msgid "Bouquet: add Favorites"
+msgstr "دسته گل: موارد دلخواه را اضافه کنید"
+
+msgid "Bouquet: automatic update"
+msgstr "دسته گل: به روز رسانی خودکار"
+
+msgid "Bouquet: create the EPGImporter guide"
+msgstr "دسته گل: راهنمای EPGImporter را ایجاد کنید"
+
+msgid "Bouquet: position in the TV list"
+msgstr "دسته گل: موقعیت در لیست تلویزیون"
+
+msgid "Bouquet: update every"
+msgstr "دسته گل: هر روز به روز کنید"
+
+msgid "Bouquet: update time"
+msgstr "دسته گل: زمان به روز رسانی"
+
+msgid "Bouquets"
+msgstr "دسته گل"
+
+msgid "Box authorization"
+msgstr "مجوز جعبه"
+
+msgid "Box not recognized"
+msgstr "جعبه شناسایی نشد"
+
+msgid "built-in key"
+msgstr "کلید داخلی"
+
+msgid "by %s"
+msgstr "توسط %s"
+
+msgid "Cancel"
+msgstr "لغو کنید"
+
+msgid "Cannot load the details: %s"
+msgstr "نمی توان جزئیات را بارگیری کرد: %s"
+
+msgid "Cannot load the series: %s"
+msgstr "نمی توان مجموعه را بارگیری کرد: %s"
+
+msgid "Cannot read the MAC address"
+msgstr "نمی توان آدرس MAC را خواند"
+
+msgid "Cannot write the file: %s"
+msgstr "نمی توان فایل را نوشت: %s"
+
+msgid "Cast"
+msgstr "بازیگران"
+
+msgid "Cast:"
+msgstr "بازیگران:"
+
+msgid "Catchup"
+msgstr "سس کچاپ"
+
+msgid "Catchup (archive of %d days)"
+msgstr "Catchup (بایگانی %d روز)"
+
+msgid "Catchup: %d days of archive (MENU)"
+msgstr "جمع بندی: %d روز بایگانی (MENU)"
+
+msgid "Channels"
+msgstr "کانال ها"
+
+msgid "Check"
+msgstr "بررسی کنید"
+
+msgid "Check all again"
+msgstr "دوباره همه را بررسی کنید"
+
+msgid ""
+"Check failed:\n"
+"%s\n"
+"\n"
+"Try again later (GREEN)."
+msgstr ""
+"بررسی انجام نشد:\n"
+"%s\n"
+"\n"
+"بعداً دوباره امتحان کنید (سبز)."
+
+msgid "Check now"
+msgstr "اکنون بررسی کنید"
+
+msgid "checked %s"
+msgstr "%s را بررسی کرد"
+
+msgid "Checked on %s."
+msgstr "در %s بررسی شد."
+
+msgid "Checking GitHub..."
+msgstr "در حال بررسی GitHub..."
+
+msgid "Checking..."
+msgstr "در حال بررسی..."
+
+msgid "Choose at least one category (OK)."
+msgstr "حداقل یک دسته را انتخاب کنید (OK)."
+
+msgid "Completed"
+msgstr "تکمیل شد"
+
+msgid "Configure the server first (BLUE key)."
+msgstr "ابتدا سرور را پیکربندی کنید (کلید آبی)."
+
+msgid "Connected: account %s, expires %s, connections %s"
+msgstr "متصل: حساب %s، %s منقضی می‌شود، اتصالات %s"
+
+msgid "Connecting..."
+msgstr "در حال اتصال..."
+
+msgid "Connection failed: %s"
+msgstr "اتصال ناموفق بود: %s"
+
+msgid "Connections"
+msgstr "اتصالات"
+
+msgid "Connections %s"
+msgstr "اتصالات %s"
+
+msgid "Continue watching"
+msgstr "به تماشای ادامه دهید"
+
+msgid "Country"
+msgstr "کشور"
+
+msgid "Create bouquets"
+msgstr "دسته گل ایجاد کنید"
+
+msgid "Created by:"
+msgstr "ایجاد شده توسط:"
+
+msgid "Creating the bouquets: %d of %d"
+msgstr "ایجاد دسته گل: %d از %d"
+
+msgid "Data: %s"
+msgstr "داده: %s"
+
+msgid "Default (server)"
+msgstr "پیش فرض (سرور)"
+
+msgid "DEMO   OK: enter the plugin   YELLOW: next state"
+msgstr "DEMO OK: افزونه را وارد کنید YELLOW: next state"
+
+msgid "DEMO: made-up data, no server"
+msgstr "DEMO: داده های ساخته شده، بدون سرور"
+
+msgid "Director"
+msgstr "کارگردان"
+
+msgid "Director:"
+msgstr "کارگردان:"
+
+msgid "Disabled"
+msgstr "از کار افتاده است"
+
+msgid "Do you like XC Diamond? Buy me a coffee"
+msgstr "آیا XC Diamond را دوست دارید؟ برام قهوه بخر"
+
+msgid "Download"
+msgstr "دانلود کنید"
+
+msgid "Download all now (one after the other)"
+msgstr "اکنون همه را دانلود کنید (یکی پس از دیگری)"
+
+msgid "Download folder"
+msgstr "پوشه دانلود"
+
+msgid "download interrupted at %d%%"
+msgstr "دانلود در %d%% قطع شد"
+
+msgid "Downloading"
+msgstr "در حال دانلود"
+
+msgid "Downloading version %s..."
+msgstr "در حال دانلود نسخه %s..."
+
+msgid "downloading..."
+msgstr "در حال دانلود ..."
+
+msgid "Downloads"
+msgstr "دانلودها"
+
+msgid "Edit address, username and password"
+msgstr "آدرس، نام کاربری و رمز عبور را ویرایش کنید"
+
+msgid "Email"
+msgstr "ایمیل"
+
+msgid "empty download"
+msgstr "دانلود خالی"
+
+msgid "empty reply from GitHub"
+msgstr "پاسخ خالی از GitHub"
+
+msgid "Enter the parental PIN"
+msgstr "پین والدین را وارد کنید"
+
+msgid "EPG guide"
+msgstr "راهنمای EPG"
+
+msgid "EPG time correction"
+msgstr "تصحیح زمان EPG"
+
+msgid "EPG time: %+d h"
+msgstr "زمان EPG: %+d ساعت"
+
+msgid "EPG time: automatic"
+msgstr "زمان EPG: اتوماتیک"
+
+msgid "Episode %d"
+msgstr "قسمت %d"
+
+msgid "Error"
+msgstr "خطا"
+
+msgid "Error while creating: %s"
+msgstr "خطا هنگام ایجاد: %s"
+
+msgid "error: %s"
+msgstr "خطا: %s"
+
+msgid "Error: %s"
+msgstr "خطا: %s"
+
+msgid "every %s hours"
+msgstr "هر %s ساعت"
+
+msgid "Every %s hours"
+msgstr "هر %s ساعت"
+
+msgid "Every 6 hours"
+msgstr "هر 6 ساعت"
+
+msgid "every day at %s"
+msgstr "هر روز در %s"
+
+msgid "Every day at %s"
+msgstr "هر روز در %s"
+
+msgid "Every day at a fixed time"
+msgstr "هر روز در ساعت معین"
+
+msgid "Every few hours"
+msgstr "هر چند ساعت یکبار"
+
+msgid "Every hour"
+msgstr "هر ساعت"
+
+msgid "Exit"
+msgstr "خارج شوید"
+
+msgid "Expired"
+msgstr "منقضی شده است"
+
+msgid "Expires"
+msgstr "منقضی می شود"
+
+msgid "Expires %s"
+msgstr "%s منقضی می شود"
+
+msgid "Favorite"
+msgstr "مورد علاقه"
+
+msgid "Favorites"
+msgstr "موارد دلخواه"
+
+msgid "Favorites in the bouquet: %s"
+msgstr "موارد دلخواه در دسته گل: %s"
+
+msgid "First enable parental control and choose a PIN in Settings."
+msgstr "ابتدا کنترل والدین را فعال کنید و یک پین را در تنظیمات انتخاب کنید."
+
+msgid "Folder of playlist.txt"
+msgstr "پوشه playlist.txt"
+
+msgid "Folder with playlist.txt (servers added from the plugin) and the other .txt lists, e.g. xclink.txt of XC. OK: choose the folder."
+msgstr "پوشه با playlist.txt (سرورهای اضافه شده از افزونه) و سایر لیست‌های .txt، به عنوان مثال. xclink.txt از XC. خوب: پوشه را انتخاب کنید."
+
+msgid "Folder: %s"
+msgstr "پوشه: %s"
+
+msgid "Format:"
+msgstr "قالب:"
+
+msgid "GREEN: create/update the XC Diamond bouquet"
+msgstr "سبز: دسته گل الماس XC را ایجاد/به‌روزرسانی کنید"
+
+msgid "Guide for EPGImporter: %s"
+msgstr "راهنمای EPGImporter: %s"
+
+msgid ""
+"Guide: %d channels linked.\n"
+"In EPGImporter enable the source u201cXC Diamondu201d."
+msgstr ""
+"راهنما: %d کانال پیوند داده شد.\n"
+"در EPGImporter منبع u201cXC Diamondu201d را فعال کنید."
+
+msgid "Guide: in EPGImporter enable the source"
+msgstr "راهنما: در EPGImporter منبع را فعال کنید"
+
+msgid "Help"
+msgstr "کمک کنید"
+
+msgid "In %d hours"
+msgstr "در %d ساعت"
+
+msgid "In the list"
+msgstr "در لیست"
+
+msgid "in use"
+msgstr "در حال استفاده"
+
+msgid "Info"
+msgstr "اطلاعات"
+
+msgid "INFO: details   1/3: u00b11 min   4/6: u00b15 min   7/9: u00b110 min   EXIT: exit"
+msgstr "اطلاعات: جزئیات 1/3: u00b11 دقیقه 4/6: u00b15 دقیقه 7/9: u00b110 دقیقه خروج: خروج"
+
+msgid "INFO: guide   CH+/CH- or u25b2u25bc: channel   EXIT: exit"
+msgstr "اطلاعات: راهنمای CH+/CH- یا u25b2u25bc: کانال EXIT: خروج"
+
+msgid "Install %s"
+msgstr "%s را نصب کنید"
+
+msgid ""
+"Install XC Diamond %s?\n"
+"The GUI restarts at the end."
+msgstr ""
+"XC Diamond %s را نصب کنید؟\n"
+" رابط کاربری گرافیکی در پایان دوباره راه اندازی می شود."
+
+msgid "Installed: %s"
+msgstr "نصب شده: %s"
+
+msgid "Installing..."
+msgstr "در حال نصب..."
+
+msgid "invalid package address"
+msgstr "آدرس بسته نامعتبر"
+
+msgid "Invalid reply from the server"
+msgstr "پاسخ نامعتبر از سرور"
+
+msgid "invalid version.json"
+msgstr "Version.json نامعتبر است."
+
+msgid "IPTV server"
+msgstr "سرور IPTV"
+
+msgid "key not set"
+msgstr "کلید تنظیم نشده است"
+
+msgid "Last bouquet created:"
+msgstr "آخرین دسته گل ایجاد شده:"
+
+msgid "Leave where it is"
+msgstr "جایی که هست را رها کن"
+
+msgid "Leave where it is (if you move it by hand)"
+msgstr "جایی را که هست رها کنید (اگر آن را با دست حرکت دهید)"
+
+msgid "License server unreachable"
+msgstr "سرور مجوز قابل دسترسی نیست"
+
+msgid ""
+"Live  u2022  Movies  u2022  TV series\n"
+"TMDB details  u2022  v%s"
+msgstr ""
+"فیلم‌های زنده و سریال‌های تلویزیونی\n"
+"جزئیات TMDB u2022 v%s"
+
+msgid "Live channel format"
+msgstr "قالب کانال زنده"
+
+msgid "Live channel order"
+msgstr "سفارش زنده کانال"
+
+msgid "Live channels"
+msgstr "کانال های زنده"
+
+msgid "LIVE CHANNELS"
+msgstr "کانال های زنده"
+
+msgid "Loading categories..."
+msgstr "در حال بارگیری دسته ها..."
+
+msgid "Loading details..."
+msgstr "در حال بارگیری جزئیات..."
+
+msgid "Loading the archive..."
+msgstr "در حال بارگیری بایگانی..."
+
+msgid "Loading the channels with archive..."
+msgstr "بارگیری کانال ها با آرشیو..."
+
+msgid "Loading the guide..."
+msgstr "در حال بارگیری راهنما..."
+
+msgid "Loading..."
+msgstr "در حال بارگیری..."
+
+msgid "Looking up the details..."
+msgstr "جست و جوی جزئیات..."
+
+msgid "Manually only (YELLOW)"
+msgstr "فقط دستی (زرد)"
+
+msgid "MENU: position and automatic update"
+msgstr "MENU: موقعیت و به روز رسانی خودکار"
+
+msgid "Message"
+msgstr "پیام"
+
+msgid ""
+"Movie and series details: TMDB (themoviedb.org).\n"
+"This product uses the TMDB API but is not\n"
+"endorsed or certified by TMDB.\n"
+"No lists included: servers and accounts\n"
+"are entered by the user."
+msgstr ""
+"جزئیات فیلم و سریال: TMDB (themoviedb.org).\n"
+"این محصول از API TMDB استفاده می‌کند اما توسط TMDB تأیید یا تایید شده است.\n"
+"هیچ لیستی وجود ندارد: سرورها و حساب‌ها\n"
+" توسط کاربر وارد شده‌اند."
+
+msgid "Movie order"
+msgstr "سفارش فیلم"
+
+msgid "Movies"
+msgstr "فیلم ها"
+
+msgid "MOVIES"
+msgstr "فیلم ها"
+
+msgid "new %s"
+msgstr "%s جدید"
+
+msgid "New search..."
+msgstr "جستجوی جدید..."
+
+msgid "New version: %s"
+msgstr "نسخه جدید: %s"
+
+msgid "Next"
+msgstr "بعدی"
+
+msgid "Next state"
+msgstr "حالت بعدی"
+
+msgid "Next update: %s"
+msgstr "به روز رسانی بعدی: %s"
+
+msgid "Next:"
+msgstr "بعدی:"
+
+msgid "no"
+msgstr "نه"
+
+msgid "No bouquet created."
+msgstr "دسته گلی ایجاد نشد."
+
+msgid ""
+"No channel with catchup (archive) on this server.\n"
+"\n"
+"Checked: %d live channels of %s\n"
+"Only the server in use is checked: choose another one in Servers."
+msgstr ""
+"هیچ کانالی با catchup (بایگانی) در این سرور وجود ندارد.\n"
+"\n"
+"بررسی شده: %d کانال زنده %s\n"
+"فقط سرور در حال استفاده بررسی شده است: یکی دیگر را در سرورها انتخاب کنید."
+
+msgid ""
+"No check done yet.\n"
+"GREEN: check now."
+msgstr ""
+"هنوز بررسی انجام نشده است.\n"
+"GREEN: اکنون بررسی کنید."
+
+msgid "No content"
+msgstr "بدون محتوا"
+
+msgid ""
+"No downloads.\n"
+"\n"
+"In a movie or series page press MENU\n"
+"and choose “Add to downloads”."
+msgstr ""
+"بدون دانلود.\n"
+"\n"
+"در یک صفحه فیلم یا سریال، MENU\n"
+" را فشار دهید و «افزودن به دانلودها» را انتخاب کنید."
+
+msgid "No episodes"
+msgstr "بدون قسمت"
+
+msgid "No guide for this channel."
+msgstr "هیچ راهنمایی برای این کانال وجود ندارد."
+
+msgid "No results"
+msgstr "هیچ نتیجه ای وجود ندارد"
+
+msgid "No results for u201c%su201d"
+msgstr "هیچ نتیجه ای برای u201c%su201d وجود ندارد"
+
+msgid ""
+"No server configured.\n"
+"\n"
+"Choose Servers in the menu,\n"
+"or write it in the file\n"
+"%s"
+msgstr ""
+"هیچ سروری پیکربندی نشده است.\n"
+"\n"
+"سرورها را در منو انتخاب کنید،\n"
+"یا آن را در فایل\n"
+"%s بنویسید"
+
+msgid ""
+"No servers in %s\n"
+"\n"
+"MENU: add a server with the remote,\n"
+"or write one per line in %s\n"
+"and press BLUE to reload."
+msgstr ""
+"هیچ سروری در %s\n"
+"\n"
+"MENU وجود ندارد: یک سرور با کنترل از راه دور اضافه کنید، \n"
+"یا در هر خط در %s\n"
+" یک سرور بنویسید و برای بارگیری مجدد، آبی را فشار دهید."
+
+msgid ""
+"No version published on GitHub yet.\n"
+"\n"
+"You have %s."
+msgstr ""
+"هنوز نسخه ای در GitHub منتشر نشده است.\n"
+"\n"
+"شما %s دارید."
+
+msgid "not downloaded yet"
+msgstr "هنوز دانلود نشده است"
+
+msgid "not enough free space (%d MB free)"
+msgstr "فضای خالی کافی نیست (%d مگابایت رایگان)"
+
+msgid "Not in the archive."
+msgstr "در آرشیو نیست."
+
+msgid "Now (after the current one)"
+msgstr "اکنون (بعد از فعلی)"
+
+msgid "off"
+msgstr "خاموش"
+
+msgid "Off"
+msgstr "خاموش"
+
+msgid "Offer to resume movies and episodes"
+msgstr "پیشنهاد از سرگیری فیلم‌ها و قسمت‌ها"
+
+msgid "OK: choose the categories"
+msgstr "خوب: دسته ها را انتخاب کنید"
+
+msgid "OK: continue   MENU: remove from the list"
+msgstr "خوب: ادامه MENU: حذف از لیست"
+
+msgid "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a server from %s"
+msgstr "خوب: صفحه کلید برای فیلدهای متنی. چپ/راست: تغییر مقدار. آبی: سروری را از %s انتخاب کنید"
+
+msgid "on air"
+msgstr "روی هوا"
+
+msgid "On air:"
+msgstr "روی آنتن:"
+
+msgid "Once a day"
+msgstr "روزی یکبار"
+
+msgid "Once a day it checks GitHub (OwnerPlugins/XCDiamond) for a new version. Install it from Home > Info."
+msgstr "یک بار در روز GitHub (OwnerPlugins/XCDiamond) را برای نسخه جدید بررسی می کند. آن را از صفحه اصلی > اطلاعات نصب کنید."
+
+msgid "Open"
+msgstr "باز کنید"
+
+msgid "Order the lists open with. It can also be changed from the list with the MENU key (and is remembered)."
+msgstr "ترتیب باز کردن لیست ها با. همچنین می توان آن را از لیست با کلید MENU تغییر داد (و به خاطر سپرده می شود)."
+
+msgid "Original title:"
+msgstr "عنوان اصلی:"
+
+msgid "Other channels"
+msgstr "کانال های دیگر"
+
+msgid "Page down"
+msgstr "صفحه پایین"
+
+msgid "Page up"
+msgstr "صفحه به بالا"
+
+msgid "Parental control"
+msgstr "کنترل والدین"
+
+msgid "Parental PIN (4 digits)"
+msgstr "پین والدین (4 رقمی)"
+
+msgid "Password"
+msgstr "رمز عبور"
+
+msgid "Password: at least 6 characters"
+msgstr "رمز عبور: حداقل 6 کاراکتر"
+
+msgid "PIN for the settings"
+msgstr "پین تنظیمات"
+
+msgid "PIN too easy (0000, 1234...): choose another one."
+msgstr "پین خیلی آسان (0000، 1234...): یکی دیگر را انتخاب کنید."
+
+msgid "Play"
+msgstr "بازی کنید"
+
+msgid "Play next episode automatically"
+msgstr "پخش خودکار قسمت بعدی"
+
+msgid "Playlist folder"
+msgstr "پوشه لیست پخش"
+
+msgid "Playlist folder (playlist.txt)"
+msgstr "پوشه لیست پخش (playlist.txt)"
+
+msgid "Please wait..."
+msgstr "لطفا صبر کنید..."
+
+msgid "Plot not available."
+msgstr "قطعه در دسترس نیست."
+
+msgid "Position in the list: %s"
+msgstr "موقعیت در لیست: %s"
+
+msgid "Position in the TV list"
+msgstr "موقعیت در لیست تلویزیون"
+
+msgid "Position of the XC Diamond bouquet"
+msgstr "موقعیت دسته گل الماس XC"
+
+msgid "Preparing the bouquets..."
+msgstr "آماده کردن دسته گل ..."
+
+msgid "Preparing the update..."
+msgstr "در حال آماده سازی به روز رسانی..."
+
+msgid "Protect this category with the PIN"
+msgstr "از این دسته با پین محافظت کنید"
+
+msgid "Protected category: press OK and enter the PIN"
+msgstr "دسته محافظت شده: OK را فشار دهید و پین را وارد کنید"
+
+msgid "Provider header"
+msgstr "هدر ارائه دهنده"
+
+msgid "Receiver model"
+msgstr "مدل گیرنده"
+
+msgid "Recently added"
+msgstr "اخیرا اضافه شده است"
+
+msgid "Refresh"
+msgstr "تازه کردن"
+
+msgid "Register"
+msgstr "ثبت نام کنید"
+
+msgid "Registered"
+msgstr "ثبت شده است"
+
+msgid "Registration"
+msgstr "ثبت نام"
+
+msgid ""
+"Registration received.\n"
+"\n"
+"The box will be activated by the developer%s.\n"
+"\n"
+"This screen checks again by itself every 30 seconds; GREEN checks now.\n"
+"\n"
+"%s"
+msgstr ""
+"ثبت نام دریافت شد.\n"
+"\n"
+"باکس توسط توسعه‌دهنده%s فعال می‌شود.\n"
+"\n"
+"این صفحه هر 30 ثانیه یک بار به‌خودی خود بررسی می‌شود. GREEN اکنون چک می کند.\n"
+"\n"
+"%s"
+
+msgid "Relevance"
+msgstr "ارتباط"
+
+msgid "Reload files"
+msgstr "بارگیری مجدد فایل ها"
+
+msgid "Remove"
+msgstr "حذف کنید"
+
+msgid "Remove all XC Diamond bouquets and the EPGImporter guide?"
+msgstr "همه دسته های XC Diamond و راهنمای EPGImporter حذف شوند؟"
+
+msgid "Remove bouquets"
+msgstr "دسته گل ها را بردارید"
+
+msgid "Remove completed from the list"
+msgstr "حذف کامل از لیست"
+
+msgid "Remove from Continue watching"
+msgstr "حذف از ادامه تماشا"
+
+msgid "Remove from the list"
+msgstr "از لیست حذف کنید"
+
+msgid "Remove from the list and delete the file"
+msgstr "فایل را از لیست حذف و حذف کنید"
+
+msgid "Remove the PIN protection"
+msgstr "محافظ پین را بردارید"
+
+msgid "Remove the server %s from %s?"
+msgstr "سرور %s از %s حذف شود؟"
+
+msgid "Removed from favorites"
+msgstr "از موارد دلخواه حذف شد"
+
+msgid "Rename"
+msgstr "تغییر نام دهید"
+
+msgid "Required field: %s"
+msgstr "فیلد مورد نیاز: %s"
+
+msgid "Resume from %s?"
+msgstr "از %s از سر گرفته شود؟"
+
+msgid "Save"
+msgstr "ذخیره کنید"
+
+msgid "Saving to: %s"
+msgstr "ذخیره در: %s"
+
+msgid "Schedule"
+msgstr "برنامه ریزی کنید"
+
+msgid "Scheduled"
+msgstr "برنامه ریزی شده است"
+
+msgid "Search"
+msgstr "جستجو کنید"
+
+msgid "Search channels, movies and series"
+msgstr "جستجو در کانال ها، فیلم ها و سریال ها"
+
+msgid "Search in the title"
+msgstr "در عنوان جستجو کنید"
+
+msgid "Searching"
+msgstr "در حال جستجو"
+
+msgid "Season %d"
+msgstr "فصل %d"
+
+msgid "Series order"
+msgstr "سفارش سریال"
+
+msgid "Server"
+msgstr "سرور"
+
+msgid "Server address (e.g. http://myserver.com:8080) or full get.php link"
+msgstr "آدرس سرور (به عنوان مثال http://myserver.com:8080) یا لینک کامل get.php"
+
+msgid "Server address, e.g. http://myserver.com:8080  (for testing: http://PC-IP:8080)"
+msgstr "آدرس سرور، به عنوان مثال http://myserver.com:8080 (برای آزمایش: http://PC-IP:8080)"
+
+msgid "Server from file"
+msgstr "سرور از فایل"
+
+msgid "Server name"
+msgstr "نام سرور"
+
+msgid "Server name (optional)"
+msgstr "نام سرور (اختیاری)"
+
+msgid "Server not configured"
+msgstr "سرور پیکربندی نشده است"
+
+msgid "server time %s"
+msgstr "زمان سرور %s"
+
+msgid "Server unreachable"
+msgstr "سرور غیر قابل دسترس"
+
+msgid "Server unreachable: %s"
+msgstr "سرور غیرقابل دسترسی: %s"
+
+msgid "Servers"
+msgstr "سرورها"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "sha256 check failed: damaged or different package"
+msgstr "بررسی sha256 ناموفق بود: بسته آسیب دیده یا متفاوت"
+
+msgid "Signal lost: reconnecting..."
+msgstr "سیگنال از دست رفت: اتصال مجدد..."
+
+msgid "Sort by"
+msgstr "مرتب سازی بر اساس"
+
+msgid "Sort the list..."
+msgstr "مرتب کردن لیست ..."
+
+msgid "Specials"
+msgstr "ویژه"
+
+msgid "Starts %s"
+msgstr "%s را شروع می کند"
+
+msgid "Status"
+msgstr "وضعیت"
+
+msgid "Stop"
+msgstr "توقف کنید"
+
+msgid "Stop all"
+msgstr "همه چیز را متوقف کنید"
+
+msgid "Stopped"
+msgstr "متوقف شد"
+
+msgid "Stopped at %d min"
+msgstr "در %d دقیقه متوقف شد"
+
+msgid "Tell me about new versions"
+msgstr "در مورد نسخه های جدید به من بگویید"
+
+msgid "Test connection"
+msgstr "تست اتصال"
+
+msgid "Testing the connection..."
+msgstr "تست اتصال..."
+
+msgid "The categories for the bouquets are chosen in Home > Bouquets. The automatic update works while the receiver is on."
+msgstr "دسته بندی دسته گل ها در Home > Bouquets انتخاب می شوند. به روز رسانی خودکار زمانی که گیرنده روشن است کار می کند."
+
+msgid "The channel keeps stopping: try another channel or the m3u8 format in Settings."
+msgstr "کانال همچنان متوقف می شود: کانال دیگری یا قالب m3u8 را در تنظیمات امتحان کنید."
+
+msgid "The download in progress is paused: your account allows only one connection. It restarts when you close the player."
+msgstr "دانلود در حال انجام متوقف شد: حساب شما فقط یک اتصال را امکان پذیر می کند. وقتی پخش کننده را ببندید دوباره راه اندازی می شود."
+
+msgid "The download in progress keeps its folder; the next ones use the new one."
+msgstr "دانلود در حال انجام پوشه خود را حفظ می کند. بعدی ها از جدید استفاده می کنند."
+
+msgid "The first time it downloads the full server lists:"
+msgstr "اولین باری که لیست های کامل سرور را دانلود می کند:"
+
+msgid "The key built into XC Diamond is already set. You can replace it with your own free key from themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
+msgstr "کلید تعبیه شده در XC Diamond از قبل تنظیم شده است. می توانید آن را با کلید رایگان خود از themoviedb.org جایگزین کنید، یا آن را خالی کنید و در /etc/enigma2/xc/tmdb.txt بنویسید"
+
+msgid ""
+"The license server cannot be reached.\n"
+"Check the internet connection.\n"
+"\n"
+"GREEN: try again"
+msgstr ""
+"دسترسی به سرور مجوز امکان پذیر نیست.\n"
+"اتصال اینترنت را بررسی کنید.\n"
+"\n"
+"GREEN: دوباره امتحان کنید"
+
+msgid ""
+"The license server sent an unexpected reply.\n"
+"\n"
+"GREEN: try again"
+msgstr ""
+"سرور مجوز یک پاسخ غیرمنتظره ارسال کرد.\n"
+"\n"
+"سبز: دوباره امتحان کنید"
+
+msgid "the package contains a misplaced file: %s"
+msgstr "بسته حاوی یک فایل نابجا است: %s"
+
+msgid "The PIN must have 4 digits."
+msgstr "پین باید 4 رقمی باشد."
+
+msgid "The server asked to slow down: try again in %d seconds."
+msgstr "سرور درخواست کاهش سرعت کرد: %d ثانیه دیگر دوباره امتحان کنید."
+
+msgid "The server has no archive for this channel."
+msgstr "سرور هیچ آرشیوی برای این کانال ندارد."
+
+msgid "the server has no full guide (using the per-channel one)"
+msgstr "سرور هیچ راهنمای کاملی ندارد (با استفاده از هر کانال)"
+
+msgid "The server is no longer in the file %s"
+msgstr "سرور دیگر در فایل %s نیست"
+
+msgid ""
+"This box has been blocked.\n"
+"\n"
+"For information:\n"
+"%s"
+msgstr ""
+"این کادر مسدود شده است.\n"
+"\n"
+"برای اطلاعات:\n"
+"%s"
+
+msgid ""
+"This box is authorized.\n"
+"\n"
+"OK: open XC Diamond"
+msgstr ""
+"این جعبه مجاز است.\n"
+"\n"
+"OK: XC Diamond را باز کنید"
+
+msgid "This does not look like an Xtream server"
+msgstr "این شبیه سرور Xtream نیست"
+
+msgid ""
+"This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n"
+"\n"
+"Ask the developer to reset the registration of the MAC:\n"
+"%s\n"
+"\n"
+"%s"
+msgstr ""
+"این MAC ثبت شده است، اما کلید ذخیره شده در این کادر وجود ندارد یا متفاوت است (به عنوان مثال پس از نصب مجدد تصویر).\n"
+"\n"
+"از توسعه دهنده بخواهید ثبت MAC را بازنشانی کند:\n"
+"%s\n"
+"\n"
+"%s"
+
+msgid "This programme is not in the archive."
+msgstr "این برنامه در آرشیو نیست."
+
+msgid "Time zone"
+msgstr "منطقه زمانی"
+
+msgid "TMDB details language"
+msgstr "زبان جزئیات TMDB"
+
+msgid "TMDB has no trailer for this title."
+msgstr "TMDB هیچ تریلری برای این عنوان ندارد."
+
+msgid "TMDB key"
+msgstr "کلید TMDB"
+
+msgid "TMDB rating"
+msgstr "رتبه بندی TMDB"
+
+msgid ""
+"To use XC Diamond this box must be registered once.\n"
+"\n"
+"Up/Down: choose a field   OK: write it\n"
+"GREEN: send the registration\n"
+"\n"
+"* = optional. The password is sent encrypted."
+msgstr ""
+"برای استفاده از XC Diamond این کادر باید یک بار ثبت شود.\n"
+"\n"
+"بالا/پایین: یک فیلد را انتخاب کنید خوب: بنویسید\n"
+"GREEN: ثبت نام را ارسال کنید\n"
+"\n"
+"* = اختیاری. رمز عبور به صورت رمزگذاری شده ارسال می شود."
+
+msgid "Today"
+msgstr "امروز"
+
+msgid "today %s"
+msgstr "امروز %s"
+
+msgid "Tomorrow"
+msgstr "فردا"
+
+msgid "tomorrow %s"
+msgstr "فردا %s"
+
+msgid "Too many requests: the server asked to wait"
+msgstr "درخواست های بسیار زیاد: سرور درخواست صبر کرد"
+
+msgid "Trailer"
+msgstr "تریلر"
+
+msgid "Trailer not available."
+msgstr "تریلر موجود نیست."
+
+msgid "Trailer: please wait..."
+msgstr "تریلر: لطفا صبر کنید..."
+
+msgid ""
+"Trailers need yt-dlp.\n"
+"\n"
+"From Telnet:\n"
+"opkg update && opkg install python3-yt-dlp"
+msgstr ""
+"تریلرها به yt-dlp نیاز دارند.\n"
+"\n"
+"از Telnet:\n"
+"opkg به روز رسانی &&opkg نصب python3-yt-dlp"
+
+msgid "trial"
+msgstr "محاکمه"
+
+msgid "Try again"
+msgstr "دوباره امتحان کنید"
+
+msgid "TV series"
+msgstr "سریال های تلویزیونی"
+
+msgid "unexpected package size"
+msgstr "اندازه بسته غیر منتظره"
+
+msgid "Unexpected reply"
+msgstr "پاسخ غیر منتظره"
+
+msgid "Unknown"
+msgstr "ناشناس"
+
+msgid "Unlimited"
+msgstr "نامحدود"
+
+msgid "Unreachable"
+msgstr "دست نیافتنی"
+
+msgid "unreadable package: %s"
+msgstr "بسته ناخوانا: %s"
+
+msgid ""
+"Update failed:\n"
+"%s\n"
+"\n"
+"The installed plugin was not touched."
+msgstr ""
+"به روز رسانی انجام نشد:\n"
+"%s\n"
+"\n"
+"افزونه نصب شده لمس نشد."
+
+msgid "Updates"
+msgstr "به روز رسانی ها"
+
+msgid "updates are reserved for authorized boxes"
+msgstr "به روز رسانی ها برای جعبه های مجاز محفوظ است"
+
+msgid "Use this one"
+msgstr "از این یکی استفاده کن"
+
+msgid "User %s"
+msgstr "کاربر %s"
+
+msgid "Username"
+msgstr "نام کاربری"
+
+msgid "Username: at least 3 characters"
+msgstr "نام کاربری: حداقل 3 کاراکتر"
+
+msgid "Version %s"
+msgstr "نسخه %s"
+
+msgid "Version %s installed."
+msgstr "نسخه %s نصب شده است."
+
+msgid "version.json without a version"
+msgstr "version.json بدون نسخه"
+
+msgid "Video player"
+msgstr "پخش کننده ویدیو"
+
+msgid "Waiting for approval"
+msgstr "منتظر تایید"
+
+msgid "Waiting for the current download"
+msgstr "در انتظار دانلود فعلی"
+
+msgid "Waiting: the only connection of the account is in use (TV)"
+msgstr "در حال انتظار: تنها اتصال حساب در حال استفاده است (تلویزیون)"
+
+msgid "What's new"
+msgstr "چه خبر است"
+
+msgid "When to download"
+msgstr "چه زمانی دانلود شود"
+
+msgid "Where the download panel saves movies and episodes. Empty = /media/hdd/movie. OK: choose the folder."
+msgstr "جایی که پنل دانلود فیلم ها و قسمت ها را ذخیره می کند. خالی = /media/hdd/movie. خوب: پوشه را انتخاب کنید."
+
+msgid "with many titles it takes a few seconds."
+msgstr "با عناوین زیاد چند ثانیه طول می کشد."
+
+msgid "Wrong credentials"
+msgstr "اعتبارنامه اشتباه"
+
+msgid "Wrong PIN."
+msgstr "پین اشتباه است."
+
+msgid "Wrong username or password"
+msgstr "نام کاربری یا رمز عبور اشتباه است"
+
+msgid ""
+"XC Diamond %s installed.\n"
+"Restart the GUI now?"
+msgstr ""
+"XC Diamond %s نصب شد.\n"
+"هم اکنون رابط کاربری گرافیکی را راه اندازی مجدد کنید؟"
+
+msgid ""
+"XC Diamond %s is available.\n"
+"Open XC Diamond u2192 Info to install it."
+msgstr ""
+"XC Diamond %s موجود است.\n"
+"برای نصب XC Diamond u2192 اطلاعات را باز کنید."
+
+msgid "XC Diamond bouquet created: %d lists, %d items."
+msgstr "دسته گل الماس XC ایجاد شد: %d لیست، %d مورد."
+
+msgid "XC Diamond bouquets removed (%d files). The other bouquets were not touched."
+msgstr "دسته‌های الماس XC حذف شدند (%d فایل). دسته گل های دیگر دست نخورده بودند."
+
+msgid "Xtream IPTV with TMDB details"
+msgstr "Xtream IPTV با جزئیات TMDB"
+
+msgid "Year (newest)"
+msgstr "سال (جدیدترین)"
+
+msgid "YELLOW: install"
+msgstr "زرد: نصب کنید"
+
+msgid "yes"
+msgstr "بله"
+
+msgid "Yesterday"
+msgstr "دیروز"
+
+msgid "yesterday %s"
+msgstr "دیروز %s"
+
+msgid "You have the latest version (%s)."
+msgstr "شما آخرین نسخه (%s) را دارید."
+
+msgid "your key"
+msgstr "کلید شما"

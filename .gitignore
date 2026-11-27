@@ -44,3 +44,4 @@ ENV/
 
 # Build leftovers
 /site
+usr/lib/enigma2/python/Plugins/Extensions/XCDiamond/locale/translation_cache.json

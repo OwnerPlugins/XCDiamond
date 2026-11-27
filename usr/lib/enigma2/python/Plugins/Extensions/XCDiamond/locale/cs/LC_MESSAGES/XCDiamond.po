@@ -1,0 +1,1359 @@
+# cs translations
+# Copyright (C) 2026 Lululla Team
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: cs <ekekaz@gmail.com>\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+
+msgid " or automatically within %d hours"
+msgstr " nebo automaticky během %d hodin"
+
+msgid "(empty)"
+msgstr "(prázdný)"
+
+msgid "(one sub-bouquet for each category)"
+msgstr "(jedna dílčí kytice pro každou kategorii)"
+
+msgid "(set the TMDB key)"
+msgstr "(nastavte klíč TMDB)"
+
+msgid "u201cXC Diamondu201d and start the import."
+msgstr "u201cXC Diamondu201d a spusťte import."
+
+msgid "%+d hour"
+msgstr "%+d hodina"
+
+msgid "%+d hours"
+msgstr "%+d hodin"
+
+msgid "%d categories"
+msgstr "%d kategorií"
+
+msgid "%d categories chosen"
+msgstr "Počet vybraných kategorií: %d"
+
+msgid "%d channels, downloaded %s"
+msgstr "%d kanálů, staženo %s"
+
+msgid "%d chosen"
+msgstr "%d vybráno"
+
+msgid "%d ep."
+msgstr "%d ep."
+
+msgid ""
+"%d episodes added to the downloads.\n"
+"Open Home > Downloads to choose when."
+msgstr ""
+"%d epizod přidáno do stažených souborů.\n"
+"Otevřete domovskou stránku > Stahování a vyberte si, kdy."
+
+msgid "%d GB free"
+msgstr "%d GB volného místa"
+
+msgid "%d in the list"
+msgstr "%d v seznamu"
+
+msgid "%d lists, %d items, %d channels with guide"
+msgstr "%d seznamů, %d položek, %d kanálů s průvodcem"
+
+msgid "%d min left"
+msgstr "Zbývá %d min"
+
+msgid "%d results"
+msgstr "%d výsledků"
+
+msgid "%d seas. u2022 %d ep."
+msgstr "%d moře. u2022 %d ep."
+
+msgid "%d servers   u2022   %d online"
+msgstr "%d serverů u2022 %d online"
+
+msgid "%d servers   u2022   checking %d/%d"
+msgstr "%d serverů u2022 kontrola %d/%d"
+
+msgid "%d titles   u2022   %s  (MENU)"
+msgstr "%d titulů u2022 %s (MENU)"
+
+msgid ""
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+"Choose another server from the Servers menu."
+msgstr ""
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+"Vyberte jiný server z nabídky Servery."
+
+msgid "Access denied"
+msgstr "Přístup odepřen"
+
+msgid "Account"
+msgstr "Účet"
+
+msgid "active"
+msgstr "aktivní"
+
+msgid "Active"
+msgstr "Aktivní"
+
+msgid "Add a server"
+msgstr "Přidejte server"
+
+msgid "Add the whole season %d to the downloads"
+msgstr "Přidejte celou sezónu %d ke stažení"
+
+msgid "Add this episode to the downloads"
+msgstr "Přidejte tuto epizodu ke stažení"
+
+msgid "Add to downloads"
+msgstr "Přidat ke stažení"
+
+msgid "Added to favorites"
+msgstr "Přidáno k oblíbeným"
+
+msgid ""
+"Added to the downloads:\n"
+"%s\n"
+"\n"
+"Open Home > Downloads to choose when."
+msgstr ""
+"Přidáno ke stažení:\n"
+"%s\n"
+"\n"
+"Otevřete domovskou stránku > Stahování a vyberte si, kdy."
+
+msgid "Adult categories lock by themselves; others are protected from the list with MENU. The PIN is asked once per session."
+msgstr "Kategorie dospělých se zamykají samy; ostatní jsou chráněni ze seznamu pomocí MENU. PIN je požadován jednou za relaci."
+
+msgid "All"
+msgstr "Vše"
+
+msgid "All / none"
+msgstr "Všechny / žádné"
+
+msgid ""
+"Already in the downloads:\n"
+"%s"
+msgstr ""
+"Již ve stahování: \n"
+"%s"
+
+msgid "At %s"
+msgstr "V %s"
+
+msgid "At the bottom"
+msgstr "Na dně"
+
+msgid "At the bottom of the list"
+msgstr "Na konci seznamu"
+
+msgid "At the top"
+msgstr "Na vrcholu"
+
+msgid "At the top of the list"
+msgstr "Na začátku seznamu"
+
+msgid "Authorized"
+msgstr "Autorizovaný"
+
+msgid "Auto activation"
+msgstr "Automatická aktivace"
+
+msgid "Automatic"
+msgstr "Automatický"
+
+msgid "Automatic is right almost always. If programmes are a few hours ahead or behind, correct it here (or with 7/8/9 in the channel list)."
+msgstr "Automatika je téměř vždy správná. Pokud jsou programy o několik hodin napřed nebo pozadu, opravte to zde (nebo pomocí 7/8/9 v seznamu kanálů)."
+
+msgid "Automatic server check"
+msgstr "Automatická kontrola serveru"
+
+msgid "Automatic update"
+msgstr "Automatická aktualizace"
+
+msgid "Automatic update of the bouquets"
+msgstr "Automatická aktualizace kytic"
+
+msgid "Automatic update: %s"
+msgstr "Automatická aktualizace: %s"
+
+msgid "Back"
+msgstr "Zadní"
+
+msgid "Banned"
+msgstr "Zakázáno"
+
+msgid "Bouquet moved: %s."
+msgstr "Kytice přesunuta: %s."
+
+msgid "Bouquet options"
+msgstr "Možnosti kytice"
+
+msgid "Bouquet: add Favorites"
+msgstr "Kytice: přidat Oblíbené"
+
+msgid "Bouquet: automatic update"
+msgstr "Kytice: automatická aktualizace"
+
+msgid "Bouquet: create the EPGImporter guide"
+msgstr "Kytice: vytvořte průvodce EPGIimporterem"
+
+msgid "Bouquet: position in the TV list"
+msgstr "Kytice: pozice v TV seznamu"
+
+msgid "Bouquet: update every"
+msgstr "Kytice: aktualizovat každý"
+
+msgid "Bouquet: update time"
+msgstr "Kytice: čas aktualizace"
+
+msgid "Bouquets"
+msgstr "Kytice"
+
+msgid "Box authorization"
+msgstr "Schválení schránky"
+
+msgid "Box not recognized"
+msgstr "Krabice nebyla rozpoznána"
+
+msgid "built-in key"
+msgstr "vestavěný klíč"
+
+msgid "by %s"
+msgstr "od %s"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Cannot load the details: %s"
+msgstr "Nelze načíst podrobnosti: %s"
+
+msgid "Cannot load the series: %s"
+msgstr "Nelze načíst sérii: %s"
+
+msgid "Cannot read the MAC address"
+msgstr "Nelze přečíst MAC adresu"
+
+msgid "Cannot write the file: %s"
+msgstr "Nelze zapsat soubor: %s"
+
+msgid "Cast"
+msgstr "Obsazení"
+
+msgid "Cast:"
+msgstr "Obsazení:"
+
+msgid "Catchup"
+msgstr "Kečup"
+
+msgid "Catchup (archive of %d days)"
+msgstr "Catchup (archiv %d dnů)"
+
+msgid "Catchup: %d days of archive (MENU)"
+msgstr "Doběh: %d dnů archivace (MENU)"
+
+msgid "Channels"
+msgstr "Kanály"
+
+msgid "Check"
+msgstr "Kontrola"
+
+msgid "Check all again"
+msgstr "Znovu vše zkontrolujte"
+
+msgid ""
+"Check failed:\n"
+"%s\n"
+"\n"
+"Try again later (GREEN)."
+msgstr ""
+"Kontrola se nezdařila: \n"
+"%s\n"
+"\n"
+"Zkuste to znovu později (ZELENÁ)."
+
+msgid "Check now"
+msgstr "Zkontrolujte nyní"
+
+msgid "checked %s"
+msgstr "zaškrtnuto %s"
+
+msgid "Checked on %s."
+msgstr "Zkontrolováno %s."
+
+msgid "Checking GitHub..."
+msgstr "Kontrola GitHubu..."
+
+msgid "Checking..."
+msgstr "Kontrola..."
+
+msgid "Choose at least one category (OK)."
+msgstr "Vyberte alespoň jednu kategorii (OK)."
+
+msgid "Completed"
+msgstr "Dokončeno"
+
+msgid "Configure the server first (BLUE key)."
+msgstr "Nejprve nakonfigurujte server (MODRÝ klíč)."
+
+msgid "Connected: account %s, expires %s, connections %s"
+msgstr "Připojeno: účet %s, vyprší %s, připojení %s"
+
+msgid "Connecting..."
+msgstr "Spojovací..."
+
+msgid "Connection failed: %s"
+msgstr "Připojení se nezdařilo: %s"
+
+msgid "Connections"
+msgstr "Spojení"
+
+msgid "Connections %s"
+msgstr "Spojení %s"
+
+msgid "Continue watching"
+msgstr "Pokračujte ve sledování"
+
+msgid "Country"
+msgstr "Země"
+
+msgid "Create bouquets"
+msgstr "Vytvořte kytice"
+
+msgid "Created by:"
+msgstr "Vytvořil:"
+
+msgid "Creating the bouquets: %d of %d"
+msgstr "Vytváření kytic: %d z %d"
+
+msgid "Data: %s"
+msgstr "Údaje: %s"
+
+msgid "Default (server)"
+msgstr "Výchozí (server)"
+
+msgid "DEMO   OK: enter the plugin   YELLOW: next state"
+msgstr "DEMO OK: vstup do pluginu ŽLUTÁ: další stav"
+
+msgid "DEMO: made-up data, no server"
+msgstr "DEMO: vytvořená data, žádný server"
+
+msgid "Director"
+msgstr "Ředitel"
+
+msgid "Director:"
+msgstr "Ředitel:"
+
+msgid "Disabled"
+msgstr "Zakázáno"
+
+msgid "Do you like XC Diamond? Buy me a coffee"
+msgstr "Líbí se vám hra XC Diamond? Kup mi kávu"
+
+msgid "Download"
+msgstr "Stáhnout"
+
+msgid "Download all now (one after the other)"
+msgstr "Stáhnout vše hned (jeden po druhém)"
+
+msgid "Download folder"
+msgstr "Složka ke stažení"
+
+msgid "download interrupted at %d%%"
+msgstr "stahování přerušeno v %d%%"
+
+msgid "Downloading"
+msgstr "Stahování"
+
+msgid "Downloading version %s..."
+msgstr "Stahování verze %s..."
+
+msgid "downloading..."
+msgstr "stahování..."
+
+msgid "Downloads"
+msgstr "Stahování"
+
+msgid "Edit address, username and password"
+msgstr "Upravit adresu, uživatelské jméno a heslo"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "empty download"
+msgstr "prázdné stahování"
+
+msgid "empty reply from GitHub"
+msgstr "prázdná odpověď z GitHubu"
+
+msgid "Enter the parental PIN"
+msgstr "Zadejte rodičovský PIN"
+
+msgid "EPG guide"
+msgstr "Průvodce EPG"
+
+msgid "EPG time correction"
+msgstr "Korekce času EPG"
+
+msgid "EPG time: %+d h"
+msgstr "EPG čas: %+d h"
+
+msgid "EPG time: automatic"
+msgstr "Čas EPG: automatický"
+
+msgid "Episode %d"
+msgstr "Epizoda %d"
+
+msgid "Error"
+msgstr "Chyba"
+
+msgid "Error while creating: %s"
+msgstr "Chyba při vytváření: %s"
+
+msgid "error: %s"
+msgstr "chyba: %s"
+
+msgid "Error: %s"
+msgstr "Chyba: %s"
+
+msgid "every %s hours"
+msgstr "každých %s hodin"
+
+msgid "Every %s hours"
+msgstr "Každých %s hodin"
+
+msgid "Every 6 hours"
+msgstr "Každých 6 hodin"
+
+msgid "every day at %s"
+msgstr "každý den v %s"
+
+msgid "Every day at %s"
+msgstr "Každý den v %s"
+
+msgid "Every day at a fixed time"
+msgstr "Každý den v pevně stanovený čas"
+
+msgid "Every few hours"
+msgstr "Každých pár hodin"
+
+msgid "Every hour"
+msgstr "Každou hodinu"
+
+msgid "Exit"
+msgstr "Výstup"
+
+msgid "Expired"
+msgstr "Platnost vypršela"
+
+msgid "Expires"
+msgstr "Platnost vyprší"
+
+msgid "Expires %s"
+msgstr "Platnost vyprší %s"
+
+msgid "Favorite"
+msgstr "Oblíbený"
+
+msgid "Favorites"
+msgstr "Oblíbené"
+
+msgid "Favorites in the bouquet: %s"
+msgstr "Oblíbené v kytici: %s"
+
+msgid "First enable parental control and choose a PIN in Settings."
+msgstr "Nejprve povolte rodičovskou kontrolu a v Nastavení vyberte PIN."
+
+msgid "Folder of playlist.txt"
+msgstr "Složka playlist.txt"
+
+msgid "Folder with playlist.txt (servers added from the plugin) and the other .txt lists, e.g. xclink.txt of XC. OK: choose the folder."
+msgstr "Složka s playlist.txt (servery přidané z pluginu) a ostatní .txt seznamy, např. xclink.txt souboru XC. OK: vyberte složku."
+
+msgid "Folder: %s"
+msgstr "Složka: %s"
+
+msgid "Format:"
+msgstr "Formát:"
+
+msgid "GREEN: create/update the XC Diamond bouquet"
+msgstr "ZELENÁ: vytvořte/aktualizujte kytici XC Diamond"
+
+msgid "Guide for EPGImporter: %s"
+msgstr "Průvodce pro EPGIimporter: %s"
+
+msgid ""
+"Guide: %d channels linked.\n"
+"In EPGImporter enable the source u201cXC Diamondu201d."
+msgstr ""
+"Průvodce: %d propojených kanálů.\n"
+"V EPGIimporteru povolte zdroj u201cXC Diamondu201d."
+
+msgid "Guide: in EPGImporter enable the source"
+msgstr "Průvodce: v EPGIimporteru povolte zdroj"
+
+msgid "Help"
+msgstr "Pomoc"
+
+msgid "In %d hours"
+msgstr "Za %d hodin"
+
+msgid "In the list"
+msgstr "V seznamu"
+
+msgid "in use"
+msgstr "v provozu"
+
+msgid "Info"
+msgstr "Info"
+
+msgid "INFO: details   1/3: u00b11 min   4/6: u00b15 min   7/9: u00b110 min   EXIT: exit"
+msgstr "INFO: podrobnosti 1/3: u00b11 min 4/6: u00b15 min 7/9: u00b110 min EXIT: exit"
+
+msgid "INFO: guide   CH+/CH- or u25b2u25bc: channel   EXIT: exit"
+msgstr "INFO: průvodce CH+/CH- nebo u25b2u25bc: kanál EXIT: ukončení"
+
+msgid "Install %s"
+msgstr "Nainstalujte %s"
+
+msgid ""
+"Install XC Diamond %s?\n"
+"The GUI restarts at the end."
+msgstr ""
+"Instalovat XC Diamond %s?\n"
+"GUI se na konci restartuje."
+
+msgid "Installed: %s"
+msgstr "Instalováno: %s"
+
+msgid "Installing..."
+msgstr "Instalace..."
+
+msgid "invalid package address"
+msgstr "neplatná adresa balíku"
+
+msgid "Invalid reply from the server"
+msgstr "Neplatná odpověď ze serveru"
+
+msgid "invalid version.json"
+msgstr "neplatná verze.json"
+
+msgid "IPTV server"
+msgstr "IPTV server"
+
+msgid "key not set"
+msgstr "klíč není nastaven"
+
+msgid "Last bouquet created:"
+msgstr "Poslední vytvořená kytice:"
+
+msgid "Leave where it is"
+msgstr "Nechte, kde to je"
+
+msgid "Leave where it is (if you move it by hand)"
+msgstr "Nechte tam, kde to je (pokud to přesunete ručně)"
+
+msgid "License server unreachable"
+msgstr "Licenční server je nedostupný"
+
+msgid ""
+"Live  u2022  Movies  u2022  TV series\n"
+"TMDB details  u2022  v%s"
+msgstr ""
+"Živě u2022 Filmy u2022 TV seriál\n"
+"Podrobnosti TMDB u2022 v%s"
+
+msgid "Live channel format"
+msgstr "Formát živého kanálu"
+
+msgid "Live channel order"
+msgstr "Pořadí živého kanálu"
+
+msgid "Live channels"
+msgstr "Živé kanály"
+
+msgid "LIVE CHANNELS"
+msgstr "ŽIVÉ KANÁLY"
+
+msgid "Loading categories..."
+msgstr "Načítání kategorií..."
+
+msgid "Loading details..."
+msgstr "Načítání podrobností..."
+
+msgid "Loading the archive..."
+msgstr "Načítání archivu..."
+
+msgid "Loading the channels with archive..."
+msgstr "Načítání kanálů s archivem..."
+
+msgid "Loading the guide..."
+msgstr "Načítání průvodce..."
+
+msgid "Loading..."
+msgstr "Načítání..."
+
+msgid "Looking up the details..."
+msgstr "Vyhledat podrobnosti..."
+
+msgid "Manually only (YELLOW)"
+msgstr "Pouze ručně (ŽLUTÁ)"
+
+msgid "MENU: position and automatic update"
+msgstr "MENU: pozice a automatická aktualizace"
+
+msgid "Message"
+msgstr "Zpráva"
+
+msgid ""
+"Movie and series details: TMDB (themoviedb.org).\n"
+"This product uses the TMDB API but is not\n"
+"endorsed or certified by TMDB.\n"
+"No lists included: servers and accounts\n"
+"are entered by the user."
+msgstr ""
+"Podrobnosti o filmu a seriálu: TMDB (themoviedb.org).\n"
+"Tento produkt používá TMDB API, ale není \n"
+"podporován nebo certifikován TMDB.\n"
+"Neobsahuje žádné seznamy: servery a účty\n"
+"zadává uživatel."
+
+msgid "Movie order"
+msgstr "Objednávka filmu"
+
+msgid "Movies"
+msgstr "Filmy"
+
+msgid "MOVIES"
+msgstr "FILMY"
+
+msgid "new %s"
+msgstr "nový %s"
+
+msgid "New search..."
+msgstr "Nové hledání..."
+
+msgid "New version: %s"
+msgstr "Nová verze: %s"
+
+msgid "Next"
+msgstr "Další"
+
+msgid "Next state"
+msgstr "Další stav"
+
+msgid "Next update: %s"
+msgstr "Další aktualizace: %s"
+
+msgid "Next:"
+msgstr "Další:"
+
+msgid "no"
+msgstr "žádný"
+
+msgid "No bouquet created."
+msgstr "Nebyla vytvořena žádná kytice."
+
+msgid ""
+"No channel with catchup (archive) on this server.\n"
+"\n"
+"Checked: %d live channels of %s\n"
+"Only the server in use is checked: choose another one in Servers."
+msgstr ""
+"Na tomto serveru není žádný kanál s zachycením (archiv).\n"
+"\n"
+"Zaškrtnuto: %d živých kanálů %s\n"
+"Je zaškrtnutý pouze používaný server: vyberte jiný v části Servery."
+
+msgid ""
+"No check done yet.\n"
+"GREEN: check now."
+msgstr ""
+"Dosud nebyla provedena žádná kontrola.\n"
+"GREEN: zkontrolovat nyní."
+
+msgid "No content"
+msgstr "Žádný obsah"
+
+msgid ""
+"No downloads.\n"
+"\n"
+"In a movie or series page press MENU\n"
+"and choose “Add to downloads”."
+msgstr ""
+"Žádná stahování.\n"
+"\n"
+"Na stránce filmu nebo seriálu stiskněte MENU\n"
+"a vyberte „Přidat ke stažení“."
+
+msgid "No episodes"
+msgstr "Žádné epizody"
+
+msgid "No guide for this channel."
+msgstr "Žádný průvodce pro tento kanál."
+
+msgid "No results"
+msgstr "Žádné výsledky"
+
+msgid "No results for u201c%su201d"
+msgstr "Žádné výsledky pro u201c%su201d"
+
+msgid ""
+"No server configured.\n"
+"\n"
+"Choose Servers in the menu,\n"
+"or write it in the file\n"
+"%s"
+msgstr ""
+"Není nakonfigurován žádný server.\n"
+"\n"
+"V nabídce vyberte Servery,\n"
+"nebo to zapište do souboru\n"
+"%s"
+
+msgid ""
+"No servers in %s\n"
+"\n"
+"MENU: add a server with the remote,\n"
+"or write one per line in %s\n"
+"and press BLUE to reload."
+msgstr ""
+"Žádné servery v %s\n"
+"\n"
+"MENU: přidejte server se vzdáleným \n"
+"nebo napište jeden na řádek v %s\n"
+"a stisknutím MODRÉHO tlačítka znovu načtěte."
+
+msgid ""
+"No version published on GitHub yet.\n"
+"\n"
+"You have %s."
+msgstr ""
+"Na GitHubu zatím nebyla publikována žádná verze.\n"
+"\n"
+"Máte %s."
+
+msgid "not downloaded yet"
+msgstr "ještě nestaženo"
+
+msgid "not enough free space (%d MB free)"
+msgstr "nedostatek volného místa (%d MB volného)"
+
+msgid "Not in the archive."
+msgstr "Ne v archivu."
+
+msgid "Now (after the current one)"
+msgstr "Nyní (po aktuálním)"
+
+msgid "off"
+msgstr "vypnuto"
+
+msgid "Off"
+msgstr "Vypnuto"
+
+msgid "Offer to resume movies and episodes"
+msgstr "Nabídka obnovení filmů a epizod"
+
+msgid "OK: choose the categories"
+msgstr "OK: vyberte kategorie"
+
+msgid "OK: continue   MENU: remove from the list"
+msgstr "OK: pokračovat MENU: odstranit ze seznamu"
+
+msgid "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a server from %s"
+msgstr "OK: klávesnice pro textová pole. Vlevo/vpravo: změna hodnoty. MODRÁ: vyberte server z %s"
+
+msgid "on air"
+msgstr "ve vzduchu"
+
+msgid "On air:"
+msgstr "Ve vysílání:"
+
+msgid "Once a day"
+msgstr "Jednou denně"
+
+msgid "Once a day it checks GitHub (OwnerPlugins/XCDiamond) for a new version. Install it from Home > Info."
+msgstr "Jednou denně kontroluje GitHub (OwnerPlugins/XCDiamond) kvůli nové verzi. Nainstalujte jej z plochy > Informace."
+
+msgid "Open"
+msgstr "OTEVŘENO"
+
+msgid "Order the lists open with. It can also be changed from the list with the MENU key (and is remembered)."
+msgstr "Objednejte seznamy otevřené pomocí. Lze jej také změnit ze seznamu pomocí tlačítka MENU (a je zapamatováno)."
+
+msgid "Original title:"
+msgstr "Původní název:"
+
+msgid "Other channels"
+msgstr "Jiné kanály"
+
+msgid "Page down"
+msgstr "O stránku dolů"
+
+msgid "Page up"
+msgstr "O stránku nahoru"
+
+msgid "Parental control"
+msgstr "Rodičovská kontrola"
+
+msgid "Parental PIN (4 digits)"
+msgstr "Rodičovský PIN (4 číslice)"
+
+msgid "Password"
+msgstr "Heslo"
+
+msgid "Password: at least 6 characters"
+msgstr "Heslo: minimálně 6 znaků"
+
+msgid "PIN for the settings"
+msgstr "PIN pro nastavení"
+
+msgid "PIN too easy (0000, 1234...): choose another one."
+msgstr "PIN je příliš snadný (0000, 1234...): vyberte jiný."
+
+msgid "Play"
+msgstr "Hrát"
+
+msgid "Play next episode automatically"
+msgstr "Přehrát další epizodu automaticky"
+
+msgid "Playlist folder"
+msgstr "Složka seznamu skladeb"
+
+msgid "Playlist folder (playlist.txt)"
+msgstr "Složka seznamu skladeb (playlist.txt)"
+
+msgid "Please wait..."
+msgstr "Čekejte prosím..."
+
+msgid "Plot not available."
+msgstr "Pozemek není k dispozici."
+
+msgid "Position in the list: %s"
+msgstr "Pozice v seznamu: %s"
+
+msgid "Position in the TV list"
+msgstr "Pozice v TV seznamu"
+
+msgid "Position of the XC Diamond bouquet"
+msgstr "Pozice kytice XC Diamond"
+
+msgid "Preparing the bouquets..."
+msgstr "Příprava kytic..."
+
+msgid "Preparing the update..."
+msgstr "Příprava aktualizace..."
+
+msgid "Protect this category with the PIN"
+msgstr "Chraňte tuto kategorii pomocí PIN"
+
+msgid "Protected category: press OK and enter the PIN"
+msgstr "Chráněná kategorie: stiskněte OK a zadejte PIN"
+
+msgid "Provider header"
+msgstr "Záhlaví poskytovatele"
+
+msgid "Receiver model"
+msgstr "Model přijímače"
+
+msgid "Recently added"
+msgstr "Nedávno přidáno"
+
+msgid "Refresh"
+msgstr "Obnovit"
+
+msgid "Register"
+msgstr "Rejstřík"
+
+msgid "Registered"
+msgstr "Registrovaný"
+
+msgid "Registration"
+msgstr "Registrace"
+
+msgid ""
+"Registration received.\n"
+"\n"
+"The box will be activated by the developer%s.\n"
+"\n"
+"This screen checks again by itself every 30 seconds; GREEN checks now.\n"
+"\n"
+"%s"
+msgstr ""
+"Registrace přijata.\n"
+"\n"
+"Pole bude aktivováno vývojářem%s.\n"
+"\n"
+"Tato obrazovka se znovu sama kontroluje každých 30 sekund; ZELENÁ nyní kontroluje.\n"
+"\n"
+"%s"
+
+msgid "Relevance"
+msgstr "Relevance"
+
+msgid "Reload files"
+msgstr "Znovu načtěte soubory"
+
+msgid "Remove"
+msgstr "Odstranit"
+
+msgid "Remove all XC Diamond bouquets and the EPGImporter guide?"
+msgstr "Odstranit všechny kytice XC Diamond a průvodce EPGIimporter?"
+
+msgid "Remove bouquets"
+msgstr "Odstraňte kytice"
+
+msgid "Remove completed from the list"
+msgstr "Odebrat dokončené ze seznamu"
+
+msgid "Remove from Continue watching"
+msgstr "Odebrat z Pokračovat ve sledování"
+
+msgid "Remove from the list"
+msgstr "Odebrat ze seznamu"
+
+msgid "Remove from the list and delete the file"
+msgstr "Odebrat ze seznamu a smazat soubor"
+
+msgid "Remove the PIN protection"
+msgstr "Odstraňte ochranu PIN"
+
+msgid "Remove the server %s from %s?"
+msgstr "Odebrat server %s z %s?"
+
+msgid "Removed from favorites"
+msgstr "Odebráno z oblíbených"
+
+msgid "Rename"
+msgstr "Přejmenovat"
+
+msgid "Required field: %s"
+msgstr "Povinné pole: %s"
+
+msgid "Resume from %s?"
+msgstr "Obnovit z %s?"
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid "Saving to: %s"
+msgstr "Ukládání do: %s"
+
+msgid "Schedule"
+msgstr "Naplánovat"
+
+msgid "Scheduled"
+msgstr "Naplánováno"
+
+msgid "Search"
+msgstr "Vyhledávání"
+
+msgid "Search channels, movies and series"
+msgstr "Vyhledávejte kanály, filmy a seriály"
+
+msgid "Search in the title"
+msgstr "Hledejte v názvu"
+
+msgid "Searching"
+msgstr "Hledání"
+
+msgid "Season %d"
+msgstr "Sezóna %d"
+
+msgid "Series order"
+msgstr "Pořadí série"
+
+msgid "Server"
+msgstr "Server"
+
+msgid "Server address (e.g. http://myserver.com:8080) or full get.php link"
+msgstr "Adresa serveru (např. http://myserver.com:8080) nebo úplný odkaz get.php"
+
+msgid "Server address, e.g. http://myserver.com:8080  (for testing: http://PC-IP:8080)"
+msgstr "Adresa serveru, např. http://myserver.com:8080 (pro testování: http://PC-IP:8080)"
+
+msgid "Server from file"
+msgstr "Server ze souboru"
+
+msgid "Server name"
+msgstr "Název serveru"
+
+msgid "Server name (optional)"
+msgstr "Název serveru (volitelné)"
+
+msgid "Server not configured"
+msgstr "Server není nakonfigurován"
+
+msgid "server time %s"
+msgstr "čas serveru %s"
+
+msgid "Server unreachable"
+msgstr "Server nedostupný"
+
+msgid "Server unreachable: %s"
+msgstr "Server nedostupný: %s"
+
+msgid "Servers"
+msgstr "Servery"
+
+msgid "Settings"
+msgstr "Nastavení"
+
+msgid "sha256 check failed: damaged or different package"
+msgstr "Kontrola sha256 se nezdařila: poškozený nebo jiný balíček"
+
+msgid "Signal lost: reconnecting..."
+msgstr "Ztráta signálu: opětovné připojení..."
+
+msgid "Sort by"
+msgstr "Seřadit podle"
+
+msgid "Sort the list..."
+msgstr "Seřadit seznam..."
+
+msgid "Specials"
+msgstr "Speciality"
+
+msgid "Starts %s"
+msgstr "Začíná %s"
+
+msgid "Status"
+msgstr "Postavení"
+
+msgid "Stop"
+msgstr "Zastávka"
+
+msgid "Stop all"
+msgstr "Zastavte všechny"
+
+msgid "Stopped"
+msgstr "Zastaveno"
+
+msgid "Stopped at %d min"
+msgstr "Zastaveno v %d min"
+
+msgid "Tell me about new versions"
+msgstr "Řekněte mi o nových verzích"
+
+msgid "Test connection"
+msgstr "Test připojení"
+
+msgid "Testing the connection..."
+msgstr "Testování připojení..."
+
+msgid "The categories for the bouquets are chosen in Home > Bouquets. The automatic update works while the receiver is on."
+msgstr "Kategorie pro kytice se volí v Home > Kytice. Automatická aktualizace funguje, když je přijímač zapnutý."
+
+msgid "The channel keeps stopping: try another channel or the m3u8 format in Settings."
+msgstr "Kanál se stále zastavuje: zkuste jiný kanál nebo formát m3u8 v Nastavení."
+
+msgid "The download in progress is paused: your account allows only one connection. It restarts when you close the player."
+msgstr "Probíhající stahování je pozastaveno: váš účet umožňuje pouze jedno připojení. Po zavření přehrávače se restartuje."
+
+msgid "The download in progress keeps its folder; the next ones use the new one."
+msgstr "Probíhající stahování si uchovává svou složku; další používají nový."
+
+msgid "The first time it downloads the full server lists:"
+msgstr "Při prvním stažení úplných seznamů serverů:"
+
+msgid "The key built into XC Diamond is already set. You can replace it with your own free key from themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
+msgstr "Klíč zabudovaný do XC Diamond je již nastaven. Můžete jej nahradit svým vlastním bezplatným klíčem z themoviedb.org nebo jej vyprázdnit a zapsat svůj do /etc/enigma2/xc/tmdb.txt"
+
+msgid ""
+"The license server cannot be reached.\n"
+"Check the internet connection.\n"
+"\n"
+"GREEN: try again"
+msgstr ""
+"Licenční server není dostupný.\n"
+"Zkontrolujte internetové připojení.\n"
+"\n"
+"ZELENÁ: zkuste to znovu"
+
+msgid ""
+"The license server sent an unexpected reply.\n"
+"\n"
+"GREEN: try again"
+msgstr ""
+"Licenční server odeslal neočekávanou odpověď.\n"
+"\n"
+"GREEN: zkuste to znovu"
+
+msgid "the package contains a misplaced file: %s"
+msgstr "balíček obsahuje špatně umístěný soubor: %s"
+
+msgid "The PIN must have 4 digits."
+msgstr "PIN musí mít 4 číslice."
+
+msgid "The server asked to slow down: try again in %d seconds."
+msgstr "Server požádal o zpomalení: zkuste to znovu za %d sekund."
+
+msgid "The server has no archive for this channel."
+msgstr "Server nemá pro tento kanál žádný archiv."
+
+msgid "the server has no full guide (using the per-channel one)"
+msgstr "server nemá úplného průvodce (používá se pro každý kanál)"
+
+msgid "The server is no longer in the file %s"
+msgstr "Server již není v souboru %s"
+
+msgid ""
+"This box has been blocked.\n"
+"\n"
+"For information:\n"
+"%s"
+msgstr ""
+"Toto pole bylo zablokováno.\n"
+"\n"
+"Informace:\n"
+"%s"
+
+msgid ""
+"This box is authorized.\n"
+"\n"
+"OK: open XC Diamond"
+msgstr ""
+"Toto pole je autorizováno.\n"
+"\n"
+"OK: otevřít XC Diamond"
+
+msgid "This does not look like an Xtream server"
+msgstr "Nevypadá to jako server Xtream"
+
+msgid ""
+"This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n"
+"\n"
+"Ask the developer to reset the registration of the MAC:\n"
+"%s\n"
+"\n"
+"%s"
+msgstr ""
+"Tento MAC je registrován, ale klíč uložený v tomto poli chybí nebo je jiný (například po přeinstalaci obrazu).\n"
+"\n"
+"Požádejte vývojáře, aby resetoval registraci MAC:\n"
+"%s\n"
+"\n"
+"%s"
+
+msgid "This programme is not in the archive."
+msgstr "Tento program není v archivu."
+
+msgid "Time zone"
+msgstr "Časové pásmo"
+
+msgid "TMDB details language"
+msgstr "Jazyk podrobností TMDB"
+
+msgid "TMDB has no trailer for this title."
+msgstr "TMDB nemá k tomuto titulu žádný trailer."
+
+msgid "TMDB key"
+msgstr "klíč TMDB"
+
+msgid "TMDB rating"
+msgstr "hodnocení TMDB"
+
+msgid ""
+"To use XC Diamond this box must be registered once.\n"
+"\n"
+"Up/Down: choose a field   OK: write it\n"
+"GREEN: send the registration\n"
+"\n"
+"* = optional. The password is sent encrypted."
+msgstr ""
+"Pro použití XC Diamond musí být toto pole jednou zaregistrováno.\n"
+"\n"
+"Up/Down: zvolte pole OK: napište it\n"
+"GREEN: odešlete registraci\n"
+"\n"
+"* = volitelné. Heslo je odesláno zašifrované."
+
+msgid "Today"
+msgstr "Dnes"
+
+msgid "today %s"
+msgstr "dnes %s"
+
+msgid "Tomorrow"
+msgstr "Zítra"
+
+msgid "tomorrow %s"
+msgstr "zítra %s"
+
+msgid "Too many requests: the server asked to wait"
+msgstr "Příliš mnoho požadavků: server požádal o čekání"
+
+msgid "Trailer"
+msgstr "Přívěs"
+
+msgid "Trailer not available."
+msgstr "Trailer není k dispozici."
+
+msgid "Trailer: please wait..."
+msgstr "Trailer: čekejte prosím..."
+
+msgid ""
+"Trailers need yt-dlp.\n"
+"\n"
+"From Telnet:\n"
+"opkg update && opkg install python3-yt-dlp"
+msgstr ""
+"Upoutávky potřebují yt-dlp.\n"
+"\n"
+"Z Telnetu: Aktualizace \n"
+"opkg && opkg nainstalovat python3-yt-dlp"
+
+msgid "trial"
+msgstr "soud"
+
+msgid "Try again"
+msgstr "Zkuste to znovu"
+
+msgid "TV series"
+msgstr "televizní seriál"
+
+msgid "unexpected package size"
+msgstr "neočekávaná velikost balíku"
+
+msgid "Unexpected reply"
+msgstr "Neočekávaná odpověď"
+
+msgid "Unknown"
+msgstr "Neznámý"
+
+msgid "Unlimited"
+msgstr "Neomezený"
+
+msgid "Unreachable"
+msgstr "Nedosažitelný"
+
+msgid "unreadable package: %s"
+msgstr "nečitelný balíček: %s"
+
+msgid ""
+"Update failed:\n"
+"%s\n"
+"\n"
+"The installed plugin was not touched."
+msgstr ""
+"Aktualizace se nezdařila: \n"
+"%s\n"
+"\n"
+"Nainstalovaný plugin se nedotkl."
+
+msgid "Updates"
+msgstr "Aktualizace"
+
+msgid "updates are reserved for authorized boxes"
+msgstr "aktualizace jsou vyhrazeny pro autorizované boxy"
+
+msgid "Use this one"
+msgstr "Použijte tento"
+
+msgid "User %s"
+msgstr "Uživatel %s"
+
+msgid "Username"
+msgstr "Uživatelské jméno"
+
+msgid "Username: at least 3 characters"
+msgstr "Uživatelské jméno: alespoň 3 znaky"
+
+msgid "Version %s"
+msgstr "Verze %s"
+
+msgid "Version %s installed."
+msgstr "Nainstalovaná verze %s."
+
+msgid "version.json without a version"
+msgstr "version.json bez verze"
+
+msgid "Video player"
+msgstr "Videopřehrávač"
+
+msgid "Waiting for approval"
+msgstr "Čekání na schválení"
+
+msgid "Waiting for the current download"
+msgstr "Čekání na aktuální stahování"
+
+msgid "Waiting: the only connection of the account is in use (TV)"
+msgstr "Čekání: používá se jediné připojení účtu (TV)"
+
+msgid "What's new"
+msgstr "Co je nového"
+
+msgid "When to download"
+msgstr "Kdy stáhnout"
+
+msgid "Where the download panel saves movies and episodes. Empty = /media/hdd/movie. OK: choose the folder."
+msgstr "Kam panel stahování ukládá filmy a epizody. Prázdné = /media/hdd/film. OK: vyberte složku."
+
+msgid "with many titles it takes a few seconds."
+msgstr "u mnoha titulů to trvá několik sekund."
+
+msgid "Wrong credentials"
+msgstr "Nesprávné přihlašovací údaje"
+
+msgid "Wrong PIN."
+msgstr "Chybný PIN."
+
+msgid "Wrong username or password"
+msgstr "Nesprávné uživatelské jméno nebo heslo"
+
+msgid ""
+"XC Diamond %s installed.\n"
+"Restart the GUI now?"
+msgstr ""
+"XC Diamond %s nainstalováno.\n"
+"Restartovat nyní grafické uživatelské rozhraní?"
+
+msgid ""
+"XC Diamond %s is available.\n"
+"Open XC Diamond u2192 Info to install it."
+msgstr ""
+"XC Diamond %s je k dispozici.\n"
+"K instalaci otevřete XC Diamond u2192 Info."
+
+msgid "XC Diamond bouquet created: %d lists, %d items."
+msgstr "Byla vytvořena kytice XC Diamond: %d seznamů, %d položek."
+
+msgid "XC Diamond bouquets removed (%d files). The other bouquets were not touched."
+msgstr "Kytice XC Diamond byly odstraněny (%d souborů). Ostatních kytic se nedotklo."
+
+msgid "Xtream IPTV with TMDB details"
+msgstr "Xtream IPTV s detaily TMDB"
+
+msgid "Year (newest)"
+msgstr "Rok (nejnovější)"
+
+msgid "YELLOW: install"
+msgstr "ŽLUTÁ: nainstalovat"
+
+msgid "yes"
+msgstr "ano"
+
+msgid "Yesterday"
+msgstr "Včera"
+
+msgid "yesterday %s"
+msgstr "včera %s"
+
+msgid "You have the latest version (%s)."
+msgstr "Máte nejnovější verzi (%s)."
+
+msgid "your key"
+msgstr "váš klíč"

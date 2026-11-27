@@ -1,0 +1,1359 @@
+# el translations
+# Copyright (C) 2026 Lululla Team
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: el <ekekaz@gmail.com>\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+
+msgid " or automatically within %d hours"
+msgstr " ή αυτόματα εντός %d ωρών"
+
+msgid "(empty)"
+msgstr "(αδειάζω)"
+
+msgid "(one sub-bouquet for each category)"
+msgstr "(ένα υπο-μπουκέτο για κάθε κατηγορία)"
+
+msgid "(set the TMDB key)"
+msgstr "(ρυθμίστε το κλειδί TMDB)"
+
+msgid "u201cXC Diamondu201d and start the import."
+msgstr "u201cXC Diamondu201d και ξεκινήστε την εισαγωγή."
+
+msgid "%+d hour"
+msgstr "%+d ώρα"
+
+msgid "%+d hours"
+msgstr "%+d ώρες"
+
+msgid "%d categories"
+msgstr "%d κατηγορίες"
+
+msgid "%d categories chosen"
+msgstr "Επιλέχθηκαν %d κατηγορίες"
+
+msgid "%d channels, downloaded %s"
+msgstr "%d κανάλια, λήφθηκαν %s"
+
+msgid "%d chosen"
+msgstr "Επιλέχθηκε %d"
+
+msgid "%d ep."
+msgstr "%d επεισ."
+
+msgid ""
+"%d episodes added to the downloads.\n"
+"Open Home > Downloads to choose when."
+msgstr ""
+"%d επεισόδια προστέθηκαν στις λήψεις.\n"
+"Ανοίξτε την Αρχική σελίδα > Λήψεις για να επιλέξετε πότε."
+
+msgid "%d GB free"
+msgstr "%d GB δωρεάν"
+
+msgid "%d in the list"
+msgstr "%d στη λίστα"
+
+msgid "%d lists, %d items, %d channels with guide"
+msgstr "%d λίστες, %d στοιχεία, %d κανάλια με οδηγό"
+
+msgid "%d min left"
+msgstr "Απομένουν %d λεπτά"
+
+msgid "%d results"
+msgstr "%d αποτελέσματα"
+
+msgid "%d seas. u2022 %d ep."
+msgstr "%d θάλασσες. u2022 %d επεισ."
+
+msgid "%d servers   u2022   %d online"
+msgstr "%d διακομιστές u2022 %d στο διαδίκτυο"
+
+msgid "%d servers   u2022   checking %d/%d"
+msgstr "%d διακομιστές u2022 έλεγχος %d/%d"
+
+msgid "%d titles   u2022   %s  (MENU)"
+msgstr "%d τίτλοι u2022 %s (MENU)"
+
+msgid ""
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+"Choose another server from the Servers menu."
+msgstr ""
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+"Επιλέξτε άλλο διακομιστή από το μενού Διακομιστές."
+
+msgid "Access denied"
+msgstr "Δεν επιτρέπεται η πρόσβαση"
+
+msgid "Account"
+msgstr "Λογαριασμός"
+
+msgid "active"
+msgstr "ενεργός"
+
+msgid "Active"
+msgstr "Ενεργός"
+
+msgid "Add a server"
+msgstr "Προσθήκη διακομιστή"
+
+msgid "Add the whole season %d to the downloads"
+msgstr "Προσθέστε ολόκληρη τη σεζόν %d στις λήψεις"
+
+msgid "Add this episode to the downloads"
+msgstr "Προσθέστε αυτό το επεισόδιο στις λήψεις"
+
+msgid "Add to downloads"
+msgstr "Προσθήκη στις λήψεις"
+
+msgid "Added to favorites"
+msgstr "Προστέθηκε στα αγαπημένα"
+
+msgid ""
+"Added to the downloads:\n"
+"%s\n"
+"\n"
+"Open Home > Downloads to choose when."
+msgstr ""
+"Προστέθηκε στις λήψεις:\n"
+"%s\n"
+"\n"
+"Ανοίξτε την αρχική σελίδα > Λήψεις για να επιλέξετε πότε."
+
+msgid "Adult categories lock by themselves; others are protected from the list with MENU. The PIN is asked once per session."
+msgstr "Οι κατηγορίες ενηλίκων κλειδώνουν από μόνες τους. άλλα προστατεύονται από τη λίστα με το MENU. Το PIN ζητείται μία φορά ανά συνεδρία."
+
+msgid "All"
+msgstr "Ολοι"
+
+msgid "All / none"
+msgstr "Όλα / κανένα"
+
+msgid ""
+"Already in the downloads:\n"
+"%s"
+msgstr ""
+"Ήδη στις λήψεις:\n"
+"%s"
+
+msgid "At %s"
+msgstr "Στο %s"
+
+msgid "At the bottom"
+msgstr "Στο κάτω μέρος"
+
+msgid "At the bottom of the list"
+msgstr "Στο κάτω μέρος της λίστας"
+
+msgid "At the top"
+msgstr "Στην κορυφή"
+
+msgid "At the top of the list"
+msgstr "Στην κορυφή της λίστας"
+
+msgid "Authorized"
+msgstr "Εξουσιοδοτημένος"
+
+msgid "Auto activation"
+msgstr "Αυτόματη ενεργοποίηση"
+
+msgid "Automatic"
+msgstr "Αυτόματο"
+
+msgid "Automatic is right almost always. If programmes are a few hours ahead or behind, correct it here (or with 7/8/9 in the channel list)."
+msgstr "Το Automatic είναι σωστό σχεδόν πάντα. Εάν τα προγράμματα είναι μερικές ώρες μπροστά ή πίσω, διορθώστε το εδώ (ή με 7/8/9 στη λίστα καναλιών)."
+
+msgid "Automatic server check"
+msgstr "Αυτόματος έλεγχος διακομιστή"
+
+msgid "Automatic update"
+msgstr "Αυτόματη ενημέρωση"
+
+msgid "Automatic update of the bouquets"
+msgstr "Αυτόματη ενημέρωση των ανθοδεσμών"
+
+msgid "Automatic update: %s"
+msgstr "Αυτόματη ενημέρωση: %s"
+
+msgid "Back"
+msgstr "Πίσω"
+
+msgid "Banned"
+msgstr "Απαγορευμένος"
+
+msgid "Bouquet moved: %s."
+msgstr "Το μπουκέτο μετακινήθηκε: %s."
+
+msgid "Bouquet options"
+msgstr "Επιλογές για μπουκέτο"
+
+msgid "Bouquet: add Favorites"
+msgstr "Μπουκέτο: προσθέστε τα Αγαπημένα"
+
+msgid "Bouquet: automatic update"
+msgstr "Μπουκέτο: αυτόματη ενημέρωση"
+
+msgid "Bouquet: create the EPGImporter guide"
+msgstr "Μπουκέτο: δημιουργήστε τον οδηγό EPGImporter"
+
+msgid "Bouquet: position in the TV list"
+msgstr "Μπουκέτο: θέση στη λίστα τηλεόρασης"
+
+msgid "Bouquet: update every"
+msgstr "Μπουκέτο: ενημέρωση κάθε"
+
+msgid "Bouquet: update time"
+msgstr "Μπουκέτο: χρόνος ενημέρωσης"
+
+msgid "Bouquets"
+msgstr "Μπουκέτα"
+
+msgid "Box authorization"
+msgstr "Εξουσιοδότηση κουτιού"
+
+msgid "Box not recognized"
+msgstr "Το πλαίσιο δεν αναγνωρίζεται"
+
+msgid "built-in key"
+msgstr "ενσωματωμένο κλειδί"
+
+msgid "by %s"
+msgstr "κατά %s"
+
+msgid "Cancel"
+msgstr "Ματαίωση"
+
+msgid "Cannot load the details: %s"
+msgstr "Δεν είναι δυνατή η φόρτωση των λεπτομερειών: %s"
+
+msgid "Cannot load the series: %s"
+msgstr "Δεν είναι δυνατή η φόρτωση της σειράς: %s"
+
+msgid "Cannot read the MAC address"
+msgstr "Δεν είναι δυνατή η ανάγνωση της διεύθυνσης MAC"
+
+msgid "Cannot write the file: %s"
+msgstr "Δεν είναι δυνατή η εγγραφή του αρχείου: %s"
+
+msgid "Cast"
+msgstr "Εκμαγείο"
+
+msgid "Cast:"
+msgstr "Εκμαγείο:"
+
+msgid "Catchup"
+msgstr "Κέτσαπ"
+
+msgid "Catchup (archive of %d days)"
+msgstr "Catchup (αρχείο %d ημερών)"
+
+msgid "Catchup: %d days of archive (MENU)"
+msgstr "Catchup: %d ημέρες αρχειοθέτησης (MENU)"
+
+msgid "Channels"
+msgstr "Κανάλια"
+
+msgid "Check"
+msgstr "Ελεγχος"
+
+msgid "Check all again"
+msgstr "Ελέγξτε ξανά όλα"
+
+msgid ""
+"Check failed:\n"
+"%s\n"
+"\n"
+"Try again later (GREEN)."
+msgstr ""
+"Ο έλεγχος απέτυχε:\n"
+"%s\n"
+"\n"
+"Δοκιμάστε ξανά αργότερα (ΠΡΑΣΙΝΟ)."
+
+msgid "Check now"
+msgstr "Ελέγξτε τώρα"
+
+msgid "checked %s"
+msgstr "επιλεγμένο %s"
+
+msgid "Checked on %s."
+msgstr "Έλεγξε στο %s."
+
+msgid "Checking GitHub..."
+msgstr "Έλεγχος του GitHub..."
+
+msgid "Checking..."
+msgstr "Ελεγχος..."
+
+msgid "Choose at least one category (OK)."
+msgstr "Επιλέξτε τουλάχιστον μία κατηγορία (ΟΚ)."
+
+msgid "Completed"
+msgstr "Ολοκληρώθηκε το"
+
+msgid "Configure the server first (BLUE key)."
+msgstr "Ρυθμίστε πρώτα τον διακομιστή (ΜΠΛΕ κλειδί)."
+
+msgid "Connected: account %s, expires %s, connections %s"
+msgstr "Συνδέθηκε: λογαριασμός %s, λήγει %s, συνδέσεις %s"
+
+msgid "Connecting..."
+msgstr "Συνδετικός..."
+
+msgid "Connection failed: %s"
+msgstr "Η σύνδεση απέτυχε: %s"
+
+msgid "Connections"
+msgstr "Συνδέσεις"
+
+msgid "Connections %s"
+msgstr "Συνδέσεις %s"
+
+msgid "Continue watching"
+msgstr "Συνεχίστε να παρακολουθείτε"
+
+msgid "Country"
+msgstr "Χώρα"
+
+msgid "Create bouquets"
+msgstr "Δημιουργήστε μπουκέτα"
+
+msgid "Created by:"
+msgstr "Δημιουργήθηκε από:"
+
+msgid "Creating the bouquets: %d of %d"
+msgstr "Δημιουργία ανθοδέσμων: %d από %d"
+
+msgid "Data: %s"
+msgstr "Δεδομένα: %s"
+
+msgid "Default (server)"
+msgstr "Προεπιλογή (διακομιστής)"
+
+msgid "DEMO   OK: enter the plugin   YELLOW: next state"
+msgstr "DEMO OK: εισάγετε το πρόσθετο ΚΙΤΡΙΝΟ: επόμενη κατάσταση"
+
+msgid "DEMO: made-up data, no server"
+msgstr "DEMO: κατασκευασμένα δεδομένα, χωρίς διακομιστή"
+
+msgid "Director"
+msgstr "Διευθυντής"
+
+msgid "Director:"
+msgstr "Διευθυντής:"
+
+msgid "Disabled"
+msgstr "Ανάπηρος"
+
+msgid "Do you like XC Diamond? Buy me a coffee"
+msgstr "Σας αρέσει το XC Diamond; Αγόρασέ μου έναν καφέ"
+
+msgid "Download"
+msgstr "Λήψη"
+
+msgid "Download all now (one after the other)"
+msgstr "Λήψη όλων τώρα (το ένα μετά το άλλο)"
+
+msgid "Download folder"
+msgstr "Λήψη φακέλου"
+
+msgid "download interrupted at %d%%"
+msgstr "η λήψη διακόπηκε στο %d%%"
+
+msgid "Downloading"
+msgstr "Λήψη"
+
+msgid "Downloading version %s..."
+msgstr "Λήψη έκδοσης %s..."
+
+msgid "downloading..."
+msgstr "λήψη..."
+
+msgid "Downloads"
+msgstr "Λήψεις"
+
+msgid "Edit address, username and password"
+msgstr "Επεξεργασία διεύθυνσης, ονόματος χρήστη και κωδικού πρόσβασης"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "empty download"
+msgstr "άδεια λήψη"
+
+msgid "empty reply from GitHub"
+msgstr "κενή απάντηση από το GitHub"
+
+msgid "Enter the parental PIN"
+msgstr "Εισαγάγετε το γονικό PIN"
+
+msgid "EPG guide"
+msgstr "Οδηγός EPG"
+
+msgid "EPG time correction"
+msgstr "Διόρθωση χρόνου EPG"
+
+msgid "EPG time: %+d h"
+msgstr "Χρόνος EPG: %+d h"
+
+msgid "EPG time: automatic"
+msgstr "Χρόνος EPG: αυτόματο"
+
+msgid "Episode %d"
+msgstr "Επεισόδιο %d"
+
+msgid "Error"
+msgstr "Σφάλμα"
+
+msgid "Error while creating: %s"
+msgstr "Σφάλμα κατά τη δημιουργία: %s"
+
+msgid "error: %s"
+msgstr "σφάλμα: %s"
+
+msgid "Error: %s"
+msgstr "Σφάλμα: %s"
+
+msgid "every %s hours"
+msgstr "κάθε %s ώρες"
+
+msgid "Every %s hours"
+msgstr "Κάθε %s ώρες"
+
+msgid "Every 6 hours"
+msgstr "Κάθε 6 ώρες"
+
+msgid "every day at %s"
+msgstr "κάθε μέρα στο %s"
+
+msgid "Every day at %s"
+msgstr "Κάθε μέρα στο %s"
+
+msgid "Every day at a fixed time"
+msgstr "Κάθε μέρα σε καθορισμένη ώρα"
+
+msgid "Every few hours"
+msgstr "Κάθε λίγες ώρες"
+
+msgid "Every hour"
+msgstr "Κάθε ώρα"
+
+msgid "Exit"
+msgstr "Εξοδος"
+
+msgid "Expired"
+msgstr "Λήξη"
+
+msgid "Expires"
+msgstr "Λήγει"
+
+msgid "Expires %s"
+msgstr "Λήγει %s"
+
+msgid "Favorite"
+msgstr "Ευνοούμενος"
+
+msgid "Favorites"
+msgstr "Αγαπημένα"
+
+msgid "Favorites in the bouquet: %s"
+msgstr "Αγαπημένα στο μπουκέτο: %s"
+
+msgid "First enable parental control and choose a PIN in Settings."
+msgstr "Πρώτα ενεργοποιήστε τον γονικό έλεγχο και επιλέξτε ένα PIN στις Ρυθμίσεις."
+
+msgid "Folder of playlist.txt"
+msgstr "Φάκελος του playlist.txt"
+
+msgid "Folder with playlist.txt (servers added from the plugin) and the other .txt lists, e.g. xclink.txt of XC. OK: choose the folder."
+msgstr "Φάκελος με playlist.txt (διακομιστές που προστέθηκαν από την προσθήκη) και τις άλλες λίστες .txt, π.χ. xclink.txt του XC. ΟΚ: επιλέξτε το φάκελο."
+
+msgid "Folder: %s"
+msgstr "Φάκελος: %s"
+
+msgid "Format:"
+msgstr "Σχήμα και διάταξις βιβλίου:"
+
+msgid "GREEN: create/update the XC Diamond bouquet"
+msgstr "ΠΡΑΣΙΝΟ: δημιουργήστε/ενημερώστε το μπουκέτο XC Diamond"
+
+msgid "Guide for EPGImporter: %s"
+msgstr "Οδηγός για EPGImporter: %s"
+
+msgid ""
+"Guide: %d channels linked.\n"
+"In EPGImporter enable the source u201cXC Diamondu201d."
+msgstr ""
+"Οδηγός: %d συνδεδεμένα κανάλια.\n"
+"Στο EPGImporter ενεργοποιήστε την πηγή u201cXC Diamondu201d."
+
+msgid "Guide: in EPGImporter enable the source"
+msgstr "Οδηγός: στο EPGImporter ενεργοποιήστε την πηγή"
+
+msgid "Help"
+msgstr "Βοήθεια"
+
+msgid "In %d hours"
+msgstr "Σε %d ώρες"
+
+msgid "In the list"
+msgstr "Στη λίστα"
+
+msgid "in use"
+msgstr "σε χρήση"
+
+msgid "Info"
+msgstr "Πληροφορίες"
+
+msgid "INFO: details   1/3: u00b11 min   4/6: u00b15 min   7/9: u00b110 min   EXIT: exit"
+msgstr "ΠΛΗΡΟΦΟΡΙΕΣ: λεπτομέρειες 1/3: u00b11 λεπτά 4/6: u00b15 λεπτά 7/9: u00b110 λεπτά ΕΞΟΔΟΣ: έξοδος"
+
+msgid "INFO: guide   CH+/CH- or u25b2u25bc: channel   EXIT: exit"
+msgstr "ΠΛΗΡΟΦΟΡΙΕΣ: οδηγός CH+/CH- ή u25b2u25bc: κανάλι EXIT: έξοδος"
+
+msgid "Install %s"
+msgstr "Εγκατάσταση %s"
+
+msgid ""
+"Install XC Diamond %s?\n"
+"The GUI restarts at the end."
+msgstr ""
+"Εγκαταστήστε το XC Diamond %s;\n"
+"Το GUI επανεκκινείται στο τέλος."
+
+msgid "Installed: %s"
+msgstr "Εγκατεστημένο: %s"
+
+msgid "Installing..."
+msgstr "Εγκατάσταση..."
+
+msgid "invalid package address"
+msgstr "μη έγκυρη διεύθυνση πακέτου"
+
+msgid "Invalid reply from the server"
+msgstr "Μη έγκυρη απάντηση από τον διακομιστή"
+
+msgid "invalid version.json"
+msgstr "μη έγκυρη έκδοση.json"
+
+msgid "IPTV server"
+msgstr "Διακομιστής IPTV"
+
+msgid "key not set"
+msgstr "κλειδί δεν έχει οριστεί"
+
+msgid "Last bouquet created:"
+msgstr "Τελευταία ανθοδέσμη που δημιουργήθηκε:"
+
+msgid "Leave where it is"
+msgstr "Αφήστε εκεί που είναι"
+
+msgid "Leave where it is (if you move it by hand)"
+msgstr "Αφήστε εκεί που είναι (αν το μετακινήσετε με το χέρι)"
+
+msgid "License server unreachable"
+msgstr "Ο διακομιστής άδειας δεν είναι προσβάσιμος"
+
+msgid ""
+"Live  u2022  Movies  u2022  TV series\n"
+"TMDB details  u2022  v%s"
+msgstr ""
+"Ζωντανές u2022 ταινίες u2022 τηλεοπτικές σειρές\n"
+"TMDB λεπτομέρειες u2022 v%s"
+
+msgid "Live channel format"
+msgstr "Μορφή ζωντανού καναλιού"
+
+msgid "Live channel order"
+msgstr "Ζωντανή παραγγελία καναλιού"
+
+msgid "Live channels"
+msgstr "Ζωντανά κανάλια"
+
+msgid "LIVE CHANNELS"
+msgstr "ΖΩΝΤΑΝΑ ΚΑΝΑΛΙΑ"
+
+msgid "Loading categories..."
+msgstr "Φόρτωση κατηγοριών..."
+
+msgid "Loading details..."
+msgstr "Φόρτωση λεπτομερειών..."
+
+msgid "Loading the archive..."
+msgstr "Φόρτωση του αρχείου..."
+
+msgid "Loading the channels with archive..."
+msgstr "Φόρτωση των καναλιών με αρχειοθέτηση..."
+
+msgid "Loading the guide..."
+msgstr "Φόρτωση του οδηγού..."
+
+msgid "Loading..."
+msgstr "Φόρτωση..."
+
+msgid "Looking up the details..."
+msgstr "Ψάχνοντας τις λεπτομέρειες..."
+
+msgid "Manually only (YELLOW)"
+msgstr "Μόνο χειροκίνητα (ΚΙΤΡΙΝΟ)"
+
+msgid "MENU: position and automatic update"
+msgstr "MENU: θέση και αυτόματη ενημέρωση"
+
+msgid "Message"
+msgstr "Μήνυμα"
+
+msgid ""
+"Movie and series details: TMDB (themoviedb.org).\n"
+"This product uses the TMDB API but is not\n"
+"endorsed or certified by TMDB.\n"
+"No lists included: servers and accounts\n"
+"are entered by the user."
+msgstr ""
+"Λεπτομέρειες ταινίας και σειράς: TMDB (themoviedb.org).\n"
+"Αυτό το προϊόν χρησιμοποιεί το TMDB API αλλά σημειώνεται \n"
+"εγκεκριμένο ή πιστοποιημένο από το TMDB.\n"
+"Δεν περιλαμβάνονται λίστες: οι διακομιστές και οι λογαριασμοί\n"
+" έχουν καταχωριστεί από τον χρήστη."
+
+msgid "Movie order"
+msgstr "Παραγγελία ταινίας"
+
+msgid "Movies"
+msgstr "Κινηματογράφος"
+
+msgid "MOVIES"
+msgstr "ΚΙΝΗΜΑΤΟΓΡΑΦΟΣ"
+
+msgid "new %s"
+msgstr "νέο %s"
+
+msgid "New search..."
+msgstr "Νέα αναζήτηση..."
+
+msgid "New version: %s"
+msgstr "Νέα έκδοση: %s"
+
+msgid "Next"
+msgstr "Επόμενος"
+
+msgid "Next state"
+msgstr "Επόμενη κατάσταση"
+
+msgid "Next update: %s"
+msgstr "Επόμενη ενημέρωση: %s"
+
+msgid "Next:"
+msgstr "Επόμενος:"
+
+msgid "no"
+msgstr "oχι"
+
+msgid "No bouquet created."
+msgstr "Δεν δημιουργήθηκε ανθοδέσμη."
+
+msgid ""
+"No channel with catchup (archive) on this server.\n"
+"\n"
+"Checked: %d live channels of %s\n"
+"Only the server in use is checked: choose another one in Servers."
+msgstr ""
+"Δεν υπάρχει κανάλι με catchup (αρχειοθέτηση) σε αυτόν τον διακομιστή.\n"
+"\n"
+"Ελεγμένο: %d ζωντανά κανάλια %s\n"
+"Ελέγχεται μόνο ο διακομιστής που χρησιμοποιείται: επιλέξτε άλλο στους Διακομιστές."
+
+msgid ""
+"No check done yet.\n"
+"GREEN: check now."
+msgstr ""
+"Δεν έχει γίνει ακόμη έλεγχος.\n"
+"GREEN: ελέγξτε τώρα."
+
+msgid "No content"
+msgstr "Χωρίς περιεχόμενο"
+
+msgid ""
+"No downloads.\n"
+"\n"
+"In a movie or series page press MENU\n"
+"and choose “Add to downloads”."
+msgstr ""
+"Δεν υπάρχουν λήψεις.\n"
+"\n"
+"Σε μια σελίδα ταινίας ή σειράς, πατήστε MENU\n"
+" και επιλέξτε \"Προσθήκη στις λήψεις\"."
+
+msgid "No episodes"
+msgstr "Χωρίς επεισόδια"
+
+msgid "No guide for this channel."
+msgstr "Δεν υπάρχει οδηγός για αυτό το κανάλι."
+
+msgid "No results"
+msgstr "Κανένα αποτέλεσμα"
+
+msgid "No results for u201c%su201d"
+msgstr "Δεν υπάρχουν αποτελέσματα για u201c%su201d"
+
+msgid ""
+"No server configured.\n"
+"\n"
+"Choose Servers in the menu,\n"
+"or write it in the file\n"
+"%s"
+msgstr ""
+"Δεν έχει διαμορφωθεί διακομιστής.\n"
+"\n"
+"Επιλέξτε Διακομιστές στο μενού,\n"
+"ή γράψτε το στο αρχείο\n"
+"%s"
+
+msgid ""
+"No servers in %s\n"
+"\n"
+"MENU: add a server with the remote,\n"
+"or write one per line in %s\n"
+"and press BLUE to reload."
+msgstr ""
+"Δεν υπάρχουν διακομιστές στο %s\n"
+"\n"
+"MENU: προσθέστε έναν διακομιστή με το τηλεχειριστήριο,\n"
+"ή γράψτε έναν ανά γραμμή στο %s\n"
+"και πατήστε ΜΠΛΕ για επαναφόρτωση."
+
+msgid ""
+"No version published on GitHub yet.\n"
+"\n"
+"You have %s."
+msgstr ""
+"Δεν έχει δημοσιευθεί ακόμη έκδοση στο GitHub.\n"
+"\n"
+"Έχετε %s."
+
+msgid "not downloaded yet"
+msgstr "δεν έχει γίνει ακόμα λήψη"
+
+msgid "not enough free space (%d MB free)"
+msgstr "δεν υπάρχει αρκετός ελεύθερος χώρος (%d δωρεάν MB)"
+
+msgid "Not in the archive."
+msgstr "Όχι στο αρχείο."
+
+msgid "Now (after the current one)"
+msgstr "Τώρα (μετά την τρέχουσα)"
+
+msgid "off"
+msgstr "μακριά από"
+
+msgid "Off"
+msgstr "Μακριά από"
+
+msgid "Offer to resume movies and episodes"
+msgstr "Προσφορά για συνέχιση ταινιών και επεισοδίων"
+
+msgid "OK: choose the categories"
+msgstr "ΟΚ: επιλέξτε τις κατηγορίες"
+
+msgid "OK: continue   MENU: remove from the list"
+msgstr "ΟΚ: συνέχεια ΜΕΝΟΥ: διαγραφή από τη λίστα"
+
+msgid "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a server from %s"
+msgstr "ΟΚ: πληκτρολόγιο για πεδία κειμένου. Αριστερά/Δεξιά: αλλαγή τιμής. ΜΠΛΕ: επιλέξτε διακομιστή από %s"
+
+msgid "on air"
+msgstr "στον αέρα"
+
+msgid "On air:"
+msgstr "On air:"
+
+msgid "Once a day"
+msgstr "Μια φορά την ημέρα"
+
+msgid "Once a day it checks GitHub (OwnerPlugins/XCDiamond) for a new version. Install it from Home > Info."
+msgstr "Μία φορά την ημέρα ελέγχει το GitHub (OwnerPlugins/XCDiamond) για νέα έκδοση. Εγκαταστήστε το από το Home > Info."
+
+msgid "Open"
+msgstr "Ανοιχτό"
+
+msgid "Order the lists open with. It can also be changed from the list with the MENU key (and is remembered)."
+msgstr "Παραγγείλετε ανοιχτές λίστες με. Μπορεί επίσης να αλλάξει από τη λίστα με το πλήκτρο MENU (και απομνημονεύεται)."
+
+msgid "Original title:"
+msgstr "Πρωτότυπος τίτλος:"
+
+msgid "Other channels"
+msgstr "Άλλα κανάλια"
+
+msgid "Page down"
+msgstr "Σελίδα κάτω"
+
+msgid "Page up"
+msgstr "Σελίδα επάνω"
+
+msgid "Parental control"
+msgstr "Γονικός έλεγχος"
+
+msgid "Parental PIN (4 digits)"
+msgstr "Γονικό PIN (4 ψηφία)"
+
+msgid "Password"
+msgstr "Σύνθημα"
+
+msgid "Password: at least 6 characters"
+msgstr "Κωδικός πρόσβασης: τουλάχιστον 6 χαρακτήρες"
+
+msgid "PIN for the settings"
+msgstr "PIN για τις ρυθμίσεις"
+
+msgid "PIN too easy (0000, 1234...): choose another one."
+msgstr "Το PIN είναι πολύ εύκολο (0000, 1234...): επιλέξτε άλλο."
+
+msgid "Play"
+msgstr "Παιχνίδι"
+
+msgid "Play next episode automatically"
+msgstr "Παίξτε αυτόματα το επόμενο επεισόδιο"
+
+msgid "Playlist folder"
+msgstr "Φάκελος λίστας αναπαραγωγής"
+
+msgid "Playlist folder (playlist.txt)"
+msgstr "Φάκελος λίστας αναπαραγωγής (playlist.txt)"
+
+msgid "Please wait..."
+msgstr "Παρακαλώ περιμένετε..."
+
+msgid "Plot not available."
+msgstr "Το οικόπεδο δεν είναι διαθέσιμο."
+
+msgid "Position in the list: %s"
+msgstr "Θέση στη λίστα: %s"
+
+msgid "Position in the TV list"
+msgstr "Θέση στη λίστα τηλεοράσεων"
+
+msgid "Position of the XC Diamond bouquet"
+msgstr "Θέση του μπουκέτου XC Diamond"
+
+msgid "Preparing the bouquets..."
+msgstr "Ετοιμάζοντας τις ανθοδέσμες..."
+
+msgid "Preparing the update..."
+msgstr "Προετοιμασία ενημέρωσης..."
+
+msgid "Protect this category with the PIN"
+msgstr "Προστατέψτε αυτήν την κατηγορία με το PIN"
+
+msgid "Protected category: press OK and enter the PIN"
+msgstr "Προστατευμένη κατηγορία: πατήστε OK και πληκτρολογήστε το PIN"
+
+msgid "Provider header"
+msgstr "Κεφαλίδα παρόχου"
+
+msgid "Receiver model"
+msgstr "Μοντέλο δέκτη"
+
+msgid "Recently added"
+msgstr "Προστέθηκε πρόσφατα"
+
+msgid "Refresh"
+msgstr "Φρεσκάρω"
+
+msgid "Register"
+msgstr "Μητρώο"
+
+msgid "Registered"
+msgstr "Εγγεγραμμένος"
+
+msgid "Registration"
+msgstr "Εγγραφή"
+
+msgid ""
+"Registration received.\n"
+"\n"
+"The box will be activated by the developer%s.\n"
+"\n"
+"This screen checks again by itself every 30 seconds; GREEN checks now.\n"
+"\n"
+"%s"
+msgstr ""
+"Η εγγραφή ελήφθη.\n"
+"\n"
+"Το πλαίσιο θα ενεργοποιηθεί από τον προγραμματιστή%s.\n"
+"\n"
+"Αυτή η οθόνη ελέγχει ξανά μόνη της κάθε 30 δευτερόλεπτα. Το GREEN ελέγχει τώρα.\n"
+"\n"
+"%s"
+
+msgid "Relevance"
+msgstr "Συνάφεια"
+
+msgid "Reload files"
+msgstr "Επαναφόρτωση αρχείων"
+
+msgid "Remove"
+msgstr "Αφαιρώ"
+
+msgid "Remove all XC Diamond bouquets and the EPGImporter guide?"
+msgstr "Να αφαιρεθούν όλα τα μπουκέτα XC Diamond και ο οδηγός EPGImporter;"
+
+msgid "Remove bouquets"
+msgstr "Αφαιρέστε τις ανθοδέσμες"
+
+msgid "Remove completed from the list"
+msgstr "Η αφαίρεση ολοκληρώθηκε από τη λίστα"
+
+msgid "Remove from Continue watching"
+msgstr "Κατάργηση από Συνέχεια παρακολούθησης"
+
+msgid "Remove from the list"
+msgstr "Αφαίρεση από τη λίστα"
+
+msgid "Remove from the list and delete the file"
+msgstr "Αφαιρέστε από τη λίστα και διαγράψτε το αρχείο"
+
+msgid "Remove the PIN protection"
+msgstr "Αφαιρέστε την προστασία PIN"
+
+msgid "Remove the server %s from %s?"
+msgstr "Κατάργηση του διακομιστή %s από το %s;"
+
+msgid "Removed from favorites"
+msgstr "Καταργήθηκε από τα αγαπημένα"
+
+msgid "Rename"
+msgstr "Μετονομάζω"
+
+msgid "Required field: %s"
+msgstr "Απαιτούμενο πεδίο: %s"
+
+msgid "Resume from %s?"
+msgstr "Συνέχιση από %s;"
+
+msgid "Save"
+msgstr "Εκτός"
+
+msgid "Saving to: %s"
+msgstr "Αποθήκευση σε: %s"
+
+msgid "Schedule"
+msgstr "Πρόγραμμα"
+
+msgid "Scheduled"
+msgstr "Προγραμματισμένος"
+
+msgid "Search"
+msgstr "Ερευνα"
+
+msgid "Search channels, movies and series"
+msgstr "Αναζήτηση καναλιών, ταινιών και σειρών"
+
+msgid "Search in the title"
+msgstr "Αναζήτηση στον τίτλο"
+
+msgid "Searching"
+msgstr "Ερευνητικός"
+
+msgid "Season %d"
+msgstr "Σεζόν %d"
+
+msgid "Series order"
+msgstr "Παραγγελία σειράς"
+
+msgid "Server"
+msgstr "Υπηρέτης"
+
+msgid "Server address (e.g. http://myserver.com:8080) or full get.php link"
+msgstr "Διεύθυνση διακομιστή (π.χ. http://myserver.com:8080) ή πλήρης σύνδεσμος get.php"
+
+msgid "Server address, e.g. http://myserver.com:8080  (for testing: http://PC-IP:8080)"
+msgstr "Διεύθυνση διακομιστή, π.χ. http://myserver.com:8080 (για δοκιμή: http://PC-IP:8080)"
+
+msgid "Server from file"
+msgstr "Διακομιστής από αρχείο"
+
+msgid "Server name"
+msgstr "Όνομα διακομιστή"
+
+msgid "Server name (optional)"
+msgstr "Όνομα διακομιστή (προαιρετικό)"
+
+msgid "Server not configured"
+msgstr "Ο διακομιστής δεν έχει ρυθμιστεί"
+
+msgid "server time %s"
+msgstr "ώρα διακομιστή %s"
+
+msgid "Server unreachable"
+msgstr "Ο διακομιστής δεν είναι προσβάσιμος"
+
+msgid "Server unreachable: %s"
+msgstr "Μη προσβάσιμος διακομιστής: %s"
+
+msgid "Servers"
+msgstr "Διακομιστές"
+
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+msgid "sha256 check failed: damaged or different package"
+msgstr "Ο έλεγχος sha256 απέτυχε: κατεστραμμένο ή διαφορετικό πακέτο"
+
+msgid "Signal lost: reconnecting..."
+msgstr "Χάθηκε το σήμα: επανασύνδεση..."
+
+msgid "Sort by"
+msgstr "Ταξινόμηση κατά"
+
+msgid "Sort the list..."
+msgstr "Ταξινόμηση της λίστας..."
+
+msgid "Specials"
+msgstr "Ειδικά"
+
+msgid "Starts %s"
+msgstr "Ξεκινά %s"
+
+msgid "Status"
+msgstr "Κατάσταση"
+
+msgid "Stop"
+msgstr "Στάση"
+
+msgid "Stop all"
+msgstr "Σταματήστε όλα"
+
+msgid "Stopped"
+msgstr "Σταμάτησε"
+
+msgid "Stopped at %d min"
+msgstr "Σταμάτησε στο %d λεπτό"
+
+msgid "Tell me about new versions"
+msgstr "Πες μου για τις νέες εκδόσεις"
+
+msgid "Test connection"
+msgstr "Δοκιμή σύνδεσης"
+
+msgid "Testing the connection..."
+msgstr "Δοκιμή της σύνδεσης..."
+
+msgid "The categories for the bouquets are chosen in Home > Bouquets. The automatic update works while the receiver is on."
+msgstr "Οι κατηγορίες για τις ανθοδέσμες επιλέγονται στο Home > Bouquets. Η αυτόματη ενημέρωση λειτουργεί ενώ ο δέκτης είναι ενεργοποιημένος."
+
+msgid "The channel keeps stopping: try another channel or the m3u8 format in Settings."
+msgstr "Το κανάλι σταματάει συνεχώς: δοκιμάστε ένα άλλο κανάλι ή τη μορφή m3u8 στις Ρυθμίσεις."
+
+msgid "The download in progress is paused: your account allows only one connection. It restarts when you close the player."
+msgstr "Η λήψη σε εξέλιξη έχει διακοπεί: ο λογαριασμός σας επιτρέπει μόνο μία σύνδεση. Επανεκκινείται όταν κλείσετε τη συσκευή αναπαραγωγής."
+
+msgid "The download in progress keeps its folder; the next ones use the new one."
+msgstr "Η λήψη σε εξέλιξη διατηρεί τον φάκελό της. οι επόμενοι χρησιμοποιούν το νέο."
+
+msgid "The first time it downloads the full server lists:"
+msgstr "Την πρώτη φορά που κατεβάζει τις πλήρεις λίστες διακομιστών:"
+
+msgid "The key built into XC Diamond is already set. You can replace it with your own free key from themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
+msgstr "Το κλειδί που είναι ενσωματωμένο στο XC Diamond έχει ήδη ρυθμιστεί. Μπορείτε να το αντικαταστήσετε με το δικό σας δωρεάν κλειδί από το themoviedb.org ή να το αδειάσετε και να γράψετε το δικό σας στο /etc/enigma2/xc/tmdb.txt"
+
+msgid ""
+"The license server cannot be reached.\n"
+"Check the internet connection.\n"
+"\n"
+"GREEN: try again"
+msgstr ""
+"Δεν είναι δυνατή η επικοινωνία με τον διακομιστή αδειών.\n"
+"Ελέγξτε τη σύνδεση στο διαδίκτυο.\n"
+"\n"
+"ΠΡΑΣΙΝΟ: δοκιμάστε ξανά"
+
+msgid ""
+"The license server sent an unexpected reply.\n"
+"\n"
+"GREEN: try again"
+msgstr ""
+"Ο διακομιστής αδειών έστειλε μια απροσδόκητη απάντηση.\n"
+"\n"
+"ΠΡΑΣΙΝΟ: δοκιμάστε ξανά"
+
+msgid "the package contains a misplaced file: %s"
+msgstr "το πακέτο περιέχει ένα λάθος τοποθετημένο αρχείο: %s"
+
+msgid "The PIN must have 4 digits."
+msgstr "Το PIN πρέπει να έχει 4 ψηφία."
+
+msgid "The server asked to slow down: try again in %d seconds."
+msgstr "Ο διακομιστής ζήτησε να επιβραδυνθεί: δοκιμάστε ξανά σε %d δευτερόλεπτα."
+
+msgid "The server has no archive for this channel."
+msgstr "Ο διακομιστής δεν έχει αρχείο για αυτό το κανάλι."
+
+msgid "the server has no full guide (using the per-channel one)"
+msgstr "ο διακομιστής δεν έχει πλήρη οδηγό (χρησιμοποιώντας τον ανά κανάλι)"
+
+msgid "The server is no longer in the file %s"
+msgstr "Ο διακομιστής δεν βρίσκεται πλέον στο αρχείο %s"
+
+msgid ""
+"This box has been blocked.\n"
+"\n"
+"For information:\n"
+"%s"
+msgstr ""
+"Αυτό το πλαίσιο έχει αποκλειστεί.\n"
+"\n"
+"Για πληροφορίες:\n"
+"%s"
+
+msgid ""
+"This box is authorized.\n"
+"\n"
+"OK: open XC Diamond"
+msgstr ""
+"Αυτό το πλαίσιο είναι εξουσιοδοτημένο.\n"
+"\n"
+"OK: ανοίξτε το XC Diamond"
+
+msgid "This does not look like an Xtream server"
+msgstr "Αυτό δεν μοιάζει με διακομιστή Xtream"
+
+msgid ""
+"This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n"
+"\n"
+"Ask the developer to reset the registration of the MAC:\n"
+"%s\n"
+"\n"
+"%s"
+msgstr ""
+"Αυτό το MAC είναι καταχωρημένο, αλλά το κλειδί που είναι αποθηκευμένο σε αυτό το πλαίσιο λείπει ή είναι διαφορετικό (για παράδειγμα μετά την επανεγκατάσταση της εικόνας).\n"
+"\n"
+"Ζητήστε από τον προγραμματιστή να επαναφέρει την εγγραφή του MAC:\n"
+"%s\n"
+"\n"
+"%s"
+
+msgid "This programme is not in the archive."
+msgstr "Αυτό το πρόγραμμα δεν βρίσκεται στο αρχείο."
+
+msgid "Time zone"
+msgstr "Ζώνη ώρας"
+
+msgid "TMDB details language"
+msgstr "Γλώσσα λεπτομερειών TMDB"
+
+msgid "TMDB has no trailer for this title."
+msgstr "Το TMDB δεν έχει τρέιλερ για αυτόν τον τίτλο."
+
+msgid "TMDB key"
+msgstr "Κλειδί TMDB"
+
+msgid "TMDB rating"
+msgstr "Αξιολόγηση TMDB"
+
+msgid ""
+"To use XC Diamond this box must be registered once.\n"
+"\n"
+"Up/Down: choose a field   OK: write it\n"
+"GREEN: send the registration\n"
+"\n"
+"* = optional. The password is sent encrypted."
+msgstr ""
+"Για να χρησιμοποιήσετε το XC Diamond, αυτό το πλαίσιο πρέπει να καταχωρηθεί μία φορά.\n"
+"\n"
+"Πάνω/Κάτω: επιλέξτε ένα πεδίο ΟΚ: γράψτε το\n"
+"GREEN: στείλτε την εγγραφή\n"
+"\n"
+"* = προαιρετική. Ο κωδικός πρόσβασης αποστέλλεται κρυπτογραφημένος."
+
+msgid "Today"
+msgstr "Σήμερα"
+
+msgid "today %s"
+msgstr "σήμερα %s"
+
+msgid "Tomorrow"
+msgstr "Αύριο"
+
+msgid "tomorrow %s"
+msgstr "αύριο %s"
+
+msgid "Too many requests: the server asked to wait"
+msgstr "Πάρα πολλά αιτήματα: ο διακομιστής ζήτησε να περιμένει"
+
+msgid "Trailer"
+msgstr "Τροχόσπιτο"
+
+msgid "Trailer not available."
+msgstr "Το τρέιλερ δεν είναι διαθέσιμο."
+
+msgid "Trailer: please wait..."
+msgstr "Trailer: παρακαλώ περιμένετε..."
+
+msgid ""
+"Trailers need yt-dlp.\n"
+"\n"
+"From Telnet:\n"
+"opkg update && opkg install python3-yt-dlp"
+msgstr ""
+"Τα τρέιλερ χρειάζονται yt-dlp.\n"
+"\n"
+"Από Telnet:\n"
+"opkg ενημέρωση && opkg εγκατάσταση python3-yt-dlp"
+
+msgid "trial"
+msgstr "δίκη"
+
+msgid "Try again"
+msgstr "Προσπαθήστε ξανά"
+
+msgid "TV series"
+msgstr "Τηλεοπτική σειρά"
+
+msgid "unexpected package size"
+msgstr "απροσδόκητο μέγεθος συσκευασίας"
+
+msgid "Unexpected reply"
+msgstr "Απροσδόκητη απάντηση"
+
+msgid "Unknown"
+msgstr "Αγνωστος"
+
+msgid "Unlimited"
+msgstr "Απεριόριστος"
+
+msgid "Unreachable"
+msgstr "Απρόσιτος"
+
+msgid "unreadable package: %s"
+msgstr "μη αναγνώσιμο πακέτο: %s"
+
+msgid ""
+"Update failed:\n"
+"%s\n"
+"\n"
+"The installed plugin was not touched."
+msgstr ""
+"Η ενημέρωση απέτυχε:\n"
+"%s\n"
+"\n"
+"Η εγκατεστημένη προσθήκη δεν αγγίχθηκε."
+
+msgid "Updates"
+msgstr "Ενημερώσεις"
+
+msgid "updates are reserved for authorized boxes"
+msgstr "oι ενημερώσεις δεσμεύονται για εξουσιοδοτημένα κουτιά"
+
+msgid "Use this one"
+msgstr "Χρησιμοποιήστε αυτό"
+
+msgid "User %s"
+msgstr "Χρήστης %s"
+
+msgid "Username"
+msgstr "Όνομα χρήστη"
+
+msgid "Username: at least 3 characters"
+msgstr "Όνομα χρήστη: τουλάχιστον 3 χαρακτήρες"
+
+msgid "Version %s"
+msgstr "Έκδοση %s"
+
+msgid "Version %s installed."
+msgstr "Η έκδοση %s έχει εγκατασταθεί."
+
+msgid "version.json without a version"
+msgstr "version.json χωρίς έκδοση"
+
+msgid "Video player"
+msgstr "Βίντεο"
+
+msgid "Waiting for approval"
+msgstr "Αναμονή για έγκριση"
+
+msgid "Waiting for the current download"
+msgstr "Αναμονή για την τρέχουσα λήψη"
+
+msgid "Waiting: the only connection of the account is in use (TV)"
+msgstr "Αναμονή: η μόνη σύνδεση του λογαριασμού είναι σε χρήση (τηλεόραση)"
+
+msgid "What's new"
+msgstr "Τι νέο υπάρχει"
+
+msgid "When to download"
+msgstr "Πότε να κάνετε λήψη"
+
+msgid "Where the download panel saves movies and episodes. Empty = /media/hdd/movie. OK: choose the folder."
+msgstr "Όπου ο πίνακας λήψης αποθηκεύει ταινίες και επεισόδια. Άδειο = /media/hdd/ταινία. ΟΚ: επιλέξτε το φάκελο."
+
+msgid "with many titles it takes a few seconds."
+msgstr "με πολλούς τίτλους χρειάζονται λίγα δευτερόλεπτα."
+
+msgid "Wrong credentials"
+msgstr "Λάθος διαπιστευτήρια"
+
+msgid "Wrong PIN."
+msgstr "Λάθος PIN."
+
+msgid "Wrong username or password"
+msgstr "Λάθος όνομα χρήστη ή κωδικός πρόσβασης"
+
+msgid ""
+"XC Diamond %s installed.\n"
+"Restart the GUI now?"
+msgstr ""
+"Εγκαταστάθηκε το XC Diamond %s.\n"
+"Επανεκκίνηση του GUI τώρα;"
+
+msgid ""
+"XC Diamond %s is available.\n"
+"Open XC Diamond u2192 Info to install it."
+msgstr ""
+"Το XC Diamond %s είναι διαθέσιμο.\n"
+"Ανοίξτε το XC Diamond u2192 Πληροφορίες για να το εγκαταστήσετε."
+
+msgid "XC Diamond bouquet created: %d lists, %d items."
+msgstr "Δημιουργήθηκε μπουκέτο XC Diamond: %d λίστες, %d αντικείμενα."
+
+msgid "XC Diamond bouquets removed (%d files). The other bouquets were not touched."
+msgstr "Οι ανθοδέσμες XC Diamond αφαιρέθηκαν (%d αρχεία). Οι άλλες ανθοδέσμες δεν αγγίχτηκαν."
+
+msgid "Xtream IPTV with TMDB details"
+msgstr "Xtream IPTV με λεπτομέρειες TMDB"
+
+msgid "Year (newest)"
+msgstr "Έτος (νεότερο)"
+
+msgid "YELLOW: install"
+msgstr "ΚΙΤΡΙΝΟ: εγκατάσταση"
+
+msgid "yes"
+msgstr "nαί"
+
+msgid "Yesterday"
+msgstr "Εχθές"
+
+msgid "yesterday %s"
+msgstr "χθες %s"
+
+msgid "You have the latest version (%s)."
+msgstr "Έχετε την πιο πρόσφατη έκδοση (%s)."
+
+msgid "your key"
+msgstr "το κλειδί σου"

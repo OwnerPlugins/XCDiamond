@@ -1,0 +1,1358 @@
+# ar translations
+# Copyright (C) 2026 Lululla Team
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: ar <ekekaz@gmail.com>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+
+msgid " or automatically within %d hours"
+msgstr " أو تلقائيًا خلال %d ساعة"
+
+msgid "(empty)"
+msgstr "(فارغ)"
+
+msgid "(one sub-bouquet for each category)"
+msgstr "(باقة فرعية واحدة لكل فئة)"
+
+msgid "(set the TMDB key)"
+msgstr "(اضبط مفتاح TMDB)"
+
+msgid "u201cXC Diamondu201d and start the import."
+msgstr "u201cXC Diamondu201d وابدأ الاستيراد."
+
+msgid "%+d hour"
+msgstr "%+د ساعة"
+
+msgid "%+d hours"
+msgstr "%+د ساعة"
+
+msgid "%d categories"
+msgstr "%d فئة"
+
+msgid "%d categories chosen"
+msgstr "تم اختيار %d من الفئات"
+
+msgid "%d channels, downloaded %s"
+msgstr "%d قناة، تم تنزيل %s"
+
+msgid "%d chosen"
+msgstr "تم اختيار %d"
+
+msgid "%d ep."
+msgstr "%d حلقة."
+
+msgid ""
+"%d episodes added to the downloads.\n"
+"Open Home > Downloads to choose when."
+msgstr ""
+"تمت إضافة %d حلقة إلى التنزيلات.\n"
+"افتح الصفحة الرئيسية > التنزيلات لاختيار متى."
+
+msgid "%d GB free"
+msgstr "%d غيغابايت مجانًا"
+
+msgid "%d in the list"
+msgstr "%d في القائمة"
+
+msgid "%d lists, %d items, %d channels with guide"
+msgstr "%d قائمة، %d عنصر، %d قناة مع دليل"
+
+msgid "%d min left"
+msgstr "متبقي %d دقيقة"
+
+msgid "%d results"
+msgstr "%d نتيجة"
+
+msgid "%d seas. u2022 %d ep."
+msgstr "%d البحار. u2022 %d حلقة."
+
+msgid "%d servers   u2022   %d online"
+msgstr "%d خادم u2022 %d متصل بالإنترنت"
+
+msgid "%d servers   u2022   checking %d/%d"
+msgstr "%d خوادم u2022 يتم التحقق من %d/%d"
+
+msgid "%d titles   u2022   %s  (MENU)"
+msgstr "%d عنوان u2022 %s (القائمة)"
+
+msgid ""
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+"Choose another server from the Servers menu."
+msgstr ""
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+"اختر خادمًا آخر من قائمة الخوادم."
+
+msgid "Access denied"
+msgstr "تم الرفض"
+
+msgid "Account"
+msgstr "حساب"
+
+msgid "active"
+msgstr "نشيط"
+
+msgid "Active"
+msgstr "نشيط"
+
+msgid "Add a server"
+msgstr "إضافة خادم"
+
+msgid "Add the whole season %d to the downloads"
+msgstr "أضف الموسم بأكمله %d إلى التنزيلات"
+
+msgid "Add this episode to the downloads"
+msgstr "أضف هذه الحلقة إلى التنزيلات"
+
+msgid "Add to downloads"
+msgstr "أضف إلى التنزيلات"
+
+msgid "Added to favorites"
+msgstr "تمت إضافتها إلى المفضلة"
+
+msgid ""
+"Added to the downloads:\n"
+"%s\n"
+"\n"
+"Open Home > Downloads to choose when."
+msgstr ""
+"تمت الإضافة إلى التنزيلات:\n"
+"%s\n"
+"\n"
+"افتح الصفحة الرئيسية > التنزيلات لاختيار وقتها."
+
+msgid "Adult categories lock by themselves; others are protected from the list with MENU. The PIN is asked once per session."
+msgstr "فئات الكبار تقفل من تلقاء نفسها؛ والبعض الآخر محمي من القائمة باستخدام MENU. يتم طلب رقم التعريف الشخصي مرة واحدة في كل جلسة."
+
+msgid "All"
+msgstr "الجميع"
+
+msgid "All / none"
+msgstr "الكل / لا شيء"
+
+msgid ""
+"Already in the downloads:\n"
+"%s"
+msgstr ""
+"موجود بالفعل في التنزيلات:\n"
+"%s"
+
+msgid "At %s"
+msgstr "عند %s"
+
+msgid "At the bottom"
+msgstr "في الأسفل"
+
+msgid "At the bottom of the list"
+msgstr "في أسفل القائمة"
+
+msgid "At the top"
+msgstr "في الأعلى"
+
+msgid "At the top of the list"
+msgstr "في أعلى القائمة"
+
+msgid "Authorized"
+msgstr "أذن"
+
+msgid "Auto activation"
+msgstr "التنشيط التلقائي"
+
+msgid "Automatic"
+msgstr "تلقائي"
+
+msgid "Automatic is right almost always. If programmes are a few hours ahead or behind, correct it here (or with 7/8/9 in the channel list)."
+msgstr "التلقائي هو الصحيح دائمًا تقريبًا. إذا كانت البرامج متأخرة أو متقدمة ببضع ساعات، فقم بتصحيحها هنا (أو باستخدام 7/8/9 في قائمة القنوات)."
+
+msgid "Automatic server check"
+msgstr "فحص الخادم التلقائي"
+
+msgid "Automatic update"
+msgstr "التحديث التلقائي"
+
+msgid "Automatic update of the bouquets"
+msgstr "التحديث التلقائي للباقات"
+
+msgid "Automatic update: %s"
+msgstr "التحديث التلقائي: %s"
+
+msgid "Back"
+msgstr "خلف"
+
+msgid "Banned"
+msgstr "محظور"
+
+msgid "Bouquet moved: %s."
+msgstr "تم نقل الباقة: %s."
+
+msgid "Bouquet options"
+msgstr "خيارات الباقة"
+
+msgid "Bouquet: add Favorites"
+msgstr "الباقة: إضافة المفضلة"
+
+msgid "Bouquet: automatic update"
+msgstr "الباقة: التحديث التلقائي"
+
+msgid "Bouquet: create the EPGImporter guide"
+msgstr "باقة: قم بإنشاء دليل EPGImporter"
+
+msgid "Bouquet: position in the TV list"
+msgstr "باقة: موضع في قائمة التلفزيون"
+
+msgid "Bouquet: update every"
+msgstr "باقة: تحديث كل"
+
+msgid "Bouquet: update time"
+msgstr "الباقة: وقت التحديث"
+
+msgid "Bouquets"
+msgstr "باقات"
+
+msgid "Box authorization"
+msgstr "إذن الصندوق"
+
+msgid "Box not recognized"
+msgstr "لم يتم التعرف على المربع"
+
+msgid "built-in key"
+msgstr "مفتاح مدمج"
+
+msgid "by %s"
+msgstr "بواسطة %s"
+
+msgid "Cancel"
+msgstr "يلغي"
+
+msgid "Cannot load the details: %s"
+msgstr "لا يمكن تحميل التفاصيل: %s"
+
+msgid "Cannot load the series: %s"
+msgstr "لا يمكن تحميل السلسلة: %s"
+
+msgid "Cannot read the MAC address"
+msgstr "لا يمكن قراءة عنوان MAC"
+
+msgid "Cannot write the file: %s"
+msgstr "لا يمكن كتابة الملف: %s"
+
+msgid "Cast"
+msgstr "يقذف"
+
+msgid "Cast:"
+msgstr "يقذف:"
+
+msgid "Catchup"
+msgstr "كاتشب"
+
+msgid "Catchup (archive of %d days)"
+msgstr "اللحاق بالركب (أرشيف %d يوم)"
+
+msgid "Catchup: %d days of archive (MENU)"
+msgstr "الالتقاط: %d يوم من الأرشيف (MENU)"
+
+msgid "Channels"
+msgstr "القنوات"
+
+msgid "Check"
+msgstr "يفحص"
+
+msgid "Check all again"
+msgstr "تحقق من كل شيء مرة أخرى"
+
+msgid ""
+"Check failed:\n"
+"%s\n"
+"\n"
+"Try again later (GREEN)."
+msgstr ""
+"فشل التحقق:\n"
+"%s\n"
+"\n"
+"حاول مرة أخرى لاحقًا (أخضر)."
+
+msgid "Check now"
+msgstr "تحقق الآن"
+
+msgid "checked %s"
+msgstr "تم التحقق من %s"
+
+msgid "Checked on %s."
+msgstr "تم الفحص في %s."
+
+msgid "Checking GitHub..."
+msgstr "التحقق من جيثب..."
+
+msgid "Checking..."
+msgstr "جارٍ التحقق..."
+
+msgid "Choose at least one category (OK)."
+msgstr "اختر فئة واحدة على الأقل (موافق)."
+
+msgid "Completed"
+msgstr "مكتمل"
+
+msgid "Configure the server first (BLUE key)."
+msgstr "قم بتكوين الخادم أولاً (المفتاح الأزرق)."
+
+msgid "Connected: account %s, expires %s, connections %s"
+msgstr "متصل: الحساب %s، تنتهي صلاحية %s، الاتصالات %s"
+
+msgid "Connecting..."
+msgstr "جارٍ الاتصال..."
+
+msgid "Connection failed: %s"
+msgstr "فشل الاتصال: %s"
+
+msgid "Connections"
+msgstr "اتصالات"
+
+msgid "Connections %s"
+msgstr "الاتصالات %s"
+
+msgid "Continue watching"
+msgstr "مواصلة المشاهدة"
+
+msgid "Country"
+msgstr "دولة"
+
+msgid "Create bouquets"
+msgstr "إنشاء باقات"
+
+msgid "Created by:"
+msgstr "تم الإنشاء بواسطة:"
+
+msgid "Creating the bouquets: %d of %d"
+msgstr "إنشاء الباقات: %d من %d"
+
+msgid "Data: %s"
+msgstr "البيانات: %s"
+
+msgid "Default (server)"
+msgstr "الافتراضي (الخادم)"
+
+msgid "DEMO   OK: enter the plugin   YELLOW: next state"
+msgstr "العرض التوضيحي موافق: أدخل البرنامج المساعد الأصفر: الحالة التالية"
+
+msgid "DEMO: made-up data, no server"
+msgstr "العرض التوضيحي: بيانات مختلقة، بدون خادم"
+
+msgid "Director"
+msgstr "مخرج"
+
+msgid "Director:"
+msgstr "مخرج:"
+
+msgid "Disabled"
+msgstr "عاجز"
+
+msgid "Do you like XC Diamond? Buy me a coffee"
+msgstr "هل تحب XC الماس؟ اشتري لي قهوة"
+
+msgid "Download"
+msgstr "تحميل"
+
+msgid "Download all now (one after the other)"
+msgstr "قم بتنزيل الكل الآن (واحدًا تلو الآخر)"
+
+msgid "Download folder"
+msgstr "تحميل المجلد"
+
+msgid "download interrupted at %d%%"
+msgstr "تمت مقاطعة التنزيل عند %d%%"
+
+msgid "Downloading"
+msgstr "جارٍ التنزيل"
+
+msgid "Downloading version %s..."
+msgstr "جارٍ تنزيل الإصدار %s..."
+
+msgid "downloading..."
+msgstr "جاري التحميل..."
+
+msgid "Downloads"
+msgstr "التنزيلات"
+
+msgid "Edit address, username and password"
+msgstr "تعديل العنوان واسم المستخدم وكلمة المرور"
+
+msgid "Email"
+msgstr "بريد إلكتروني"
+
+msgid "empty download"
+msgstr "تحميل فارغ"
+
+msgid "empty reply from GitHub"
+msgstr "رد فارغ من جيثب"
+
+msgid "Enter the parental PIN"
+msgstr "أدخل رقم التعريف الشخصي الخاص بالوالدين"
+
+msgid "EPG guide"
+msgstr "دليل EPG"
+
+msgid "EPG time correction"
+msgstr "تصحيح وقت EPG"
+
+msgid "EPG time: %+d h"
+msgstr "وقت دليل البرامج الإلكتروني: %+d ساعة"
+
+msgid "EPG time: automatic"
+msgstr "وقت دليل البرامج الإلكتروني: تلقائي"
+
+msgid "Episode %d"
+msgstr "الحلقة %د"
+
+msgid "Error"
+msgstr "خطأ"
+
+msgid "Error while creating: %s"
+msgstr "حدث خطأ أثناء الإنشاء: %s"
+
+msgid "error: %s"
+msgstr "الخطأ: %s"
+
+msgid "Error: %s"
+msgstr "خطأ: %s"
+
+msgid "every %s hours"
+msgstr "كل %s ساعة"
+
+msgid "Every %s hours"
+msgstr "كل %s ساعة"
+
+msgid "Every 6 hours"
+msgstr "كل 6 ساعات"
+
+msgid "every day at %s"
+msgstr "كل يوم في %s"
+
+msgid "Every day at %s"
+msgstr "كل يوم في %s"
+
+msgid "Every day at a fixed time"
+msgstr "كل يوم في وقت محدد"
+
+msgid "Every few hours"
+msgstr "كل بضع ساعات"
+
+msgid "Every hour"
+msgstr "كل ساعة"
+
+msgid "Exit"
+msgstr "مخرج"
+
+msgid "Expired"
+msgstr "منتهي الصلاحية"
+
+msgid "Expires"
+msgstr "تنتهي"
+
+msgid "Expires %s"
+msgstr "تنتهي صلاحية %s"
+
+msgid "Favorite"
+msgstr "مفضل"
+
+msgid "Favorites"
+msgstr "المفضلة"
+
+msgid "Favorites in the bouquet: %s"
+msgstr "المفضلة في الباقة: %s"
+
+msgid "First enable parental control and choose a PIN in Settings."
+msgstr "قم أولاً بتمكين الرقابة الأبوية واختيار رمز PIN في الإعدادات."
+
+msgid "Folder of playlist.txt"
+msgstr "مجلد playlist.txt"
+
+msgid "Folder with playlist.txt (servers added from the plugin) and the other .txt lists, e.g. xclink.txt of XC. OK: choose the folder."
+msgstr "مجلد يحتوي على playlist.txt (الخوادم المضافة من البرنامج المساعد) وقوائم .txt الأخرى، على سبيل المثال. xclink.txt الخاص بـ XC. موافق: اختر المجلد."
+
+msgid "Folder: %s"
+msgstr "المجلد: %s"
+
+msgid "Format:"
+msgstr "شكل:"
+
+msgid "GREEN: create/update the XC Diamond bouquet"
+msgstr "الأخضر: إنشاء/تحديث باقة XC Diamond"
+
+msgid "Guide for EPGImporter: %s"
+msgstr "دليل EPGImporter: %s"
+
+msgid ""
+"Guide: %d channels linked.\n"
+"In EPGImporter enable the source u201cXC Diamondu201d."
+msgstr ""
+"الدليل: %d قناة مرتبطة.\n"
+"في EPGImporter، قم بتمكين المصدر u201cXC Diamondu201d."
+
+msgid "Guide: in EPGImporter enable the source"
+msgstr "الدليل: في EPGImporter قم بتمكين المصدر"
+
+msgid "Help"
+msgstr "يساعد"
+
+msgid "In %d hours"
+msgstr "خلال %d ساعة"
+
+msgid "In the list"
+msgstr "في القائمة"
+
+msgid "in use"
+msgstr "قيد الاستخدام"
+
+msgid "Info"
+msgstr "معلومات"
+
+msgid "INFO: details   1/3: u00b11 min   4/6: u00b15 min   7/9: u00b110 min   EXIT: exit"
+msgstr "معلومات: التفاصيل 1/3: 11 دقيقة 4/6: 15 دقيقة 7/9: 110 دقيقة خروج: خروج"
+
+msgid "INFO: guide   CH+/CH- or u25b2u25bc: channel   EXIT: exit"
+msgstr "معلومات: دليل CH+/CH- أو 2u25cc: خروج القناة: خروج"
+
+msgid "Install %s"
+msgstr "قم بتثبيت %s"
+
+msgid ""
+"Install XC Diamond %s?\n"
+"The GUI restarts at the end."
+msgstr ""
+"هل تريد تثبيت XC Diamond %s؟\n"
+"تتم إعادة تشغيل واجهة المستخدم الرسومية في النهاية."
+
+msgid "Installed: %s"
+msgstr "تم التثبيت: %s"
+
+msgid "Installing..."
+msgstr "جارٍ التثبيت..."
+
+msgid "invalid package address"
+msgstr "عنوان الحزمة غير صالح"
+
+msgid "Invalid reply from the server"
+msgstr "رد غير صالح من الخادم"
+
+msgid "invalid version.json"
+msgstr "version.json غير صالح"
+
+msgid "IPTV server"
+msgstr "خادم IPTV"
+
+msgid "key not set"
+msgstr "لم يتم تعيين المفتاح"
+
+msgid "Last bouquet created:"
+msgstr "آخر باقة تم إنشاؤها:"
+
+msgid "Leave where it is"
+msgstr "اترك حيث هو"
+
+msgid "Leave where it is (if you move it by hand)"
+msgstr "اترك مكانه (إذا قمت بتحريكه باليد)"
+
+msgid "License server unreachable"
+msgstr "خادم الترخيص غير قابل للوصول"
+
+msgid ""
+"Live  u2022  Movies  u2022  TV series\n"
+"TMDB details  u2022  v%s"
+msgstr ""
+"بث مباشر u2022 أفلام u2022 مسلسلات تلفزيونية\n"
+"TMDB تفاصيل u2022 v%s"
+
+msgid "Live channel format"
+msgstr "تنسيق القناة الحية"
+
+msgid "Live channel order"
+msgstr "ترتيب القناة الحية"
+
+msgid "Live channels"
+msgstr "القنوات الحية"
+
+msgid "LIVE CHANNELS"
+msgstr "القنوات الحية"
+
+msgid "Loading categories..."
+msgstr "جارٍ تحميل الفئات..."
+
+msgid "Loading details..."
+msgstr "جارٍ تحميل التفاصيل..."
+
+msgid "Loading the archive..."
+msgstr "جارٍ تحميل الأرشيف..."
+
+msgid "Loading the channels with archive..."
+msgstr "جاري تحميل القنوات بالارشيف..."
+
+msgid "Loading the guide..."
+msgstr "جارٍ تحميل الدليل..."
+
+msgid "Loading..."
+msgstr "تحميل..."
+
+msgid "Looking up the details..."
+msgstr "أبحث في التفاصيل..."
+
+msgid "Manually only (YELLOW)"
+msgstr "يدويًا فقط (أصفر)"
+
+msgid "MENU: position and automatic update"
+msgstr "القائمة: الموضع والتحديث التلقائي"
+
+msgid "Message"
+msgstr "رسالة"
+
+msgid ""
+"Movie and series details: TMDB (themoviedb.org).\n"
+"This product uses the TMDB API but is not\n"
+"endorsed or certified by TMDB.\n"
+"No lists included: servers and accounts\n"
+"are entered by the user."
+msgstr ""
+"تفاصيل الفيلم والمسلسلات: TMDB (themoviedb.org).\n"
+"يستخدم هذا المنتج واجهة برمجة تطبيقات TMDB ولكن لم يتم اعتماد \n"
+" أو اعتماده بواسطة TMDB.\n"
+"لم يتم تضمين أي قوائم: يتم إدخال الخوادم والحسابات\n"
+" بواسطة المستخدم."
+
+msgid "Movie order"
+msgstr "ترتيب الفيلم"
+
+msgid "Movies"
+msgstr "أفلام"
+
+msgid "MOVIES"
+msgstr "أفلام"
+
+msgid "new %s"
+msgstr "أخبار"
+
+msgid "New search..."
+msgstr "بحث جديد..."
+
+msgid "New version: %s"
+msgstr "الإصدار الجديد: %s"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "Next state"
+msgstr "الدولة القادمة"
+
+msgid "Next update: %s"
+msgstr "التحديث القادم: %s"
+
+msgid "Next:"
+msgstr "التالي:"
+
+msgid "no"
+msgstr "لا"
+
+msgid "No bouquet created."
+msgstr "لم يتم إنشاء باقة."
+
+msgid ""
+"No channel with catchup (archive) on this server.\n"
+"\n"
+"Checked: %d live channels of %s\n"
+"Only the server in use is checked: choose another one in Servers."
+msgstr ""
+"لا توجد قناة مع اللحاق (الأرشيف) على هذا الخادم.\n"
+"\n"
+"تم الفحص: %d قناة مباشرة لـ %s\n"
+"تم تحديد الخادم قيد الاستخدام فقط: اختر خادمًا آخر في الخوادم."
+
+msgid ""
+"No check done yet.\n"
+"GREEN: check now."
+msgstr ""
+"لم يتم التحقق بعد.\n"
+"GREEN: تحقق الآن."
+
+msgid "No content"
+msgstr "لا يوجد محتوى"
+
+msgid ""
+"No downloads.\n"
+"\n"
+"In a movie or series page press MENU\n"
+"and choose “Add to downloads”."
+msgstr ""
+"لا توجد تنزيلات.\n"
+"\n"
+"في صفحة الفيلم أو المسلسل، اضغط على MENUSC_2 واختر \"إضافة إلى التنزيلات\"."
+
+msgid "No episodes"
+msgstr "لا توجد حلقات"
+
+msgid "No guide for this channel."
+msgstr "لا يوجد دليل لهذه القناة."
+
+msgid "No results"
+msgstr "لا توجد نتائج"
+
+msgid "No results for u201c%su201d"
+msgstr "لا توجد نتائج لـ u201c%su201d"
+
+msgid ""
+"No server configured.\n"
+"\n"
+"Choose Servers in the menu,\n"
+"or write it in the file\n"
+"%s"
+msgstr ""
+"لم يتم تكوين أي خادم.\n"
+"\n"
+"اختر الخوادم من القائمة،\n"
+"أو اكتبه في الملف\n"
+"%s"
+
+msgid ""
+"No servers in %s\n"
+"\n"
+"MENU: add a server with the remote,\n"
+"or write one per line in %s\n"
+"and press BLUE to reload."
+msgstr ""
+"لا توجد خوادم في %s\n"
+"\n"
+"MENU: أضف خادمًا بجهاز التحكم عن بعد،\n"
+"أو اكتب واحدًا في كل سطر في %s\n"
+"واضغط على BLUE لإعادة التحميل."
+
+msgid ""
+"No version published on GitHub yet.\n"
+"\n"
+"You have %s."
+msgstr ""
+"لم يتم نشر أي إصدار على GitHub حتى الآن.\n"
+"\n"
+"لديك %s."
+
+msgid "not downloaded yet"
+msgstr "لم يتم تحميلها بعد"
+
+msgid "not enough free space (%d MB free)"
+msgstr "لا توجد مساحة حرة كافية (%d ميغابايت حرة)"
+
+msgid "Not in the archive."
+msgstr "ليس في الأرشيف."
+
+msgid "Now (after the current one)"
+msgstr "الآن (بعد الحالي)"
+
+msgid "off"
+msgstr "عن"
+
+msgid "Off"
+msgstr "عن"
+
+msgid "Offer to resume movies and episodes"
+msgstr "عرض لاستئناف الأفلام والحلقات"
+
+msgid "OK: choose the categories"
+msgstr "موافق: اختر الفئات"
+
+msgid "OK: continue   MENU: remove from the list"
+msgstr "موافق: متابعة القائمة: إزالة من القائمة"
+
+msgid "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a server from %s"
+msgstr "حسنًا: لوحة المفاتيح لحقول النص. يسار/يمين: تغيير القيمة. الأزرق: اختر خادمًا من %s"
+
+msgid "on air"
+msgstr "على الهواء"
+
+msgid "On air:"
+msgstr "على الهواء:"
+
+msgid "Once a day"
+msgstr "مرة واحدة في اليوم"
+
+msgid "Once a day it checks GitHub (OwnerPlugins/XCDiamond) for a new version. Install it from Home > Info."
+msgstr "يقوم مرة واحدة يوميًا بفحص GitHub (OwnerPlugins/XCDiamond) للحصول على إصدار جديد. قم بتثبيته من الصفحة الرئيسية > المعلومات."
+
+msgid "Open"
+msgstr "يفتح"
+
+msgid "Order the lists open with. It can also be changed from the list with the MENU key (and is remembered)."
+msgstr "ترتيب القوائم المفتوحة مع. ويمكن أيضًا تغييره من القائمة باستخدام مفتاح MENU (ويُحفظ في الذاكرة)."
+
+msgid "Original title:"
+msgstr "العنوان الأصلي:"
+
+msgid "Other channels"
+msgstr "قنوات أخرى"
+
+msgid "Page down"
+msgstr "الصفحة لأسفل"
+
+msgid "Page up"
+msgstr "صفحة لأعلى"
+
+msgid "Parental control"
+msgstr "الرقابة الأبوية"
+
+msgid "Parental PIN (4 digits)"
+msgstr "رقم التعريف الشخصي للوالدين (4 أرقام)"
+
+msgid "Password"
+msgstr "كلمة المرور"
+
+msgid "Password: at least 6 characters"
+msgstr "كلمة المرور: 6 أحرف على الأقل"
+
+msgid "PIN for the settings"
+msgstr "رقم التعريف الشخصي للإعدادات"
+
+msgid "PIN too easy (0000, 1234...): choose another one."
+msgstr "رقم التعريف الشخصي سهل للغاية (0000، 1234...): اختر رقمًا آخر."
+
+msgid "Play"
+msgstr "يلعب"
+
+msgid "Play next episode automatically"
+msgstr "تشغيل الحلقة التالية تلقائيًا"
+
+msgid "Playlist folder"
+msgstr "مجلد قائمة التشغيل"
+
+msgid "Playlist folder (playlist.txt)"
+msgstr "مجلد قائمة التشغيل (playlist.txt)"
+
+msgid "Please wait..."
+msgstr "انتظر من فضلك..."
+
+msgid "Plot not available."
+msgstr "قطعة أرض غير متوفرة."
+
+msgid "Position in the list: %s"
+msgstr "الموضع في القائمة: %s"
+
+msgid "Position in the TV list"
+msgstr "الموقف في قائمة التلفزيون"
+
+msgid "Position of the XC Diamond bouquet"
+msgstr "موقف باقة XC الماسية"
+
+msgid "Preparing the bouquets..."
+msgstr "تحضير باقات الورد..."
+
+msgid "Preparing the update..."
+msgstr "جارٍ تحضير التحديث..."
+
+msgid "Protect this category with the PIN"
+msgstr "قم بحماية هذه الفئة باستخدام رقم التعريف الشخصي (PIN)"
+
+msgid "Protected category: press OK and enter the PIN"
+msgstr "الفئة المحمية: اضغط على \"موافق\" وأدخل رقم التعريف الشخصي"
+
+msgid "Provider header"
+msgstr "رأس المزود"
+
+msgid "Receiver model"
+msgstr "نموذج المتلقي"
+
+msgid "Recently added"
+msgstr "تمت إضافتها مؤخرًا"
+
+msgid "Refresh"
+msgstr "ينعش"
+
+msgid "Register"
+msgstr "يسجل"
+
+msgid "Registered"
+msgstr "مسجل"
+
+msgid "Registration"
+msgstr "تسجيل"
+
+msgid ""
+"Registration received.\n"
+"\n"
+"The box will be activated by the developer%s.\n"
+"\n"
+"This screen checks again by itself every 30 seconds; GREEN checks now.\n"
+"\n"
+"%s"
+msgstr ""
+"تم استلام التسجيل.\n"
+"\n"
+"سيتم تنشيط المربع بواسطة المطور%s.\n"
+"\n"
+"تقوم هذه الشاشة بالتحقق مرة أخرى من تلقاء نفسها كل 30 ثانية؛ التحقق باللون الأخضر الآن.\n"
+"\n"
+"%s"
+
+msgid "Relevance"
+msgstr "الصلة"
+
+msgid "Reload files"
+msgstr "إعادة تحميل الملفات"
+
+msgid "Remove"
+msgstr "يزيل"
+
+msgid "Remove all XC Diamond bouquets and the EPGImporter guide?"
+msgstr "هل تريد إزالة جميع باقات XC Diamond ودليل EPGImporter؟"
+
+msgid "Remove bouquets"
+msgstr "إزالة باقات"
+
+msgid "Remove completed from the list"
+msgstr "إزالة مكتملة من القائمة"
+
+msgid "Remove from Continue watching"
+msgstr "إزالة من متابعة المشاهدة"
+
+msgid "Remove from the list"
+msgstr "إزالة من القائمة"
+
+msgid "Remove from the list and delete the file"
+msgstr "إزالة من القائمة وحذف الملف"
+
+msgid "Remove the PIN protection"
+msgstr "قم بإزالة حماية PIN"
+
+msgid "Remove the server %s from %s?"
+msgstr "هل تريد إزالة الخادم %s من %s؟"
+
+msgid "Removed from favorites"
+msgstr "تمت الإزالة من المفضلة"
+
+msgid "Rename"
+msgstr "إعادة تسمية"
+
+msgid "Required field: %s"
+msgstr "الحقل المطلوب: %s"
+
+msgid "Resume from %s?"
+msgstr "استئناف من %s؟"
+
+msgid "Save"
+msgstr "يحفظ"
+
+msgid "Saving to: %s"
+msgstr "الحفظ في: %s"
+
+msgid "Schedule"
+msgstr "جدول"
+
+msgid "Scheduled"
+msgstr "المقرر"
+
+msgid "Search"
+msgstr "يبحث"
+
+msgid "Search channels, movies and series"
+msgstr "البحث عن القنوات والأفلام والمسلسلات"
+
+msgid "Search in the title"
+msgstr "ابحث في العنوان"
+
+msgid "Searching"
+msgstr "البحث"
+
+msgid "Season %d"
+msgstr "الموسم %d"
+
+msgid "Series order"
+msgstr "ترتيب السلسلة"
+
+msgid "Server"
+msgstr "الخادم"
+
+msgid "Server address (e.g. http://myserver.com:8080) or full get.php link"
+msgstr "عنوان الخادم (على سبيل المثال http://myserver.com:8080) أو رابط get.php الكامل"
+
+msgid "Server address, e.g. http://myserver.com:8080  (for testing: http://PC-IP:8080)"
+msgstr "عنوان الخادم، على سبيل المثال. http://myserver.com:8080 (للاختبار: http://PC-IP:8080)"
+
+msgid "Server from file"
+msgstr "الخادم من الملف"
+
+msgid "Server name"
+msgstr "اسم الخادم"
+
+msgid "Server name (optional)"
+msgstr "اسم الخادم (اختياري)"
+
+msgid "Server not configured"
+msgstr "لم يتم تكوين الخادم"
+
+msgid "server time %s"
+msgstr "وقت الخادم %s"
+
+msgid "Server unreachable"
+msgstr "الخادم غير قابل للوصول"
+
+msgid "Server unreachable: %s"
+msgstr "الخادم غير قابل للوصول: %s"
+
+msgid "Servers"
+msgstr "الخوادم"
+
+msgid "Settings"
+msgstr "إعدادات"
+
+msgid "sha256 check failed: damaged or different package"
+msgstr "فشل فحص sha256: حزمة تالفة أو مختلفة"
+
+msgid "Signal lost: reconnecting..."
+msgstr "فقدت الإشارة: جارٍ إعادة الاتصال..."
+
+msgid "Sort by"
+msgstr "الترتيب حسب"
+
+msgid "Sort the list..."
+msgstr "ترتيب القائمة..."
+
+msgid "Specials"
+msgstr "العروض الخاصة"
+
+msgid "Starts %s"
+msgstr "يبدأ %s"
+
+msgid "Status"
+msgstr "حالة"
+
+msgid "Stop"
+msgstr "قف"
+
+msgid "Stop all"
+msgstr "وقف كل شيء"
+
+msgid "Stopped"
+msgstr "توقف"
+
+msgid "Stopped at %d min"
+msgstr "توقفت عند %d دقيقة"
+
+msgid "Tell me about new versions"
+msgstr "أخبرني عن الإصدارات الجديدة"
+
+msgid "Test connection"
+msgstr "اتصال الاختبار"
+
+msgid "Testing the connection..."
+msgstr "جارٍ اختبار الاتصال..."
+
+msgid "The categories for the bouquets are chosen in Home > Bouquets. The automatic update works while the receiver is on."
+msgstr "يتم اختيار فئات الباقات في الصفحة الرئيسية > الباقات. يعمل التحديث التلقائي أثناء تشغيل جهاز الاستقبال."
+
+msgid "The channel keeps stopping: try another channel or the m3u8 format in Settings."
+msgstr "تستمر القناة في التوقف: جرب قناة أخرى أو تنسيق m3u8 في الإعدادات."
+
+msgid "The download in progress is paused: your account allows only one connection. It restarts when you close the player."
+msgstr "تم إيقاف التنزيل قيد التقدم مؤقتًا: حسابك يسمح باتصال واحد فقط. يتم إعادة تشغيله عند إغلاق المشغل."
+
+msgid "The download in progress keeps its folder; the next ones use the new one."
+msgstr "التنزيل قيد التقدم يحتفظ بالمجلد الخاص به؛ القادمون يستخدمون الجديد."
+
+msgid "The first time it downloads the full server lists:"
+msgstr "في المرة الأولى التي يقوم فيها بتنزيل قوائم الخادم الكاملة:"
+
+msgid "The key built into XC Diamond is already set. You can replace it with your own free key from themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
+msgstr "تم بالفعل ضبط المفتاح المدمج في XC Diamond. يمكنك استبداله بمفتاحك المجاني من themoviedb.org، أو إفراغه وكتابة مفتاحك في /etc/enigma2/xc/tmdb.txt"
+
+msgid ""
+"The license server cannot be reached.\n"
+"Check the internet connection.\n"
+"\n"
+"GREEN: try again"
+msgstr ""
+"لا يمكن الوصول إلى خادم الترخيص.\n"
+"تحقق من الاتصال بالإنترنت.\n"
+"\n"
+"GREEN: حاول مرة أخرى"
+
+msgid ""
+"The license server sent an unexpected reply.\n"
+"\n"
+"GREEN: try again"
+msgstr ""
+"أرسل خادم الترخيص ردًا غير متوقع.\n"
+"\n"
+"GREEN: حاول مرة أخرى"
+
+msgid "the package contains a misplaced file: %s"
+msgstr "تحتوي الحزمة على ملف في غير مكانه: %s"
+
+msgid "The PIN must have 4 digits."
+msgstr "يجب أن يتكون رقم التعريف الشخصي من 4 أرقام."
+
+msgid "The server asked to slow down: try again in %d seconds."
+msgstr "طلب الخادم إبطاء السرعة: حاول مرة أخرى خلال %d ثانية."
+
+msgid "The server has no archive for this channel."
+msgstr "لا يوجد لدى الخادم أرشيف لهذه القناة."
+
+msgid "the server has no full guide (using the per-channel one)"
+msgstr "لا يحتوي الخادم على دليل كامل (باستخدام الدليل لكل قناة)"
+
+msgid "The server is no longer in the file %s"
+msgstr "لم يعد الخادم موجودًا في الملف %s"
+
+msgid ""
+"This box has been blocked.\n"
+"\n"
+"For information:\n"
+"%s"
+msgstr ""
+"لقد تم حظر هذا المربع.\n"
+"\n"
+"للحصول على معلومات:\n"
+"%s"
+
+msgid ""
+"This box is authorized.\n"
+"\n"
+"OK: open XC Diamond"
+msgstr ""
+"هذا الصندوق مرخص.\n"
+"\n"
+"OK: افتح XC Diamond"
+
+msgid "This does not look like an Xtream server"
+msgstr "هذا لا يبدو وكأنه خادم Xtream"
+
+msgid ""
+"This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n"
+"\n"
+"Ask the developer to reset the registration of the MAC:\n"
+"%s\n"
+"\n"
+"%s"
+msgstr ""
+"تم تسجيل MAC هذا، ولكن المفتاح المحفوظ في هذا المربع مفقود أو مختلف (على سبيل المثال بعد إعادة تثبيت الصورة).\n"
+"\n"
+"اطلب من المطور إعادة تعيين تسجيل MAC:\n"
+"%s\n"
+"\n"
+"%s"
+
+msgid "This programme is not in the archive."
+msgstr "هذا البرنامج ليس في الأرشيف."
+
+msgid "Time zone"
+msgstr "المنطقة الزمنية"
+
+msgid "TMDB details language"
+msgstr "لغة تفاصيل TMDB"
+
+msgid "TMDB has no trailer for this title."
+msgstr "لا يوجد لدى TMDB مقطع دعائي لهذا العنوان."
+
+msgid "TMDB key"
+msgstr "مفتاح TMDB"
+
+msgid "TMDB rating"
+msgstr "تصنيف TMDB"
+
+msgid ""
+"To use XC Diamond this box must be registered once.\n"
+"\n"
+"Up/Down: choose a field   OK: write it\n"
+"GREEN: send the registration\n"
+"\n"
+"* = optional. The password is sent encrypted."
+msgstr ""
+"لاستخدام XC Diamond، يجب تسجيل هذا المربع مرة واحدة.\n"
+"\n"
+"أعلى/أسفل: اختر حقلاً موافق: اكتبه\n"
+"GREEN: أرسل التسجيل\n"
+"\n"
+"* = اختياري. يتم إرسال كلمة المرور مشفرة."
+
+msgid "Today"
+msgstr "اليوم"
+
+msgid "today %s"
+msgstr "اليوم %s"
+
+msgid "Tomorrow"
+msgstr "غداً"
+
+msgid "tomorrow %s"
+msgstr "غدًا %s"
+
+msgid "Too many requests: the server asked to wait"
+msgstr "طلبات كثيرة جدًا: طلب الخادم الانتظار"
+
+msgid "Trailer"
+msgstr "جَرَّار"
+
+msgid "Trailer not available."
+msgstr "مقطورة غير متوفرة."
+
+msgid "Trailer: please wait..."
+msgstr "المقدمة: من فضلك انتظر..."
+
+msgid ""
+"Trailers need yt-dlp.\n"
+"\n"
+"From Telnet:\n"
+"opkg update && opkg install python3-yt-dlp"
+msgstr ""
+"تحتاج المقطورات إلى yt-dlp.\n"
+"\n"
+"من Telnet:\n"
+"opkg update && opkg install python3-yt-dlp"
+
+msgid "trial"
+msgstr "محاكمة"
+
+msgid "Try again"
+msgstr "حاول ثانية"
+
+msgid "TV series"
+msgstr "مسلسل تلفزيوني"
+
+msgid "unexpected package size"
+msgstr "حجم الحزمة غير متوقع"
+
+msgid "Unexpected reply"
+msgstr "رد غير متوقع"
+
+msgid "Unknown"
+msgstr "مجهول"
+
+msgid "Unlimited"
+msgstr "غير محدود"
+
+msgid "Unreachable"
+msgstr "لا يمكن الوصول إليه"
+
+msgid "unreadable package: %s"
+msgstr "الحزمة غير القابلة للقراءة: %s"
+
+msgid ""
+"Update failed:\n"
+"%s\n"
+"\n"
+"The installed plugin was not touched."
+msgstr ""
+"فشل التحديث:\n"
+"%s\n"
+"\n"
+"لم يتم لمس المكون الإضافي المثبت."
+
+msgid "Updates"
+msgstr "التحديثات"
+
+msgid "updates are reserved for authorized boxes"
+msgstr "التحديثات محجوزة للمربعات المعتمدة"
+
+msgid "Use this one"
+msgstr "استخدم هذا"
+
+msgid "User %s"
+msgstr "المستخدم %s"
+
+msgid "Username"
+msgstr "اسم المستخدم"
+
+msgid "Username: at least 3 characters"
+msgstr "اسم المستخدم: 3 أحرف على الأقل"
+
+msgid "Version %s"
+msgstr "الإصدار %s"
+
+msgid "Version %s installed."
+msgstr "تم تثبيت الإصدار %s."
+
+msgid "version.json without a version"
+msgstr "version.json بدون إصدار"
+
+msgid "Video player"
+msgstr "مشغل فيديو"
+
+msgid "Waiting for approval"
+msgstr "في انتظار الموافقة"
+
+msgid "Waiting for the current download"
+msgstr "في انتظار التنزيل الحالي"
+
+msgid "Waiting: the only connection of the account is in use (TV)"
+msgstr "الانتظار: الاتصال الوحيد للحساب قيد الاستخدام (التلفزيون)"
+
+msgid "What's new"
+msgstr "ما هو الجديد"
+
+msgid "When to download"
+msgstr "متى يتم التنزيل"
+
+msgid "Where the download panel saves movies and episodes. Empty = /media/hdd/movie. OK: choose the folder."
+msgstr "حيث تقوم لوحة التنزيل بحفظ الأفلام والحلقات. فارغ = /media/hdd/movie. موافق: اختر المجلد."
+
+msgid "with many titles it takes a few seconds."
+msgstr "مع العديد من العناوين يستغرق الأمر بضع ثوان."
+
+msgid "Wrong credentials"
+msgstr "أوراق اعتماد خاطئة"
+
+msgid "Wrong PIN."
+msgstr "رقم تعريف شخصي خاطئ."
+
+msgid "Wrong username or password"
+msgstr "اسم مستخدم أو كلمة مرور خاطئة"
+
+msgid ""
+"XC Diamond %s installed.\n"
+"Restart the GUI now?"
+msgstr ""
+"تم تثبيت XC Diamond %s.\n"
+"هل تريد إعادة تشغيل واجهة المستخدم الرسومية الآن؟"
+
+msgid ""
+"XC Diamond %s is available.\n"
+"Open XC Diamond u2192 Info to install it."
+msgstr ""
+"XC Diamond %s متاح.\n"
+"افتح معلومات XC Diamond u2192 لتثبيته."
+
+msgid "XC Diamond bouquet created: %d lists, %d items."
+msgstr "تم إنشاء باقة XC الماسية: %d قائمة، %d عنصر."
+
+msgid "XC Diamond bouquets removed (%d files). The other bouquets were not touched."
+msgstr "تمت إزالة باقات XC الماسية (%d ملف). ولم يتم لمس الباقات الأخرى."
+
+msgid "Xtream IPTV with TMDB details"
+msgstr "Xtream IPTV مع تفاصيل TMDB"
+
+msgid "Year (newest)"
+msgstr "السنة (الأحدث)"
+
+msgid "YELLOW: install"
+msgstr "الأصفر: تثبيت"
+
+msgid "yes"
+msgstr "نعم"
+
+msgid "Yesterday"
+msgstr "أمس"
+
+msgid "yesterday %s"
+msgstr "أمس %s"
+
+msgid "You have the latest version (%s)."
+msgstr "لديك الإصدار الأحدث (%s)."
+
+msgid "your key"
+msgstr "مفتاحك"

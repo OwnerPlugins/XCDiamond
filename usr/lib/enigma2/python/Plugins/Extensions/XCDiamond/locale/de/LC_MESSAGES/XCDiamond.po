@@ -1,0 +1,1359 @@
+# de translations
+# Copyright (C) 2026 Lululla Team
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: de <ekekaz@gmail.com>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+
+msgid " or automatically within %d hours"
+msgstr " oder automatisch innerhalb von %d Stunden"
+
+msgid "(empty)"
+msgstr "(leer)"
+
+msgid "(one sub-bouquet for each category)"
+msgstr "(ein Unterstrauß für jede Kategorie)"
+
+msgid "(set the TMDB key)"
+msgstr "(Legen Sie den TMDB-Schlüssel fest)"
+
+msgid "u201cXC Diamondu201d and start the import."
+msgstr "u201cXC Diamondu201d und starten Sie den Import."
+
+msgid "%+d hour"
+msgstr "%+d Stunde"
+
+msgid "%+d hours"
+msgstr "%+d Stunden"
+
+msgid "%d categories"
+msgstr "%d Kategorien"
+
+msgid "%d categories chosen"
+msgstr "%d Kategorien ausgewählt"
+
+msgid "%d channels, downloaded %s"
+msgstr "%d Kanäle, %s heruntergeladen"
+
+msgid "%d chosen"
+msgstr "%d ausgewählt"
+
+msgid "%d ep."
+msgstr "%d Folge."
+
+msgid ""
+"%d episodes added to the downloads.\n"
+"Open Home > Downloads to choose when."
+msgstr ""
+"%d Episoden wurden zu den Downloads hinzugefügt.\n"
+"Öffnen Sie „Startseite“ > „Downloads“, um auszuwählen, wann."
+
+msgid "%d GB free"
+msgstr "%d GB frei"
+
+msgid "%d in the list"
+msgstr "%d in der Liste"
+
+msgid "%d lists, %d items, %d channels with guide"
+msgstr "%d Listen, %d Elemente, %d Kanäle mit Anleitung"
+
+msgid "%d min left"
+msgstr "Noch %d Min. übrig"
+
+msgid "%d results"
+msgstr "%d Ergebnisse"
+
+msgid "%d seas. u2022 %d ep."
+msgstr "%d Meere. u2022 %d ep."
+
+msgid "%d servers   u2022   %d online"
+msgstr "%d Server u2022 %d online"
+
+msgid "%d servers   u2022   checking %d/%d"
+msgstr "%d Server u2022 prüfen %d/%d"
+
+msgid "%d titles   u2022   %s  (MENU)"
+msgstr "%d Titel u2022 %s (MENÜ)"
+
+msgid ""
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+"Choose another server from the Servers menu."
+msgstr ""
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+"Wählen Sie einen anderen Server aus dem Menü „Server“."
+
+msgid "Access denied"
+msgstr "Zugriff verweigert"
+
+msgid "Account"
+msgstr "Konto"
+
+msgid "active"
+msgstr "aktiv"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Add a server"
+msgstr "Fügen Sie einen Server hinzu"
+
+msgid "Add the whole season %d to the downloads"
+msgstr "Fügen Sie die gesamte Staffel %d zu den Downloads hinzu"
+
+msgid "Add this episode to the downloads"
+msgstr "Fügen Sie diese Episode zu den Downloads hinzu"
+
+msgid "Add to downloads"
+msgstr "Zu Downloads hinzufügen"
+
+msgid "Added to favorites"
+msgstr "Zu den Favoriten hinzugefügt"
+
+msgid ""
+"Added to the downloads:\n"
+"%s\n"
+"\n"
+"Open Home > Downloads to choose when."
+msgstr ""
+"Zu den Downloads hinzugefügt:\n"
+"%s\n"
+"\n"
+"Öffnen Sie „Startseite“ > „Downloads“, um auszuwählen, wann."
+
+msgid "Adult categories lock by themselves; others are protected from the list with MENU. The PIN is asked once per session."
+msgstr "Erwachsenenkategorien sperren sich selbst; andere werden mit MENU aus der Liste geschützt. Die PIN wird einmal pro Sitzung abgefragt."
+
+msgid "All"
+msgstr "Alle"
+
+msgid "All / none"
+msgstr "Alle / keine"
+
+msgid ""
+"Already in the downloads:\n"
+"%s"
+msgstr ""
+"Bereits in den Downloads:\n"
+"%s"
+
+msgid "At %s"
+msgstr "Bei %s"
+
+msgid "At the bottom"
+msgstr "Ganz unten"
+
+msgid "At the bottom of the list"
+msgstr "Am Ende der Liste"
+
+msgid "At the top"
+msgstr "Oben"
+
+msgid "At the top of the list"
+msgstr "Ganz oben auf der Liste"
+
+msgid "Authorized"
+msgstr "Autorisiert"
+
+msgid "Auto activation"
+msgstr "Automatische Aktivierung"
+
+msgid "Automatic"
+msgstr "Automatisch"
+
+msgid "Automatic is right almost always. If programmes are a few hours ahead or behind, correct it here (or with 7/8/9 in the channel list)."
+msgstr "Automatik hat fast immer Recht. Wenn Sendungen ein paar Stunden voraus oder später sind, korrigieren Sie dies hier (oder mit 7/8/9 in der Senderliste)."
+
+msgid "Automatic server check"
+msgstr "Automatische Serverprüfung"
+
+msgid "Automatic update"
+msgstr "Automatisches Update"
+
+msgid "Automatic update of the bouquets"
+msgstr "Automatische Aktualisierung der Blumensträuße"
+
+msgid "Automatic update: %s"
+msgstr "Automatisches Update: %s"
+
+msgid "Back"
+msgstr "Zurück"
+
+msgid "Banned"
+msgstr "Verboten"
+
+msgid "Bouquet moved: %s."
+msgstr "Blumenstrauß verschoben: %s."
+
+msgid "Bouquet options"
+msgstr "Straußoptionen"
+
+msgid "Bouquet: add Favorites"
+msgstr "Blumenstrauß: Favoriten hinzufügen"
+
+msgid "Bouquet: automatic update"
+msgstr "Blumenstrauß: automatische Aktualisierung"
+
+msgid "Bouquet: create the EPGImporter guide"
+msgstr "Bouquet: Erstellen Sie den EPGImporter-Leitfaden"
+
+msgid "Bouquet: position in the TV list"
+msgstr "Blumenstrauß: Platz in der TV-Liste"
+
+msgid "Bouquet: update every"
+msgstr "Blumenstrauß: alle aktualisieren"
+
+msgid "Bouquet: update time"
+msgstr "Blumenstrauß: Aktualisierungszeit"
+
+msgid "Bouquets"
+msgstr "Blumensträuße"
+
+msgid "Box authorization"
+msgstr "Box-Autorisierung"
+
+msgid "Box not recognized"
+msgstr "Box nicht erkannt"
+
+msgid "built-in key"
+msgstr "eingebauter Schlüssel"
+
+msgid "by %s"
+msgstr "von %s"
+
+msgid "Cancel"
+msgstr "Stornieren"
+
+msgid "Cannot load the details: %s"
+msgstr "Die Details können nicht geladen werden: %s"
+
+msgid "Cannot load the series: %s"
+msgstr "Die Serie kann nicht geladen werden: %s"
+
+msgid "Cannot read the MAC address"
+msgstr "Die MAC-Adresse kann nicht gelesen werden"
+
+msgid "Cannot write the file: %s"
+msgstr "Die Datei %s kann nicht geschrieben werden"
+
+msgid "Cast"
+msgstr "Gießen"
+
+msgid "Cast:"
+msgstr "Gießen:"
+
+msgid "Catchup"
+msgstr "Ketchup"
+
+msgid "Catchup (archive of %d days)"
+msgstr "Catchup (Archiv von %d Tagen)"
+
+msgid "Catchup: %d days of archive (MENU)"
+msgstr "Nachholbedarf: %d Tage Archiv (MENU)"
+
+msgid "Channels"
+msgstr "Kanäle"
+
+msgid "Check"
+msgstr "Überprüfen"
+
+msgid "Check all again"
+msgstr "Überprüfen Sie alles noch einmal"
+
+msgid ""
+"Check failed:\n"
+"%s\n"
+"\n"
+"Try again later (GREEN)."
+msgstr ""
+"Prüfung fehlgeschlagen:\n"
+"%s\n"
+"\n"
+"Versuchen Sie es später noch einmal (GRÜN)."
+
+msgid "Check now"
+msgstr "Jetzt prüfen"
+
+msgid "checked %s"
+msgstr "%s überprüft"
+
+msgid "Checked on %s."
+msgstr "Geprüft am %s."
+
+msgid "Checking GitHub..."
+msgstr "GitHub wird überprüft..."
+
+msgid "Checking..."
+msgstr "Überprüfung..."
+
+msgid "Choose at least one category (OK)."
+msgstr "Wählen Sie mindestens eine Kategorie (OK)."
+
+msgid "Completed"
+msgstr "Vollendet"
+
+msgid "Configure the server first (BLUE key)."
+msgstr "Konfigurieren Sie zunächst den Server (BLAUER Schlüssel)."
+
+msgid "Connected: account %s, expires %s, connections %s"
+msgstr "Verbunden: Konto %s, läuft %s ab, Verbindungen %s"
+
+msgid "Connecting..."
+msgstr "Verbinden..."
+
+msgid "Connection failed: %s"
+msgstr "Verbindung fehlgeschlagen: %s"
+
+msgid "Connections"
+msgstr "Verbindungen"
+
+msgid "Connections %s"
+msgstr "Verbindungen %s"
+
+msgid "Continue watching"
+msgstr "Schauen Sie weiter"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Create bouquets"
+msgstr "Kreieren Sie Blumensträuße"
+
+msgid "Created by:"
+msgstr "Erstellt von:"
+
+msgid "Creating the bouquets: %d of %d"
+msgstr "Blumensträuße erstellen: %d von %d"
+
+msgid "Data: %s"
+msgstr "Daten: %s"
+
+msgid "Default (server)"
+msgstr "Standard (Server)"
+
+msgid "DEMO   OK: enter the plugin   YELLOW: next state"
+msgstr "DEMO OK: Plugin aufrufen GELB: nächster Status"
+
+msgid "DEMO: made-up data, no server"
+msgstr "DEMO: erfundene Daten, kein Server"
+
+msgid "Director"
+msgstr "Direktor"
+
+msgid "Director:"
+msgstr "Direktor:"
+
+msgid "Disabled"
+msgstr "Deaktiviert"
+
+msgid "Do you like XC Diamond? Buy me a coffee"
+msgstr "Gefällt dir XC Diamond? Kauf mir einen Kaffee"
+
+msgid "Download"
+msgstr "Herunterladen"
+
+msgid "Download all now (one after the other)"
+msgstr "Jetzt alle herunterladen (nacheinander)"
+
+msgid "Download folder"
+msgstr "Ordner herunterladen"
+
+msgid "download interrupted at %d%%"
+msgstr "Download unterbrochen um %d%%"
+
+msgid "Downloading"
+msgstr "Herunterladen"
+
+msgid "Downloading version %s..."
+msgstr "Version %s wird heruntergeladen..."
+
+msgid "downloading..."
+msgstr "Herunterladen..."
+
+msgid "Downloads"
+msgstr "Downloads"
+
+msgid "Edit address, username and password"
+msgstr "Adresse, Benutzername und Passwort bearbeiten"
+
+msgid "Email"
+msgstr "E-Mail"
+
+msgid "empty download"
+msgstr "leerer Download"
+
+msgid "empty reply from GitHub"
+msgstr "Leere Antwort von GitHub"
+
+msgid "Enter the parental PIN"
+msgstr "Geben Sie die Kindersicherungs-PIN ein"
+
+msgid "EPG guide"
+msgstr "EPG-Führer"
+
+msgid "EPG time correction"
+msgstr "EPG-Zeitkorrektur"
+
+msgid "EPG time: %+d h"
+msgstr "EPG-Zeit: %+d h"
+
+msgid "EPG time: automatic"
+msgstr "EPG-Zeit: automatisch"
+
+msgid "Episode %d"
+msgstr "Folge %d"
+
+msgid "Error"
+msgstr "Fehler"
+
+msgid "Error while creating: %s"
+msgstr "Fehler beim Erstellen: %s"
+
+msgid "error: %s"
+msgstr "Fehler: %s"
+
+msgid "Error: %s"
+msgstr "Fehler: %s"
+
+msgid "every %s hours"
+msgstr "alle %s Stunden"
+
+msgid "Every %s hours"
+msgstr "Alle %s Stunden"
+
+msgid "Every 6 hours"
+msgstr "Alle 6 Stunden"
+
+msgid "every day at %s"
+msgstr "jeden Tag um %s"
+
+msgid "Every day at %s"
+msgstr "Jeden Tag um %s"
+
+msgid "Every day at a fixed time"
+msgstr "Jeden Tag zu einer festen Zeit"
+
+msgid "Every few hours"
+msgstr "Alle paar Stunden"
+
+msgid "Every hour"
+msgstr "Stündlich"
+
+msgid "Exit"
+msgstr "Ausfahrt"
+
+msgid "Expired"
+msgstr "Abgelaufen"
+
+msgid "Expires"
+msgstr "Läuft ab"
+
+msgid "Expires %s"
+msgstr "Läuft %s ab"
+
+msgid "Favorite"
+msgstr "Favorit"
+
+msgid "Favorites"
+msgstr "Favoriten"
+
+msgid "Favorites in the bouquet: %s"
+msgstr "Favoriten im Strauß: %s"
+
+msgid "First enable parental control and choose a PIN in Settings."
+msgstr "Aktivieren Sie zunächst die Kindersicherung und wählen Sie in den Einstellungen eine PIN."
+
+msgid "Folder of playlist.txt"
+msgstr "Ordner von playlist.txt"
+
+msgid "Folder with playlist.txt (servers added from the plugin) and the other .txt lists, e.g. xclink.txt of XC. OK: choose the folder."
+msgstr "Ordner mit playlist.txt (vom Plugin hinzugefügte Server) und den anderen .txt-Listen, z. B. xclink.txt von XC. OK: Wählen Sie den Ordner."
+
+msgid "Folder: %s"
+msgstr "Ordner: %s"
+
+msgid "Format:"
+msgstr "Format:"
+
+msgid "GREEN: create/update the XC Diamond bouquet"
+msgstr "GRÜN: Den XC Diamond-Blumenstrauß erstellen/aktualisieren"
+
+msgid "Guide for EPGImporter: %s"
+msgstr "Anleitung für EPGImporter: %s"
+
+msgid ""
+"Guide: %d channels linked.\n"
+"In EPGImporter enable the source u201cXC Diamondu201d."
+msgstr ""
+"Anleitung: %d Kanäle verknüpft.\n"
+"Aktivieren Sie im EPGImporter die Quelle u201cXC Diamondu201d."
+
+msgid "Guide: in EPGImporter enable the source"
+msgstr "Anleitung: Aktivieren Sie im EPGImporter die Quelle"
+
+msgid "Help"
+msgstr "Helfen"
+
+msgid "In %d hours"
+msgstr "In %d Stunden"
+
+msgid "In the list"
+msgstr "In der Liste"
+
+msgid "in use"
+msgstr "im Einsatz"
+
+msgid "Info"
+msgstr "Info"
+
+msgid "INFO: details   1/3: u00b11 min   4/6: u00b15 min   7/9: u00b110 min   EXIT: exit"
+msgstr "INFO: Details 1/3: 11 Min. 4/6: 15 Min. 7/9: 110 Min. EXIT: Ausgang"
+
+msgid "INFO: guide   CH+/CH- or u25b2u25bc: channel   EXIT: exit"
+msgstr "INFO: Führung CH+/CH- oder u25b2u25bc: Kanal EXIT: Ausgang"
+
+msgid "Install %s"
+msgstr "Installieren Sie %s"
+
+msgid ""
+"Install XC Diamond %s?\n"
+"The GUI restarts at the end."
+msgstr ""
+"XC Diamond %s installieren?\n"
+"Die GUI wird am Ende neu gestartet."
+
+msgid "Installed: %s"
+msgstr "Installiert: %s"
+
+msgid "Installing..."
+msgstr "Installieren..."
+
+msgid "invalid package address"
+msgstr "Ungültige Paketadresse"
+
+msgid "Invalid reply from the server"
+msgstr "Ungültige Antwort vom Server"
+
+msgid "invalid version.json"
+msgstr "ungültige version.json"
+
+msgid "IPTV server"
+msgstr "IPTV-Server"
+
+msgid "key not set"
+msgstr "Schlüssel nicht gesetzt"
+
+msgid "Last bouquet created:"
+msgstr "Letzter Blumenstrauß erstellt:"
+
+msgid "Leave where it is"
+msgstr "Lass es dort, wo es ist"
+
+msgid "Leave where it is (if you move it by hand)"
+msgstr "Lassen Sie es dort, wo es ist (wenn Sie es von Hand bewegen)"
+
+msgid "License server unreachable"
+msgstr "Lizenzserver nicht erreichbar"
+
+msgid ""
+"Live  u2022  Movies  u2022  TV series\n"
+"TMDB details  u2022  v%s"
+msgstr ""
+"Live u2022 Filme u2022 TV-Serie\n"
+"TMDB Details u2022 v%s"
+
+msgid "Live channel format"
+msgstr "Live-Kanalformat"
+
+msgid "Live channel order"
+msgstr "Live-Kanalreihenfolge"
+
+msgid "Live channels"
+msgstr "Live-Kanäle"
+
+msgid "LIVE CHANNELS"
+msgstr "LIVE-KANÄLE"
+
+msgid "Loading categories..."
+msgstr "Kategorien werden geladen..."
+
+msgid "Loading details..."
+msgstr "Details werden geladen..."
+
+msgid "Loading the archive..."
+msgstr "Das Archiv wird geladen..."
+
+msgid "Loading the channels with archive..."
+msgstr "Lade die Kanäle mit Archiv..."
+
+msgid "Loading the guide..."
+msgstr "Leitfaden wird geladen..."
+
+msgid "Loading..."
+msgstr "Laden..."
+
+msgid "Looking up the details..."
+msgstr "Ich schaue mir die Details an..."
+
+msgid "Manually only (YELLOW)"
+msgstr "Nur manuell (GELB)"
+
+msgid "MENU: position and automatic update"
+msgstr "MENÜ: Position und automatische Aktualisierung"
+
+msgid "Message"
+msgstr "Nachricht"
+
+msgid ""
+"Movie and series details: TMDB (themoviedb.org).\n"
+"This product uses the TMDB API but is not\n"
+"endorsed or certified by TMDB.\n"
+"No lists included: servers and accounts\n"
+"are entered by the user."
+msgstr ""
+"Film- und Seriendetails: TMDB (themoviedb.org).\n"
+"Dieses Produkt verwendet die TMDB-API, ist aber nicht\n"
+"von TMDB unterstützt oder zertifiziert.\n"
+"Keine Listen enthalten: Server und Konten\n"
+"werden vom Benutzer eingegeben."
+
+msgid "Movie order"
+msgstr "Filmreihenfolge"
+
+msgid "Movies"
+msgstr "Filme"
+
+msgid "MOVIES"
+msgstr "FILME"
+
+msgid "new %s"
+msgstr "Nachricht"
+
+msgid "New search..."
+msgstr "Neue Suche..."
+
+msgid "New version: %s"
+msgstr "Neue Version: %s"
+
+msgid "Next"
+msgstr "Nächste"
+
+msgid "Next state"
+msgstr "Nächster Zustand"
+
+msgid "Next update: %s"
+msgstr "Nächstes Update: %s"
+
+msgid "Next:"
+msgstr "Nächste:"
+
+msgid "no"
+msgstr "NEIN"
+
+msgid "No bouquet created."
+msgstr "Kein Blumenstrauß erstellt."
+
+msgid ""
+"No channel with catchup (archive) on this server.\n"
+"\n"
+"Checked: %d live channels of %s\n"
+"Only the server in use is checked: choose another one in Servers."
+msgstr ""
+"Kein Kanal mit Catchup (Archiv) auf diesem Server.\n"
+"\n"
+"Geprüft: %d Live-Kanäle von %s\n"
+"Nur der verwendete Server ist überprüft: Wählen Sie unter Server einen anderen aus."
+
+msgid ""
+"No check done yet.\n"
+"GREEN: check now."
+msgstr ""
+"Noch keine Prüfung durchgeführt.\n"
+"GREEN: Jetzt prüfen."
+
+msgid "No content"
+msgstr "Kein Inhalt"
+
+msgid ""
+"No downloads.\n"
+"\n"
+"In a movie or series page press MENU\n"
+"and choose “Add to downloads”."
+msgstr ""
+"Keine Downloads.\n"
+"\n"
+"Drücken Sie auf einer Film- oder Serienseite auf MENU\n"
+" und wählen Sie „Zu Downloads hinzufügen“."
+
+msgid "No episodes"
+msgstr "Keine Episoden"
+
+msgid "No guide for this channel."
+msgstr "Für diesen Kanal gibt es keine Anleitung."
+
+msgid "No results"
+msgstr "Keine Ergebnisse"
+
+msgid "No results for u201c%su201d"
+msgstr "Keine Ergebnisse für u201c%su201d"
+
+msgid ""
+"No server configured.\n"
+"\n"
+"Choose Servers in the menu,\n"
+"or write it in the file\n"
+"%s"
+msgstr ""
+"Kein Server konfiguriert.\n"
+"\n"
+"Wählen Sie Server im Menü,\n"
+"oder schreiben Sie es in die Datei\n"
+"%s"
+
+msgid ""
+"No servers in %s\n"
+"\n"
+"MENU: add a server with the remote,\n"
+"or write one per line in %s\n"
+"and press BLUE to reload."
+msgstr ""
+"Keine Server in %s\n"
+"\n"
+"MENU: Fügen Sie einen Server mit der Fernbedienung hinzu,\n"
+"oder schreiben Sie einen pro Zeile in %s\n"
+"und drücken Sie BLAU, um neu zu laden."
+
+msgid ""
+"No version published on GitHub yet.\n"
+"\n"
+"You have %s."
+msgstr ""
+"Noch keine Version auf GitHub veröffentlicht.\n"
+"\n"
+"Sie haben %s."
+
+msgid "not downloaded yet"
+msgstr "noch nicht heruntergeladen"
+
+msgid "not enough free space (%d MB free)"
+msgstr "nicht genügend freier Speicherplatz (%d MB frei)"
+
+msgid "Not in the archive."
+msgstr "Nicht im Archiv."
+
+msgid "Now (after the current one)"
+msgstr "Jetzt (nach dem aktuellen)"
+
+msgid "off"
+msgstr "aus"
+
+msgid "Off"
+msgstr "Aus"
+
+msgid "Offer to resume movies and episodes"
+msgstr "Bieten Sie an, Filme und Episoden fortzusetzen"
+
+msgid "OK: choose the categories"
+msgstr "OK: Wählen Sie die Kategorien aus"
+
+msgid "OK: continue   MENU: remove from the list"
+msgstr "OK: weiter MENÜ: aus der Liste entfernen"
+
+msgid "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a server from %s"
+msgstr "OK: Tastatur für Textfelder. Links/Rechts: Wert ändern. BLAU: Wählen Sie einen Server aus %s"
+
+msgid "on air"
+msgstr "auf Sendung"
+
+msgid "On air:"
+msgstr "Auf Sendung:"
+
+msgid "Once a day"
+msgstr "Einmal am Tag"
+
+msgid "Once a day it checks GitHub (OwnerPlugins/XCDiamond) for a new version. Install it from Home > Info."
+msgstr "Einmal am Tag wird auf GitHub (OwnerPlugins/XCDiamond) nach einer neuen Version gesucht. Installieren Sie es über „Startseite“ > „Info“."
+
+msgid "Open"
+msgstr "Offen"
+
+msgid "Order the lists open with. It can also be changed from the list with the MENU key (and is remembered)."
+msgstr "Ordnen Sie die Listen, die mit geöffnet sind. Es kann auch aus der Liste heraus mit der MENÜ-Taste geändert werden (und wird gespeichert)."
+
+msgid "Original title:"
+msgstr "Originaltitel:"
+
+msgid "Other channels"
+msgstr "Andere Kanäle"
+
+msgid "Page down"
+msgstr "Seite nach unten"
+
+msgid "Page up"
+msgstr "Seite nach oben"
+
+msgid "Parental control"
+msgstr "Kindersicherung"
+
+msgid "Parental PIN (4 digits)"
+msgstr "Kindersicherungs-PIN (4 Ziffern)"
+
+msgid "Password"
+msgstr "Passwort"
+
+msgid "Password: at least 6 characters"
+msgstr "Passwort: mindestens 6 Zeichen"
+
+msgid "PIN for the settings"
+msgstr "PIN für die Einstellungen"
+
+msgid "PIN too easy (0000, 1234...): choose another one."
+msgstr "PIN zu einfach (0000, 1234...): Wählen Sie eine andere."
+
+msgid "Play"
+msgstr "Spielen"
+
+msgid "Play next episode automatically"
+msgstr "Nächste Folge automatisch abspielen"
+
+msgid "Playlist folder"
+msgstr "Playlist-Ordner"
+
+msgid "Playlist folder (playlist.txt)"
+msgstr "Playlist-Ordner (playlist.txt)"
+
+msgid "Please wait..."
+msgstr "Bitte warten..."
+
+msgid "Plot not available."
+msgstr "Grundstück nicht verfügbar."
+
+msgid "Position in the list: %s"
+msgstr "Position in der Liste: %s"
+
+msgid "Position in the TV list"
+msgstr "Position in der TV-Liste"
+
+msgid "Position of the XC Diamond bouquet"
+msgstr "Position des XC Diamond-Bouquets"
+
+msgid "Preparing the bouquets..."
+msgstr "Vorbereitung der Blumensträuße..."
+
+msgid "Preparing the update..."
+msgstr "Das Update wird vorbereitet..."
+
+msgid "Protect this category with the PIN"
+msgstr "Schützen Sie diese Kategorie mit der PIN"
+
+msgid "Protected category: press OK and enter the PIN"
+msgstr "Geschützte Kategorie: Drücken Sie OK und geben Sie die PIN ein"
+
+msgid "Provider header"
+msgstr "Anbieter-Header"
+
+msgid "Receiver model"
+msgstr "Empfängermodell"
+
+msgid "Recently added"
+msgstr "Kürzlich hinzugefügt"
+
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+msgid "Register"
+msgstr "Registrieren"
+
+msgid "Registered"
+msgstr "Eingetragen"
+
+msgid "Registration"
+msgstr "Anmeldung"
+
+msgid ""
+"Registration received.\n"
+"\n"
+"The box will be activated by the developer%s.\n"
+"\n"
+"This screen checks again by itself every 30 seconds; GREEN checks now.\n"
+"\n"
+"%s"
+msgstr ""
+"Registrierung erhalten.\n"
+"\n"
+"Das Kästchen wird vom Entwickler aktiviert%s.\n"
+"\n"
+"Dieser Bildschirm überprüft alle 30 Sekunden erneut; GRÜN prüft jetzt.\n"
+"\n"
+"%s"
+
+msgid "Relevance"
+msgstr "Relevanz"
+
+msgid "Reload files"
+msgstr "Dateien neu laden"
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "Remove all XC Diamond bouquets and the EPGImporter guide?"
+msgstr "Alle XC Diamond-Blumensträuße und den EPGImporter-Leitfaden entfernen?"
+
+msgid "Remove bouquets"
+msgstr "Blumensträuße entfernen"
+
+msgid "Remove completed from the list"
+msgstr "Abgeschlossen aus der Liste entfernen"
+
+msgid "Remove from Continue watching"
+msgstr "Aus „Weiter ansehen“ entfernen"
+
+msgid "Remove from the list"
+msgstr "Aus der Liste entfernen"
+
+msgid "Remove from the list and delete the file"
+msgstr "Aus der Liste entfernen und die Datei löschen"
+
+msgid "Remove the PIN protection"
+msgstr "Entfernen Sie den PIN-Schutz"
+
+msgid "Remove the server %s from %s?"
+msgstr "Den Server %s von %s entfernen?"
+
+msgid "Removed from favorites"
+msgstr "Aus den Favoriten entfernt"
+
+msgid "Rename"
+msgstr "Umbenennen"
+
+msgid "Required field: %s"
+msgstr "Erforderliches Feld: %s"
+
+msgid "Resume from %s?"
+msgstr "Fortsetzen ab %s?"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Saving to: %s"
+msgstr "Speichern unter: %s"
+
+msgid "Schedule"
+msgstr "Zeitplan"
+
+msgid "Scheduled"
+msgstr "Geplant"
+
+msgid "Search"
+msgstr "Suchen"
+
+msgid "Search channels, movies and series"
+msgstr "Suchen Sie nach Kanälen, Filmen und Serien"
+
+msgid "Search in the title"
+msgstr "Suchen Sie im Titel"
+
+msgid "Searching"
+msgstr "Suchen"
+
+msgid "Season %d"
+msgstr "Staffel %d"
+
+msgid "Series order"
+msgstr "Serienbestellung"
+
+msgid "Server"
+msgstr "Server"
+
+msgid "Server address (e.g. http://myserver.com:8080) or full get.php link"
+msgstr "Serveradresse (z. B. http://myserver.com:8080) oder vollständiger get.php-Link"
+
+msgid "Server address, e.g. http://myserver.com:8080  (for testing: http://PC-IP:8080)"
+msgstr "Serveradresse, z.B. http://myserver.com:8080 (zum Testen: http://PC-IP:8080)"
+
+msgid "Server from file"
+msgstr "Server aus Datei"
+
+msgid "Server name"
+msgstr "Servername"
+
+msgid "Server name (optional)"
+msgstr "Servername (optional)"
+
+msgid "Server not configured"
+msgstr "Server nicht konfiguriert"
+
+msgid "server time %s"
+msgstr "Serverzeit %s"
+
+msgid "Server unreachable"
+msgstr "Server nicht erreichbar"
+
+msgid "Server unreachable: %s"
+msgstr "Server nicht erreichbar: %s"
+
+msgid "Servers"
+msgstr "Server"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "sha256 check failed: damaged or different package"
+msgstr "SHA256-Prüfung fehlgeschlagen: beschädigtes oder anderes Paket"
+
+msgid "Signal lost: reconnecting..."
+msgstr "Signal verloren: Verbindung wird wiederhergestellt..."
+
+msgid "Sort by"
+msgstr "Sortieren nach"
+
+msgid "Sort the list..."
+msgstr "Sortieren Sie die Liste..."
+
+msgid "Specials"
+msgstr "Sonderangebote"
+
+msgid "Starts %s"
+msgstr "Startet %s"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Stop"
+msgstr "Stoppen"
+
+msgid "Stop all"
+msgstr "Stoppt alles"
+
+msgid "Stopped"
+msgstr "Angehalten"
+
+msgid "Stopped at %d min"
+msgstr "Angehalten bei %d Min"
+
+msgid "Tell me about new versions"
+msgstr "Erzählen Sie mir von neuen Versionen"
+
+msgid "Test connection"
+msgstr "Testverbindung"
+
+msgid "Testing the connection..."
+msgstr "Verbindung testen..."
+
+msgid "The categories for the bouquets are chosen in Home > Bouquets. The automatic update works while the receiver is on."
+msgstr "Die Kategorien für die Blumensträuße werden unter Start > Blumensträuße ausgewählt. Das automatische Update funktioniert, während der Receiver eingeschaltet ist."
+
+msgid "The channel keeps stopping: try another channel or the m3u8 format in Settings."
+msgstr "Der Kanal stoppt ständig: Versuchen Sie es mit einem anderen Kanal oder dem m3u8-Format in den Einstellungen."
+
+msgid "The download in progress is paused: your account allows only one connection. It restarts when you close the player."
+msgstr "Der laufende Download wird angehalten: Ihr Konto lässt nur eine Verbindung zu. Es wird neu gestartet, wenn Sie den Player schließen."
+
+msgid "The download in progress keeps its folder; the next ones use the new one."
+msgstr "Der laufende Download behält seinen Ordner; Die nächsten verwenden das neue."
+
+msgid "The first time it downloads the full server lists:"
+msgstr "Beim ersten Herunterladen der vollständigen Serverlisten:"
+
+msgid "The key built into XC Diamond is already set. You can replace it with your own free key from themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
+msgstr "Der im XC Diamond integrierte Schlüssel ist bereits eingestellt. Sie können ihn durch Ihren eigenen kostenlosen Schlüssel von themoviedb.org ersetzen oder ihn leeren und Ihren in /etc/enigma2/xc/tmdb.txt schreiben"
+
+msgid ""
+"The license server cannot be reached.\n"
+"Check the internet connection.\n"
+"\n"
+"GREEN: try again"
+msgstr ""
+"Der Lizenzserver ist nicht erreichbar.\n"
+"Überprüfen Sie die Internetverbindung.\n"
+"\n"
+"GREEN: Versuchen Sie es erneut"
+
+msgid ""
+"The license server sent an unexpected reply.\n"
+"\n"
+"GREEN: try again"
+msgstr ""
+"Der Lizenzserver hat eine unerwartete Antwort gesendet.\n"
+"\n"
+"GREEN: Versuchen Sie es erneut"
+
+msgid "the package contains a misplaced file: %s"
+msgstr "Das Paket enthält eine verlegte Datei: %s"
+
+msgid "The PIN must have 4 digits."
+msgstr "Die PIN muss 4-stellig sein."
+
+msgid "The server asked to slow down: try again in %d seconds."
+msgstr "Der Server hat um eine Verlangsamung gebeten: Versuchen Sie es in %d Sekunden erneut."
+
+msgid "The server has no archive for this channel."
+msgstr "Der Server verfügt über kein Archiv für diesen Kanal."
+
+msgid "the server has no full guide (using the per-channel one)"
+msgstr "Der Server verfügt über keine vollständige Anleitung (unter Verwendung der Anleitung pro Kanal)."
+
+msgid "The server is no longer in the file %s"
+msgstr "Der Server befindet sich nicht mehr in der Datei %s"
+
+msgid ""
+"This box has been blocked.\n"
+"\n"
+"For information:\n"
+"%s"
+msgstr ""
+"Dieses Feld wurde blockiert.\n"
+"\n"
+"Zur Information:\n"
+"%s"
+
+msgid ""
+"This box is authorized.\n"
+"\n"
+"OK: open XC Diamond"
+msgstr ""
+"Dieses Feld ist autorisiert.\n"
+"\n"
+"OK: XC Diamond öffnen"
+
+msgid "This does not look like an Xtream server"
+msgstr "Das sieht nicht wie ein Xtream-Server aus"
+
+msgid ""
+"This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n"
+"\n"
+"Ask the developer to reset the registration of the MAC:\n"
+"%s\n"
+"\n"
+"%s"
+msgstr ""
+"Dieser MAC ist registriert, aber der auf dieser Box gespeicherte Schlüssel fehlt oder ist unterschiedlich (zum Beispiel nach der Neuinstallation des Images).\n"
+"\n"
+"Bitten Sie den Entwickler, die Registrierung des MAC zurückzusetzen:\n"
+"%s\n"
+"\n"
+"%s"
+
+msgid "This programme is not in the archive."
+msgstr "Dieses Programm ist nicht im Archiv."
+
+msgid "Time zone"
+msgstr "Zeitzone"
+
+msgid "TMDB details language"
+msgstr "TMDB-Detailsprache"
+
+msgid "TMDB has no trailer for this title."
+msgstr "TMDB hat keinen Trailer zu diesem Titel."
+
+msgid "TMDB key"
+msgstr "TMDB-Schlüssel"
+
+msgid "TMDB rating"
+msgstr "TMDB-Bewertung"
+
+msgid ""
+"To use XC Diamond this box must be registered once.\n"
+"\n"
+"Up/Down: choose a field   OK: write it\n"
+"GREEN: send the registration\n"
+"\n"
+"* = optional. The password is sent encrypted."
+msgstr ""
+"Um XC Diamond zu verwenden, muss dieses Feld einmal registriert werden.\n"
+"\n"
+"Up/Down: Wählen Sie ein Feld OK: Schreiben Sie es\n"
+"GREEN: Senden Sie die Registrierung\n"
+"\n"
+"* = optional. Das Passwort wird verschlüsselt versendet."
+
+msgid "Today"
+msgstr "Heute"
+
+msgid "today %s"
+msgstr "heute %s"
+
+msgid "Tomorrow"
+msgstr "Morgen"
+
+msgid "tomorrow %s"
+msgstr "morgen %s"
+
+msgid "Too many requests: the server asked to wait"
+msgstr "Zu viele Anfragen: Der Server hat zum Warten aufgefordert"
+
+msgid "Trailer"
+msgstr "Anhänger"
+
+msgid "Trailer not available."
+msgstr "Anhänger nicht verfügbar."
+
+msgid "Trailer: please wait..."
+msgstr "Trailer: Bitte warten..."
+
+msgid ""
+"Trailers need yt-dlp.\n"
+"\n"
+"From Telnet:\n"
+"opkg update && opkg install python3-yt-dlp"
+msgstr ""
+"Trailer benötigen yt-dlp.\n"
+"\n"
+"From Telnet:\n"
+"opkg update && opkg install python3-yt-dlp"
+
+msgid "trial"
+msgstr "Versuch"
+
+msgid "Try again"
+msgstr "Versuchen Sie es erneut"
+
+msgid "TV series"
+msgstr "Fernsehserie"
+
+msgid "unexpected package size"
+msgstr "unerwartete Paketgröße"
+
+msgid "Unexpected reply"
+msgstr "Unerwartete Antwort"
+
+msgid "Unknown"
+msgstr "Unbekannt"
+
+msgid "Unlimited"
+msgstr "Unbegrenzt"
+
+msgid "Unreachable"
+msgstr "Unerreichbar"
+
+msgid "unreadable package: %s"
+msgstr "unlesbares Paket: %s"
+
+msgid ""
+"Update failed:\n"
+"%s\n"
+"\n"
+"The installed plugin was not touched."
+msgstr ""
+"Update fehlgeschlagen:\n"
+"%s\n"
+"\n"
+"Das installierte Plugin wurde nicht berührt."
+
+msgid "Updates"
+msgstr "Aktualisierungen"
+
+msgid "updates are reserved for authorized boxes"
+msgstr "Updates sind autorisierten Boxen vorbehalten"
+
+msgid "Use this one"
+msgstr "Verwenden Sie dieses"
+
+msgid "User %s"
+msgstr "Benutzer %s"
+
+msgid "Username"
+msgstr "Benutzername"
+
+msgid "Username: at least 3 characters"
+msgstr "Benutzername: mindestens 3 Zeichen"
+
+msgid "Version %s"
+msgstr "Version %s"
+
+msgid "Version %s installed."
+msgstr "Version %s installiert."
+
+msgid "version.json without a version"
+msgstr "version.json ohne Version"
+
+msgid "Video player"
+msgstr "Videoplayer"
+
+msgid "Waiting for approval"
+msgstr "Warten auf Genehmigung"
+
+msgid "Waiting for the current download"
+msgstr "Warten auf den aktuellen Download"
+
+msgid "Waiting: the only connection of the account is in use (TV)"
+msgstr "Warten: Die einzige Verbindung des Kontos wird verwendet (TV)"
+
+msgid "What's new"
+msgstr "Was ist neu"
+
+msgid "When to download"
+msgstr "Wann herunterladen"
+
+msgid "Where the download panel saves movies and episodes. Empty = /media/hdd/movie. OK: choose the folder."
+msgstr "Wo das Download-Panel Filme und Episoden speichert. Leer = /media/hdd/movie. OK: Wählen Sie den Ordner."
+
+msgid "with many titles it takes a few seconds."
+msgstr "Bei vielen Titeln dauert es ein paar Sekunden."
+
+msgid "Wrong credentials"
+msgstr "Falsche Anmeldeinformationen"
+
+msgid "Wrong PIN."
+msgstr "Falsche PIN."
+
+msgid "Wrong username or password"
+msgstr "Falscher Benutzername oder Passwort"
+
+msgid ""
+"XC Diamond %s installed.\n"
+"Restart the GUI now?"
+msgstr ""
+"XC Diamond %s installiert.\n"
+"GUI jetzt neu starten?"
+
+msgid ""
+"XC Diamond %s is available.\n"
+"Open XC Diamond u2192 Info to install it."
+msgstr ""
+"XC Diamond %s ist verfügbar.\n"
+"Öffnen Sie XC Diamond u2192 Info, um es zu installieren."
+
+msgid "XC Diamond bouquet created: %d lists, %d items."
+msgstr "XC Diamond Bouquet erstellt: %d Listen, %d Artikel."
+
+msgid "XC Diamond bouquets removed (%d files). The other bouquets were not touched."
+msgstr "XC Diamond-Blumensträuße entfernt (%d Dateien). Die anderen Blumensträuße wurden nicht berührt."
+
+msgid "Xtream IPTV with TMDB details"
+msgstr "Xtream IPTV mit TMDB-Details"
+
+msgid "Year (newest)"
+msgstr "Jahr (neueste)"
+
+msgid "YELLOW: install"
+msgstr "GELB: installieren"
+
+msgid "yes"
+msgstr "Ja"
+
+msgid "Yesterday"
+msgstr "Gestern"
+
+msgid "yesterday %s"
+msgstr "gestern %s"
+
+msgid "You have the latest version (%s)."
+msgstr "Sie haben die neueste Version (%s)."
+
+msgid "your key"
+msgstr "Dein Schlüssel"
