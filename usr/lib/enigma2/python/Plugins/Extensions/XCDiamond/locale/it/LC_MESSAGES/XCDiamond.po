@@ -1,0 +1,1803 @@
+# Italian translations for XC Diamond.
+# Copyright (C) 2026 Lululla (belfagor2005)
+# This file is distributed under the same license as the XC Diamond project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: XC Diamond 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/OwnerPlugins/XCDiamond/issues\n"
+"POT-Creation-Date: 2026-11-27 18:46+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: it\n"
+"Language-Team: Italian\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#, python-format
+msgid " or automatically within %d hours"
+msgstr " oppure in automatico entro %d ore"
+
+#, python-format
+msgid "%+d hour"
+msgstr "%+d ora"
+
+#, python-format
+msgid "%+d hours"
+msgstr "%+d ore"
+
+#, python-format
+msgid "%d GB free"
+msgstr "%d GB liberi"
+
+#, python-format
+msgid "%d categories"
+msgstr "%d categorie"
+
+#, python-format
+msgid "%d categories chosen"
+msgstr "%d categorie scelte"
+
+#, python-format
+msgid "%d channel with archive"
+msgid_plural "%d channels with archive"
+msgstr[0] "%d canale con archivio"
+msgstr[1] "%d canali con archivio"
+
+#, python-format
+msgid "%d channels, downloaded %s"
+msgstr "%d canali, scaricata %s"
+
+#, python-format
+msgid "%d chosen"
+msgstr "%d scelte"
+
+#, python-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d giorno"
+msgstr[1] "%d giorni"
+
+#, python-format
+msgid "%d ep."
+msgstr "%d ep."
+
+#, python-format
+msgid ""
+"%d episodes added to the downloads.\n"
+"Open Home > Downloads to choose when."
+msgstr ""
+"%d episodi aggiunti ai download.\n"
+"Apri Home > Download per scegliere quando."
+
+#, python-format
+msgid "%d in the list"
+msgstr "%d in lista"
+
+#, python-format
+msgid "%d lists, %d items, %d channels with guide"
+msgstr "%d liste, %d contenuti, %d canali con guida"
+
+#, python-format
+msgid "%d min left"
+msgstr "mancano %d min"
+
+#, python-format
+msgid "%d results"
+msgstr "%d risultati"
+
+#, python-format
+msgid "%d seas. • %d ep."
+msgstr "%d stag. • %d ep."
+
+#, python-format
+msgid "%d season"
+msgid_plural "%d seasons"
+msgstr[0] "%d stagione"
+msgstr[1] "%d stagioni"
+
+#, python-format
+msgid "%d servers   •   %d online"
+msgstr "%d server   •   %d online"
+
+#, python-format
+msgid "%d servers   •   checking %d/%d"
+msgstr "%d server   •   verifica %d/%d"
+
+#, python-format
+msgid "%d titles   •   %s  (MENU)"
+msgstr "%d titoli   •   %s  (MENU)"
+
+#, python-format
+msgid ""
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+"Choose another server from the Servers menu."
+msgstr ""
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+"Scegli un altro server dal menu Server."
+
+msgid "(empty)"
+msgstr "(vuoto)"
+
+msgid "(one sub-bouquet for each category)"
+msgstr "(un sotto-bouquet per ogni categoria)"
+
+msgid "(set the TMDB key)"
+msgstr "(imposta la chiave TMDB)"
+
+msgid ""
+"/etc/enigma2/xc/\n"
+"  playlist.txt  servers (and the other .txt of the folder)\n"
+"  tmdb.txt  your TMDB key (optional)\n"
+"  favorites.json  resume.json  downloads.json\n"
+"  searches.json  protected.json  server_cache.json\n"
+"\n"
+"/etc/epgimport/xcdiamond.*.xml  EPGImporter guide\n"
+"/etc/enigma2/userbouquet.xcdiamond.tv  bouquets\n"
+"/media/hdd/movie  downloads (can be changed)"
+msgstr ""
+"/etc/enigma2/xc/\n"
+"  playlist.txt  server (e gli altri .txt della cartella)\n"
+"  tmdb.txt  la tua chiave TMDB (facoltativa)\n"
+"  favorites.json  resume.json  downloads.json\n"
+"  searches.json  protected.json  server_cache.json\n"
+"\n"
+"/etc/epgimport/xcdiamond.*.xml  guida per EPGImporter\n"
+"/etc/enigma2/userbouquet.xcdiamond.tv  bouquet\n"
+"/media/hdd/movie  download (cartella modificabile)"
+
+msgid ""
+"1. Add your server: Home > Servers > MENU > Add a server, or write it in the file "
+"/etc/enigma2/xc/playlist.txt (one per line).\n"
+"\n"
+"Accepted lines:\n"
+"  http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n"
+"  http://server.com:8080 USER PASS\n"
+"  Name | http://server.com:8080 USER PASS\n"
+"\n"
+"The other .txt files of the folder are read too, e.g. xclink.txt of the old XC. The folder can be"
+" changed in Settings.\n"
+"\n"
+"2. In Servers choose the server with OK.\n"
+"\n"
+"3. Movie and series details come from TMDB: a key is already included. You can use your own free "
+"key in Settings or in /etc/enigma2/xc/tmdb.txt."
+msgstr ""
+"1. Aggiungi il tuo server: Home > Server > MENU > Aggiungi un server, oppure scrivilo nel file "
+"/etc/enigma2/xc/playlist.txt (uno per riga).\n"
+"\n"
+"Righe accettate:\n"
+"  http://server.com:8080/get.php?username=UTENTE&password=PASS&type=m3u_plus\n"
+"  http://server.com:8080 UTENTE PASS\n"
+"  Nome | http://server.com:8080 UTENTE PASS\n"
+"\n"
+"Vengono letti anche gli altri file .txt della cartella, per esempio xclink.txt del vecchio XC. La"
+" cartella si cambia in Impostazioni.\n"
+"\n"
+"2. In Server scegli il server con OK.\n"
+"\n"
+"3. Le schede di film e serie arrivano da TMDB: una chiave è già inclusa. Puoi usare la tua chiave"
+" gratuita in Impostazioni o in /etc/enigma2/xc/tmdb.txt."
+
+msgid "Access denied"
+msgstr "Accesso negato"
+
+msgid "Account"
+msgstr "Account"
+
+msgid "Active"
+msgstr "Attivo"
+
+msgid "Add a server"
+msgstr "Aggiungi un server"
+
+#, python-format
+msgid "Add the whole season %d to the downloads"
+msgstr "Aggiungi tutta la stagione %d ai download"
+
+msgid "Add this episode to the downloads"
+msgstr "Aggiungi questo episodio ai download"
+
+msgid "Add to downloads"
+msgstr "Aggiungi ai download"
+
+msgid "Added to favorites"
+msgstr "Aggiunto ai preferiti"
+
+#, python-format
+msgid ""
+"Added to the downloads:\n"
+"%s\n"
+"\n"
+"Open Home > Downloads to choose when."
+msgstr ""
+"Aggiunto ai download:\n"
+"%s\n"
+"\n"
+"Apri Home > Download per scegliere quando."
+
+msgid ""
+"Adult categories lock by themselves; others are protected from the list with MENU. The PIN is "
+"asked once per session."
+msgstr ""
+"Le categorie per adulti si bloccano da sole; altre si proteggono dalla lista con MENU. Il PIN "
+"serve una volta per sessione."
+
+msgid "All"
+msgstr "Tutti"
+
+msgid "All / none"
+msgstr "Tutte / nessuna"
+
+msgid ""
+"All the servers of the playlist folder, checked in the background: Active, Banned, Disabled, "
+"Expired, Wrong credentials, Unreachable.\n"
+"\n"
+"OK/GREEN: use this server   YELLOW: check all again   BLUE: reload the files\n"
+"MENU: add, edit, rename, remove a server, playlist folder.\n"
+"\n"
+"Lines of xclink.txt (old XC) stay in the XC format, so XC can still read them."
+msgstr ""
+"Tutti i server della cartella playlist, verificati in background: Attivo, Bannato, Disattivato, "
+"Scaduto, Credenziali errate, Non raggiungibile.\n"
+"\n"
+"OK/VERDE: usa questo server   GIALLO: ricontrolla tutti   BLU: ricarica i file\n"
+"MENU: aggiungi, modifica, rinomina, togli un server, cartella della playlist.\n"
+"\n"
+"Le righe di xclink.txt (vecchio XC) restano nel formato di XC, così XC le legge ancora."
+
+#, python-format
+msgid ""
+"Already in the downloads:\n"
+"%s"
+msgstr ""
+"Già nei download:\n"
+"%s"
+
+#, python-format
+msgid "At %s"
+msgstr "Alle %s"
+
+msgid "At the bottom"
+msgstr "In fondo"
+
+msgid "At the bottom of the list"
+msgstr "In fondo alla lista"
+
+msgid "At the top"
+msgstr "In cima"
+
+msgid "At the top of the list"
+msgstr "In cima alla lista"
+
+msgid "Authorized"
+msgstr "Autorizzato"
+
+msgid "Auto activation"
+msgstr "Attivazione automatica"
+
+msgid "Automatic"
+msgstr "Automatica"
+
+msgid ""
+"Automatic is right almost always. If programmes are a few hours ahead or behind, correct it here "
+"(or with 7/8/9 in the channel list)."
+msgstr ""
+"Automatica va bene quasi sempre. Se i programmi sono avanti o indietro di qualche ora, correggi "
+"qui (o con 7/8/9 nella lista canali)."
+
+msgid "Automatic server check"
+msgstr "Verifica automatica dei server"
+
+msgid "Automatic update"
+msgstr "Aggiornamento automatico"
+
+msgid "Automatic update of the bouquets"
+msgstr "Aggiornamento automatico dei bouquet"
+
+#, python-format
+msgid "Automatic update: %s"
+msgstr "Aggiornamento automatico: %s"
+
+msgid "Back"
+msgstr "Indietro"
+
+msgid "Banned"
+msgstr "Bannato"
+
+msgid "Bouquet export with EPGImporter guide and scheduled update"
+msgstr "Esportazione bouquet con guida per EPGImporter e aggiornamento programmato"
+
+#, python-format
+msgid "Bouquet moved: %s."
+msgstr "Bouquet spostato: %s."
+
+msgid "Bouquet options"
+msgstr "Opzioni bouquet"
+
+msgid "Bouquet: add Favorites"
+msgstr "Bouquet: aggiungi i Preferiti"
+
+msgid "Bouquet: automatic update"
+msgstr "Bouquet: aggiornamento automatico"
+
+msgid "Bouquet: create the EPGImporter guide"
+msgstr "Bouquet: crea la guida per EPGImporter"
+
+msgid "Bouquet: position in the TV list"
+msgstr "Bouquet: posizione nella lista TV"
+
+msgid "Bouquet: update every"
+msgstr "Bouquet: aggiorna ogni"
+
+msgid "Bouquet: update time"
+msgstr "Bouquet: ora dell'aggiornamento"
+
+msgid "Bouquets"
+msgstr "Bouquet"
+
+msgid "Bouquets and EPG guide"
+msgstr "Bouquet e guida EPG"
+
+msgid "Box authorization"
+msgstr "Autorizzazione del box"
+
+msgid "Box not recognized"
+msgstr "Box non riconosciuto"
+
+msgid "Cancel"
+msgstr "Annulla"
+
+#, python-format
+msgid "Cannot load the details: %s"
+msgstr "Impossibile caricare la scheda: %s"
+
+#, python-format
+msgid "Cannot load the series: %s"
+msgstr "Impossibile caricare la serie: %s"
+
+msgid "Cannot read the MAC address"
+msgstr "Impossibile leggere il MAC address"
+
+#, python-format
+msgid "Cannot write the file: %s"
+msgstr "Impossibile scrivere il file: %s"
+
+msgid "Cast"
+msgstr "Cast"
+
+msgid "Cast:"
+msgstr "Cast:"
+
+msgid "Catchup"
+msgstr "Catchup"
+
+#, python-format
+msgid "Catchup (archive of %d days)"
+msgstr "Catchup (archivio di %d giorni)"
+
+#, python-format
+msgid "Catchup: %d days of archive (MENU)"
+msgstr "Catchup: %d giorni di archivio (MENU)"
+
+msgid "Channels"
+msgstr "Canali"
+
+msgid "Check"
+msgstr "Controlla"
+
+msgid "Check all again"
+msgstr "Ricontrolla tutti"
+
+#, python-format
+msgid ""
+"Check failed:\n"
+"%s\n"
+"\n"
+"Try again later (GREEN)."
+msgstr ""
+"Controllo non riuscito:\n"
+"%s\n"
+"\n"
+"Riprova più tardi (VERDE)."
+
+msgid "Check now"
+msgstr "Controlla ora"
+
+#, python-format
+msgid "Checked on %s."
+msgstr "Controllato il %s."
+
+msgid "Checking GitHub..."
+msgstr "Controllo su GitHub..."
+
+msgid "Checking..."
+msgstr "Verifica in corso..."
+
+msgid "Choose at least one category (OK)."
+msgstr "Scegli almeno una categoria (OK)."
+
+msgid "Completed"
+msgstr "Completato"
+
+msgid "Configure the server first (BLUE key)."
+msgstr "Prima configura il server (tasto BLU)."
+
+#, python-format
+msgid "Connected: account %s, expires %s, connections %s"
+msgstr "Connessione riuscita: account %s, scadenza %s, connessioni %s"
+
+msgid "Connecting..."
+msgstr "Connessione in corso..."
+
+#, python-format
+msgid "Connection failed: %s"
+msgstr "Connessione fallita: %s"
+
+msgid "Connections"
+msgstr "Connessioni"
+
+#, python-format
+msgid "Connections %s"
+msgstr "Connessioni %s"
+
+msgid "Connections and bans"
+msgstr "Connessioni e ban"
+
+msgid "Continue watching"
+msgstr "Continua a guardare"
+
+msgid "Country"
+msgstr "Paese"
+
+msgid "Create bouquets"
+msgstr "Crea bouquet"
+
+msgid "Created by:"
+msgstr "Ideata da:"
+
+#, python-format
+msgid "Creating the bouquets: %d of %d"
+msgstr "Creo i bouquet: %d di %d"
+
+msgid "DEMO   OK: enter the plugin   YELLOW: next state"
+msgstr "DEMO   OK: entra nel plugin   GIALLO: stato successivo"
+
+msgid "DEMO: made-up data, no server"
+msgstr "DEMO: dati finti, nessun server"
+
+#, python-format
+msgid "Data: %s"
+msgstr "Dati: %s"
+
+msgid "Default (server)"
+msgstr "Predefinito (server)"
+
+msgid "Director"
+msgstr "Regia"
+
+msgid "Director:"
+msgstr "Regia:"
+
+msgid "Disabled"
+msgstr "Disattivato"
+
+msgid "Do you like XC Diamond? Buy me a coffee"
+msgstr "Ti piace XC Diamond? Offrimi un caffè"
+
+msgid "Download"
+msgstr "Scarica"
+
+msgid "Download all now (one after the other)"
+msgstr "Scarica tutti adesso (uno dopo l'altro)"
+
+msgid "Download folder"
+msgstr "Cartella dei download"
+
+msgid "Downloading"
+msgstr "Download in corso"
+
+#, python-format
+msgid "Downloading version %s..."
+msgstr "Scarico la versione %s..."
+
+msgid "Downloads"
+msgstr "Download"
+
+msgid "EPG guide"
+msgstr "Guida EPG"
+
+msgid "EPG time correction"
+msgstr "Correzione orario EPG"
+
+#, python-format
+msgid "EPG time: %+d h"
+msgstr "Orario EPG: %+d h"
+
+msgid "EPG time: automatic"
+msgstr "Orario EPG: automatico"
+
+msgid "Edit address, username and password"
+msgstr "Modifica indirizzo, utente e password"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Enter the parental PIN"
+msgstr "Inserisci il PIN parentale"
+
+#, python-format
+msgid "Episode %d"
+msgstr "Episodio %d"
+
+msgid "Error"
+msgstr "Errore"
+
+#, python-format
+msgid "Error while creating: %s"
+msgstr "Errore durante la creazione: %s"
+
+#, python-format
+msgid "Error: %s"
+msgstr "Errore: %s"
+
+#, python-format
+msgid "Every %s hours"
+msgstr "Ogni %s ore"
+
+msgid "Every 6 hours"
+msgstr "Ogni 6 ore"
+
+#, python-format
+msgid "Every day at %s"
+msgstr "Ogni giorno alle %s"
+
+msgid "Every day at a fixed time"
+msgstr "Ogni giorno a un'ora fissa"
+
+msgid "Every few hours"
+msgstr "Ogni tot ore"
+
+msgid "Every hour"
+msgstr "Ogni ora"
+
+msgid "Exit"
+msgstr "Esci"
+
+msgid "Expired"
+msgstr "Scaduto"
+
+msgid "Expires"
+msgstr "Scadenza"
+
+#, python-format
+msgid "Expires %s"
+msgstr "Scade %s"
+
+msgid "Favorite"
+msgstr "Preferito"
+
+msgid "Favorites"
+msgstr "Preferiti"
+
+#, python-format
+msgid "Favorites in the bouquet: %s"
+msgstr "Preferiti nel bouquet: %s"
+
+msgid "Files"
+msgstr "File"
+
+msgid "First enable parental control and choose a PIN in Settings."
+msgstr "Prima attiva il controllo parentale e scegli un PIN in Impostazioni."
+
+msgid "Folder of playlist.txt"
+msgstr "Cartella di playlist.txt"
+
+msgid ""
+"Folder with playlist.txt (servers added from the plugin) and the other .txt lists, e.g. "
+"xclink.txt of XC. OK: choose the folder."
+msgstr ""
+"Cartella con playlist.txt (i server aggiunti dal plugin) e gli altri elenchi .txt, es. xclink.txt"
+" di XC. OK: scegli la cartella."
+
+#, python-format
+msgid "Folder: %s"
+msgstr "Cartella: %s"
+
+msgid "Format:"
+msgstr "Formato:"
+
+msgid "Fri"
+msgstr "Ven"
+
+msgid "Full EPG guide in the lists and in the player"
+msgstr "Guida EPG completa nelle liste e nel player"
+
+msgid ""
+"GREEN or OK: play   YELLOW: favorite   BLUE: trailer (needs yt-dlp)\n"
+"MENU: add the movie, the episode or the whole season to the downloads\n"
+"\n"
+"Series: Left/Right switches between seasons and episodes. ▶ 12 min on an episode = you stopped "
+"there."
+msgstr ""
+"VERDE o OK: guarda   GIALLO: preferito   BLU: trailer (serve yt-dlp)\n"
+"MENU: aggiungi ai download il film, l'episodio o la stagione intera\n"
+"\n"
+"Serie: Sinistra/Destra passa tra stagioni ed episodi. ▶ 12 min su un episodio = ti eri fermato lì."
+
+msgid "GREEN: create/update the XC Diamond bouquet"
+msgstr "VERDE: crea/aggiorna il bouquet XC Diamond"
+
+msgid "Getting started"
+msgstr "Per iniziare"
+
+#, python-format
+msgid "Guide for EPGImporter: %s"
+msgstr "Guida per EPGImporter: %s"
+
+#, python-format
+msgid ""
+"Guide: %d channels linked.\n"
+"In EPGImporter enable the source “XC Diamond”."
+msgstr ""
+"Guida: %d canali collegati.\n"
+"In EPGImporter attiva la sorgente “XC Diamond”."
+
+msgid "Guide: in EPGImporter enable the source"
+msgstr "Guida: in EPGImporter attiva la sorgente"
+
+msgid "Help"
+msgstr "Aiuto"
+
+msgid "Home"
+msgstr "Home"
+
+msgid ""
+"Home > Bouquets: OK ticks the categories, GREEN creates the XC Diamond bouquet (one sub-bouquet "
+"per category) in the TV list. BLUE removes it.\n"
+"\n"
+"MENU: position in the TV list (top, bottom, leave where it is) and automatic update (every day at"
+" a time or every few hours).\n"
+"\n"
+"Guide: in EPGImporter enable the source “XC Diamond” and start the import."
+msgstr ""
+"Home > Bouquet: OK spunta le categorie, VERDE crea il bouquet XC Diamond (un sotto-bouquet per "
+"categoria) nella lista TV. BLU lo toglie.\n"
+"\n"
+"MENU: posizione nella lista TV (in cima, in fondo, lascia dov'è) e aggiornamento automatico (ogni"
+" giorno a un'ora o ogni tot ore).\n"
+"\n"
+"Guida: in EPGImporter attiva la sorgente “XC Diamond” e avvia l'importazione."
+
+msgid ""
+"Home > Catchup shows only the categories and channels the server keeps in the archive (the number"
+" of days is on the right).\n"
+"\n"
+"OK on a channel: days and programmes. Bright programmes are in the archive and play with OK; dim "
+"ones are not recorded.\n"
+"\n"
+"From the channel list: MENU on a channel with archive."
+msgstr ""
+"Home > Catchup mostra solo le categorie e i canali che il server tiene in archivio (a destra i "
+"giorni).\n"
+"\n"
+"OK su un canale: giorni e programmi. I programmi in chiaro sono in archivio e si guardano con OK;"
+" quelli spenti non sono registrati.\n"
+"\n"
+"Dalla lista canali: MENU su un canale con archivio."
+
+msgid "INFO: details   1/3: ±1 min   4/6: ±5 min   7/9: ±10 min   EXIT: exit"
+msgstr "INFO: scheda   1/3: ±1 min   4/6: ±5 min   7/9: ±10 min   EXIT: esci"
+
+msgid ""
+"INFO: details panel (channels: guide)   EXIT: close\n"
+"Channels: CH+/CH- or Up/Down change channel. If the stream stops, the player reconnects by "
+"itself.\n"
+"Movies and episodes: 1/3 = 1 minute back/forward, 4/6 = 5 minutes, 7/9 = 10 minutes. When you "
+"close, the position is saved: next time you can resume from there."
+msgstr ""
+"INFO: pannello con la scheda (canali: guida)   EXIT: chiudi\n"
+"Canali: CH+/CH- o Su/Giù cambiano canale. Se lo stream si ferma, il player si ricollega da solo.\n"
+"Film ed episodi: 1/3 = 1 minuto indietro/avanti, 4/6 = 5 minuti, 7/9 = 10 minuti. Quando chiudi "
+"la posizione viene salvata: la volta dopo puoi riprendere da lì."
+
+msgid "INFO: guide   CH+/CH- or ▲▼: channel   EXIT: exit"
+msgstr "INFO: guida   CH+/CH- o ▲▼: canale   EXIT: esci"
+
+msgid "IPTV server"
+msgstr "Server IPTV"
+
+#, python-format
+msgid "In %d hours"
+msgstr "Tra %d ore"
+
+msgid ""
+"In a movie or series page press MENU > Add to downloads: the title goes into the panel (Home > "
+"Downloads) and you decide there.\n"
+"\n"
+"GREEN: download now / stop / play when completed\n"
+"YELLOW: schedule (at night or in a few hours)\n"
+"BLUE: remove from the list (also the file, if you want)\n"
+"MENU: download all, stop all, clear completed, folder\n"
+"\n"
+"One download at a time, also with the plugin closed. A stopped download restarts where it stopped."
+msgstr ""
+"Nella scheda di un film o di una serie premi MENU > Aggiungi ai download: il titolo va nel "
+"pannello (Home > Download) e lì decidi tu.\n"
+"\n"
+"VERDE: scarica adesso / ferma / guarda quando è completato\n"
+"GIALLO: programma (di notte o tra qualche ora)\n"
+"BLU: togli dalla lista (anche il file, se vuoi)\n"
+"MENU: scarica tutti, ferma tutti, togli i completati, cartella\n"
+"\n"
+"Un download alla volta, anche a plugin chiuso. Un download fermato riparte da dove era arrivato."
+
+msgid "In the list"
+msgstr "In lista"
+
+msgid "Info"
+msgstr "Info"
+
+#, python-format
+msgid "Install %s"
+msgstr "Installa %s"
+
+#, python-format
+msgid ""
+"Install XC Diamond %s?\n"
+"The GUI restarts at the end."
+msgstr ""
+"Installare XC Diamond %s?\n"
+"Alla fine si riavvia l'interfaccia."
+
+#, python-format
+msgid "Installed: %s"
+msgstr "Installata: %s"
+
+msgid "Installing..."
+msgstr "Installo..."
+
+msgid "Invalid reply from the server"
+msgstr "Risposta non valida dal server"
+
+msgid "LIVE CHANNELS"
+msgstr "CANALI LIVE"
+
+msgid "Last bouquet created:"
+msgstr "Ultimo bouquet creato:"
+
+msgid "Leave where it is"
+msgstr "Lascia dov'è"
+
+msgid "Leave where it is (if you move it by hand)"
+msgstr "Lascia dov'è (se lo sposti a mano)"
+
+#, python-format
+msgid ""
+"Left: categories. Right: titles. Stopping half a second on a category opens it.\n"
+"\n"
+"OK: details (channels: play)   GREEN: play\n"
+"YELLOW: search in this category   TEXT: search everywhere\n"
+"BLUE: add to / remove from favorites\n"
+"MENU: sort the list, protect a category with the PIN, catchup of a channel, add a movie to the "
+"downloads, remove from Continue watching\n"
+"CH+ / CH-: page up / down\n"
+"7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n"
+"\n"
+"♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you "
+"stopped there."
+msgstr ""
+"A sinistra le categorie, a destra i titoli. Fermandoti mezzo secondo su una categoria si apre da "
+"sola.\n"
+"\n"
+"OK: scheda (canali: guarda)   VERDE: guarda\n"
+"GIALLO: cerca in questa categoria   TEXT: cerca ovunque\n"
+"BLU: aggiungi/togli dai preferiti\n"
+"MENU: ordina la lista, proteggi una categoria con il PIN, catchup di un canale, aggiungi un film "
+"ai download, togli da Continua a guardare\n"
+"CH+ / CH-: pagina su / giù\n"
+"7 / 8 / 9: orario EPG un'ora indietro / automatico / un'ora avanti (canali)\n"
+"\n"
+"♥ Preferiti e ▶ Continua a guardare sono in cima alle categorie. ▶ 43% su un titolo vuol dire che"
+" ti eri fermato lì."
+
+msgid "License server unreachable"
+msgstr "Server licenze non raggiungibile"
+
+msgid "Lists: live, movies, series"
+msgstr "Liste: live, film, serie"
+
+#, python-format
+msgid ""
+"Live  •  Movies  •  TV series\n"
+"TMDB details  •  v%s"
+msgstr ""
+"Live  •  Film  •  Serie TV\n"
+"schede TMDB  •  v%s"
+
+msgid "Live channel format"
+msgstr "Formato canali live"
+
+msgid "Live channel order"
+msgstr "Ordine canali live"
+
+msgid "Live channels"
+msgstr "Canali Live"
+
+msgid "Live channels, movies and series from Xtream servers, with TMDB details"
+msgstr "Canali live, film e serie dai server Xtream, con schede TMDB"
+
+msgid "Loading categories..."
+msgstr "Caricamento categorie..."
+
+msgid "Loading details..."
+msgstr "Caricamento scheda..."
+
+msgid "Loading the archive..."
+msgstr "Carico l'archivio..."
+
+msgid "Loading the channels with archive..."
+msgstr "Carico i canali con archivio..."
+
+msgid "Loading the guide..."
+msgstr "Caricamento guida..."
+
+msgid "Loading..."
+msgstr "Caricamento..."
+
+msgid "Looking up the details..."
+msgstr "Cerco la scheda..."
+
+msgid "MENU: position and automatic update"
+msgstr "MENU: posizione e aggiornamento automatico"
+
+msgid "MOVIES"
+msgstr "FILM"
+
+msgid "Manually only (YELLOW)"
+msgstr "Solo a mano (GIALLO)"
+
+msgid "Message"
+msgstr "Messaggio"
+
+msgid "Mon"
+msgstr "Lun"
+
+msgid ""
+"Movie and series details: TMDB (themoviedb.org).\n"
+"This product uses the TMDB API but is not\n"
+"endorsed or certified by TMDB.\n"
+"No lists included: servers and accounts\n"
+"are entered by the user."
+msgstr ""
+"Schede film e serie: TMDB (themoviedb.org).\n"
+"Questo prodotto usa l'API di TMDB ma non è\n"
+"approvato né certificato da TMDB.\n"
+"Nessuna lista inclusa: server e account\n"
+"li inserisce l'utente."
+
+msgid "Movie and series pages"
+msgstr "Schede di film e serie"
+
+msgid "Movie order"
+msgstr "Ordine film"
+
+msgid "Movies"
+msgstr "Film"
+
+msgid "New search..."
+msgstr "Nuova ricerca..."
+
+#, python-format
+msgid "New version: %s"
+msgstr "Nuova versione: %s"
+
+msgid "Next"
+msgstr "Dopo"
+
+msgid "Next state"
+msgstr "Stato successivo"
+
+#, python-format
+msgid "Next update: %s"
+msgstr "Prossimo aggiornamento: %s"
+
+msgid "Next:"
+msgstr "Dopo:"
+
+msgid "No bouquet created."
+msgstr "Nessun bouquet creato."
+
+#, python-format
+msgid ""
+"No channel with catchup (archive) on this server.\n"
+"\n"
+"Checked: %d live channels of %s\n"
+"Only the server in use is checked: choose another one in Servers."
+msgstr ""
+"Nessun canale con catchup (archivio) su questo server.\n"
+"\n"
+"Controllati: %d canali live di %s\n"
+"Viene controllato solo il server in uso: scegline un altro in Server."
+
+msgid ""
+"No check done yet.\n"
+"GREEN: check now."
+msgstr ""
+"Nessun controllo fatto.\n"
+"VERDE: controlla adesso."
+
+msgid "No content"
+msgstr "Nessun contenuto"
+
+msgid ""
+"No downloads.\n"
+"\n"
+"In a movie or series page press MENU\n"
+"and choose “Add to downloads”."
+msgstr ""
+"Nessun download.\n"
+"\n"
+"Nella scheda di un film o di una serie premi MENU\n"
+"e scegli “Aggiungi ai download”."
+
+msgid "No episodes"
+msgstr "Nessun episodio"
+
+msgid "No guide for this channel."
+msgstr "Guida non disponibile per questo canale."
+
+msgid "No results"
+msgstr "Nessun risultato"
+
+#, python-format
+msgid "No results for “%s”"
+msgstr "Nessun risultato per “%s”"
+
+#, python-format
+msgid ""
+"No server configured.\n"
+"\n"
+"Choose Servers in the menu,\n"
+"or write it in the file\n"
+"%s"
+msgstr ""
+"Nessun server configurato.\n"
+"\n"
+"Scegli Server nel menu,\n"
+"oppure scrivilo nel file\n"
+"%s"
+
+#, python-format
+msgid ""
+"No servers in %s\n"
+"\n"
+"MENU: add a server with the remote,\n"
+"or write one per line in %s\n"
+"and press BLUE to reload."
+msgstr ""
+"Nessun server in %s\n"
+"\n"
+"MENU: aggiungi un server con il telecomando,\n"
+"oppure scrivine uno per riga in %s\n"
+"e premi BLU per ricaricare."
+
+#, python-format
+msgid ""
+"No version published on GitHub yet.\n"
+"\n"
+"You have %s."
+msgstr ""
+"Su GitHub non c'è ancora una versione pubblicata.\n"
+"\n"
+"Hai la %s."
+
+msgid "Not in the archive."
+msgstr "Non in archivio."
+
+msgid "Now (after the current one)"
+msgstr "Adesso (dopo quello in corso)"
+
+msgid "OK: choose the categories"
+msgstr "OK: scegli le categorie"
+
+msgid "OK: continue   MENU: remove from the list"
+msgstr "OK: continua   MENU: togli dalla lista"
+
+#, python-format
+msgid "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a server from %s"
+msgstr "OK: tastiera per i campi di testo.  Sinistra/Destra: cambia valore.  BLU: scegli un server da %s"
+
+msgid "Off"
+msgstr "Spento"
+
+msgid "Offer to resume movies and episodes"
+msgstr "Chiedi di riprendere film ed episodi"
+
+msgid "On air:"
+msgstr "In onda:"
+
+msgid "Once a day"
+msgstr "Una volta al giorno"
+
+msgid ""
+"Once a day it checks GitHub (OwnerPlugins/XCDiamond) for a new version. Install it from Home > "
+"Info."
+msgstr ""
+"Una volta al giorno controlla su GitHub (OwnerPlugins/XCDiamond) se c'è una versione nuova. Si "
+"installa da Home > Info."
+
+msgid "Open"
+msgstr "Apri"
+
+msgid ""
+"Order the lists open with. It can also be changed from the list with the MENU key (and is "
+"remembered)."
+msgstr ""
+"Ordine con cui si aprono le liste. Si cambia anche dalla lista con il tasto MENU (e viene "
+"ricordato)."
+
+msgid "Original title:"
+msgstr "Titolo originale:"
+
+msgid "Other channels"
+msgstr "Altri canali"
+
+msgid "PIN for the settings"
+msgstr "PIN per le impostazioni"
+
+msgid "PIN too easy (0000, 1234...): choose another one."
+msgstr "PIN troppo facile (0000, 1234...): scegline un altro."
+
+msgid "Page down"
+msgstr "Pagina giù"
+
+msgid "Page up"
+msgstr "Pagina su"
+
+msgid "Parental PIN (4 digits)"
+msgstr "PIN parentale (4 cifre)"
+
+msgid "Parental control"
+msgstr "Controllo parentale"
+
+msgid "Password"
+msgstr "Password"
+
+msgid "Password: at least 6 characters"
+msgstr "Password: almeno 6 caratteri"
+
+msgid "Play"
+msgstr "Riproduci"
+
+msgid "Play next episode automatically"
+msgstr "Episodio successivo automatico"
+
+msgid "Player"
+msgstr "Player"
+
+msgid "Playlist folder"
+msgstr "Cartella playlist"
+
+msgid "Playlist folder (playlist.txt)"
+msgstr "Cartella della playlist (playlist.txt)"
+
+msgid "Please wait..."
+msgstr "Attendi..."
+
+msgid "Plot not available."
+msgstr "Trama non disponibile."
+
+msgid "Position in the TV list"
+msgstr "Posizione nella lista TV"
+
+#, python-format
+msgid "Position in the list: %s"
+msgstr "Posizione nella lista: %s"
+
+msgid "Position of the XC Diamond bouquet"
+msgstr "Posizione del bouquet XC Diamond"
+
+msgid "Preparing the bouquets..."
+msgstr "Preparo i bouquet..."
+
+msgid "Preparing the update..."
+msgstr "Preparo l'aggiornamento..."
+
+msgid "Protect this category with the PIN"
+msgstr "Proteggi questa categoria con PIN"
+
+msgid "Protected category: press OK and enter the PIN"
+msgstr "Categoria protetta: premi OK e inserisci il PIN"
+
+msgid "Provider header"
+msgstr "Intestazione del provider"
+
+msgid "Receiver model"
+msgstr "Modello box"
+
+msgid "Recently added"
+msgstr "Ultimi inseriti"
+
+msgid "Refresh"
+msgstr "Aggiorna"
+
+msgid "Register"
+msgstr "Registra"
+
+msgid "Registered"
+msgstr "Registrato il"
+
+msgid "Registration"
+msgstr "Registrazione"
+
+#, python-format
+msgid ""
+"Registration received.\n"
+"\n"
+"The box will be activated by the developer%s.\n"
+"\n"
+"This screen checks again by itself every 30 seconds; GREEN checks now.\n"
+"\n"
+"%s"
+msgstr ""
+"Registrazione ricevuta.\n"
+"\n"
+"Il box verrà attivato dallo sviluppatore%s.\n"
+"\n"
+"Questa schermata ricontrolla da sola ogni 30 secondi; VERDE controlla subito.\n"
+"\n"
+"%s"
+
+msgid "Relevance"
+msgstr "Pertinenza"
+
+msgid "Reload files"
+msgstr "Ricarica file"
+
+msgid "Remove"
+msgstr "Togli"
+
+msgid "Remove all XC Diamond bouquets and the EPGImporter guide?"
+msgstr "Togliere tutti i bouquet XC Diamond e la guida EPGImporter?"
+
+msgid "Remove bouquets"
+msgstr "Rimuovi bouquet"
+
+msgid "Remove completed from the list"
+msgstr "Togli dalla lista quelli completati"
+
+msgid "Remove from Continue watching"
+msgstr "Togli da Continua a guardare"
+
+msgid "Remove from the list"
+msgstr "Togli dalla lista"
+
+msgid "Remove from the list and delete the file"
+msgstr "Togli dalla lista e cancella il file"
+
+msgid "Remove the PIN protection"
+msgstr "Togli la protezione PIN"
+
+#, python-format
+msgid "Remove the server %s from %s?"
+msgstr "Togliere il server %s da %s?"
+
+msgid "Removed from favorites"
+msgstr "Tolto dai preferiti"
+
+msgid "Rename"
+msgstr "Rinomina"
+
+#, python-format
+msgid "Required field: %s"
+msgstr "Campo obbligatorio: %s"
+
+#, python-format
+msgid "Resume from %s?"
+msgstr "Riprendere da %s?"
+
+msgid "Sat"
+msgstr "Sab"
+
+msgid "Save"
+msgstr "Salva"
+
+#, python-format
+msgid "Saving to: %s"
+msgstr "Salvo in: %s"
+
+msgid "Schedule"
+msgstr "Programma"
+
+msgid "Scheduled"
+msgstr "Programmato"
+
+msgid "Search"
+msgstr "Cerca"
+
+msgid "Search channels, movies and series"
+msgstr "Cerca in canali, film e serie"
+
+msgid "Search everywhere, favorites, resume, parental control with PIN"
+msgstr "Ricerca ovunque, preferiti, ripresa, controllo parentale con PIN"
+
+msgid "Search in the title"
+msgstr "Cerca nel titolo"
+
+msgid "Searching"
+msgstr "Ricerca in corso"
+
+#, python-format
+msgid "Season %d"
+msgstr "Stagione %d"
+
+msgid "Series hidden inside movie lists are grouped by season"
+msgstr "Le serie messe dentro le liste film vengono raggruppate per stagione"
+
+msgid "Series order"
+msgstr "Ordine serie"
+
+msgid "Server"
+msgstr "Server"
+
+msgid "Server address (e.g. http://myserver.com:8080) or full get.php link"
+msgstr "Indirizzo del server (es. http://mioserver.com:8080) o link get.php completo"
+
+msgid "Server address, e.g. http://myserver.com:8080  (for testing: http://PC-IP:8080)"
+msgstr "Indirizzo del server, es. http://mioserver.com:8080  (per provare: http://IP-del-PC:8080)"
+
+msgid "Server from file"
+msgstr "Server dal file"
+
+msgid "Server list with background checks; updates from GitHub"
+msgstr "Lista server con verifica in background; aggiornamenti da GitHub"
+
+msgid "Server name"
+msgstr "Nome del server"
+
+msgid "Server name (optional)"
+msgstr "Nome del server (facoltativo)"
+
+msgid "Server not configured"
+msgstr "Server non configurato"
+
+msgid "Server unreachable"
+msgstr "Server non raggiungibile"
+
+#, python-format
+msgid "Server unreachable: %s"
+msgstr "Server non raggiungibile: %s"
+
+msgid "Servers"
+msgstr "Server"
+
+msgid ""
+"Servers block accounts that make too many requests or use more connections than allowed.\n"
+"\n"
+"XC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two "
+"minutes when the server says “too many requests”.\n"
+"\n"
+"With a one-connection account: watching pauses the running download (it restarts when you close "
+"the player), and scheduled downloads wait while the TV shows a channel of the same server."
+msgstr ""
+"I server bloccano gli account che fanno troppe richieste o usano più connessioni di quelle "
+"permesse.\n"
+"\n"
+"XC Diamond chiede una cosa alla volta per server, tiene le risposte per un po' e si ferma due "
+"minuti quando il server dice “troppe richieste”.\n"
+"\n"
+"Con un account a una connessione: guardare mette in pausa il download in corso (riparte quando "
+"chiudi il player), e i download programmati aspettano finché la TV mostra un canale dello stesso "
+"server."
+
+msgid "Settings"
+msgstr "Impostazioni"
+
+msgid ""
+"Settings > Parental control and a 4-digit PIN.\n"
+"\n"
+"Adult categories are locked by themselves; others with MENU on the category. The PIN is asked "
+"once, until you close the plugin. With parental control on, the settings ask for the PIN too."
+msgstr ""
+"Impostazioni > Controllo parentale e un PIN di 4 cifre.\n"
+"\n"
+"Le categorie per adulti si bloccano da sole; le altre con MENU sulla categoria. Il PIN si chiede "
+"una volta, finché non chiudi il plugin. Con il controllo attivo, anche le impostazioni chiedono "
+"il PIN."
+
+msgid "Signal lost: reconnecting..."
+msgstr "Segnale perso: mi ricollego..."
+
+msgid "Sort by"
+msgstr "Ordina per"
+
+msgid "Sort the list..."
+msgstr "Ordina la lista..."
+
+msgid "Specials"
+msgstr "Speciali"
+
+#, python-format
+msgid "Starts %s"
+msgstr "Parte %s"
+
+msgid "Status"
+msgstr "Stato"
+
+msgid "Stop"
+msgstr "Ferma"
+
+msgid "Stop all"
+msgstr "Ferma tutti"
+
+msgid "Stopped"
+msgstr "Fermato"
+
+#, python-format
+msgid "Stopped at %d min"
+msgstr "Fermato a %d min"
+
+msgid "Sun"
+msgstr "Dom"
+
+msgid "TMDB details language"
+msgstr "Lingua schede TMDB"
+
+msgid "TMDB has no trailer for this title."
+msgstr "TMDB non ha un trailer per questo titolo."
+
+msgid "TMDB key"
+msgstr "Chiave TMDB"
+
+msgid "TMDB rating"
+msgstr "Voto TMDB"
+
+msgid "TV series"
+msgstr "Serie TV"
+
+msgid "Tell me about new versions"
+msgstr "Avvisami delle nuove versioni"
+
+msgid "Test connection"
+msgstr "Prova connessione"
+
+msgid "Testing the connection..."
+msgstr "Provo la connessione..."
+
+msgid "The PIN must have 4 digits."
+msgstr "Il PIN deve avere 4 cifre."
+
+msgid ""
+"The categories for the bouquets are chosen in Home > Bouquets. The automatic update works while "
+"the receiver is on."
+msgstr ""
+"Le categorie da mettere nei bouquet si scelgono da Home > Bouquet. L'aggiornamento automatico "
+"funziona con il decoder acceso."
+
+msgid "The channel keeps stopping: try another channel or the m3u8 format in Settings."
+msgstr "Il canale continua a fermarsi: prova un altro canale o il formato m3u8 in Impostazioni."
+
+msgid ""
+"The download in progress is paused: your account allows only one connection. It restarts when you"
+" close the player."
+msgstr ""
+"Il download in corso è in pausa: il tuo account permette una sola connessione. Riparte quando "
+"chiudi il player."
+
+msgid "The download in progress keeps its folder; the next ones use the new one."
+msgstr "Il download in corso resta nella sua cartella; i prossimi usano quella nuova."
+
+msgid "The first time it downloads the full server lists:"
+msgstr "La prima volta scarica le liste complete del server:"
+
+msgid ""
+"The key built into XC Diamond is already set. You can replace it with your own free key from "
+"themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
+msgstr ""
+"La chiave inclusa in XC Diamond è già impostata. Puoi sostituirla con la tua chiave gratuita di "
+"themoviedb.org, oppure svuotarla e scrivere la tua in /etc/enigma2/xc/tmdb.txt"
+
+msgid ""
+"The license server cannot be reached.\n"
+"Check the internet connection.\n"
+"\n"
+"GREEN: try again"
+msgstr ""
+"Il server licenze non risponde.\n"
+"Controlla la connessione internet.\n"
+"\n"
+"VERDE: riprova"
+
+msgid ""
+"The license server sent an unexpected reply.\n"
+"\n"
+"GREEN: try again"
+msgstr ""
+"Il server licenze ha dato una risposta inattesa.\n"
+"\n"
+"VERDE: riprova"
+
+#, python-format
+msgid "The server asked to slow down: try again in %d seconds."
+msgstr "Il server chiede di rallentare: riprova tra %d secondi."
+
+msgid "The server has no archive for this channel."
+msgstr "Il server non ha l'archivio di questo canale."
+
+#, python-format
+msgid "The server is no longer in the file %s"
+msgstr "Il server non è più nel file %s"
+
+#, python-format
+msgid ""
+"This MAC is registered, but the key saved on this box is missing or different (for example after "
+"reinstalling the image).\n"
+"\n"
+"Ask the developer to reset the registration of the MAC:\n"
+"%s\n"
+"\n"
+"%s"
+msgstr ""
+"Questo MAC è registrato, ma la chiave salvata su questo box manca o è diversa (per esempio dopo "
+"aver reinstallato l'immagine).\n"
+"\n"
+"Chiedi allo sviluppatore di azzerare la registrazione del MAC:\n"
+"%s\n"
+"\n"
+"%s"
+
+#, python-format
+msgid ""
+"This box has been blocked.\n"
+"\n"
+"For information:\n"
+"%s"
+msgstr ""
+"Questo box è stato bloccato.\n"
+"\n"
+"Per informazioni:\n"
+"%s"
+
+msgid ""
+"This box is authorized.\n"
+"\n"
+"OK: open XC Diamond"
+msgstr ""
+"Questo box è autorizzato.\n"
+"\n"
+"OK: apri XC Diamond"
+
+msgid "This does not look like an Xtream server"
+msgstr "Il server non sembra un server Xtream"
+
+msgid "This programme is not in the archive."
+msgstr "Questo programma non è in archivio."
+
+msgid "Thu"
+msgstr "Gio"
+
+msgid "Time zone"
+msgstr "Fuso orario"
+
+msgid ""
+"To use XC Diamond this box must be registered once.\n"
+"\n"
+"Up/Down: choose a field   OK: write it\n"
+"GREEN: send the registration\n"
+"\n"
+"* = optional. The password is sent encrypted."
+msgstr ""
+"Per usare XC Diamond questo box va registrato una volta.\n"
+"\n"
+"Su/Giù: scegli un campo   OK: scrivilo\n"
+"VERDE: invia la registrazione\n"
+"\n"
+"* = facoltativo. La password viene inviata cifrata."
+
+msgid "Today"
+msgstr "Oggi"
+
+msgid "Tomorrow"
+msgstr "Domani"
+
+msgid "Too many requests: the server asked to wait"
+msgstr "Troppe richieste: il server chiede di aspettare"
+
+msgid "Trailer"
+msgstr "Trailer"
+
+msgid "Trailer not available."
+msgstr "Trailer non disponibile."
+
+msgid "Trailer: please wait..."
+msgstr "Trailer: attendi..."
+
+msgid ""
+"Trailers need yt-dlp.\n"
+"\n"
+"From Telnet:\n"
+"opkg update && opkg install python3-yt-dlp"
+msgstr ""
+"Per vedere i trailer serve yt-dlp.\n"
+"\n"
+"Da Telnet:\n"
+"opkg update && opkg install python3-yt-dlp"
+
+msgid "Try again"
+msgstr "Riprova"
+
+msgid "Tue"
+msgstr "Mar"
+
+msgid "Unexpected reply"
+msgstr "Risposta inattesa"
+
+msgid "Unknown"
+msgstr "Sconosciuto"
+
+msgid "Unlimited"
+msgstr "Illimitato"
+
+msgid "Unreachable"
+msgstr "Non raggiungibile"
+
+msgid ""
+"Up/Down: choose   OK or GREEN: open\n"
+"YELLOW: refresh account and EPG guide\n"
+"BLUE: settings   RED: exit\n"
+"\n"
+"On the right: account state, expiry, connections in use, server time and EPG guide."
+msgstr ""
+"Su/Giù: scegli   OK o VERDE: apri\n"
+"GIALLO: aggiorna account e guida EPG\n"
+"BLU: impostazioni   ROSSO: esci\n"
+"\n"
+"A destra: stato dell'account, scadenza, connessioni in uso, ora del server e guida EPG."
+
+#, python-format
+msgid ""
+"Update failed:\n"
+"%s\n"
+"\n"
+"The installed plugin was not touched."
+msgstr ""
+"Aggiornamento non riuscito:\n"
+"%s\n"
+"\n"
+"Il plugin installato non è stato toccato."
+
+msgid "Updates"
+msgstr "Aggiornamenti"
+
+msgid "Use this one"
+msgstr "Usa questo"
+
+#, python-format
+msgid "User %s"
+msgstr "Utente %s"
+
+msgid "Username"
+msgstr "Username"
+
+msgid "Username: at least 3 characters"
+msgstr "Username: almeno 3 caratteri"
+
+#, python-format
+msgid "Version %s"
+msgstr "Versione %s"
+
+#, python-format
+msgid "Version %s installed."
+msgstr "Installata la versione %s."
+
+msgid "Video player"
+msgstr "Lettore video"
+
+msgid "Waiting for approval"
+msgstr "In attesa di approvazione"
+
+msgid "Waiting for the current download"
+msgstr "In attesa del download in corso"
+
+msgid "Waiting: the only connection of the account is in use (TV)"
+msgstr "In attesa: l'unica connessione dell'account è in uso (TV)"
+
+msgid "Wed"
+msgstr "Mer"
+
+msgid "What's new"
+msgstr "Novità"
+
+msgid "When to download"
+msgstr "Quando scaricare"
+
+msgid ""
+"Where the download panel saves movies and episodes. Empty = /media/hdd/movie. OK: choose the "
+"folder."
+msgstr "Dove il pannello download salva film ed episodi. Vuoto = /media/hdd/movie. OK: scegli la cartella."
+
+msgid "Wrong PIN."
+msgstr "PIN errato."
+
+msgid "Wrong credentials"
+msgstr "Credenziali errate"
+
+msgid "Wrong username or password"
+msgstr "Utente o password errati"
+
+#, python-format
+msgid ""
+"XC Diamond %s installed.\n"
+"Restart the GUI now?"
+msgstr ""
+"XC Diamond %s installato.\n"
+"Riavviare ora l'interfaccia?"
+
+#, python-format
+msgid ""
+"XC Diamond %s is available.\n"
+"Open XC Diamond → Info to install it."
+msgstr ""
+"XC Diamond %s disponibile.\n"
+"Apri XC Diamond → Info per installarlo."
+
+#, python-format
+msgid "XC Diamond bouquet created: %d lists, %d items."
+msgstr "Bouquet XC Diamond creato: %d liste, %d contenuti."
+
+#, python-format
+msgid "XC Diamond bouquets removed (%d files). The other bouquets were not touched."
+msgstr "Bouquet XC Diamond rimossi (%d file). Gli altri bouquet non sono stati toccati."
+
+msgid "Xtream IPTV with TMDB details"
+msgstr "IPTV Xtream con schede TMDB"
+
+msgid "YELLOW: install"
+msgstr "GIALLO: installa"
+
+msgid "Year (newest)"
+msgstr "Anno (più recenti)"
+
+msgid "Yesterday"
+msgstr "Ieri"
+
+#, python-format
+msgid "You have the latest version (%s)."
+msgstr "Hai l'ultima versione (%s)."
+
+msgid "active"
+msgstr "attiva"
+
+msgid "built-in key"
+msgstr "chiave inclusa"
+
+#, python-format
+msgid "by %s"
+msgstr "di %s"
+
+#, python-format
+msgid "checked %s"
+msgstr "verificati %s"
+
+#, python-format
+msgid "download interrupted at %d%%"
+msgstr "download interrotto al %d%%"
+
+msgid "downloading..."
+msgstr "download in corso..."
+
+msgid "empty download"
+msgstr "download vuoto"
+
+msgid "empty reply from GitHub"
+msgstr "risposta vuota da GitHub"
+
+#, python-format
+msgid "error: %s"
+msgstr "errore: %s"
+
+#, python-format
+msgid "every %s hours"
+msgstr "ogni %s ore"
+
+#, python-format
+msgid "every day at %s"
+msgstr "ogni giorno alle %s"
+
+msgid "in use"
+msgstr "in uso"
+
+msgid "invalid package address"
+msgstr "indirizzo del pacchetto non valido"
+
+msgid "invalid version.json"
+msgstr "version.json non valido"
+
+msgid "key not set"
+msgstr "chiave non impostata"
+
+#, python-format
+msgid "new %s"
+msgstr "nuova %s"
+
+msgid "no"
+msgstr "no"
+
+msgid "not downloaded yet"
+msgstr "non ancora scaricata"
+
+#, python-format
+msgid "not enough free space (%d MB free)"
+msgstr "spazio libero insufficiente (%d MB liberi)"
+
+msgid "off"
+msgstr "spento"
+
+msgid "on air"
+msgstr "in onda"
+
+#, python-format
+msgid "server time %s"
+msgstr "ora server %s"
+
+msgid "sha256 check failed: damaged or different package"
+msgstr "controllo sha256 non riuscito: pacchetto rovinato o diverso"
+
+#, python-format
+msgid "the package contains a misplaced file: %s"
+msgstr "il pacchetto contiene un file fuori posto: %s"
+
+msgid "the server has no full guide (using the per-channel one)"
+msgstr "il server non ha la guida completa (uso quella per canale)"
+
+#, python-format
+msgid "today %s"
+msgstr "oggi %s"
+
+#, python-format
+msgid "tomorrow %s"
+msgstr "domani %s"
+
+msgid "trial"
+msgstr "prova"
+
+msgid "unexpected package size"
+msgstr "dimensione del pacchetto inattesa"
+
+#, python-format
+msgid "unreadable package: %s"
+msgstr "pacchetto non leggibile: %s"
+
+msgid "updates are reserved for authorized boxes"
+msgstr "aggiornamento riservato ai box autorizzati"
+
+msgid "version.json without a version"
+msgstr "version.json senza versione"
+
+msgid "with many titles it takes a few seconds."
+msgstr "con molti titoli serve qualche secondo."
+
+msgid "yes"
+msgstr "sì"
+
+#, python-format
+msgid "yesterday %s"
+msgstr "ieri %s"
+
+msgid "your key"
+msgstr "chiave tua"
+
+msgid "“XC Diamond” and start the import."
+msgstr "“XC Diamond” e avvia l'importazione."
+

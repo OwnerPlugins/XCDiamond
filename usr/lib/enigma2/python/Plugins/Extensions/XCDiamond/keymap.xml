@@ -1,0 +1,29 @@
+<keymap>
+	<map context="XCDActions">
+		<key id="KEY_CHANNELUP" mapto="pageUp" flags="mr" />
+		<key id="KEY_CHANNELDOWN" mapto="pageDown" flags="mr" />
+		<key id="KEY_INFO" mapto="info" flags="m" />
+		<key id="KEY_EPG" mapto="info" flags="m" />
+		<key id="KEY_TEXT" mapto="search" flags="m" />
+		<key id="KEY_MENU" mapto="menu" flags="m" />
+		<key id="KEY_HELP" mapto="help" flags="m" />
+	</map>
+	<map context="XCDPlayerActions">
+		<key id="KEY_CHANNELUP" mapto="nextChannel" flags="m" />
+		<key id="KEY_CHANNELDOWN" mapto="prevChannel" flags="m" />
+		<key id="KEY_UP" mapto="nextChannel" flags="m" />
+		<key id="KEY_DOWN" mapto="prevChannel" flags="m" />
+		<key id="KEY_NEXT" mapto="nextChannel" flags="m" />
+		<key id="KEY_PREVIOUS" mapto="prevChannel" flags="m" />
+		<key id="KEY_INFO" mapto="info" flags="m" />
+		<key id="KEY_EXIT" mapto="leave" flags="m" />
+		<key id="KEY_HELP" mapto="help" flags="m" />
+		<key id="KEY_STOP" mapto="leave" flags="m" />
+		<key id="KEY_1" mapto="back1" flags="m" />
+		<key id="KEY_3" mapto="fwd1" flags="m" />
+		<key id="KEY_4" mapto="back5" flags="m" />
+		<key id="KEY_6" mapto="fwd5" flags="m" />
+		<key id="KEY_7" mapto="back10" flags="m" />
+		<key id="KEY_9" mapto="fwd10" flags="m" />
+	</map>
+</keymap>

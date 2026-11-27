@@ -1,0 +1,50 @@
+#!/bin/sh
+set -e  # Exit on error
+
+LOG_FILE="/var/log/xcdiamond_install.log"
+PLUGIN_PATH="/usr/lib/enigma2/python/Plugins/Extensions/XCDiamond"
+
+{
+echo "=== XCDiamond Post-Installation Script ==="
+echo "Date: $(date)"
+echo ""
+
+# Verify installation
+if [ ! -d "$PLUGIN_PATH" ]; then
+    echo "Error: Plugin not installed correctly" >&2
+    exit 1
+fi
+
+echo "Plugin installed successfully"
+
+# Set proper permissions
+echo "Setting file permissions..."
+chmod -R 755 "$PLUGIN_PATH"
+find "$PLUGIN_PATH" -name "*.py" -exec chmod 644 {} \; 2>/dev/null || true
+
+# Data folder (servers, settings, favorites...) shared with the old XC
+mkdir -p /etc/enigma2/xc 2>/dev/null || true
+
+# Precompile the entry point (best effort)
+if python -c "import sys; print(sys.version_info[0])" 2>/dev/null | grep -q "3"; then
+    python -m py_compile "${PLUGIN_PATH}/plugin.py" 2>/dev/null || true
+else
+    python -m compileall -f "$PLUGIN_PATH" 2>/dev/null || true
+fi
+
+echo ""
+echo "*******************************************"
+echo "*           - Install finished -          *"
+echo "*                   ***                   *"
+echo "*      Restart Enigma2 GUI to complete    *"
+echo "*                                         *"
+echo "*              Commands to try:           *"
+echo "*        /etc/init.d/enigma2 restart      *"
+echo "*          systemctl restart enigma2      *"
+echo "*                                         *"
+echo "*                           by Lululla    *"
+echo "*******************************************"
+
+} | tee -a "$LOG_FILE"
+
+exit 0
