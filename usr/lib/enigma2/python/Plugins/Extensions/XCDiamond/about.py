@@ -13,11 +13,23 @@ from Components.Pixmap import Pixmap
 
 from . import _, core, updater
 from .net import run_async
-from .ui import (T, ImageLoader, scale_skin, footer, clock, new_timer, PLUGIN_DIR,
-                 BG, PANEL, TEXT, DIM, ACCENT, SEL, GOLD)
+from .ui import (
+    T,
+    ImageLoader,
+    scale_skin,
+    footer,
+    clock,
+    new_timer,
+    PLUGIN_DIR,
+    BG,
+    PANEL,
+    TEXT,
+    DIM,
+    ACCENT,
+    SEL,
+    GOLD)
 
 AUTHOR = u"Lululla (belfagor2005)"
-
 
 
 def N_(text):
@@ -60,7 +72,7 @@ class AboutScreen(Screen):
         <widget name="credits" position="1160,740" size="680,210" font="Regular;24" foregroundColor="%(dim)s" backgroundColor="%(panel)s" transparent="1" />
         %(footer)s
     </screen>""" % dict(bg=BG, panel=PANEL, text=TEXT, dim=DIM, accent=ACCENT, sel=SEL, gold=GOLD,
-                       clock=clock(y=28), footer=footer()))
+                        clock=clock(y=28), footer=footer()))
 
     def __init__(self, session, info=None):
         Screen.__init__(self, session)
@@ -72,14 +84,18 @@ class AboutScreen(Screen):
         self["logo"] = Pixmap()
         self.logo = ImageLoader(self, "logo", transparent=True)
         self["title"] = Label(T(u"%s  %s" % (core.PLUGIN_NAME, core.VERSION)))
-        self["subtitle"] = Label(T(_("by %s") % AUTHOR + u"\n" + updater.REPO_URL.replace("https://", "")))
+        self["subtitle"] = Label(
+            T(_("by %s") % AUTHOR + u"\n" + updater.REPO_URL.replace("https://", "")))
         self["changes"] = ScrollLabel(T(self._changes_text()))
         self["upd_title"] = Label(T(_("Updates")))
         self["qr_paypal"] = Pixmap()
         self["qr_kofi"] = Pixmap()
         self["lbl_paypal"] = Label("PayPal")
         self["lbl_kofi"] = Label("Ko-fi")
-        self.qr = [ImageLoader(self, "qr_paypal"), ImageLoader(self, "qr_kofi")]
+        self.qr = [
+            ImageLoader(
+                self, "qr_paypal"), ImageLoader(
+                self, "qr_kofi")]
         self["upd"] = Label("")
         self["credits"] = Label(T(
             _("Movie and series details: TMDB (themoviedb.org).\n"
@@ -107,7 +123,8 @@ class AboutScreen(Screen):
 
     def _start(self):
         self.logo.load(os.path.join(PLUGIN_DIR, "icons", "logo.png"))
-        self.qr_timer.start(400, True)           # one image at a time: the decoder is busy with the logo
+        # one image at a time: the decoder is busy with the logo
+        self.qr_timer.start(400, True)
         fresh = self.info and time.time() - self.info.get("checked", 0) < 3600
         if fresh:
             self._show_info()
@@ -137,15 +154,27 @@ class AboutScreen(Screen):
         if not info:
             self["upd"].setText(T(_("No check done yet.\nGREEN: check now.")))
             return self._set_yellow(u"")
-        when = time.strftime("%d/%m %H:%M", time.localtime(info.get("checked", 0)))
+        when = time.strftime(
+            "%d/%m %H:%M",
+            time.localtime(
+                info.get(
+                    "checked",
+                    0)))
         if updater.is_newer(info.get("version"), core.VERSION):
-            rows = [_("New version: %s") % info["version"] + (u"  (%s)" % info["date"] if info.get("date") else u""),
-                    _("Installed: %s") % core.VERSION, u""]
+            rows = [_("New version: %s") %
+                    info["version"] + (u"  (%s)" %
+                                       info["date"] if info.get("date") else u""), _("Installed: %s") %
+                    core.VERSION, u""]
             rows += [u"•  %s" % c for c in info.get("changes", [])[:6]]
             rows += [u"", _("YELLOW: install")]
             self._set_yellow(_("Install %s") % info["version"])
         else:
-            rows = [_("You have the latest version (%s).") % core.VERSION, u"", _("Checked on %s.") % when]
+            rows = [
+                _("You have the latest version (%s).") %
+                core.VERSION,
+                u"",
+                _("Checked on %s.") %
+                when]
             self._set_yellow(u"")
         self["upd"].setText(T(u"\n".join(rows)))
 
@@ -154,7 +183,8 @@ class AboutScreen(Screen):
             return
         self.busy = True
         self["upd"].setText(T(_("Checking GitHub...")))
-        run_async(updater.check, (core.VERSION,), callback=self._checked, errback=self._check_failed)
+        run_async(updater.check, (core.VERSION,),
+                  callback=self._checked, errback=self._check_failed)
 
     def _checked(self, info):
         self.busy = False
@@ -167,17 +197,21 @@ class AboutScreen(Screen):
         self.busy = False
         if self.alive:
             if "404" in u"%s" % err:
-                return self["upd"].setText(T(_("No version published on GitHub yet.\n\nYou have %s.") % core.VERSION))
-            self["upd"].setText(T(_("Check failed:\n%s\n\nTry again later (GREEN).") % err))
+                return self["upd"].setText(
+                    T(_("No version published on GitHub yet.\n\nYou have %s.") % core.VERSION))
+            self["upd"].setText(
+                T(_("Check failed:\n%s\n\nTry again later (GREEN).") % err))
 
     # ------------------------------------------------------------------
     def install(self):
         info = self.info
-        if self.busy or not info or not updater.is_newer(info.get("version"), core.VERSION):
+        if self.busy or not info or not updater.is_newer(
+                info.get("version"), core.VERSION):
             return
-        self.session.openWithCallback(self._confirmed, MessageBox,
-                                      T(_("Install XC Diamond %s?\nThe GUI restarts at the end.") % info["version"]),
-                                      MessageBox.TYPE_YESNO)
+        self.session.openWithCallback(
+            self._confirmed, MessageBox, T(
+                _("Install XC Diamond %s?\nThe GUI restarts at the end.") %
+                info["version"]), MessageBox.TYPE_YESNO)
 
     def _confirmed(self, yes):
         if not yes or not self.alive:
@@ -186,7 +220,8 @@ class AboutScreen(Screen):
         self.step = _("Preparing the update...")
         self._show_step()
         self.step_timer.start(300, False)
-        run_async(updater.install, (self.info, self._progress), callback=self._installed, errback=self._install_failed)
+        run_async(updater.install, (self.info, self._progress),
+                  callback=self._installed, errback=self._install_failed)
 
     def _progress(self, text):
         """Called from the thread: the timer shows it on screen."""
@@ -202,9 +237,10 @@ class AboutScreen(Screen):
         if not self.alive:
             return
         self["upd"].setText(T(_("Version %s installed.") % version))
-        self.session.openWithCallback(self._restart, MessageBox,
-                                      T(_("XC Diamond %s installed.\nRestart the GUI now?") % version),
-                                      MessageBox.TYPE_YESNO)
+        self.session.openWithCallback(
+            self._restart, MessageBox, T(
+                _("XC Diamond %s installed.\nRestart the GUI now?") %
+                version), MessageBox.TYPE_YESNO)
 
     def _restart(self, yes):
         if yes:
@@ -215,7 +251,8 @@ class AboutScreen(Screen):
         self.busy = False
         self.step_timer.stop()
         if self.alive:
-            self["upd"].setText(T(_("Update failed:\n%s\n\nThe installed plugin was not touched.") % err))
+            self["upd"].setText(
+                T(_("Update failed:\n%s\n\nThe installed plugin was not touched.") % err))
 
 
 # ----------------------------------------------------------------------
@@ -231,22 +268,30 @@ def start_auto_check(session):
     _auto["session"] = session
     if _auto["timer"] is None:
         _auto["timer"] = new_timer(_auto_check)
-    _auto["timer"].start(90 * 1000, True)          # after start, when the network is ready
+    # after start, when the network is ready
+    _auto["timer"].start(90 * 1000, True)
 
 
 def _auto_check():
     _auto["timer"].start(DAY_MS, True)
     if core.cfg.update_check.value:
-        run_async(updater.check, (core.VERSION,), callback=_auto_result, errback=lambda e: None)
+        run_async(updater.check, (core.VERSION,),
+                  callback=_auto_result, errback=lambda e: None)
 
 
 def _auto_result(info):
-    if not info or not info.get("newer") or _auto["notified"] == info["version"]:
+    if not info or not info.get(
+            "newer") or _auto["notified"] == info["version"]:
         return
     _auto["notified"] = info["version"]
     try:
         from Tools import Notifications
-        Notifications.AddPopup(T(_(u"XC Diamond %s is available.\nOpen XC Diamond \u2192 Info to install it.") % info["version"]),
-                               MessageBox.TYPE_INFO, 15, "XCDiamondUpdate")
+        Notifications.AddPopup(
+            T(
+                _(u"XC Diamond %s is available.\nOpen XC Diamond \u2192 Info to install it.") %
+                info["version"]),
+            MessageBox.TYPE_INFO,
+            15,
+            "XCDiamondUpdate")
     except Exception as e:
         print("[XCDiamond] update notice: %s" % e)

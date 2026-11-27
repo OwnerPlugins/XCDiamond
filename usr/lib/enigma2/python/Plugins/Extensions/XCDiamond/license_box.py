@@ -41,8 +41,21 @@ from Components.Label import Label
 from Components.Pixmap import Pixmap
 
 from . import _
-from .ui import (T, ImageLoader, scale_skin, footer, clock, new_timer, PLUGIN_DIR,
-                 BG, PANEL, TEXT, DIM, ACCENT, SEL, GOLD)
+from .ui import (
+    T,
+    ImageLoader,
+    scale_skin,
+    footer,
+    clock,
+    new_timer,
+    PLUGIN_DIR,
+    BG,
+    PANEL,
+    TEXT,
+    DIM,
+    ACCENT,
+    SEL,
+    GOLD)
 
 # ============================================================
 # SETTINGS
@@ -120,7 +133,8 @@ def call_server(data):
     """JSON POST to Apps Script. Returns a dict, or None on network errors."""
     data = dict(data, plugin=PLUGIN_ID, token=read_token())
     try:
-        req = Request(SERVER_URL, data=json.dumps(data).encode("utf-8"), headers={"Content-Type": "application/json"})
+        req = Request(SERVER_URL, data=json.dumps(data).encode(
+            "utf-8"), headers={"Content-Type": "application/json"})
         ctx = ssl.create_default_context()      # old CA lists on many boxes
         ctx.check_hostname = False
         ctx.verify_mode = ssl.CERT_NONE
@@ -141,7 +155,8 @@ def license_status(box_id):
 
 def protected_value(key, box_id=None):
     """Protected content from the "content" sheet, or None when not authorized."""
-    result = call_server({"op": "value", "box": box_id or read_box_id(), "name": key})
+    result = call_server(
+        {"op": "value", "box": box_id or read_box_id(), "name": key})
     if result and result.get("result") == "ok":
         return result.get("value")
     return None
@@ -166,7 +181,8 @@ def state_from_reply(result):
         return "register"
     if outcome == "wrong_token":
         return "wrong_token"
-    if outcome == "ok" and result.get("state") in ("pending", "active", "blocked"):
+    if outcome == "ok" and result.get("state") in (
+            "pending", "active", "blocked"):
         return result["state"]
     return "error"
 
@@ -181,11 +197,24 @@ FIELDS = [
     ("receiver_model", "Receiver model", False),
     ("email", "Email", False),
 ]
-_FIELD_STRINGS = (_("Username"), _("Password"), _("Receiver model"), _("Email"))
+_FIELD_STRINGS = (
+    _("Username"),
+    _("Password"),
+    _("Receiver model"),
+    _("Email"))
 
-DEMO_DATA = {"username": u"mario.rossi", "password": u"demo1234", "receiver_model": u"Vu+ Uno 4K SE",
-             "email": u"mario@example.com"}
-DEMO_STATES = ("register", "pending", "active", "blocked", "wrong_token", "offline")
+DEMO_DATA = {
+    "username": u"mario.rossi",
+    "password": u"demo1234",
+    "receiver_model": u"Vu+ Uno 4K SE",
+    "email": u"mario@example.com"}
+DEMO_STATES = (
+    "register",
+    "pending",
+    "active",
+    "blocked",
+    "wrong_token",
+    "offline")
 
 
 class LicenseScreen(Screen):
@@ -211,16 +240,24 @@ class LicenseScreen(Screen):
         <widget name="lbl_kofi" position="1636,796" size="224,30" font="Regular;24" halign="center" foregroundColor="%(text)s" backgroundColor="%(bg)s" transparent="1" />
         %(footer)s
     </screen>""" % dict(bg=BG, panel=PANEL, text=TEXT, dim=DIM, accent=ACCENT, sel=SEL, gold=GOLD,
-                       clock=clock(), footer=footer()))
+                        clock=clock(), footer=footer()))
 
-    def __init__(self, session, box_id, on_success, on_cancel=None, state="register", info=None):
+    def __init__(
+            self,
+            session,
+            box_id,
+            on_success,
+            on_cancel=None,
+            state="register",
+            info=None):
         Screen.__init__(self, session)
         self.box_id = box_id or u"00:00:00:00:00:00"
         self.on_success = on_success
         self.on_cancel = on_cancel
         self.state = state
         self.info = info or {}
-        self.form = dict(DEMO_DATA) if DEMO else dict((f[0], u"") for f in FIELDS)
+        self.form = dict(DEMO_DATA) if DEMO else dict(
+            (f[0], u"") for f in FIELDS)
         self.index = 0
         self.alive = True
         self.busy = False
@@ -232,12 +269,16 @@ class LicenseScreen(Screen):
         self["keys"] = Label("")
         self["values"] = Label("")
         self["message"] = Label("")
-        self["support"] = Label(T(_("Do you like XC Diamond? Buy me a coffee")))
+        self["support"] = Label(
+            T(_("Do you like XC Diamond? Buy me a coffee")))
         self["qr_paypal"] = Pixmap()
         self["qr_kofi"] = Pixmap()
         self["lbl_paypal"] = Label("PayPal")
         self["lbl_kofi"] = Label("Ko-fi")
-        self.qr = [ImageLoader(self, "qr_paypal"), ImageLoader(self, "qr_kofi")]
+        self.qr = [
+            ImageLoader(
+                self, "qr_paypal"), ImageLoader(
+                self, "qr_kofi")]
         for key in ("key_red", "key_green", "key_yellow", "key_blue"):
             self[key] = Label("")
         self["actions"] = ActionMap(["OkCancelActions", "ColorActions", "DirectionActions"], {
@@ -257,7 +298,8 @@ class LicenseScreen(Screen):
 
     def _start(self):
         self.logo.load(os.path.join(PLUGIN_DIR, "icons", "logo.png"))
-        self.qr_timer.start(400, True)          # after the logo: the decoder handles one image at a time
+        # after the logo: the decoder handles one image at a time
+        self.qr_timer.start(400, True)
         self._show()
 
     def _load_qr(self):
@@ -292,11 +334,16 @@ class LicenseScreen(Screen):
         rows = []
         for i, (key, label, required) in enumerate(FIELDS):
             value = self.form.get(key, u"")
-            shown = (u"•" * len(value)) if key == "password" and value else (value or _("(empty)"))
+            shown = (
+                u"•" *
+                len(value)) if key == "password" and value else (
+                value or _("(empty)"))
             mark = u"▶ " if st == "register" and i == self.index else u"   "
-            rows.append((mark + _(label) + (u"" if required else u" *"), shown))
+            rows.append(
+                (mark + _(label) + (u"" if required else u" *"), shown))
         if st != "register":
-            registered = self.info.get("registered") or (time.strftime("%d/%m/%Y") if DEMO else u"")
+            registered = self.info.get("registered") or (
+                time.strftime("%d/%m/%Y") if DEMO else u"")
             if registered:
                 rows.append((u"   " + _("Registered"), registered))
             # auto_at = self.info.get("auto_at")
@@ -322,7 +369,7 @@ class LicenseScreen(Screen):
         }
         msg = messages.get(st, messages["error"])
         if st == "pending":
-            msg = msg % (u"", CONTACT) 
+            msg = msg % (u"", CONTACT)
             # auto = self.info.get("auto_hours")
             # msg = msg % ((_(" or automatically within %d hours") % auto) if auto else u"", CONTACT)
         elif st == "blocked":
@@ -330,11 +377,12 @@ class LicenseScreen(Screen):
         elif st == "wrong_token":
             msg = msg % (self.box_id, CONTACT)
         if DEMO:
-            msg += u"\n\n" + _("DEMO   OK: enter the plugin   YELLOW: next state")
+            msg += u"\n\n" + \
+                _("DEMO   OK: enter the plugin   YELLOW: next state")
         self["message"].setText(T(msg))
 
-        green = {"register": _("Register"), "pending": _("Check now"), "active": _("Open"),
-                 "offline": _("Try again"), "error": _("Try again")}.get(st, u"")
+        green = {"register": _("Register"), "pending": _("Check now"), "active": _(
+            "Open"), "offline": _("Try again"), "error": _("Try again")}.get(st, u"")
         self["key_red"].setText(T(_("Exit")))
         self["key_green"].setText(T(green))
         self["key_yellow"].setText(T(_("Next state") if DEMO else u""))
@@ -357,7 +405,10 @@ class LicenseScreen(Screen):
                 if answer is not None and self.alive:
                     self.form[key] = answer.strip()
                     self._show()
-            self.session.openWithCallback(done, VirtualKeyBoard, title=T(_(label)), text=self.form.get(key, u""))
+            self.session.openWithCallback(
+                done, VirtualKeyBoard, title=T(
+                    _(label)), text=self.form.get(
+                    key, u""))
 
     def green(self):
         if self.state == "register":
@@ -372,7 +423,9 @@ class LicenseScreen(Screen):
             self.state = DEMO_STATES[(DEMO_STATES.index(self.state) + 1) % len(DEMO_STATES)] \
                 if self.state in DEMO_STATES else "register"
             if self.state == "pending":
-                self.info = {"auto_hours": 24, "auto_at": time.time() + 24 * 3600}
+                self.info = {
+                    "auto_hours": 24,
+                    "auto_at": time.time() + 24 * 3600}
             self._show()
 
     def cancel(self):
@@ -396,9 +449,14 @@ class LicenseScreen(Screen):
         if len(self.form.get("password", "")) < 6:
             return self._error(_("Password: at least 6 characters"))
         if DEMO:
-            self.state, self.info = "pending", {"auto_hours": 24, "auto_at": time.time() + 24 * 3600}
+            self.state, self.info = "pending", {
+                "auto_hours": 24, "auto_at": time.time() + 24 * 3600}
             return self._show()
-        self._ask(lambda: send_registration(self.form, self.box_id), self._registered)
+        self._ask(
+            lambda: send_registration(
+                self.form,
+                self.box_id),
+            self._registered)
 
     def _registered(self, result):
         if result and result.get("result") == "ok":
@@ -437,10 +495,15 @@ class LicenseScreen(Screen):
         run_async(func, callback=done, errback=lambda e: done(None))
 
     def _error(self, text):
-        self.session.open(MessageBox, T(text), MessageBox.TYPE_ERROR, timeout=5)
+        self.session.open(
+            MessageBox,
+            T(text),
+            MessageBox.TYPE_ERROR,
+            timeout=5)
 
 
-GRACE_SECS = 7 * 86400              # an authorized box works this long when the server is unreachable
+# an authorized box works this long when the server is unreachable
+GRACE_SECS = 7 * 86400
 
 
 def _ok_path():
@@ -469,9 +532,17 @@ def _recently_active():
 def request_license(session, on_success, on_cancel=None):
     box_id = read_box_id()
     if DEMO:
-        return session.open(LicenseScreen, box_id or u"00:1E:A0:12:34:56", on_success, on_cancel, "register")
+        return session.open(
+            LicenseScreen,
+            box_id or u"00:1E:A0:12:34:56",
+            on_success,
+            on_cancel,
+            "register")
     if not box_id:
-        session.open(MessageBox, T(_("Cannot read the MAC address")), MessageBox.TYPE_ERROR, timeout=8)
+        session.open(MessageBox,
+                     T(_("Cannot read the MAC address")),
+                     MessageBox.TYPE_ERROR,
+                     timeout=8)
         return on_cancel and on_cancel()
 
     from .net import run_async
@@ -482,6 +553,14 @@ def request_license(session, on_success, on_cancel=None):
             _remember_active()
             return on_success()
         if state == "offline" and _recently_active():
-            return on_success()            # server down: an authorized box keeps working for a while
-        session.open(LicenseScreen, box_id, on_success, on_cancel, state, result or {})
-    run_async(license_status, (box_id,), callback=checked, errback=lambda e: checked(None))
+            # server down: an authorized box keeps working for a while
+            return on_success()
+        session.open(
+            LicenseScreen,
+            box_id,
+            on_success,
+            on_cancel,
+            state,
+            result or {})
+    run_async(license_status, (box_id,), callback=checked,
+              errback=lambda e: checked(None))

@@ -27,10 +27,19 @@ def urlencode(params):
                  for k, v in items]
     return _urlencode(list(items))
 
+
 USER_AGENT = "Mozilla/5.0 (Linux; Enigma2) XCDiamond/1.0"
 CACHE_DIR = "/tmp/xcdiamond"
 
-__all__ = ["http_get", "get_json", "open_stream", "download", "run_async", "urlencode", "quote", "CACHE_DIR"]
+__all__ = [
+    "http_get",
+    "get_json",
+    "open_stream",
+    "download",
+    "run_async",
+    "urlencode",
+    "quote",
+    "CACHE_DIR"]
 
 
 def _ssl_context():
@@ -130,7 +139,8 @@ def download(url, timeout=15):
         data = http_get(url, timeout)
         if not data or len(data) < 100:
             return ""
-        if image_kind(data) is None:          # WebP, error pages...: the decoder would hang
+        if image_kind(
+                data) is None:          # WebP, error pages...: the decoder would hang
             print("[XCDiamond] unsupported image format: %s" % url)
             return ""
         tmp = path + ".part"

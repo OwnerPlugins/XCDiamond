@@ -14,13 +14,17 @@ RETRY_SECS = 30 * 60
 
 def _today_at(hour, minute, now):
     lt = time.localtime(now)
-    return int(time.mktime((lt.tm_year, lt.tm_mon, lt.tm_mday, hour, minute, 0, 0, 0, -1)))
+    return int(
+        time.mktime(
+            (lt.tm_year, lt.tm_mon, lt.tm_mday, hour, minute, 0, 0, 0, -1)))
 
 
 def _add_days(ts, days, hour, minute):
     """Same clock time a number of days later (correct across daylight saving changes)."""
     lt = time.localtime(ts)
-    return int(time.mktime((lt.tm_year, lt.tm_mon, lt.tm_mday + days, hour, minute, 0, 0, 0, -1)))
+    return int(
+        time.mktime(
+            (lt.tm_year, lt.tm_mon, lt.tm_mday + days, hour, minute, 0, 0, 0, -1)))
 
 
 def next_run(mode, clock, interval_hours, last_run, now=None, started=None):
@@ -34,9 +38,11 @@ def next_run(mode, clock, interval_hours, last_run, now=None, started=None):
         hour, minute = clock
         candidate = _today_at(hour, minute, now)
         if last_run >= candidate or (not last_run and candidate <= now):
-            candidate = _add_days(candidate, 1, hour, minute)    # done today (or never run yet): tomorrow
+            # done today (or never run yet): tomorrow
+            candidate = _add_days(candidate, 1, hour, minute)
         elif last_run and candidate - DAY > last_run and now < candidate:
-            candidate = _add_days(candidate, -1, hour, minute)   # yesterday's run was missed: catch up
+            # yesterday's run was missed: catch up
+            candidate = _add_days(candidate, -1, hour, minute)
         return candidate
     if mode == "interval":
         base = last_run or started or now

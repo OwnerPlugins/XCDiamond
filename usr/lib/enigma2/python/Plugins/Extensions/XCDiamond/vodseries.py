@@ -16,23 +16,30 @@ from .tmdb import clean_title
 SEP = "sep"
 GROUP = "vodgroup"
 
-_SEPARATOR = re.compile(r"^\s*([=\-#*_~═─]{2,}|[\[\(\|]{1,2}\s*[=\-#*]+).*?([=\-#*_~═─]{2,}|[=\-#*]+\s*[\]\)\|]{1,2})\s*$")
+_SEPARATOR = re.compile(
+    r"^\s*([=\-#*_~═─]{2,}|[\[\(\|]{1,2}\s*[=\-#*]+).*?([=\-#*_~═─]{2,}|[=\-#*]+\s*[\]\)\|]{1,2})\s*$")
 
 _D = r"[\s._\-–|:]"          # separators between name and numbering
 _SEASON = r"(?:stagione|season)"
 _EPISODE = r"(?:episodio|episode|ep\.?|puntata)"
 _PATTERNS = [
     # Breaking Bad S01E02 / S1 E2 / s01.e02
-    re.compile(r"^(?P<n>.*?)%s*\bS(?P<s>\d{1,2})%s*E(?P<e>\d{1,3})\b" % (_D, _D), re.I),
+    re.compile(
+        r"^(?P<n>.*?)%s*\bS(?P<s>\d{1,2})%s*E(?P<e>\d{1,3})\b" %
+        (_D, _D), re.I),
     # Lost 2x05
     re.compile(r"^(?P<n>.*?)%s+(?P<s>\d{1,2})x(?P<e>\d{1,3})\b" % _D, re.I),
     # Gomorra Stagione 3 Episodio 4 / Stagione 3 - Ep. 4 / Season 3 Episode 4
     re.compile(r"^(?P<n>.*?)%s*\b%s%s*(?P<s>\d{1,2})[\s._\-–|:,]*%s%s*(?P<e>\d{1,3})\b"
                % (_D, _SEASON, _D, _EPISODE, _D), re.I),
     # Mare Fuori 6 ep1 / Mare Fuori 6 ep. 1 / Mare Fuori 6 episodio 1
-    re.compile(r"^(?P<n>.*?)\s+(?P<s>\d{1,2})\s*%s\s*(?P<e>\d{1,3})\b" % _EPISODE, re.I),
+    re.compile(
+        r"^(?P<n>.*?)\s+(?P<s>\d{1,2})\s*%s\s*(?P<e>\d{1,3})\b" %
+        _EPISODE, re.I),
     # Doc ep 7 / Doc - Episode 7  (season 1)
-    re.compile(r"^(?P<n>.*?)%s+%s%s*(?P<e>\d{1,3})\b" % (_D, _EPISODE, _D), re.I),
+    re.compile(
+        r"^(?P<n>.*?)%s+%s%s*(?P<e>\d{1,3})\b" %
+        (_D, _EPISODE, _D), re.I),
 ]
 
 
@@ -68,7 +75,8 @@ def organize(items):
     for index, item in enumerate(items):
         name = item.get("name") or ""
         if is_separator(name):
-            out.append({"kind": SEP, "id": "sep%d" % index, "name": separator_text(name)})
+            out.append({"kind": SEP, "id": "sep%d" %
+                       index, "name": separator_text(name)})
             continue
         found = parse_episode(name)
         if not found:
@@ -78,8 +86,23 @@ def organize(items):
         key = series.lower()
         group = groups.get(key)
         if group is None:
-            group = {"kind": GROUP, "id": "g:" + key, "name": series, "icon": item.get("icon", ""), "cat": item.get("cat", ""),
-                     "year": "", "rating": "", "tmdb": "", "added": item.get("added", ""), "episodes": []}
+            group = {
+                "kind": GROUP,
+                "id": "g:" + key,
+                "name": series,
+                "icon": item.get(
+                    "icon",
+                    ""),
+                "cat": item.get(
+                    "cat",
+                    ""),
+                "year": "",
+                "rating": "",
+                "tmdb": "",
+                "added": item.get(
+                    "added",
+                    ""),
+                "episodes": []}
             groups[key] = group
             out.append(group)
         group["episodes"].append({
