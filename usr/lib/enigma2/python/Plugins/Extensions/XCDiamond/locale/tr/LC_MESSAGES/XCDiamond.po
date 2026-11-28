@@ -13,26 +13,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid " or automatically within %d hours"
-msgstr " veya %d saat içinde otomatik olarak"
-
-msgid "(empty)"
-msgstr "(boş)"
-
-msgid "(one sub-bouquet for each category)"
-msgstr "(her kategori için bir alt buket)"
-
-msgid "(set the TMDB key)"
-msgstr "(TMDB anahtarını ayarlayın)"
-
-msgid "u201cXC Diamondu201d and start the import."
-msgstr "u201cXC Diamondu201d ve içe aktarmayı başlatın."
-
 msgid "%+d hour"
 msgstr "%+d saat"
 
 msgid "%+d hours"
 msgstr "%+d saat"
+
+msgid "%d GB free"
+msgstr "%d GB ücretsiz"
 
 msgid "%d categories"
 msgstr "%d kategori"
@@ -40,20 +28,32 @@ msgstr "%d kategori"
 msgid "%d categories chosen"
 msgstr "%d kategori seçildi"
 
+#, fuzzy
+msgid "%d channel with archive"
+msgstr "Kanallar arşivle yükleniyor..."
+
 msgid "%d channels, downloaded %s"
 msgstr "%d kanal, %s indirildi"
 
 msgid "%d chosen"
 msgstr "%d seçildi"
 
+msgid "%d day"
+msgstr ""
+
 msgid "%d ep."
 msgstr "%d bölüm."
 
-msgid "%d episodes added to the downloads.\nOpen Home > Downloads to choose when."
-msgstr "İndirilenlere %d bölüm eklendi.\nNe zaman olacağını seçmek için Ana Sayfa > İndirilenler'i açın."
+#, fuzzy
+msgid "%d episode"
+msgstr "Bölüm yok"
 
-msgid "%d GB free"
-msgstr "%d GB ücretsiz"
+msgid ""
+"%d episodes added to the downloads.\n"
+"Open Home > Downloads to choose when."
+msgstr ""
+"İndirilenlere %d bölüm eklendi.\n"
+"Ne zaman olacağını seçmek için Ana Sayfa > İndirilenler'i açın."
 
 msgid "%d in the list"
 msgstr "Listede %d"
@@ -67,29 +67,80 @@ msgstr "%d dakika kaldı"
 msgid "%d results"
 msgstr "%d sonuç"
 
-msgid "%d seas. u2022 %d ep."
+#, fuzzy
+msgid "%d seas. • %d ep."
 msgstr "%d deniz. u2022 %d ep."
 
-msgid "%d servers   u2022   %d online"
+msgid "%d season"
+msgstr ""
+
+#, fuzzy
+msgid "%d servers   •   %d online"
 msgstr "%d sunucu u2022 %d çevrimiçi"
 
-msgid "%d servers   u2022   checking %d/%d"
+#, fuzzy
+msgid "%d servers   •   checking %d/%d"
 msgstr "%d sunucu u2022 %d/%d kontrol ediliyor"
 
-msgid "%d titles   u2022   %s  (MENU)"
+#, fuzzy
+msgid "%d titles   •   %s  (MENU)"
 msgstr "%d başlık u2022 %s (MENÜ)"
 
-msgid "%s\n\n%s\n\nChoose another server from the Servers menu."
-msgstr "%s\n\n%s\n\nSunucular menüsünden başka bir sunucu seçin."
+msgid ""
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+"Choose another server from the Servers menu."
+msgstr ""
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+"Sunucular menüsünden başka bir sunucu seçin."
+
+msgid "(empty)"
+msgstr "(boş)"
+
+msgid "(one sub-bouquet for each category)"
+msgstr "(her kategori için bir alt buket)"
+
+msgid "(set the TMDB key)"
+msgstr "(TMDB anahtarını ayarlayın)"
+
+msgid ""
+"/etc/enigma2/xc/\n"
+"  playlist.txt  servers (and the other .txt of the folder)\n"
+"  tmdb.txt  your TMDB key (optional)\n"
+"  favorites.json  resume.json  downloads.json\n"
+"  searches.json  protected.json  server_cache.json\n"
+"  webif.token  web interface code\n"
+"\n"
+"/etc/epgimport/xcd_*.xml  EPGImporter guide (one per account)\n"
+"/etc/enigma2/userbouquet.xcd_*.tv  bouquets (one per account)\n"
+"/media/hdd/movie  downloads (can be changed)"
+msgstr ""
+
+msgid ""
+"1. Add your server: Home > Servers > MENU > Add a server, or write it in the file /etc/enigma2/xc/playlist.txt (one per line).\n"
+"\n"
+"Accepted lines:\n"
+"  http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n"
+"  http://server.com:8080 USER PASS\n"
+"  Name | http://server.com:8080 USER PASS\n"
+"\n"
+"The other .txt files of the folder are read too, e.g. xclink.txt of the old XC. The folder can be changed in Settings.\n"
+"\n"
+"2. In Servers choose the server with OK.\n"
+"\n"
+"3. Movie and series details come from TMDB: a key is already included. You can use your own free key in Settings or in /etc/enigma2/xc/tmdb.txt."
+msgstr ""
 
 msgid "Access denied"
 msgstr "Erişim engellendi"
 
 msgid "Account"
 msgstr "Hesap"
-
-msgid "active"
-msgstr "aktif"
 
 msgid "Active"
 msgstr "Aktif"
@@ -109,8 +160,16 @@ msgstr "İndirilenlere ekle"
 msgid "Added to favorites"
 msgstr "Favorilere eklendi"
 
-msgid "Added to the downloads:\n%s\n\nOpen Home > Downloads to choose when."
-msgstr "İndirilenlere eklendi:\n%s\n\nNe zaman olacağını seçmek için Ana Sayfa > İndirilenler'i açın."
+msgid ""
+"Added to the downloads:\n"
+"%s\n"
+"\n"
+"Open Home > Downloads to choose when."
+msgstr ""
+"İndirilenlere eklendi:\n"
+"%s\n"
+"\n"
+"Ne zaman olacağını seçmek için Ana Sayfa > İndirilenler'i açın."
 
 msgid "Adult categories lock by themselves; others are protected from the list with MENU. The PIN is asked once per session."
 msgstr "Yetişkin kategorileri kendiliğinden kilitlenir; diğerleri ise MENU ile listeden korunur. PIN oturum başına bir kez sorulur."
@@ -121,8 +180,23 @@ msgstr "Tüm"
 msgid "All / none"
 msgstr "Hepsi / hiçbiri"
 
-msgid "Already in the downloads:\n%s"
-msgstr "Zaten indirilenler arasında:\n%s"
+msgid ""
+"All the servers of the playlist folder, checked in the background: Active, Banned, Disabled, Expired, Wrong credentials, Unreachable.\n"
+"\n"
+"OK/GREEN: use this server   YELLOW: check all again   BLUE: reload the files\n"
+"MENU: add, edit, rename, remove a server, playlist folder.\n"
+"\n"
+"On the right: address, code and QR to manage the accounts from a phone or computer (see “Web interface”).\n"
+"\n"
+"Lines of xclink.txt (old XC) stay in the XC format, so XC can still read them."
+msgstr ""
+
+msgid ""
+"Already in the downloads:\n"
+"%s"
+msgstr ""
+"Zaten indirilenler arasında:\n"
+"%s"
 
 msgid "At %s"
 msgstr "%s'de"
@@ -141,9 +215,6 @@ msgstr "Listenin en üstünde"
 
 msgid "Authorized"
 msgstr "Yetkili"
-
-msgid "Auto activation"
-msgstr "Otomatik aktivasyon"
 
 msgid "Automatic"
 msgstr "Otomatik"
@@ -168,6 +239,10 @@ msgstr "Geri"
 
 msgid "Banned"
 msgstr "Yasaklandı"
+
+#, fuzzy
+msgid "Bouquet export with EPGImporter guide and scheduled update"
+msgstr "Buket: EPGImporter kılavuzunu oluşturun"
 
 msgid "Bouquet moved: %s."
 msgstr "Buket taşındı: %s."
@@ -196,17 +271,15 @@ msgstr "Buket: güncelleme zamanı"
 msgid "Bouquets"
 msgstr "Buketler"
 
+#, fuzzy
+msgid "Bouquets and EPG guide"
+msgstr "Buket: EPGImporter kılavuzunu oluşturun"
+
 msgid "Box authorization"
 msgstr "Kutu yetkilendirmesi"
 
 msgid "Box not recognized"
 msgstr "Kutu tanınmadı"
-
-msgid "built-in key"
-msgstr "yerleşik anahtar"
-
-msgid "by %s"
-msgstr "%s tarafından"
 
 msgid "Cancel"
 msgstr "İptal etmek"
@@ -247,14 +320,19 @@ msgstr "Kontrol etmek"
 msgid "Check all again"
 msgstr "Hepsini tekrar kontrol et"
 
-msgid "Check failed:\n%s\n\nTry again later (GREEN)."
-msgstr "Kontrol başarısız oldu:\n%s\n\nDaha sonra tekrar deneyin (YEŞİL)."
+msgid ""
+"Check failed:\n"
+"%s\n"
+"\n"
+"Try again later (GREEN)."
+msgstr ""
+"Kontrol başarısız oldu:\n"
+"%s\n"
+"\n"
+"Daha sonra tekrar deneyin (YEŞİL)."
 
 msgid "Check now"
 msgstr "Şimdi kontrol et"
-
-msgid "checked %s"
-msgstr "%s kontrol edildi"
 
 msgid "Checked on %s."
 msgstr "%s tarihinde kontrol edildi."
@@ -289,6 +367,10 @@ msgstr "Bağlantılar"
 msgid "Connections %s"
 msgstr "Bağlantılar %s"
 
+#, fuzzy
+msgid "Connections and bans"
+msgstr "Bağlantılar %s"
+
 msgid "Continue watching"
 msgstr "İzlemeye devam et"
 
@@ -304,17 +386,17 @@ msgstr "Oluşturan:"
 msgid "Creating the bouquets: %d of %d"
 msgstr "Buketleri oluşturma: %d / %d"
 
-msgid "Data: %s"
-msgstr "Veri: %s"
-
-msgid "Default (server)"
-msgstr "Varsayılan (sunucu)"
-
 msgid "DEMO   OK: enter the plugin   YELLOW: next state"
 msgstr "DEMO TAMAM: eklentiye girin SARI: sonraki durum"
 
 msgid "DEMO: made-up data, no server"
 msgstr "DEMO: uydurma veriler, sunucu yok"
+
+msgid "Data: %s"
+msgstr "Veri: %s"
+
+msgid "Default (server)"
+msgstr "Varsayılan (sunucu)"
 
 msgid "Director"
 msgstr "Müdür"
@@ -337,35 +419,14 @@ msgstr "Hepsini şimdi indirin (birbiri ardına)"
 msgid "Download folder"
 msgstr "Klasörü indir"
 
-msgid "download interrupted at %d%%"
-msgstr "indirme işlemi %d%% tarihinde kesintiye uğradı"
-
 msgid "Downloading"
 msgstr "İndiriliyor"
 
 msgid "Downloading version %s..."
 msgstr "%s sürümü indiriliyor..."
 
-msgid "downloading..."
-msgstr "indiriliyor..."
-
 msgid "Downloads"
 msgstr "İndirilenler"
-
-msgid "Edit address, username and password"
-msgstr "Adresi, kullanıcı adını ve şifreyi düzenleyin"
-
-msgid "Email"
-msgstr "E-posta"
-
-msgid "empty download"
-msgstr "boş indirme"
-
-msgid "empty reply from GitHub"
-msgstr "GitHub'dan boş yanıt"
-
-msgid "Enter the parental PIN"
-msgstr "Ebeveyn PIN'ini girin"
 
 msgid "EPG guide"
 msgstr "EPG kılavuzu"
@@ -379,6 +440,15 @@ msgstr "EPG süresi: %+d saat"
 msgid "EPG time: automatic"
 msgstr "EPG zamanı: otomatik"
 
+msgid "Edit address, username and password"
+msgstr "Adresi, kullanıcı adını ve şifreyi düzenleyin"
+
+msgid "Email"
+msgstr "E-posta"
+
+msgid "Enter the parental PIN"
+msgstr "Ebeveyn PIN'ini girin"
+
 msgid "Episode %d"
 msgstr "Bölüm %d"
 
@@ -388,23 +458,14 @@ msgstr "Hata"
 msgid "Error while creating: %s"
 msgstr "Oluşturma sırasında hata: %s"
 
-msgid "error: %s"
-msgstr "hata: %s"
-
 msgid "Error: %s"
 msgstr "Hata: %s"
-
-msgid "every %s hours"
-msgstr "her %s saatte bir"
 
 msgid "Every %s hours"
 msgstr "Her %s saatte bir"
 
 msgid "Every 6 hours"
 msgstr "Her 6 saatte bir"
-
-msgid "every day at %s"
-msgstr "her gün %s'de"
 
 msgid "Every day at %s"
 msgstr "Her gün %s'de"
@@ -430,6 +491,9 @@ msgstr "Süresi doluyor"
 msgid "Expires %s"
 msgstr "%s süresi doluyor"
 
+msgid "FROM YOUR PHONE OR COMPUTER"
+msgstr ""
+
 msgid "Favorite"
 msgstr "Favori"
 
@@ -438,6 +502,9 @@ msgstr "Favoriler"
 
 msgid "Favorites in the bouquet: %s"
 msgstr "Buketteki favoriler: %s"
+
+msgid "Files"
+msgstr ""
 
 msgid "First enable parental control and choose a PIN in Settings."
 msgstr "Öncelikle ebeveyn kontrolünü etkinleştirin ve Ayarlar'da bir PIN seçin."
@@ -454,14 +521,36 @@ msgstr "Klasör: %s"
 msgid "Format:"
 msgstr "Biçim:"
 
+msgid "Fri"
+msgstr ""
+
+msgid "Full EPG guide in the lists and in the player"
+msgstr ""
+
+msgid ""
+"GREEN or OK: play   YELLOW: favorite   BLUE: trailer (needs yt-dlp)\n"
+"MENU: add the movie, the episode or the whole season to the downloads\n"
+"\n"
+"Series: Left/Right switches between seasons and episodes. ▶ 12 min on an episode = you stopped there."
+msgstr ""
+
 msgid "GREEN: create/update the XC Diamond bouquet"
 msgstr "YEŞİL: XC Diamond buketini oluşturun/güncelleyin"
+
+#, fuzzy
+msgid "Getting started"
+msgstr "Sonraki durum"
 
 msgid "Guide for EPGImporter: %s"
 msgstr "EPGImporter Kılavuzu: %s"
 
-msgid "Guide: %d channels linked.\nIn EPGImporter enable the source u201cXC Diamondu201d."
-msgstr "Kılavuz: %d kanal bağlı.\nEPGImporter'da u201cXC Diamondu201d kaynağını etkinleştirin."
+#, fuzzy
+msgid ""
+"Guide: %d channels linked.\n"
+"In EPGImporter enable the source “XC Diamond”."
+msgstr ""
+"Kılavuz: %d kanal bağlı.\n"
+"EPGImporter'da u201cXC Diamondu201d kaynağını etkinleştirin."
 
 msgid "Guide: in EPGImporter enable the source"
 msgstr "Kılavuz: EPGImporter'da kaynağı etkinleştirin"
@@ -469,29 +558,71 @@ msgstr "Kılavuz: EPGImporter'da kaynağı etkinleştirin"
 msgid "Help"
 msgstr "Yardım"
 
+msgid "Home"
+msgstr ""
+
+msgid ""
+"Home > Bouquets: OK ticks the categories, GREEN creates the bouquet of the active account (named after it, one sub-bouquet per category) in the TV list. BLUE removes it. Each account keeps its own bouquet, so several servers do not overwrite each other.\n"
+"\n"
+"MENU: position in the TV list (top, bottom, leave where it is) and automatic update (every day at a time or every few hours).\n"
+"\n"
+"Guide: in EPGImporter enable the source “XC Diamond” and start the import."
+msgstr ""
+
+msgid ""
+"Home > Catchup shows only the categories and channels the server keeps in the archive (the number of days is on the right).\n"
+"\n"
+"OK on a channel: days and programmes. Bright programmes are in the archive and play with OK; dim ones are not recorded.\n"
+"\n"
+"From the channel list: MENU on a channel with archive."
+msgstr ""
+
+#, fuzzy
+msgid "INFO: details   1/3: ±1 min   4/6: ±5 min   7/9: ±10 min   EXIT: exit"
+msgstr "BİLGİ: ayrıntılar 1/3: u00b11 dk 4/6: u00b15 dk 7/9: u00b110 dk ÇIKIŞ: çıkış"
+
+msgid ""
+"INFO: details panel (channels: guide)   EXIT: close\n"
+"Channels: CH+/CH- or Up/Down change channel. If the stream stops, the player reconnects by itself.\n"
+"Movies and episodes: 1/3 = 1 minute back/forward, 4/6 = 5 minutes, 7/9 = 10 minutes. When you close, the position is saved: next time you can resume from there."
+msgstr ""
+
+#, fuzzy
+msgid "INFO: guide   CH+/CH- or ▲▼: channel   EXIT: exit"
+msgstr "BİLGİ: kılavuz CH+/CH- veya u25b2u25bc: kanal ÇIKIŞ: çıkış"
+
+msgid "IPTV server"
+msgstr "IPTV sunucusu"
+
 msgid "In %d hours"
 msgstr "%d saat içinde"
+
+msgid ""
+"In a movie or series page press MENU > Add to downloads: the title goes into the panel (Home > Downloads) and you decide there.\n"
+"\n"
+"GREEN: download now / stop / play when completed\n"
+"YELLOW: schedule (at night or in a few hours)\n"
+"BLUE: remove from the list (also the file, if you want)\n"
+"MENU: download all, stop all, clear completed, folder\n"
+"\n"
+"One download at a time, also with the plugin closed. A stopped download restarts where it stopped."
+msgstr ""
 
 msgid "In the list"
 msgstr "Listede"
 
-msgid "in use"
-msgstr "kullanımda"
-
 msgid "Info"
 msgstr "Bilgi"
-
-msgid "INFO: details   1/3: u00b11 min   4/6: u00b15 min   7/9: u00b110 min   EXIT: exit"
-msgstr "BİLGİ: ayrıntılar 1/3: u00b11 dk 4/6: u00b15 dk 7/9: u00b110 dk ÇIKIŞ: çıkış"
-
-msgid "INFO: guide   CH+/CH- or u25b2u25bc: channel   EXIT: exit"
-msgstr "BİLGİ: kılavuz CH+/CH- veya u25b2u25bc: kanal ÇIKIŞ: çıkış"
 
 msgid "Install %s"
 msgstr "%s'i yükle"
 
-msgid "Install XC Diamond %s?\nThe GUI restarts at the end."
-msgstr "XC Diamond %s yüklensin mi?\nGUI sonunda yeniden başlatılıyor."
+msgid ""
+"Install XC Diamond %s?\n"
+"The GUI restarts at the end."
+msgstr ""
+"XC Diamond %s yüklensin mi?\n"
+"GUI sonunda yeniden başlatılıyor."
 
 msgid "Installed: %s"
 msgstr "Yüklendi: %s"
@@ -499,20 +630,11 @@ msgstr "Yüklendi: %s"
 msgid "Installing..."
 msgstr "Yükleniyor..."
 
-msgid "invalid package address"
-msgstr "geçersiz paket adresi"
-
 msgid "Invalid reply from the server"
 msgstr "Sunucudan geçersiz yanıt"
 
-msgid "invalid version.json"
-msgstr "geçersiz version.json"
-
-msgid "IPTV server"
-msgstr "IPTV sunucusu"
-
-msgid "key not set"
-msgstr "anahtar ayarlanmamış"
+msgid "LIVE CHANNELS"
+msgstr "CANLI KANALLAR"
 
 msgid "Last bouquet created:"
 msgstr "Son buket oluşturuldu:"
@@ -523,11 +645,32 @@ msgstr "Olduğu yeri bırak"
 msgid "Leave where it is (if you move it by hand)"
 msgstr "Olduğu yerde bırakın (elle hareket ettirirseniz)"
 
+msgid ""
+"Left: categories. Right: titles. Stopping half a second on a category opens it.\n"
+"\n"
+"OK: details (channels: play)   GREEN: play\n"
+"YELLOW: search in this category   TEXT: search everywhere\n"
+"BLUE: add to / remove from favorites\n"
+"MENU: sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\n"
+"CH+ / CH-: page up / down\n"
+"7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n"
+"\n"
+"♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
+msgstr ""
+
 msgid "License server unreachable"
 msgstr "Lisans sunucusuna erişilemiyor"
 
-msgid "Live  u2022  Movies  u2022  TV series\nTMDB details  u2022  v%s"
-msgstr "Canlı u2022 Filmler u2022 TV dizileri\nTMDB ayrıntıları u2022 v%s"
+msgid "Lists: live, movies, series"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Live  •  Movies  •  TV series\n"
+"TMDB details  •  v%s"
+msgstr ""
+"Canlı u2022 Filmler u2022 TV dizileri\n"
+"TMDB ayrıntıları u2022 v%s"
 
 msgid "Live channel format"
 msgstr "Canlı kanal formatı"
@@ -538,8 +681,8 @@ msgstr "Canlı kanal sırası"
 msgid "Live channels"
 msgstr "Canlı kanallar"
 
-msgid "LIVE CHANNELS"
-msgstr "CANLI KANALLAR"
+msgid "Live channels, movies and series from Xtream servers, with TMDB details"
+msgstr ""
 
 msgid "Loading categories..."
 msgstr "Kategoriler yükleniyor..."
@@ -562,29 +705,53 @@ msgstr "Yükleniyor..."
 msgid "Looking up the details..."
 msgstr "Detaylara bakıyorum..."
 
-msgid "Manually only (YELLOW)"
-msgstr "Yalnızca manuel olarak (SARI)"
-
 msgid "MENU: position and automatic update"
 msgstr "MENÜ: konum ve otomatik güncelleme"
+
+msgid "MOVIES"
+msgstr "FİLMLER"
+
+msgid ""
+"Manage your accounts from a browser on the same network, without the remote.\n"
+"\n"
+"Open Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n"
+"\n"
+"On the phone: scan the QR with the camera.\n"
+"By hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n"
+"\n"
+"From there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown."
+msgstr ""
+
+msgid "Manually only (YELLOW)"
+msgstr "Yalnızca manuel olarak (SARI)"
 
 msgid "Message"
 msgstr "Mesaj"
 
-msgid "Movie and series details: TMDB (themoviedb.org).\nThis product uses the TMDB API but is not\nendorsed or certified by TMDB.\nNo lists included: servers and accounts\nare entered by the user."
-msgstr "Film ve dizi ayrıntıları: TMDB (themoviedb.org).\nBu ürün TMDB API'sini kullanır ancak TMDB tarafından\nonaylanmamış veya onaylanmamıştır.\nListe dahil değildir: sunucular ve hesaplar\nkullanıcı tarafından girilir."
+msgid "Mon"
+msgstr ""
+
+msgid ""
+"Movie and series details: TMDB (themoviedb.org).\n"
+"This product uses the TMDB API but is not\n"
+"endorsed or certified by TMDB.\n"
+"No lists included: servers and accounts\n"
+"are entered by the user."
+msgstr ""
+"Film ve dizi ayrıntıları: TMDB (themoviedb.org).\n"
+"Bu ürün TMDB API'sini kullanır ancak TMDB tarafından\n"
+"onaylanmamış veya onaylanmamıştır.\n"
+"Liste dahil değildir: sunucular ve hesaplar\n"
+"kullanıcı tarafından girilir."
+
+msgid "Movie and series pages"
+msgstr ""
 
 msgid "Movie order"
 msgstr "Film sırası"
 
 msgid "Movies"
 msgstr "Filmler"
-
-msgid "MOVIES"
-msgstr "FİLMLER"
-
-msgid "new %s"
-msgstr "haberler"
 
 msgid "New search..."
 msgstr "Yeni arama..."
@@ -604,23 +771,40 @@ msgstr "Sonraki güncelleme: %s"
 msgid "Next:"
 msgstr "Sonraki:"
 
-msgid "no"
-msgstr "HAYIR"
-
 msgid "No bouquet created."
 msgstr "Buket oluşturulmadı."
 
-msgid "No channel with catchup (archive) on this server.\n\nChecked: %d live channels of %s\nOnly the server in use is checked: choose another one in Servers."
-msgstr "Bu sunucuda yakalama (arşiv) içeren kanal yok.\n\nİşaretlendi: %s\n'nin %d canlı kanalı Yalnızca kullanımda olan sunucu işaretlendi: Sunucular'da başka bir sunucu seçin."
+msgid ""
+"No channel with catchup (archive) on this server.\n"
+"\n"
+"Checked: %d live channels of %s\n"
+"Only the server in use is checked: choose another one in Servers."
+msgstr ""
+"Bu sunucuda yakalama (arşiv) içeren kanal yok.\n"
+"\n"
+"İşaretlendi: %s\n"
+"'nin %d canlı kanalı Yalnızca kullanımda olan sunucu işaretlendi: Sunucular'da başka bir sunucu seçin."
 
-msgid "No check done yet.\nGREEN: check now."
-msgstr "Henüz kontrol yapılmadı.\nGREEN: şimdi kontrol edin."
+msgid ""
+"No check done yet.\n"
+"GREEN: check now."
+msgstr ""
+"Henüz kontrol yapılmadı.\n"
+"GREEN: şimdi kontrol edin."
 
 msgid "No content"
 msgstr "İçerik yok"
 
-msgid "No downloads.\n\nIn a movie or series page press MENU\nand choose “Add to downloads”."
-msgstr "İndirme yok.\n\nBir film veya dizi sayfasında MENU\n tuşuna basın ve “İndirilenlere ekle”yi seçin."
+msgid ""
+"No downloads.\n"
+"\n"
+"In a movie or series page press MENU\n"
+"and choose “Add to downloads”."
+msgstr ""
+"İndirme yok.\n"
+"\n"
+"Bir film veya dizi sayfasında MENU\n"
+" tuşuna basın ve “İndirilenlere ekle”yi seçin."
 
 msgid "No episodes"
 msgstr "Bölüm yok"
@@ -631,38 +815,50 @@ msgstr "Bu kanal için rehber yok."
 msgid "No results"
 msgstr "Sonuç yok"
 
-msgid "No results for u201c%su201d"
+#, fuzzy
+msgid "No results for “%s”"
 msgstr "u201c%su201d için sonuç yok"
 
-msgid "No server configured.\n\nChoose Servers in the menu,\nor write it in the file\n%s"
-msgstr "Yapılandırılan sunucu yok.\n\nMenüden Sunucular'ı seçin,\nveya bunu \n%s dosyasına yazın"
+msgid ""
+"No server configured.\n"
+"\n"
+"Choose Servers in the menu,\n"
+"or write it in the file\n"
+"%s"
+msgstr ""
+"Yapılandırılan sunucu yok.\n"
+"\n"
+"Menüden Sunucular'ı seçin,\n"
+"veya bunu \n"
+"%s dosyasına yazın"
 
-msgid "No servers in %s\n\nMENU: add a server with the remote,\nor write one per line in %s\nand press BLUE to reload."
-msgstr "%s\n\nMENU'de sunucu yok: uzaktan kumandayla bir sunucu ekleyin,\nveya %s\n'te her satıra bir tane yazın ve yeniden yüklemek için MAVİ'ye basın."
+msgid ""
+"No servers in %s\n"
+"\n"
+"MENU: add a server with the remote,\n"
+"or write one per line in %s\n"
+"and press BLUE to reload."
+msgstr ""
+"%s\n"
+"\n"
+"MENU'de sunucu yok: uzaktan kumandayla bir sunucu ekleyin,\n"
+"veya %s\n"
+"'te her satıra bir tane yazın ve yeniden yüklemek için MAVİ'ye basın."
 
-msgid "No version published on GitHub yet.\n\nYou have %s."
-msgstr "Henüz GitHub'da yayınlanmış bir sürüm yok.\n\n%s sürümünüz var."
-
-msgid "not downloaded yet"
-msgstr "henüz indirilmedi"
-
-msgid "not enough free space (%d MB free)"
-msgstr "yeterli boş alan yok (%d MB boş alan)"
+msgid ""
+"No version published on GitHub yet.\n"
+"\n"
+"You have %s."
+msgstr ""
+"Henüz GitHub'da yayınlanmış bir sürüm yok.\n"
+"\n"
+"%s sürümünüz var."
 
 msgid "Not in the archive."
 msgstr "Arşivde yok."
 
 msgid "Now (after the current one)"
 msgstr "Şimdi (şu anki olandan sonra)"
-
-msgid "off"
-msgstr "kapalı"
-
-msgid "Off"
-msgstr "Kapalı"
-
-msgid "Offer to resume movies and episodes"
-msgstr "Filmleri ve bölümleri sürdürmeyi teklif et"
 
 msgid "OK: choose the categories"
 msgstr "Tamam: kategorileri seç"
@@ -673,8 +869,11 @@ msgstr "OK: devam et MENU: listeden kaldır"
 msgid "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a server from %s"
 msgstr "Tamam: metin alanları için klavye. Sol/Sağ: değeri değiştirin. MAVİ: %s'den bir sunucu seçin"
 
-msgid "on air"
-msgstr "yayında"
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "Offer to resume movies and episodes"
+msgstr "Filmleri ve bölümleri sürdürmeyi teklif et"
 
 msgid "On air:"
 msgstr "Yayında:"
@@ -697,17 +896,23 @@ msgstr "Orijinal başlık:"
 msgid "Other channels"
 msgstr "Diğer kanallar"
 
+msgid "PIN for the settings"
+msgstr "Ayarlar için PIN"
+
+msgid "PIN too easy (0000, 1234...): choose another one."
+msgstr "PIN çok kolay (0000, 1234...): başka bir tane seçin."
+
 msgid "Page down"
 msgstr "Sayfa aşağı"
 
 msgid "Page up"
 msgstr "Sayfa yukarı"
 
-msgid "Parental control"
-msgstr "Ebeveyn kontrolü"
-
 msgid "Parental PIN (4 digits)"
 msgstr "Ebeveyn PIN'i (4 haneli)"
+
+msgid "Parental control"
+msgstr "Ebeveyn kontrolü"
 
 msgid "Password"
 msgstr "Şifre"
@@ -715,17 +920,15 @@ msgstr "Şifre"
 msgid "Password: at least 6 characters"
 msgstr "Şifre: en az 6 karakter"
 
-msgid "PIN for the settings"
-msgstr "Ayarlar için PIN"
-
-msgid "PIN too easy (0000, 1234...): choose another one."
-msgstr "PIN çok kolay (0000, 1234...): başka bir tane seçin."
-
 msgid "Play"
 msgstr "Oynamak"
 
 msgid "Play next episode automatically"
 msgstr "Sonraki bölümü otomatik olarak oynat"
+
+#, fuzzy
+msgid "Player"
+msgstr "Oynamak"
 
 msgid "Playlist folder"
 msgstr "Çalma listesi klasörü"
@@ -739,11 +942,11 @@ msgstr "Lütfen bekleyin..."
 msgid "Plot not available."
 msgstr "Arsa mevcut değil."
 
-msgid "Position in the list: %s"
-msgstr "Listedeki konum: %s"
-
 msgid "Position in the TV list"
 msgstr "TV listesindeki konum"
+
+msgid "Position in the list: %s"
+msgstr "Listedeki konum: %s"
 
 msgid "Position of the XC Diamond bouquet"
 msgstr "XC Diamond buketinin konumu"
@@ -781,8 +984,22 @@ msgstr "Kayıtlı"
 msgid "Registration"
 msgstr "Kayıt"
 
-msgid "Registration received.\n\nThe box will be activated by the developer%s.\n\nThis screen checks again by itself every 30 seconds; GREEN checks now.\n\n%s"
-msgstr "Kayıt alındı.\n\nKutu geliştirici%s tarafından etkinleştirilecek.\n\nBu ekran her 30 saniyede bir kendi kendine tekrar kontrol eder; YEŞİL şimdi kontrol ediyor.\n\n%s"
+msgid ""
+"Registration received.\n"
+"\n"
+"The box will be activated by the developer%s.\n"
+"\n"
+"This screen checks again by itself every 30 seconds; GREEN checks now.\n"
+"\n"
+"%s"
+msgstr ""
+"Kayıt alındı.\n"
+"\n"
+"Kutu geliştirici%s tarafından etkinleştirilecek.\n"
+"\n"
+"Bu ekran her 30 saniyede bir kendi kendine tekrar kontrol eder; YEŞİL şimdi kontrol ediyor.\n"
+"\n"
+"%s"
 
 msgid "Relevance"
 msgstr "Alaka düzeyi"
@@ -829,11 +1046,18 @@ msgstr "Gerekli alan: %s"
 msgid "Resume from %s?"
 msgstr "%s'den devam ettirilsin mi?"
 
+#, fuzzy
+msgid "Sat"
+msgstr "Durum"
+
 msgid "Save"
 msgstr "Kaydetmek"
 
 msgid "Saving to: %s"
 msgstr "Şuraya kaydediliyor: %s"
+
+msgid "Scan the QR, or type this address in the browser, to add, edit or activate accounts."
+msgstr ""
 
 msgid "Schedule"
 msgstr "Takvim"
@@ -847,6 +1071,9 @@ msgstr "Aramak"
 msgid "Search channels, movies and series"
 msgstr "Kanalları, filmleri ve dizileri arayın"
 
+msgid "Search everywhere, favorites, resume, parental control with PIN"
+msgstr ""
+
 msgid "Search in the title"
 msgstr "Başlıkta ara"
 
@@ -855,6 +1082,9 @@ msgstr "Arama"
 
 msgid "Season %d"
 msgstr "Sezon %d"
+
+msgid "Series hidden inside movie lists are grouped by season"
+msgstr ""
 
 msgid "Series order"
 msgstr "Seri sırası"
@@ -871,6 +1101,9 @@ msgstr "Sunucu adresi, ör. http://myserver.com:8080 (test için: http://PC-IP:8
 msgid "Server from file"
 msgstr "Dosyadan sunucu"
 
+msgid "Server list with background checks; updates from GitHub"
+msgstr ""
+
 msgid "Server name"
 msgstr "Sunucu adı"
 
@@ -879,9 +1112,6 @@ msgstr "Sunucu adı (isteğe bağlı)"
 
 msgid "Server not configured"
 msgstr "Sunucu yapılandırılmadı"
-
-msgid "server time %s"
-msgstr "sunucu zamanı %s"
 
 msgid "Server unreachable"
 msgstr "Sunucuya ulaşılamıyor"
@@ -892,11 +1122,22 @@ msgstr "Sunucuya ulaşılamıyor: %s"
 msgid "Servers"
 msgstr "Sunucular"
 
+msgid ""
+"Servers block accounts that make too many requests or use more connections than allowed.\n"
+"\n"
+"XC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n"
+"\n"
+"With a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
+msgstr ""
+
 msgid "Settings"
 msgstr "Ayarlar"
 
-msgid "sha256 check failed: damaged or different package"
-msgstr "sha256 kontrolü başarısız oldu: hasarlı veya farklı paket"
+msgid ""
+"Settings > Parental control and a 4-digit PIN.\n"
+"\n"
+"Adult categories are locked by themselves; others with MENU on the category. The PIN is asked once, until you close the plugin. With parental control on, the settings ask for the PIN too."
+msgstr ""
 
 msgid "Signal lost: reconnecting..."
 msgstr "Sinyal kesildi: yeniden bağlanılıyor..."
@@ -928,6 +1169,24 @@ msgstr "Durduruldu"
 msgid "Stopped at %d min"
 msgstr "%d dakikada durduruldu"
 
+msgid "Sun"
+msgstr ""
+
+msgid "TMDB details language"
+msgstr "TMDB ayrıntıları dili"
+
+msgid "TMDB has no trailer for this title."
+msgstr "TMDB'nin bu başlık için fragmanı yok."
+
+msgid "TMDB key"
+msgstr "TMDB anahtarı"
+
+msgid "TMDB rating"
+msgstr "TMDB derecelendirmesi"
+
+msgid "TV series"
+msgstr "TV dizisi"
+
 msgid "Tell me about new versions"
 msgstr "Bana yeni versiyonlardan bahset"
 
@@ -936,6 +1195,9 @@ msgstr "Bağlantıyı test edin"
 
 msgid "Testing the connection..."
 msgstr "Bağlantı test ediliyor..."
+
+msgid "The PIN must have 4 digits."
+msgstr "PIN 4 haneli olmalıdır."
 
 msgid "The categories for the bouquets are chosen in Home > Bouquets. The automatic update works while the receiver is on."
 msgstr "Buket kategorileri Ana Sayfa > Buketler bölümünden seçilir. Otomatik güncelleme alıcı açıkken çalışır."
@@ -955,17 +1217,25 @@ msgstr "Tam sunucu listelerini ilk kez indirdiğinde:"
 msgid "The key built into XC Diamond is already set. You can replace it with your own free key from themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
 msgstr "XC Diamond'da yerleşik olan anahtar zaten ayarlanmıştır. Bunu themoviedb.org'daki kendi ücretsiz anahtarınızla değiştirebilir veya boşaltıp kendinizinkini /etc/enigma2/xc/tmdb.txt dosyasına yazabilirsiniz."
 
-msgid "The license server cannot be reached.\nCheck the internet connection.\n\nGREEN: try again"
-msgstr "Lisans sunucusuna ulaşılamıyor.\nİnternet bağlantısını kontrol edin.\n\nGREEN: tekrar deneyin"
+msgid ""
+"The license server cannot be reached.\n"
+"Check the internet connection.\n"
+"\n"
+"GREEN: try again"
+msgstr ""
+"Lisans sunucusuna ulaşılamıyor.\n"
+"İnternet bağlantısını kontrol edin.\n"
+"\n"
+"GREEN: tekrar deneyin"
 
-msgid "The license server sent an unexpected reply.\n\nGREEN: try again"
-msgstr "Lisans sunucusu beklenmeyen bir yanıt gönderdi.\n\nGREEN: tekrar deneyin"
-
-msgid "the package contains a misplaced file: %s"
-msgstr "paket yanlış yerleştirilmiş bir dosya içeriyor: %s"
-
-msgid "The PIN must have 4 digits."
-msgstr "PIN 4 haneli olmalıdır."
+msgid ""
+"The license server sent an unexpected reply.\n"
+"\n"
+"GREEN: try again"
+msgstr ""
+"Lisans sunucusu beklenmeyen bir yanıt gönderdi.\n"
+"\n"
+"GREEN: tekrar deneyin"
 
 msgid "The server asked to slow down: try again in %d seconds."
 msgstr "Sunucu yavaşlamak istedi: %d saniye sonra tekrar deneyin."
@@ -973,56 +1243,76 @@ msgstr "Sunucu yavaşlamak istedi: %d saniye sonra tekrar deneyin."
 msgid "The server has no archive for this channel."
 msgstr "Sunucuda bu kanala ait arşiv yok."
 
-msgid "the server has no full guide (using the per-channel one)"
-msgstr "sunucunun tam bir kılavuzu yok (kanal başına olanı kullanarak)"
-
 msgid "The server is no longer in the file %s"
 msgstr "Sunucu artık %s dosyasında değil"
 
-msgid "This box has been blocked.\n\nFor information:\n%s"
-msgstr "Bu kutu engellendi.\n\nBilgi için:\n%s"
+msgid ""
+"This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n"
+"\n"
+"Ask the developer to reset the registration of the MAC:\n"
+"%s\n"
+"\n"
+"%s"
+msgstr ""
+"Bu MAC kayıtlı, ancak bu kutuya kaydedilen anahtar eksik veya farklı (örneğin görüntüyü yeniden yükledikten sonra).\n"
+"\n"
+"Geliştiriciden MAC kaydını sıfırlamasını isteyin:\n"
+"%s\n"
+"\n"
+"%s"
 
-msgid "This box is authorized.\n\nOK: open XC Diamond"
-msgstr "Bu kutuya izin verildi.\n\nOK: XC Diamond'ı açın"
+msgid ""
+"This box has been blocked.\n"
+"\n"
+"For information:\n"
+"%s"
+msgstr ""
+"Bu kutu engellendi.\n"
+"\n"
+"Bilgi için:\n"
+"%s"
+
+msgid ""
+"This box is authorized.\n"
+"\n"
+"OK: open XC Diamond"
+msgstr ""
+"Bu kutuya izin verildi.\n"
+"\n"
+"OK: XC Diamond'ı açın"
 
 msgid "This does not look like an Xtream server"
 msgstr "Bu bir Xtream sunucusuna benzemiyor"
 
-msgid "This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n\nAsk the developer to reset the registration of the MAC:\n%s\n\n%s"
-msgstr "Bu MAC kayıtlı, ancak bu kutuya kaydedilen anahtar eksik veya farklı (örneğin görüntüyü yeniden yükledikten sonra).\n\nGeliştiriciden MAC kaydını sıfırlamasını isteyin:\n%s\n\n%s"
-
 msgid "This programme is not in the archive."
 msgstr "Bu program arşivde bulunmamaktadır."
+
+msgid "Thu"
+msgstr ""
 
 msgid "Time zone"
 msgstr "Saat dilimi"
 
-msgid "TMDB details language"
-msgstr "TMDB ayrıntıları dili"
-
-msgid "TMDB has no trailer for this title."
-msgstr "TMDB'nin bu başlık için fragmanı yok."
-
-msgid "TMDB key"
-msgstr "TMDB anahtarı"
-
-msgid "TMDB rating"
-msgstr "TMDB derecelendirmesi"
-
-msgid "To use XC Diamond this box must be registered once.\n\nUp/Down: choose a field   OK: write it\nGREEN: send the registration\n\n* = optional. The password is sent encrypted."
-msgstr "XC Diamond'ı kullanmak için bu kutunun bir kez kaydedilmesi gerekir.\n\nYukarı/Aşağı: bir alan seçin Tamam: yazın\nGREEN: kaydı gönderin\n\n* = isteğe bağlı. Şifre şifrelenmiş olarak gönderilir."
+msgid ""
+"To use XC Diamond this box must be registered once.\n"
+"\n"
+"Up/Down: choose a field   OK: write it\n"
+"GREEN: send the registration\n"
+"\n"
+"* = optional. The password is sent encrypted."
+msgstr ""
+"XC Diamond'ı kullanmak için bu kutunun bir kez kaydedilmesi gerekir.\n"
+"\n"
+"Yukarı/Aşağı: bir alan seçin Tamam: yazın\n"
+"GREEN: kaydı gönderin\n"
+"\n"
+"* = isteğe bağlı. Şifre şifrelenmiş olarak gönderilir."
 
 msgid "Today"
 msgstr "Bugün"
 
-msgid "today %s"
-msgstr "bugün %s"
-
 msgid "Tomorrow"
 msgstr "Yarın"
-
-msgid "tomorrow %s"
-msgstr "yarın %s"
 
 msgid "Too many requests: the server asked to wait"
 msgstr "Çok fazla istek: Sunucu beklemek istedi"
@@ -1036,20 +1326,22 @@ msgstr "Fragman mevcut değil."
 msgid "Trailer: please wait..."
 msgstr "Fragman: lütfen bekleyin..."
 
-msgid "Trailers need yt-dlp.\n\nFrom Telnet:\nopkg update && opkg install python3-yt-dlp"
-msgstr "Fragmanların yt-dlp'ye ihtiyacı var.\n\nTelnet'ten:\nopkg güncellemesi && opkg python3-yt-dlp'yi yükleyin"
-
-msgid "trial"
-msgstr "duruşma"
+msgid ""
+"Trailers need yt-dlp.\n"
+"\n"
+"From Telnet:\n"
+"opkg update && opkg install python3-yt-dlp"
+msgstr ""
+"Fragmanların yt-dlp'ye ihtiyacı var.\n"
+"\n"
+"Telnet'ten:\n"
+"opkg güncellemesi && opkg python3-yt-dlp'yi yükleyin"
 
 msgid "Try again"
 msgstr "Tekrar deneyin"
 
-msgid "TV series"
-msgstr "TV dizisi"
-
-msgid "unexpected package size"
-msgstr "beklenmedik paket boyutu"
+msgid "Tue"
+msgstr ""
 
 msgid "Unexpected reply"
 msgstr "Beklenmeyen yanıt"
@@ -1063,17 +1355,27 @@ msgstr "Sınırsız"
 msgid "Unreachable"
 msgstr "Ulaşılamaz"
 
-msgid "unreadable package: %s"
-msgstr "okunamayan paket: %s"
+msgid ""
+"Up/Down: choose   OK or GREEN: open\n"
+"YELLOW: refresh account and EPG guide\n"
+"BLUE: settings   RED: exit\n"
+"\n"
+"On the right: account state, expiry, connections in use, server time and EPG guide."
+msgstr ""
 
-msgid "Update failed:\n%s\n\nThe installed plugin was not touched."
-msgstr "Güncelleme başarısız oldu:\n%s\n\nYüklenen eklentiye dokunulmadı."
+msgid ""
+"Update failed:\n"
+"%s\n"
+"\n"
+"The installed plugin was not touched."
+msgstr ""
+"Güncelleme başarısız oldu:\n"
+"%s\n"
+"\n"
+"Yüklenen eklentiye dokunulmadı."
 
 msgid "Updates"
 msgstr "Güncellemeler"
-
-msgid "updates are reserved for authorized boxes"
-msgstr "güncellemeler yetkili kutular için ayrılmıştır"
 
 msgid "Use this one"
 msgstr "Bunu kullan"
@@ -1093,9 +1395,6 @@ msgstr "Sürüm %s"
 msgid "Version %s installed."
 msgstr "Sürüm %s yüklü."
 
-msgid "version.json without a version"
-msgstr "version.json sürümü olmadan"
-
 msgid "Video player"
 msgstr "Video oynatıcı"
 
@@ -1108,6 +1407,16 @@ msgstr "Mevcut indirme bekleniyor"
 msgid "Waiting: the only connection of the account is in use (TV)"
 msgstr "Bekliyor: Hesabın tek bağlantısı kullanımda (TV)"
 
+msgid "Web interface (phone/PC)"
+msgstr ""
+
+#, fuzzy
+msgid "Web interface not available."
+msgstr "Fragman mevcut değil."
+
+msgid "Wed"
+msgstr ""
+
 msgid "What's new"
 msgstr "Ne var ne yok"
 
@@ -1117,23 +1426,32 @@ msgstr "Ne zaman indirilmeli"
 msgid "Where the download panel saves movies and episodes. Empty = /media/hdd/movie. OK: choose the folder."
 msgstr "İndirme panelinin filmleri ve bölümleri kaydettiği yer. Boş = /media/hdd/movie. Tamam: klasörü seçin."
 
-msgid "with many titles it takes a few seconds."
-msgstr "birçok başlıkta bu işlem birkaç saniye sürer."
+msgid "Wrong PIN."
+msgstr "Yanlış PIN."
 
 msgid "Wrong credentials"
 msgstr "Yanlış kimlik bilgileri"
 
-msgid "Wrong PIN."
-msgstr "Yanlış PIN."
-
 msgid "Wrong username or password"
 msgstr "Yanlış kullanıcı adı veya şifre"
 
-msgid "XC Diamond %s installed.\nRestart the GUI now?"
-msgstr "XC Diamond %s kuruldu.\nGUI şimdi yeniden başlatılsın mı?"
+msgid "XC Diamond"
+msgstr ""
 
-msgid "XC Diamond %s is available.\nOpen XC Diamond u2192 Info to install it."
-msgstr "XC Diamond %s kullanılabilir. Yüklemek için \nXC Diamond u2192 Bilgi'yi açın."
+msgid ""
+"XC Diamond %s installed.\n"
+"Restart the GUI now?"
+msgstr ""
+"XC Diamond %s kuruldu.\n"
+"GUI şimdi yeniden başlatılsın mı?"
+
+#, fuzzy
+msgid ""
+"XC Diamond %s is available.\n"
+"Open XC Diamond → Info to install it."
+msgstr ""
+"XC Diamond %s kullanılabilir. Yüklemek için \n"
+"XC Diamond u2192 Bilgi'yi açın."
 
 msgid "XC Diamond bouquet created: %d lists, %d items."
 msgstr "XC Elmas buketi oluşturuldu: %d liste, %d öğe."
@@ -1144,24 +1462,132 @@ msgstr "XC Elmas buketleri kaldırıldı (%d dosya). Diğer buketlere dokunulmad
 msgid "Xtream IPTV with TMDB details"
 msgstr "TMDB ayrıntılarıyla Xtream IPTV"
 
-msgid "Year (newest)"
-msgstr "Yıl (en yeni)"
-
 msgid "YELLOW: install"
 msgstr "SARI: kurulum"
 
-msgid "yes"
-msgstr "Evet"
+msgid "Year (newest)"
+msgstr "Yıl (en yeni)"
 
 msgid "Yesterday"
 msgstr "Dün"
 
-msgid "yesterday %s"
-msgstr "dün %s"
-
 msgid "You have the latest version (%s)."
 msgstr "En son sürüme sahipsiniz (%s)."
+
+msgid "active"
+msgstr "aktif"
+
+msgid "built-in key"
+msgstr "yerleşik anahtar"
+
+msgid "by %s"
+msgstr "%s tarafından"
+
+msgid "checked %s"
+msgstr "%s kontrol edildi"
+
+msgid "download interrupted at %d%%"
+msgstr "indirme işlemi %d%% tarihinde kesintiye uğradı"
+
+msgid "downloading..."
+msgstr "indiriliyor..."
+
+msgid "empty download"
+msgstr "boş indirme"
+
+msgid "empty reply from GitHub"
+msgstr "GitHub'dan boş yanıt"
+
+msgid "error: %s"
+msgstr "hata: %s"
+
+msgid "every %s hours"
+msgstr "her %s saatte bir"
+
+msgid "every day at %s"
+msgstr "her gün %s'de"
+
+msgid "in use"
+msgstr "kullanımda"
+
+msgid "invalid package address"
+msgstr "geçersiz paket adresi"
+
+msgid "invalid version.json"
+msgstr "geçersiz version.json"
+
+msgid "key not set"
+msgstr "anahtar ayarlanmamış"
+
+msgid "new %s"
+msgstr "haberler"
+
+msgid "no"
+msgstr "HAYIR"
+
+msgid "not downloaded yet"
+msgstr "henüz indirilmedi"
+
+msgid "not enough free space (%d MB free)"
+msgstr "yeterli boş alan yok (%d MB boş alan)"
+
+msgid "off"
+msgstr "kapalı"
+
+msgid "on air"
+msgstr "yayında"
+
+msgid "server time %s"
+msgstr "sunucu zamanı %s"
+
+msgid "sha256 check failed: damaged or different package"
+msgstr "sha256 kontrolü başarısız oldu: hasarlı veya farklı paket"
+
+msgid "the package contains a misplaced file: %s"
+msgstr "paket yanlış yerleştirilmiş bir dosya içeriyor: %s"
+
+msgid "the server has no full guide (using the per-channel one)"
+msgstr "sunucunun tam bir kılavuzu yok (kanal başına olanı kullanarak)"
+
+msgid "today %s"
+msgstr "bugün %s"
+
+msgid "tomorrow %s"
+msgstr "yarın %s"
+
+msgid "trial"
+msgstr "duruşma"
+
+msgid "unexpected package size"
+msgstr "beklenmedik paket boyutu"
+
+msgid "unreadable package: %s"
+msgstr "okunamayan paket: %s"
+
+msgid "updates are reserved for authorized boxes"
+msgstr "güncellemeler yetkili kutular için ayrılmıştır"
+
+msgid "version.json without a version"
+msgstr "version.json sürümü olmadan"
+
+msgid "with many titles it takes a few seconds."
+msgstr "birçok başlıkta bu işlem birkaç saniye sürer."
+
+msgid "yes"
+msgstr "Evet"
+
+msgid "yesterday %s"
+msgstr "dün %s"
 
 msgid "your key"
 msgstr "senin anahtarın"
 
+#, fuzzy
+msgid "“XC Diamond” and start the import."
+msgstr "u201cXC Diamondu201d ve içe aktarmayı başlatın."
+
+#~ msgid " or automatically within %d hours"
+#~ msgstr " veya %d saat içinde otomatik olarak"
+
+#~ msgid "Auto activation"
+#~ msgstr "Otomatik aktivasyon"
