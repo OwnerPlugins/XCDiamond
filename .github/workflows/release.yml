@@ -1,0 +1,126 @@
+name: Release (tar.gz + ipk + version.json)
+
+# Reads the version from the plugin code (__init__.py) and, when it changes, builds the
+# package, publishes a GitHub Release and commits version.json — which is exactly what the
+# in-app updater reads (updater.py -> raw main/version.json -> release .tar.gz).
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - 'usr/lib/enigma2/python/Plugins/Extensions/XCDiamond/__init__.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  PLUGIN_DIR: usr/lib/enigma2/python/Plugins/Extensions/XCDiamond
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read version from __init__.py
+        id: v
+        run: |
+          INIT="$PLUGIN_DIR/__init__.py"
+          [ -f "$INIT" ] || { echo "::error::$INIT not found"; exit 1; }
+          VER=$(sed -n 's/^__version__[[:space:]]*=[[:space:]]*["'"'"']\([^"'"'"']*\)["'"'"'].*/\1/p' "$INIT" | head -1)
+          [ -n "$VER" ] || { echo "::error::no __version__ in $INIT"; exit 1; }
+          echo "ver=$VER" >> "$GITHUB_OUTPUT"
+          echo "tag=v$VER" >> "$GITHUB_OUTPUT"
+          echo "Version: $VER"
+
+      - name: Skip if the release tag already exists
+        id: check
+        run: |
+          if git ls-remote --tags origin "refs/tags/${{ steps.v.outputs.tag }}" | grep -q .; then
+            echo "exists=yes" >> "$GITHUB_OUTPUT"
+            echo "Tag ${{ steps.v.outputs.tag }} already published — nothing to do."
+          else
+            echo "exists=no" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build .tar.gz and .ipk
+        if: steps.check.outputs.exists == 'no'
+        id: build
+        run: |
+          set -euo pipefail
+          VER="${{ steps.v.outputs.ver }}"
+          OUT="$RUNNER_TEMP/out"; mkdir -p "$OUT"
+
+          # 1) tar.gz for the in-app updater: only the usr/.../XCDiamond/ tree
+          TGZ="XCDiamond-$VER.tar.gz"
+          tar --numeric-owner --owner=0 --group=0 -czf "$OUT/$TGZ" usr
+          echo "tgz=$OUT/$TGZ" >> "$GITHUB_OUTPUT"
+          echo "sha=$(sha256sum "$OUT/$TGZ" | awk '{print $1}')" >> "$GITHUB_OUTPUT"
+          echo "size=$(stat -c%s "$OUT/$TGZ")" >> "$GITHUB_OUTPUT"
+
+          # 2) .ipk for manual/forum install (opkg: ar + control.tar.gz + data.tar.gz)
+          CTRL="CONTROL/control"
+          [ -f "$CTRL" ] || { echo "::error::CONTROL/control not found"; exit 1; }
+          PKG=$(awk -F': ' '/^Package:/{print $2; exit}' "$CTRL" | tr -d '\r')
+          ARCH=$(awk -F': ' '/^Architecture:/{print $2; exit}' "$CTRL" | tr -d '\r')
+          CVER=$(awk -F': ' '/^Version:/{print $2; exit}' "$CTRL" | tr -d '\r')
+          W=$(mktemp -d)
+          echo "2.0" > "$W/debian-binary"
+          cp -r CONTROL "$W/CONTROL"
+          chmod 644 "$W/CONTROL/control"
+          for s in preinst postinst prerm postrm; do
+            [ -f "$W/CONTROL/$s" ] && chmod 755 "$W/CONTROL/$s" || true
+          done
+          tar --numeric-owner --owner=0 --group=0 -czf "$W/control.tar.gz" -C "$W/CONTROL" .
+          tar --numeric-owner --owner=0 --group=0 -czf "$W/data.tar.gz" usr
+          IPK="$OUT/${PKG}_${CVER}_${ARCH}.ipk"
+          ( cd "$W" && ar rc "$IPK" debian-binary control.tar.gz data.tar.gz )
+          echo "ipk=$IPK" >> "$GITHUB_OUTPUT"
+          ls -la "$OUT"
+
+      - name: Publish GitHub Release
+        if: steps.check.outputs.exists == 'no'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.v.outputs.tag }}
+          name: XC Diamond ${{ steps.v.outputs.ver }}
+          generate_release_notes: true
+          files: |
+            ${{ steps.build.outputs.tgz }}
+            ${{ steps.build.outputs.ipk }}
+
+      - name: Write and commit version.json
+        if: steps.check.outputs.exists == 'no'
+        env:
+          VER: ${{ steps.v.outputs.ver }}
+          TAG: ${{ steps.v.outputs.tag }}
+          SHA: ${{ steps.build.outputs.sha }}
+          SIZE: ${{ steps.build.outputs.size }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import json, os, datetime
+          ver = os.environ["VER"]; tag = os.environ["TAG"]
+          changes = []
+          if os.path.exists("CHANGES.txt"):
+              changes = [l.strip() for l in open("CHANGES.txt", encoding="utf-8") if l.strip()]
+          if not changes:
+              changes = ["XC Diamond %s" % ver]
+          data = {
+              "version": ver,
+              "date": datetime.date.today().isoformat(),
+              "file": "https://github.com/%s/releases/download/%s/XCDiamond-%s.tar.gz"
+                      % (os.environ["REPO"], tag, ver),
+              "sha256": os.environ["SHA"],
+              "size": int(os.environ["SIZE"]),
+              "changes": changes,
+          }
+          with open("version.json", "w", encoding="utf-8") as f:
+              f.write(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+          print(json.dumps(data, ensure_ascii=False, indent=2))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add version.json
+          git commit -m "Release ${{ steps.v.outputs.ver }}" || { echo "version.json unchanged"; exit 0; }
+          git push
