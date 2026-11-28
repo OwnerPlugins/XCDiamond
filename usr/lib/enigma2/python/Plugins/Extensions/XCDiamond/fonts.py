@@ -61,5 +61,7 @@ def ensure_fonts():
         if _add(cand, "XCDiamondArabic"):
             break
     else:
-        print("[XCDiamond] no Arabic font in %s -> Arabic may still show as boxes "
-              "(add NotoNaskhArabic-Regular.ttf)" % FONT_DIR)
+        print(
+            "[XCDiamond] no Arabic font in %s -> Arabic may still show as boxes "
+            "(add NotoNaskhArabic-Regular.ttf)" %
+            FONT_DIR)

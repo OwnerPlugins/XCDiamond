@@ -436,7 +436,8 @@ def auto_translate_po_file(po_file, target_lang):
     if not exists(po_file):
         return False
     if not _online_enabled():
-        return False      # keep existing translations, do not call Google (CI-safe)
+        # keep existing translations, do not call Google (CI-safe)
+        return False
 
     try:
         with open(po_file, "r", encoding="utf-8") as f:

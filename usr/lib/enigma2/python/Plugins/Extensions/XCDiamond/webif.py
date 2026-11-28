@@ -84,7 +84,8 @@ def info():
 
 
 def _sid(srv):
-    raw = u"%s|%s|%s" % (srv["server"].rstrip("/").lower(), srv["username"], srv["password"])
+    raw = u"%s|%s|%s" % (srv["server"].rstrip(
+        "/").lower(), srv["username"], srv["password"])
     return hashlib.md5(raw.encode("utf-8")).hexdigest()[:12]
 
 
@@ -122,7 +123,8 @@ def _server_list():
 def _api(path, data):
     """Return (dict, http_status). data: parsed JSON body for POST actions."""
     if path == "/api/servers":
-        return {"ok": True, "servers": _server_list(), "active_count": len(_server_list())}, 200
+        return {"ok": True, "servers": _server_list(
+        ), "active_count": len(_server_list())}, 200
 
     if path == "/api/add":
         name = _to_text(data.get("name")).strip()
@@ -190,7 +192,8 @@ if _HAVE_TWISTED:
                 if not hmac.compare_digest(str(got), str(token())):
                     request.setResponseCode(403)
                     request.setHeader(b"Content-Type", b"application/json")
-                    return json.dumps({"ok": False, "error": "bad token"}).encode("utf-8")
+                    return json.dumps(
+                        {"ok": False, "error": "bad token"}).encode("utf-8")
 
                 data = {}
                 try:

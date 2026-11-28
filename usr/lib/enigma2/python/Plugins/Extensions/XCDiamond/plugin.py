@@ -18,11 +18,13 @@ def main(session, **kwargs):
         ensure_fonts()                       # fallback font for Arabic etc. (once)
     except Exception as e:
         print("[XCDiamond] font: %s" % e)
-    # License: on with license_box.SERVER_URL (or DEMO = True to look at the screen)
+    # License: on with license_box.SERVER_URL (or DEMO = True to look at the
+    # screen)
     try:
         from . import license_box
         if license_box.enabled():
-            license_box.request_license(session, on_success=lambda: _open_home(session))
+            license_box.request_license(
+                session, on_success=lambda: _open_home(session))
             return
     except Exception as e:
         print("[XCDiamond] license: %s" % e)
@@ -65,10 +67,22 @@ def menu(menuid, **kwargs):
 
 def Plugins(**kwargs):
     return [
-        PluginDescriptor(name=core.PLUGIN_NAME, description=_("Xtream IPTV with TMDB details"),
-                         where=PluginDescriptor.WHERE_PLUGINMENU, icon="plugin.png", fnc=main),
-        PluginDescriptor(name=core.PLUGIN_NAME, description=_("Xtream IPTV with TMDB details"),
-                         where=PluginDescriptor.WHERE_EXTENSIONSMENU, fnc=main),
-        PluginDescriptor(name=core.PLUGIN_NAME, where=PluginDescriptor.WHERE_MENU, fnc=menu),
-        PluginDescriptor(where=PluginDescriptor.WHERE_SESSIONSTART, fnc=sessionstart),
+        PluginDescriptor(
+            name=core.PLUGIN_NAME,
+            description=_("Xtream IPTV with TMDB details"),
+            where=PluginDescriptor.WHERE_PLUGINMENU,
+            icon="plugin.png",
+            fnc=main),
+        PluginDescriptor(
+            name=core.PLUGIN_NAME,
+            description=_("Xtream IPTV with TMDB details"),
+            where=PluginDescriptor.WHERE_EXTENSIONSMENU,
+            fnc=main),
+        PluginDescriptor(
+            name=core.PLUGIN_NAME,
+            where=PluginDescriptor.WHERE_MENU,
+            fnc=menu),
+        PluginDescriptor(
+            where=PluginDescriptor.WHERE_SESSIONSTART,
+            fnc=sessionstart),
     ]

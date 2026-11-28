@@ -8,7 +8,19 @@ from Components.Label import Label
 from Components.ScrollLabel import ScrollLabel
 
 from . import _, core
-from .ui import (T, XCDList, scale_skin, footer, clock, BG, PANEL, TEXT, DIM, ACCENT, SEL, GOLD)
+from .ui import (
+    T,
+    XCDList,
+    scale_skin,
+    footer,
+    clock,
+    BG,
+    PANEL,
+    TEXT,
+    DIM,
+    ACCENT,
+    SEL,
+    GOLD)
 
 
 def N_(text):
@@ -130,12 +142,13 @@ class HelpScreen(Screen):
         <widget name="text" position="690,215" size="1140,740" font="Regular;28" foregroundColor="%(text)s" backgroundColor="%(panel)s" transparent="1" />
         %(footer)s
     </screen>""" % dict(bg=BG, panel=PANEL, text=TEXT, dim=DIM, accent=ACCENT, sel=SEL, gold=GOLD,
-                       clock=clock(), footer=footer()))
+                        clock=clock(), footer=footer()))
 
     def __init__(self, session, topic="start"):
         Screen.__init__(self, session)
         core.load_keymap()
-        self["header"] = Label(T(_("Help") + u"  •  " + core.PLUGIN_NAME + u" " + core.VERSION))
+        self["header"] = Label(
+            T(_("Help") + u"  •  " + core.PLUGIN_NAME + u" " + core.VERSION))
         self["topics"] = XCDList(font_size=30, item_height=60)
         self["title"] = Label("")
         self["text"] = ScrollLabel("")
@@ -156,7 +169,8 @@ class HelpScreen(Screen):
     def _start(self):
         keys = [key for key, _title, _text in TOPICS]
         index = keys.index(self.start_topic) if self.start_topic in keys else 0
-        self["topics"].set_entries([self["topics"].entry(key, _(title)) for key, title, _text in TOPICS], index)
+        self["topics"].set_entries([self["topics"].entry(
+            key, _(title)) for key, title, _text in TOPICS], index)
         self._show()
 
     def _move(self, direction):

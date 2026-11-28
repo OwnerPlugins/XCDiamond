@@ -25,9 +25,16 @@ _EC_M = {
 
 # alignment-pattern centre coordinates per version (version 1 has none)
 _ALIGN = {
-    1: [], 2: [6, 18], 3: [6, 22], 4: [6, 26], 5: [6, 30],
-    6: [6, 34], 7: [6, 22, 38], 8: [6, 24, 42], 9: [6, 26, 46], 10: [6, 28, 50],
-}
+    1: [], 2: [
+        6, 18], 3: [
+            6, 22], 4: [
+                6, 26], 5: [
+                    6, 30], 6: [
+                        6, 34], 7: [
+                            6, 22, 38], 8: [
+                                6, 24, 42], 9: [
+                                    6, 26, 46], 10: [
+                                        6, 28, 50], }
 
 
 # ------------------------------------------------------------------ GF(256)
@@ -175,7 +182,9 @@ def _place_alignment(m, fn, version):
                 continue
             for dr in range(-2, 3):
                 for dc in range(-2, 3):
-                    val = 1 if (abs(dr) == 2 or abs(dc) == 2 or (dr == 0 and dc == 0)) else 0
+                    val = 1 if (
+                        abs(dr) == 2 or abs(dc) == 2 or (
+                            dr == 0 and dc == 0)) else 0
                     m[r + dr][c + dc] = val
                     fn[r + dr][c + dc] = True
 
@@ -272,14 +281,29 @@ def _bch_format(data15):
 def _place_format(m, version, k):
     n = len(m)
     bits = (_bch_format((0 << 3) | k)) ^ _FORMAT_MASK   # EC level M = 0b00
-    arr = [(bits >> i) & 1 for i in range(14, -1, -1)]   # arr[0] is MSB (bit14)
+    arr = [(bits >> i) & 1 for i in range(
+        14, -1, -1)]   # arr[0] is MSB (bit14)
     # standard placement
     coords1 = [(8, 0), (8, 1), (8, 2), (8, 3), (8, 4), (8, 5), (8, 7), (8, 8),
                (7, 8), (5, 8), (4, 8), (3, 8), (2, 8), (1, 8), (0, 8)]
     for i, (r, c) in enumerate(coords1):
         m[r][c] = arr[i]
-    coords2 = [(n - 1, 8), (n - 2, 8), (n - 3, 8), (n - 4, 8), (n - 5, 8), (n - 6, 8), (n - 7, 8),
-               (8, n - 8), (8, n - 7), (8, n - 6), (8, n - 5), (8, n - 4), (8, n - 3), (8, n - 2), (8, n - 1)]
+    coords2 = [(n -
+                1, 8), (n -
+                        2, 8), (n -
+                                3, 8), (n -
+                                        4, 8), (n -
+                                                5, 8), (n -
+                                                        6, 8), (n -
+                                                                7, 8), (8, n -
+                                                                        8), (8, n -
+                                                                             7), (8, n -
+                                                                                  6), (8, n -
+                                                                                       5), (8, n -
+                                                                                            4), (8, n -
+                                                                                                 3), (8, n -
+                                                                                                      2), (8, n -
+                                                                                                           1)]
     for i, (r, c) in enumerate(coords2):
         m[r][c] = arr[i]
 
@@ -366,7 +390,10 @@ def matrix(text, version=None):
 
 # ------------------------------------------------------------------ PNG
 
-def _png(matrix_rows, scale=8, border=4, dark=(0, 0, 0), light=(255, 255, 255)):
+def _png(
+    matrix_rows, scale=8, border=4, dark=(
+        0, 0, 0), light=(
+            255, 255, 255)):
     n = len(matrix_rows)
     size = (n + 2 * border) * scale
     row_bytes = size * 3
@@ -390,7 +417,8 @@ def _png(matrix_rows, scale=8, border=4, dark=(0, 0, 0), light=(255, 255, 255)):
     sig = b"\x89PNG\r\n\x1a\n"
     ihdr = struct.pack(">IIBBBBB", size, size, 8, 2, 0, 0, 0)
     idat = zlib.compress(bytes(raw), 9)
-    return sig + chunk(b"IHDR", ihdr) + chunk(b"IDAT", idat) + chunk(b"IEND", b"")
+    return sig + chunk(b"IHDR", ihdr) + chunk(b"IDAT",
+                                              idat) + chunk(b"IEND", b"")
 
 
 def save_png(text, path, scale=8, border=4):

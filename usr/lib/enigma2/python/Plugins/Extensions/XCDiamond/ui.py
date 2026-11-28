@@ -30,7 +30,8 @@ PY3 = sys.version_info[0] >= 3
 PLUGIN_DIR = os.path.dirname(os.path.abspath(__file__))
 
 try:
-    # Arabic shaping + bidi, applied to every string on its way to a widget (see T()).
+    # Arabic shaping + bidi, applied to every string on its way to a widget
+    # (see T()).
     from .arabic_text import shape as _shape
 except Exception:
     def _shape(text):
@@ -114,11 +115,12 @@ def scale_skin(xml):
 
     def pair(m):
         a, b = m.group(2), m.group(3)
-        conv = lambda v: v if not v.lstrip("-").isdigit() else str(sc(int(v)))  # noqa: E731
+        def conv(v): return v if not v.lstrip("-").isdigit() else str(sc(int(v)))  # noqa: E731
         return '%s="%s,%s"' % (m.group(1), conv(a), conv(b))
 
     xml = re.sub(r'\b(position|size)="([^",]+),([^"]+)"', pair, xml)
-    xml = re.sub(r'font="([^";]+);(\d+)"', lambda m: 'font="%s;%d"' % (m.group(1), sc(int(m.group(2)))), xml)
+    xml = re.sub(r'font="([^";]+);(\d+)"', lambda m: 'font="%s;%d"' %
+                 (m.group(1), sc(int(m.group(2)))), xml)
     xml = re.sub(r'\b(itemHeight|scrollbarWidth|borderWidth)="(\d+)"',
                  lambda m: '%s="%d"' % (m.group(1), max(1, sc(int(m.group(2))))), xml)
     return re.sub(r"<widget\b[^>]*itemHeight=[^>]*>", _whole_rows, xml)
@@ -133,7 +135,9 @@ def _whole_rows(m):
         return tag
     item = int(ih.group(1))
     rows = max(1, int(round(int(size.group(2)) / float(item))))
-    return tag.replace(size.group(0), 'size="%s,%d"' % (size.group(1), rows * item))
+    return tag.replace(
+        size.group(0), 'size="%s,%d"' %
+        (size.group(1), rows * item))
 
 
 _icons = {}
@@ -147,7 +151,8 @@ def icon(name, size=None):
         name = "%s_%d" % (name, min((32, 48, 64), key=lambda s: abs(s - real)))
     if name not in _icons:
         path = os.path.join(PLUGIN_DIR, "icons", name + ".png")
-        _icons[name] = LoadPixmap(path) if (LoadPixmap and os.path.exists(path)) else None
+        _icons[name] = LoadPixmap(path) if (
+            LoadPixmap and os.path.exists(path)) else None
     return _icons[name]
 
 
@@ -157,18 +162,23 @@ def footer(y=990, labels=("key_red", "key_green", "key_yellow", "key_blue")):
     out = []
     x = 60
     for name, color in zip(labels, colors):
-        out.append('<eLabel position="%d,%d" size="8,40" backgroundColor="%s" />' % (x, y, color))
-        out.append('<widget name="%s" position="%d,%d" size="400,40" font="Regular;28" '
-                   'foregroundColor="%s" backgroundColor="%s" transparent="1" valign="center" />'
-                   % (name, x + 20, y, TEXT, BG))
+        out.append(
+            '<eLabel position="%d,%d" size="8,40" backgroundColor="%s" />' %
+            (x, y, color))
+        out.append(
+            '<widget name="%s" position="%d,%d" size="400,40" font="Regular;28" '
+            'foregroundColor="%s" backgroundColor="%s" transparent="1" valign="center" />' %
+            (name, x + 20, y, TEXT, BG))
         x += 450
     return "\n".join(out)
 
 
 def clock(x=1660, y=36):
-    return ('<widget source="global.CurrentTime" render="Label" position="%d,%d" size="200,50" '
-            'font="Regular;36" halign="right" foregroundColor="%s" backgroundColor="%s" transparent="1">'
-            '<convert type="ClockToText">Format:%%H:%%M</convert></widget>' % (x, y, TEXT, BG))
+    return (
+        '<widget source="global.CurrentTime" render="Label" position="%d,%d" size="200,50" '
+        'font="Regular;36" halign="right" foregroundColor="%s" backgroundColor="%s" transparent="1">'
+        '<convert type="ClockToText">Format:%%H:%%M</convert></widget>' %
+        (x, y, TEXT, BG))
 
 
 # ------------------------------------------------------------------
@@ -193,52 +203,141 @@ class XCDList(MenuList):
             pass
         return self.width
 
-    def entry(self, payload, text, right="", right_color=C_DIM, color=C_TEXT, icon=None, right_w=170, icon_size=48):
+    def entry(
+            self,
+            payload,
+            text,
+            right="",
+            right_color=C_DIM,
+            color=C_TEXT,
+            icon=None,
+            right_w=170,
+            icon_size=48):
         h = self.item_height
         self._width()
         right_w = sc(right_w) if right else 0
         pad = sc(18)
         row = [payload]
-        if icon is not None:                         # PNG icon on the left (e.g. Home menu)
-            isz = sc(icon_size)                      # same size as the file picked by icon(..., icon_size)
-            row.append(PixEntry(pos=(pad, (h - isz) // 2), size=(isz, isz), png=icon))
+        # PNG icon on the left (e.g. Home menu)
+        if icon is not None:
+            # same size as the file picked by icon(..., icon_size)
+            isz = sc(icon_size)
+            row.append(
+                PixEntry(
+                    pos=(
+                        pad,
+                        (h - isz) // 2),
+                    size=(
+                        isz,
+                        isz),
+                    png=icon))
             pad += isz + sc(22)
-        row.append(MultiContentEntryText(pos=(pad, 0), size=(self.width - right_w - pad - sc(18), h), font=0,
-                                         flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER, text=T(text),
-                                         color=color, color_sel=C_WHITE))
+        row.append(
+            MultiContentEntryText(
+                pos=(
+                    pad,
+                    0),
+                size=(
+                    self.width -
+                    right_w -
+                    pad -
+                    sc(18),
+                    h),
+                font=0,
+                flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER,
+                text=T(text),
+                color=color,
+                color_sel=C_WHITE))
         pad = sc(18)
         if right:
-            row.append(MultiContentEntryText(pos=(self.width - right_w - pad, 0), size=(right_w, h), font=1,
-                                             flags=RT_HALIGN_RIGHT | RT_VALIGN_CENTER, text=T(right),
-                                             color=right_color, color_sel=right_color))
+            row.append(
+                MultiContentEntryText(
+                    pos=(
+                        self.width - right_w - pad,
+                        0),
+                    size=(
+                        right_w,
+                        h),
+                    font=1,
+                    flags=RT_HALIGN_RIGHT | RT_VALIGN_CENTER,
+                    text=T(right),
+                    color=right_color,
+                    color_sel=right_color))
         return row
 
     def set_item_height(self, height):
         self.item_height = sc(height)
         self.l.setItemHeight(self.item_height)
 
-    def entry_two(self, payload, text, sub=u"", percent=None, sub_color=C_GOLD):
+    def entry_two(
+            self,
+            payload,
+            text,
+            sub=u"",
+            percent=None,
+            sub_color=C_GOLD):
         """Two-level row: name on top, detail (e.g. programme on air) and bar below."""
         h = self.item_height
         self._width()
         pad = sc(18)
         bar_w = sc(150) if percent is not None else 0
         top = int(h * 0.52)
-        row = [payload,
-               MultiContentEntryText(pos=(pad, sc(4)), size=(self.width - pad * 2, top - sc(4)), font=0,
-                                     flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER, text=T(text),
-                                     color=C_TEXT, color_sel=C_WHITE)]
+        row = [
+            payload,
+            MultiContentEntryText(
+                pos=(
+                    pad,
+                    sc(4)),
+                size=(
+                    self.width - pad * 2,
+                    top - sc(4)),
+                font=0,
+                flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER,
+                text=T(text),
+                color=C_TEXT,
+                color_sel=C_WHITE)]
         if sub:
-            row.append(MultiContentEntryText(pos=(pad, top), size=(self.width - pad * 3 - bar_w, h - top - sc(6)), font=1,
-                                             flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER, text=T(sub),
-                                             color=sub_color, color_sel=sub_color))
+            row.append(
+                MultiContentEntryText(
+                    pos=(
+                        pad,
+                        top),
+                    size=(
+                        self.width - pad * 3 - bar_w,
+                        h - top - sc(6)),
+                    font=1,
+                    flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER,
+                    text=T(sub),
+                    color=sub_color,
+                    color_sel=sub_color))
         if percent is not None:
-            x, y, bh = self.width - pad - bar_w, top + (h - top - sc(8)) // 2, sc(8)
-            row.append(MultiContentEntryText(pos=(x, y), size=(bar_w, bh), font=1, text="",
-                                             backcolor=0x303a4a, backcolor_sel=0x46546a))
+            x, y, bh = self.width - pad - bar_w, top + \
+                (h - top - sc(8)) // 2, sc(8)
+            row.append(
+                MultiContentEntryText(
+                    pos=(
+                        x,
+                        y),
+                    size=(
+                        bar_w,
+                        bh),
+                    font=1,
+                    text="",
+                    backcolor=0x303a4a,
+                    backcolor_sel=0x46546a))
             if MultiContentEntryProgress is not None and percent > 0:
-                row.append(MultiContentEntryProgress(pos=(x, y), size=(bar_w, bh), percent=percent,
-                                                     borderWidth=0, foreColor=C_ACCENT, foreColorSelected=C_ACCENT))
+                row.append(
+                    MultiContentEntryProgress(
+                        pos=(
+                            x,
+                            y),
+                        size=(
+                            bar_w,
+                            bh),
+                        percent=percent,
+                        borderWidth=0,
+                        foreColor=C_ACCENT,
+                        foreColorSelected=C_ACCENT))
         return row
 
     def update_entry(self, index, entry):
@@ -266,8 +365,10 @@ class XCDList(MenuList):
         inst = self.instance
         if inst is None:
             return
-        inst.moveSelection({"up": inst.moveUp, "down": inst.moveDown,
-                            "pageUp": inst.pageUp, "pageDown": inst.pageDown}[direction])
+        inst.moveSelection({"up": inst.moveUp,
+                            "down": inst.moveDown,
+                            "pageUp": inst.pageUp,
+                            "pageDown": inst.pageDown}[direction])
 
     def focus(self, active):
         try:
@@ -286,19 +387,28 @@ class ImageLoader(object):
     busy, startDecode refuses it. So there is a one-slot queue: the last requested
     image starts as soon as the decoder is free, and older requests are dropped."""
 
-    def __init__(self, screen, widget, fallback=None, transparent=False, on_show=None):
+    def __init__(
+            self,
+            screen,
+            widget,
+            fallback=None,
+            transparent=False,
+            on_show=None):
         """fallback: "poster" or "image" = XC Diamond placeholder when the real image is missing.
         transparent: for PNGs with transparency (logos). on_show: called when the image is on screen."""
         self.screen = screen
         self.widget = widget
         self.bg = "#FF000000" if transparent else "#00000000"
         self.on_show = on_show
-        self.fallback = os.path.join(PLUGIN_DIR, "icons", "fallback_%s.png" % fallback) if fallback else None
+        self.fallback = os.path.join(
+            PLUGIN_DIR, "icons", "fallback_%s.png" %
+            fallback) if fallback else None
         self.token = 0
         self.busy = False
         self.decoding = None       # token of the image being decoded
         self.queued = None         # (path, token) waiting for the decoder
-        self.watchdog = new_timer(self._stuck)   # when the decoder does not answer, nothing hangs
+        # when the decoder does not answer, nothing hangs
+        self.watchdog = new_timer(self._stuck)
         self._new_decoder()
 
     def _new_decoder(self):
@@ -321,7 +431,8 @@ class ImageLoader(object):
             pass
 
     def load(self, url):
-        if url and url == getattr(self, "url", None) and self.screen[self.widget].visible:
+        if url and url == getattr(
+                self, "url", None) and self.screen[self.widget].visible:
             return                                   # already shown
         self.url = url
         self.token += 1
@@ -335,9 +446,11 @@ class ImageLoader(object):
         if url.startswith("/"):
             self._show(url, token)
             return
-        run_async(download, (url,),
-                  callback=lambda path: self._show(path, token, url),
-                  errback=lambda e: log("image not downloaded %s: %s" % (url, e)))
+        run_async(
+            download, (url,), callback=lambda path: self._show(
+                path, token, url), errback=lambda e: log(
+                "image not downloaded %s: %s" %
+                (url, e)))
 
     def _show(self, path, token, url=""):
         if token != self.token or not self._alive():
@@ -345,18 +458,21 @@ class ImageLoader(object):
         if not path or not os.path.exists(path):
             log("image not available: %s" % (url or path))
             if self.fallback and path != self.fallback:
-                return self._show(self.fallback, token)   # always something in its place
+                # always something in its place
+                return self._show(self.fallback, token)
             self.clear()
             return
         if self.busy:
-            self.queued = (path, token)      # starts as soon as the decoder is free
+            # starts as soon as the decoder is free
+            self.queued = (path, token)
             return
         self._start(path, token)
 
     def _start(self, path, token):
         try:
             size = self.screen[self.widget].instance.size()
-            self.picload.setPara((size.width(), size.height(), 1, 1, False, 1, self.bg))
+            self.picload.setPara(
+                (size.width(), size.height(), 1, 1, False, 1, self.bg))
             self.busy = True
             self.decoding = token
             self.watchdog.start(4000, True)
@@ -422,7 +538,8 @@ def merge_info(xtream, tm, fallback_name=""):
         "year": pick(tm.get("year"), xtream.get("year")),
         "runtime": pick(tm.get("runtime"), _minutes(xtream.get("duration"))),
         "genres": pick(tm.get("genres"), xtream.get("genre")),
-        "rating": tm.get("rating", ""),              # TMDB only (server ratings are unreliable)
+        # TMDB only (server ratings are unreliable)
+        "rating": tm.get("rating", ""),
         "votes": tm.get("votes", 0),
         "director": pick(tm.get("director"), xtream.get("director")),
         "cast": pick(tm.get("cast"), xtream.get("cast")),
