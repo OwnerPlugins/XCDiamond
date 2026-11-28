@@ -12,6 +12,7 @@ Every channel gets a unique reference (SID/TSID/ONID) derived from its server id
 EPGImporter uses it to attach the guide to the right channel.
 Written from scratch; no Enigma2 dependency except the final list reload."""
 
+import hashlib
 import os
 import re
 import time
@@ -22,20 +23,16 @@ try:
     from xml.sax.saxutils import escape
 except ImportError:      # pragma: no cover
     def escape(text):
-        return text.replace(
-            "&",
-            "&amp;").replace(
-            "<",
-            "&lt;").replace(
-            ">",
-            "&gt;")
+        return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 ENIGMA_DIR = "/etc/enigma2"
 EPGIMPORT_DIR = "/etc/epgimport"
-TAG = "xcdiamond"
-MAIN = "userbouquet.%s.tv" % TAG
-# Different ONID for channels and movies: tells our services apart from
-# satellite ones and from each other
+# Per-account tag: "xcd_<account slug>", so every server gets its own bouquet and EPG files
+# instead of overwriting a single shared one. LEGACY is the old single-account prefix, which
+# export() cleans up once (its files start with "xcdiamond", never with "xcd_").
+BASE = "xcd"
+LEGACY = "xcdiamond"
+# Different ONID for channels and movies: tells our services apart from satellite ones and from each other
 ONIDS = {"live": 0x5844, "vod": 0x5845}        # "XD", "XE"
 # EPGImporter tries every reference with a fake recording: a reference without an address
 # (like a missing satellite channel) is silently dropped and the guide is not loaded.
@@ -71,8 +68,8 @@ def service_ids(kind, stream_id):
 def service_line(player, kind, stream_id, url, name):
     """#SERVICE ... with the address inside (the ':' of the url must be written %3a)."""
     sid, tsid, onid, ns = service_ids(kind, stream_id)
-    return u"#SERVICE %s:0:1:%X:%X:%X:%X:0:0:0:%s:%s" % (player, sid, tsid, onid, ns, _u(
-        url).replace(u":", u"%3a"), _u(name).replace(u":", u" "))
+    return u"#SERVICE %s:0:1:%X:%X:%X:%X:0:0:0:%s:%s" % (
+        player, sid, tsid, onid, ns, _u(url).replace(u":", u"%3a"), _u(name).replace(u":", u" "))
 
 
 def epg_ref(kind, stream_id):
@@ -90,21 +87,25 @@ def safe_name(text):
 class Exporter(object):
     """Create, update and remove the XC Diamond bouquets."""
 
-    def __init__(
-            self,
-            client,
-            player="4097",
-            live_ext="ts",
-            position="top",
-            enigma_dir=None,
-            epg_dir=None):
+    def __init__(self, client, player="4097", live_ext="ts", position="top", enigma_dir=None,
+                 epg_dir=None, account=None):
         self.client = client
         self.player = player
         self.live_ext = live_ext
-        self.position = position if position in (
-            "top", "bottom", "keep") else "top"
+        self.position = position if position in ("top", "bottom", "keep") else "top"
         self.enigma_dir = enigma_dir or ENIGMA_DIR
         self.epg_dir = epg_dir or EPGIMPORT_DIR
+
+        # Account identity: shown as the bouquet name, and used (unique per server+user) for
+        # the file names. account overrides it (e.g. the "HOME"/"BACKUP" name); otherwise the
+        # username is used, as it is short and recognisable.
+        self.account = (account or getattr(client, "username", "") or "").strip()
+        self.label = self.account or _("XC Diamond")
+        key = (u"%s|%s" % (getattr(client, "server", ""), self.account)).encode("utf-8")
+        suffix = hashlib.md5(key).hexdigest()[:4]
+        self.slug = "%s_%s" % (safe_name(self.account)[:20] or "acct", suffix)
+        self.tag = "%s_%s" % (BASE, self.slug)              # e.g. xcd_kul_a1b2
+        self.main = "userbouquet.%s.tv" % self.tag
 
     def path(self, name):
         return os.path.join(self.enigma_dir, name)
@@ -114,13 +115,12 @@ class Exporter(object):
         """selection: {"live": [categories], "vod": [categories]} (dicts with id and name).
         favorites: items for the "Favorites" sub-bouquet.
         Runs in a thread. Returns a summary."""
+        self._remove_legacy()
         self.remove(reload_lists=False, keep_main_line=True)
         subs, channels, epg_map = [], 0, []
-        jobs = [("live", c) for c in selection.get("live", [])] + \
-            [("vod", c) for c in selection.get("vod", [])]
+        jobs = [("live", c) for c in selection.get("live", [])] + [("vod", c) for c in selection.get("vod", [])]
         if favorites:
-            jobs.insert(
-                0, ("fav", {"id": "favorites", "name": u"\u2665 " + _("Favorites")}))
+            jobs.insert(0, ("fav", {"id": "favorites", "name": u"\u2665 " + _("Favorites")}))
         for number, (kind, cat) in enumerate(jobs):
             if progress:
                 progress(number, len(jobs), cat.get("name"))
@@ -137,41 +137,26 @@ class Exporter(object):
                 item_kind = it.get("kind")
                 if item_kind not in ("live", "vod"):
                     continue                       # series and headers do not go into bouquets
-                ext = self.live_ext if item_kind == "live" else (
-                    it.get("ext") or "mp4")
+                ext = self.live_ext if item_kind == "live" else (it.get("ext") or "mp4")
                 url = self.client.stream_url(dict(it, ext=ext), self.live_ext)
                 ns_kind = item_kind                 # Favorites use the same reference as the channel
-                lines.append(
-                    service_line(
-                        self.player,
-                        ns_kind,
-                        it["id"],
-                        url,
-                        it.get("name")))
+                lines.append(service_line(self.player, ns_kind, it["id"], url, it.get("name")))
                 lines.append(u"#DESCRIPTION %s" % _u(it.get("name")))
                 if item_kind == "live" and it.get("epg_id"):
                     epg_map.append((it["epg_id"], epg_ref(ns_kind, it["id"])))
                 channels += 1
             if not lines:
                 continue
-            sub = "subbouquet.%s_%02d_%s.tv" % (
-                TAG, number, safe_name(cat.get("name")))
+            sub = "subbouquet.%s_%02d_%s.tv" % (self.tag, number, safe_name(cat.get("name")))
             self._write(sub, [u"#NAME %s" % _u(cat.get("name"))] + lines)
             subs.append(sub)
-        self._write(
-            MAIN, [u"#NAME XC Diamond"] + [
-                u'#SERVICE 1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "%s" ORDER BY bouquet' %
-                sub for sub in subs])
+        self._write(self.main, [u"#NAME %s" % _u(self.label)] + [
+            u'#SERVICE 1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "%s" ORDER BY bouquet' % sub for sub in subs])
         self._add_to_bouquets_tv()
         if epgimport:
             self._write_epgimport(epg_map)
         self.reload()
-        return {
-            "bouquets": len(subs),
-            "channels": channels,
-            "epg": len(epg_map),
-            "time": int(
-                time.time())}
+        return {"bouquets": len(subs), "channels": channels, "epg": len(epg_map), "time": int(time.time())}
 
     # ------------------------------------------------------------------
     def _write(self, name, lines):
@@ -185,22 +170,20 @@ class Exporter(object):
         """Put the XC Diamond bouquet in the TV list: at the top, at the bottom, or leave it where it is
         (with "leave where it is" it goes to the top the first time, then a manual move is respected)."""
         tv = self.path("bouquets.tv")
-        line = '#SERVICE 1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "%s" ORDER BY bouquet' % MAIN
+        line = '#SERVICE 1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "%s" ORDER BY bouquet' % self.main
         try:
             with open(tv) as f:
                 rows = f.read().splitlines()
         except (IOError, OSError):
             rows = ["#NAME User - bouquets (TV)"]
-        present = any(MAIN in r for r in rows)
+        present = any(self.main in r for r in rows)
         if present and self.position == "keep":
             return False
         if not os.path.exists(tv + ".xcdiamond.bak") and os.path.exists(tv):
             with open(tv + ".xcdiamond.bak", "w") as f:        # safety copy, once
                 f.write("\n".join(rows) + "\n")
-        head = [r for r in rows if r.startswith("#NAME")][:1] or [
-            "#NAME User - bouquets (TV)"]
-        others = [r for r in rows if not r.startswith(
-            "#NAME") and MAIN not in r]
+        head = [r for r in rows if r.startswith("#NAME")][:1] or ["#NAME User - bouquets (TV)"]
+        others = [r for r in rows if not r.startswith("#NAME") and self.main not in r]
         while others and not others[-1].strip():
             others.pop()
         if self.position == "bottom":
@@ -218,7 +201,7 @@ class Exporter(object):
     def move(self, position):
         """Move the existing bouquet now (True when something changed)."""
         self.position = position
-        if not os.path.exists(self.path(MAIN)):
+        if not os.path.exists(self.path(self.main)):
             return False
         changed = self._add_to_bouquets_tv()
         if changed:
@@ -231,9 +214,8 @@ class Exporter(object):
                 os.makedirs(self.epg_dir)
             except OSError:
                 return
-        url = "%s/xmltv.php?username=%s&password=%s" % (
-            self.client.server, self.client.username, self.client.password)
-        channels_file = os.path.join(self.epg_dir, "%s.channels.xml" % TAG)
+        url = "%s/xmltv.php?username=%s&password=%s" % (self.client.server, self.client.username, self.client.password)
+        channels_file = os.path.join(self.epg_dir, "%s.channels.xml" % self.tag)
         rows = [u'<?xml version="1.0" encoding="utf-8"?>', u"<channels>"]
         seen = set()
         for epg_id, ref in epg_map:
@@ -241,11 +223,7 @@ class Exporter(object):
             if key in seen:
                 continue
             seen.add(key)
-            rows.append(
-                u'  <channel id="%s">%s</channel><!-- %s -->' %
-                (escape(
-                    _u(epg_id)), ref, escape(
-                    _u(epg_id))))
+            rows.append(u'  <channel id="%s">%s</channel><!-- %s -->' % (escape(_u(epg_id)), ref, escape(_u(epg_id))))
         rows.append(u"</channels>")
         with open(channels_file, "w") as f:
             f.write(_utf8(u"\n".join(rows)) + "\n")
@@ -255,18 +233,46 @@ class Exporter(object):
                    u"      <description>XC Diamond - %s</description>" % escape(_u(self.client.server.split("://")[-1])),
                    u"      <url><![CDATA[%s]]></url>" % _u(url),
                    u"    </source>", u"  </sourcecat>", u"</sources>"]
-        with open(os.path.join(self.epg_dir, "%s.sources.xml" % TAG), "w") as f:
+        with open(os.path.join(self.epg_dir, "%s.sources.xml" % self.tag), "w") as f:
             f.write(_utf8(u"\n".join(sources)) + "\n")
 
     # ------------------------------------------------------------------
+    def _remove_legacy(self):
+        """Remove bouquets/EPG left by the old single-account builds (prefix 'xcdiamond').
+        New files use the 'xcd_' prefix, so this never touches a real per-account bouquet."""
+        try:
+            for name in os.listdir(self.enigma_dir):
+                if name.startswith("userbouquet.%s." % LEGACY) or name.startswith("subbouquet.%s_" % LEGACY):
+                    try:
+                        os.remove(self.path(name))
+                    except OSError:
+                        pass
+        except OSError:
+            pass
+        tv = self.path("bouquets.tv")
+        try:
+            with open(tv) as f:
+                rows = f.read().splitlines()
+            kept = [r for r in rows if ("userbouquet.%s.tv" % LEGACY) not in r]
+            if len(kept) != len(rows):
+                with open(tv + ".tmp", "w") as f:
+                    f.write("\n".join(kept) + "\n")
+                os.rename(tv + ".tmp", tv)
+        except (IOError, OSError):
+            pass
+        for name in ("%s.sources.xml" % LEGACY, "%s.channels.xml" % LEGACY):
+            p = os.path.join(self.epg_dir, name)
+            if os.path.exists(p):
+                try:
+                    os.remove(p)
+                except OSError:
+                    pass
+
     def remove(self, reload_lists=True, keep_main_line=False):
-        """Remove all XC Diamond bouquets and EPG files; everything else stays untouched."""
+        """Remove this account's XC Diamond bouquets and EPG files; everything else stays untouched."""
         removed = 0
         for name in os.listdir(self.enigma_dir):
-            if name.startswith(
-                    "subbouquet.%s_" %
-                    TAG) or (
-                    name == MAIN and not keep_main_line):
+            if name.startswith("subbouquet.%s_" % self.tag) or (name == self.main and not keep_main_line):
                 os.remove(self.path(name))
                 removed += 1
         if not keep_main_line:
@@ -274,13 +280,13 @@ class Exporter(object):
             try:
                 with open(tv) as f:
                     rows = f.read().splitlines()
-                rows = [r for r in rows if MAIN not in r]
+                rows = [r for r in rows if self.main not in r]
                 with open(tv + ".tmp", "w") as f:
                     f.write("\n".join(rows) + "\n")
                 os.rename(tv + ".tmp", tv)
             except (IOError, OSError):
                 pass
-            for name in ("%s.sources.xml" % TAG, "%s.channels.xml" % TAG):
+            for name in ("%s.sources.xml" % self.tag, "%s.channels.xml" % self.tag):
                 p = os.path.join(self.epg_dir, name)
                 if os.path.exists(p):
                     os.remove(p)
@@ -300,4 +306,4 @@ class Exporter(object):
             pass
 
     def installed(self):
-        return os.path.exists(self.path(MAIN))
+        return os.path.exists(self.path(self.main))

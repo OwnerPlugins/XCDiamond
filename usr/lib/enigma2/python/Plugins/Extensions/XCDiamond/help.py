@@ -8,19 +8,7 @@ from Components.Label import Label
 from Components.ScrollLabel import ScrollLabel
 
 from . import _, core
-from .ui import (
-    T,
-    XCDList,
-    scale_skin,
-    footer,
-    clock,
-    BG,
-    PANEL,
-    TEXT,
-    DIM,
-    ACCENT,
-    SEL,
-    GOLD)
+from .ui import (T, XCDList, scale_skin, footer, clock, BG, PANEL, TEXT, DIM, ACCENT, SEL, GOLD)
 
 
 def N_(text):
@@ -82,8 +70,9 @@ TOPICS = [
         "MENU: download all, stop all, clear completed, folder\n\n"
         "One download at a time, also with the plugin closed. A stopped download restarts where it stopped.")),
     ("bouquets", N_("Bouquets and EPG guide"), N_(
-        "Home > Bouquets: OK ticks the categories, GREEN creates the XC Diamond bouquet "
-        "(one sub-bouquet per category) in the TV list. BLUE removes it.\n\n"
+        "Home > Bouquets: OK ticks the categories, GREEN creates the bouquet of the active "
+        "account (named after it, one sub-bouquet per category) in the TV list. BLUE removes it. "
+        "Each account keeps its own bouquet, so several servers do not overwrite each other.\n\n"
         "MENU: position in the TV list (top, bottom, leave where it is) and automatic update "
         "(every day at a time or every few hours).\n\n"
         "Guide: in EPGImporter enable the source “XC Diamond” and start the import.")),
@@ -92,7 +81,18 @@ TOPICS = [
         "Active, Banned, Disabled, Expired, Wrong credentials, Unreachable.\n\n"
         "OK/GREEN: use this server   YELLOW: check all again   BLUE: reload the files\n"
         "MENU: add, edit, rename, remove a server, playlist folder.\n\n"
+        "On the right: address, code and QR to manage the accounts from a phone or computer "
+        "(see “Web interface”).\n\n"
         "Lines of xclink.txt (old XC) stay in the XC format, so XC can still read them.")),
+    ("webif", N_("Web interface (phone/PC)"), N_(
+        "Manage your accounts from a browser on the same network, without the remote.\n\n"
+        "Open Home > Servers: the panel on the right shows the address and an 8-character code, "
+        "with a QR.\n\n"
+        "On the phone: scan the QR with the camera.\n"
+        "By hand: in the browser type  IP:8765/?t=CODE  "
+        "(for example 192.168.1.50:8765/?t=a1b2c3d4).\n\n"
+        "From there you can add, edit, delete and activate accounts. The code is required: without "
+        "it nobody on the network can read or change anything, and passwords are never shown.")),
     ("parental", N_("Parental control"), N_(
         "Settings > Parental control and a 4-digit PIN.\n\n"
         "Adult categories are locked by themselves; others with MENU on the category. "
@@ -109,9 +109,10 @@ TOPICS = [
         "  playlist.txt  servers (and the other .txt of the folder)\n"
         "  tmdb.txt  your TMDB key (optional)\n"
         "  favorites.json  resume.json  downloads.json\n"
-        "  searches.json  protected.json  server_cache.json\n\n"
-        "/etc/epgimport/xcdiamond.*.xml  EPGImporter guide\n"
-        "/etc/enigma2/userbouquet.xcdiamond.tv  bouquets\n"
+        "  searches.json  protected.json  server_cache.json\n"
+        "  webif.token  web interface code\n\n"
+        "/etc/epgimport/xcd_*.xml  EPGImporter guide (one per account)\n"
+        "/etc/enigma2/userbouquet.xcd_*.tv  bouquets (one per account)\n"
         "/media/hdd/movie  downloads (can be changed)")),
 ]
 
@@ -129,13 +130,12 @@ class HelpScreen(Screen):
         <widget name="text" position="690,215" size="1140,740" font="Regular;28" foregroundColor="%(text)s" backgroundColor="%(panel)s" transparent="1" />
         %(footer)s
     </screen>""" % dict(bg=BG, panel=PANEL, text=TEXT, dim=DIM, accent=ACCENT, sel=SEL, gold=GOLD,
-                        clock=clock(), footer=footer()))
+                       clock=clock(), footer=footer()))
 
     def __init__(self, session, topic="start"):
         Screen.__init__(self, session)
         core.load_keymap()
-        self["header"] = Label(
-            T(_("Help") + u"  •  " + core.PLUGIN_NAME + u" " + core.VERSION))
+        self["header"] = Label(T(_("Help") + u"  •  " + core.PLUGIN_NAME + u" " + core.VERSION))
         self["topics"] = XCDList(font_size=30, item_height=60)
         self["title"] = Label("")
         self["text"] = ScrollLabel("")
@@ -156,8 +156,7 @@ class HelpScreen(Screen):
     def _start(self):
         keys = [key for key, _title, _text in TOPICS]
         index = keys.index(self.start_topic) if self.start_topic in keys else 0
-        self["topics"].set_entries([self["topics"].entry(
-            key, _(title)) for key, title, _text in TOPICS], index)
+        self["topics"].set_entries([self["topics"].entry(key, _(title)) for key, title, _text in TOPICS], index)
         self._show()
 
     def _move(self, direction):

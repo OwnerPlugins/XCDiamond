@@ -5,14 +5,8 @@ import json
 import os
 import time
 
-from Components.config import (
-    config,
-    ConfigSubsection,
-    ConfigText,
-    ConfigPassword,
-    ConfigSelection,
-    ConfigYesNo,
-    ConfigClock)
+from Components.config import (config, ConfigSubsection, ConfigText, ConfigPassword,
+                               ConfigSelection, ConfigYesNo, ConfigClock)
 
 from . import _
 from . import __version__ as _VERSION
@@ -20,8 +14,7 @@ from . import PLUGIN_NAME as _PLUGIN_NAME
 from .api import XtreamClient
 from .tmdb import TMDB
 
-# version and name come from __init__.py (single source, same workflow as
-# the other repos)
+# version and name come from __init__.py (single source, same workflow as the other repos)
 VERSION = _VERSION
 PLUGIN_NAME = _PLUGIN_NAME
 
@@ -37,100 +30,40 @@ cfg.tmdb_key = ConfigText(default=TMDB_KEY_FALLBACK, fixed_size=False)
 cfg.tmdb_lang = ConfigSelection(default="it-IT", choices=[
     ("it-IT", "Italiano"), ("en-US", "English"), ("de-DE", "Deutsch"),
     ("fr-FR", "Français"), ("es-ES", "Español")])
-cfg.live_format = ConfigSelection(
-    default="ts", choices=[
-        ("ts", "MPEG-TS (.ts)"), ("m3u8", "HLS (.m3u8)")])
-cfg.player = ConfigSelection(
-    default="4097",
-    choices=[
-        ("4097",
-         "GStreamer (4097)"),
-        ("5001",
-         "GstPlayer (5001)"),
-        ("5002",
-         "ExtEplayer3 (5002)")])
+cfg.live_format = ConfigSelection(default="ts", choices=[("ts", "MPEG-TS (.ts)"), ("m3u8", "HLS (.m3u8)")])
+cfg.player = ConfigSelection(default="4097", choices=[
+    ("4097", "GStreamer (4097)"), ("5001", "GstPlayer (5001)"), ("5002", "ExtEplayer3 (5002)")])
 cfg.autonext = ConfigYesNo(default=True)
 cfg.resume = ConfigYesNo(default=True)
-cfg.epg_offset = ConfigSelection(
-    default="0", choices=[
-        ("0", _("Automatic"))] + [
-            ("%+d" %
-             h, (_("%+d hour") if abs(h) == 1 else _("%+d hours")) %
-             h) for h in range(
-                -12, 13) if h])
-SORT_MODES = [
-    ("server",
-     _("Default (server)")),
-    ("az",
-     u"A \u2192 Z"),
-    ("za",
-     u"Z \u2192 A"),
-    ("new",
-     _("Recently added")),
-    ("year",
-     _("Year (newest)")),
-    ("rating",
-     _("TMDB rating"))]
+cfg.epg_offset = ConfigSelection(default="0", choices=[("0", _("Automatic"))] + [
+    ("%+d" % h, (_("%+d hour") if abs(h) == 1 else _("%+d hours")) % h) for h in range(-12, 13) if h])
+SORT_MODES = [("server", _("Default (server)")), ("az", u"A \u2192 Z"), ("za", u"Z \u2192 A"),
+              ("new", _("Recently added")), ("year", _("Year (newest)")), ("rating", _("TMDB rating"))]
 cfg.sort_live = ConfigSelection(default="server", choices=SORT_MODES[:4])
 cfg.sort_vod = ConfigSelection(default="server", choices=SORT_MODES)
 cfg.sort_series = ConfigSelection(default="server", choices=SORT_MODES)
-# chosen live category ids, comma separated
-cfg.bq_live = ConfigText(default="", fixed_size=False)
+cfg.bq_live = ConfigText(default="", fixed_size=False)     # chosen live category ids, comma separated
 cfg.bq_vod = ConfigText(default="", fixed_size=False)
 cfg.bq_fav = ConfigYesNo(default=True)
-cfg.bq_top = ConfigSelection(
-    default="bottom",
-    choices=[
-        ("top",
-         _("At the top")),
-        ("bottom",
-         _("At the bottom")),
-        ("keep",
-         _("Leave where it is"))])
+cfg.bq_top = ConfigSelection(default="bottom", choices=[("top", _("At the top")), ("bottom", _("At the bottom")), ("keep", _("Leave where it is"))])
 cfg.bq_epg = ConfigYesNo(default=True)
 cfg.update_check = ConfigYesNo(default=True)
-# folder of playlist.txt (and XC xclink.txt)
-cfg.playlist_dir = ConfigText(default="/etc/enigma2/xc", fixed_size=False)
-# empty = /media/hdd/movie (or the first disk found)
-cfg.download_dir = ConfigText(default="", fixed_size=False)
-cfg.bq_auto = ConfigSelection(
-    default="off",
-    choices=[
-        ("off",
-         _("Off")),
-        ("time",
-         _("Every day at a fixed time")),
-        ("interval",
-         _("Every few hours"))])
-# 05:00 (seconds since midnight)
-cfg.bq_time = ConfigClock(default=5 * 3600)
-cfg.bq_interval = ConfigSelection(
-    default="12", choices=[
-        (h, _("Every %s hours") %
-         h) for h in (
-            "3", "6", "12", "24", "48")])
-# summary of the last export (json)
-cfg.bq_last = ConfigText(default="", fixed_size=False)
+cfg.playlist_dir = ConfigText(default="/etc/enigma2/xc", fixed_size=False)   # folder of playlist.txt (and XC xclink.txt)
+cfg.download_dir = ConfigText(default="", fixed_size=False)   # empty = /media/hdd/movie (or the first disk found)
+cfg.bq_auto = ConfigSelection(default="off", choices=[("off", _("Off")), ("time", _("Every day at a fixed time")),
+                                                      ("interval", _("Every few hours"))])
+cfg.bq_time = ConfigClock(default=5 * 3600)               # 05:00 (seconds since midnight)
+cfg.bq_interval = ConfigSelection(default="12", choices=[(h, _("Every %s hours") % h) for h in ("3", "6", "12", "24", "48")])
+cfg.bq_last = ConfigText(default="", fixed_size=False)     # summary of the last export (json)
 cfg.parental = ConfigYesNo(default=False)
 cfg.parental_pin = ConfigPassword(default="", fixed_size=False)
-cfg.server_check = ConfigSelection(
-    default="24",
-    choices=[
-        ("1",
-         _("Every hour")),
-        ("6",
-         _("Every 6 hours")),
-        ("24",
-         _("Once a day")),
-        ("0",
-         _("Manually only (YELLOW)"))])
+cfg.server_check = ConfigSelection(default="24", choices=[
+    ("1", _("Every hour")), ("6", _("Every 6 hours")), ("24", _("Once a day")), ("0", _("Manually only (YELLOW)"))])
 
 # Text files on the receiver (easier to edit over FTP than with the remote)
-# data files live next to the playlist, like XC
-DATA_DIR = "/etc/enigma2/xc"
+DATA_DIR = "/etc/enigma2/xc"                  # data files live next to the playlist, like XC
 SERVER_DIR_DEFAULT = "/etc/enigma2/xc"        # same folder as the old XC
-# servers added from the plugin are written here
-SERVER_FILE_NAME = "playlist.txt"
+SERVER_FILE_NAME = "playlist.txt"             # servers added from the plugin are written here
 TMDB_FILE = DATA_DIR + "/tmdb.txt"
 FAV_FILE = DATA_DIR + "/favorites.json"
 RESUME_FILE = DATA_DIR + "/resume.json"
@@ -149,8 +82,7 @@ _tmdb = None
 
 
 def server_dir():
-    return (cfg.playlist_dir.value or SERVER_DIR_DEFAULT).rstrip(
-        "/") or SERVER_DIR_DEFAULT
+    return (cfg.playlist_dir.value or SERVER_DIR_DEFAULT).rstrip("/") or SERVER_DIR_DEFAULT
 
 
 def server_file():
@@ -162,8 +94,8 @@ def server_files():
     """playlist.txt first, then every other .txt of the folder (e.g. xclink.txt of XC)."""
     folder = server_dir()
     try:
-        others = sorted(n for n in os.listdir(folder) if n.lower().endswith(
-            ".txt") and n not in (SERVER_FILE_NAME, os.path.basename(TMDB_FILE)))
+        others = sorted(n for n in os.listdir(folder)
+                        if n.lower().endswith(".txt") and n not in (SERVER_FILE_NAME, os.path.basename(TMDB_FILE)))
     except OSError:
         others = []
     return [server_file()] + [os.path.join(folder, n) for n in others]
@@ -204,8 +136,7 @@ def parse_server_line(line):
         server = "%s://%s" % (u.scheme, u.netloc)
     if not user:
         return None
-    return {"name": name or server.split(
-        "://")[-1], "server": server, "username": user, "password": pwd}
+    return {"name": name or server.split("://")[-1], "server": server, "username": user, "password": pwd}
 
 
 def read_servers():
@@ -237,12 +168,7 @@ def server_line(name, server, username, password):
     if "://" not in server:
         server = "http://" + server
     line = u"%s %s %s" % (server, username.strip(), password.strip())
-    return (
-        u"%s | %s" %
-        (name.strip().replace(
-            "|",
-            "/"),
-            line)) if name.strip() else line
+    return (u"%s | %s" % (name.strip().replace("|", "/"), line)) if name.strip() else line
 
 
 def _rewrite_line(srv, new_line):
@@ -252,12 +178,9 @@ def _rewrite_line(srv, new_line):
     lines = text.splitlines()
     index = srv["line"]
     if not (0 <= index < len(lines)) or lines[index].strip() != srv["raw"]:
-        index = next((i for i, l in enumerate(lines) if l.strip()
-                     == srv["raw"]), -1)   # file changed meanwhile
+        index = next((i for i, l in enumerate(lines) if l.strip() == srv["raw"]), -1)   # file changed meanwhile
         if index < 0:
-            raise IOError(
-                _("The server is no longer in the file %s") %
-                srv["file"])
+            raise IOError(_("The server is no longer in the file %s") % srv["file"])
     if new_line is None:
         del lines[index]
     else:
@@ -286,8 +209,7 @@ def xc_link(server, username, password):
     server = server.strip().rstrip("/")
     if "://" not in server:
         server = "http://" + server
-    return u"%s/get.php?username=%s&password=%s&type=m3u_plus" % (
-        server, username.strip(), password.strip())
+    return u"%s/get.php?username=%s&password=%s&type=m3u_plus" % (server, username.strip(), password.strip())
 
 
 def _is_own_file(srv):
@@ -364,18 +286,12 @@ def autoconfigure():
 
 def sort_config(kind):
     """Sort setting for Live, Movies (vod) or Series."""
-    return {
-        "live": cfg.sort_live,
-        "vod": cfg.sort_vod}.get(
-        kind,
-        cfg.sort_series)
+    return {"live": cfg.sort_live, "vod": cfg.sort_vod}.get(kind, cfg.sort_series)
 
 
 def sort_label(mode):
     label = dict(SORT_MODES).get(mode, mode)
-    if not isinstance(
-            label,
-            type(u"")):       # Python 2: utf-8 text -> unicode
+    if not isinstance(label, type(u"")):       # Python 2: utf-8 text -> unicode
         label = label.decode("utf-8")
     return label
 
@@ -388,17 +304,13 @@ def save_sort(kind, mode):
 
 
 def configured():
-    return len(cfg.server.value.strip()) > len(
-        "http://") and bool(cfg.username.value.strip())
+    return len(cfg.server.value.strip()) > len("http://") and bool(cfg.username.value.strip())
 
 
 def client():
     global _client
     if _client is None:
-        _client = XtreamClient(
-            cfg.server.value,
-            cfg.username.value,
-            cfg.password.value)
+        _client = XtreamClient(cfg.server.value, cfg.username.value, cfg.password.value)
         _client.epg_shift = epg_offset_hours() * 3600
     return _client
 
@@ -519,38 +431,36 @@ def ask_pin(session, callback, title=None):
         if text.strip() == cfg.parental_pin.value.strip():
             protection().unlocked = True          # unlocked until the plugin is closed
             return callback(True)
-        session.open(
-            MessageBox,
-            _("Wrong PIN."),
-            MessageBox.TYPE_ERROR,
-            timeout=3)
+        session.open(MessageBox, _("Wrong PIN."), MessageBox.TYPE_ERROR, timeout=3)
         callback(False)
-    session.openWithCallback(
-        done,
-        InputBox,
-        title=title or _("Enter the parental PIN"),
-        windowTitle=_("Parental control"),
-        text="",
-        maxSize=False,
-        type=Input.PIN,
-        useableChars="1234567890")
+    session.openWithCallback(done, InputBox, title=title or _("Enter the parental PIN"),
+                             windowTitle=_("Parental control"), text="", maxSize=False,
+                             type=Input.PIN, useableChars="1234567890")
 
 
 # ------------------------------------------------------------------
 # Bouquet
 # ------------------------------------------------------------------
+def active_account_name():
+    """Custom name of the active account (e.g. 'HOME'/'BACKUP'), or '' to fall back to the
+    username. Used to name that account's bouquet, so several servers do not collide."""
+    try:
+        for srv in read_servers():
+            if srv["username"] == cfg.username.value and srv["password"] == cfg.password.value:
+                return srv["name"] if "|" in (srv.get("raw") or "") else ""
+    except Exception:
+        pass
+    return ""
+
+
 def exporter():
     from .bouquets import Exporter
-    return Exporter(
-        client(),
-        player=cfg.player.value,
-        live_ext=cfg.live_format.value,
-        position=cfg.bq_top.value)
+    return Exporter(client(), player=cfg.player.value, live_ext=cfg.live_format.value,
+                    position=cfg.bq_top.value, account=active_account_name() or None)
 
 
 def bouquet_selection_ids():
-    return dict((kind, set(x for x in getattr(cfg, "bq_" +
-                                              kind).value.split(",") if x)) for kind in ("live", "vod"))
+    return dict((kind, set(x for x in getattr(cfg, "bq_" + kind).value.split(",") if x)) for kind in ("live", "vod"))
 
 
 def save_bouquet_selection(ids):
@@ -577,15 +487,9 @@ def run_bouquet_export(progress=None):
     selection = {}
     for kind in ("live", "vod"):
         if ids[kind]:
-            selection[kind] = [cat for cat in c.categories(
-                kind) if cat["id"] in ids[kind]]
-    favs = (favorites.items("live") + [i for i in favorites.items(
-        "vod") if i.get("kind") == "vod"]) if cfg.bq_fav.value else []
-    result = exporter().export(
-        selection,
-        favorites=favs,
-        epgimport=cfg.bq_epg.value,
-        progress=progress)
+            selection[kind] = [cat for cat in c.categories(kind) if cat["id"] in ids[kind]]
+    favs = (favorites.items("live") + [i for i in favorites.items("vod") if i.get("kind") == "vod"]) if cfg.bq_fav.value else []
+    result = exporter().export(selection, favorites=favs, epgimport=cfg.bq_epg.value, progress=progress)
     cfg.bq_last.value = _json.dumps(result)
     cfg.bq_last.save()
     save_configfile()
@@ -607,11 +511,8 @@ def next_bouquet_run():
     """Epoch of the next automatic export (None when switched off)."""
     from .scheduler import next_run
     clock = cfg.bq_time.value
-    return next_run(
-        cfg.bq_auto.value, (clock[0], clock[1]), int(
-            cfg.bq_interval.value), int(
-            last_bouquet_export().get(
-                "time", 0)), started=_auto["started"])
+    return next_run(cfg.bq_auto.value, (clock[0], clock[1]), int(cfg.bq_interval.value),
+                    int(last_bouquet_export().get("time", 0)), started=_auto["started"])
 
 
 def start_auto_bouquet():
@@ -671,12 +572,7 @@ def downloads():
     if _downloads is None:
         from .downloads import DownloadManager
         _ensure_data_dir()
-        _downloads = DownloadManager(
-            os.path.join(
-                DATA_DIR,
-                "downloads.json"),
-            download_folder,
-            _connection_free)
+        _downloads = DownloadManager(os.path.join(DATA_DIR, "downloads.json"), download_folder, _connection_free)
     return _downloads
 
 
@@ -686,29 +582,20 @@ def add_download(session, item, quiet=False):
     url = client().stream_url(item)
     if item.get("kind") == "episode" or "season" in item:
         series = item.get("series_name") or u""
-        title = u"%s S%02dE%02d" % (series, item.get(
-            "season", 0), item.get("episode", 0))
+        title = u"%s S%02dE%02d" % (series, item.get("season", 0), item.get("episode", 0))
         if item.get("title"):
             title += u" - " + item["title"]
-        entry, added = downloads().add(
-            url, title.strip(), item.get("ext") or "mp4", subfolder=series)
+        entry, added = downloads().add(url, title.strip(), item.get("ext") or "mp4", subfolder=series)
     else:
         from .tmdb import clean_title
         name = item.get("name") or u"video"
         title, year = clean_title(name)
-        title = (
-            u"%s (%s)" %
-            (title, year) if year else title) if title else name
+        title = (u"%s (%s)" % (title, year) if year else title) if title else name
         entry, added = downloads().add(url, title, item.get("ext") or "mp4")
     if not quiet:
         text = _("Added to the downloads:\n%s\n\nOpen Home > Downloads to choose when.") if added else \
             _("Already in the downloads:\n%s")
-        session.open(
-            MessageBox,
-            text %
-            entry["title"],
-            MessageBox.TYPE_INFO,
-            timeout=4)
+        session.open(MessageBox, text % entry["title"], MessageBox.TYPE_INFO, timeout=4)
     return added
 
 
@@ -772,9 +659,7 @@ def pause_download_for_playback():
     if max_cons > 1:
         return None
     _downloads.pause(running["uid"])
-    print(
-        "[XCDiamond] download paused while watching (max connections %s)" %
-        (max_cons or "?"))
+    print("[XCDiamond] download paused while watching (max connections %s)" % (max_cons or "?"))
     return running["uid"]
 
 
@@ -810,15 +695,11 @@ def search_all(query):
     out = {}
     for kind in ("live", "vod", "series"):
         try:
-            items = search_lists.get(
-                c, kind, organize if kind == "vod" else None)
+            items = search_lists.get(c, kind, organize if kind == "vod" else None)
         except Exception as e:
             print("[XCDiamond] search %s: %s" % (kind, e))
             items = []
-        out[kind] = filter_locked(
-            kind, [
-                i for i in _search(
-                    items, query) if i.get("kind") != SEP])
+        out[kind] = filter_locked(kind, [i for i in _search(items, query) if i.get("kind") != SEP])
     return out
 
 
@@ -838,11 +719,8 @@ def open_search(session, text=None):
     if text is not None:
         return go(text)
     last = history().items[0] if history().items else u""
-    session.openWithCallback(go,
-                             VirtualKeyBoard,
-                             title=_("Search channels, movies and series"),
-                             text=last.encode("utf-8") if not isinstance(last,
-                                                                         str) else last)
+    session.openWithCallback(go, VirtualKeyBoard, title=_("Search channels, movies and series"),
+                             text=last.encode("utf-8") if not isinstance(last, str) else last)
 
 
 # ------------------------------------------------------------------
@@ -906,10 +784,7 @@ def ensure_epg(callback=None, force=False):
 
     if not store.guide:
         store.state = "loading"
-        run_async(
-            store.load_file,
-            callback=file_loaded,
-            errback=lambda e: start_download())
+        run_async(store.load_file, callback=file_loaded, errback=lambda e: start_download())
     else:
         start_download()
 
@@ -949,16 +824,7 @@ def _save(path, data):
 
 
 class Favorites(object):
-    KEYS = (
-        "kind",
-        "id",
-        "name",
-        "icon",
-        "ext",
-        "tmdb",
-        "year",
-        "rating",
-        "episodes")
+    KEYS = ("kind", "id", "name", "icon", "ext", "tmdb", "year", "rating", "episodes")
 
     def __init__(self):
         self.data = _load(FAV_FILE, {})
@@ -999,28 +865,13 @@ class Resume(object):
     Catchup points expire with the server archive. File: /etc/enigma2/xc/resume.json"""
 
     MAX_ITEMS = 300
-    ITEM_KEYS = (
-        "kind",
-        "id",
-        "ext",
-        "name",
-        "icon",
-        "image",
-        "year",
-        "tmdb",
-        "season",
-        "episode",
-        "subtitle",
-        "plot",
-        "series_name",
-        "direct_url",
-        "expires")
+    ITEM_KEYS = ("kind", "id", "ext", "name", "icon", "image", "year", "tmdb", "season", "episode",
+                 "subtitle", "plot", "series_name", "direct_url", "expires")
     KINDS = ("vod", "series", "catchup", "download")
 
     def __init__(self):
         data = _load(RESUME_FILE, {})
-        self.data = dict((k, v)
-                         for k, v in data.items() if isinstance(v, dict))
+        self.data = dict((k, v) for k, v in data.items() if isinstance(v, dict))
 
     @staticmethod
     def key(item):
@@ -1051,17 +902,11 @@ class Resume(object):
             return
         key = self.key(item)
         if seconds < 60 or (length and seconds > length - 120):
-            # just started or finished: no resume
-            self.data.pop(key, None)
+            self.data.pop(key, None)          # just started or finished: no resume
         else:
-            snapshot = dict(
-                (k, item[k]) for k in self.ITEM_KEYS if item.get(k) not in (
-                    None, ""))
-            self.data[key] = {
-                "pos": int(seconds), "len": int(
-                    length or 0), "t": int(
-                    time.time()), "expires": int(
-                    item.get("expires") or 0), "item": snapshot}
+            snapshot = dict((k, item[k]) for k in self.ITEM_KEYS if item.get(k) not in (None, ""))
+            self.data[key] = {"pos": int(seconds), "len": int(length or 0), "t": int(time.time()),
+                              "expires": int(item.get("expires") or 0), "item": snapshot}
         self._trim()
         _save(RESUME_FILE, self.data)
 
@@ -1071,21 +916,17 @@ class Resume(object):
 
     def _trim(self):
         now = time.time()
-        for k in [k for k, v in self.data.items() if v.get("expires")
-                  and v["expires"] < now]:
+        for k in [k for k, v in self.data.items() if v.get("expires") and v["expires"] < now]:
             del self.data[k]
-        if len(
-                self.data) > self.MAX_ITEMS:   # keep the file small: forget the oldest ones
-            for k in sorted(self.data, key=lambda k: self.data[k].get("t", 0))[
-                    :len(self.data) - self.MAX_ITEMS]:
+        if len(self.data) > self.MAX_ITEMS:   # keep the file small: forget the oldest ones
+            for k in sorted(self.data, key=lambda k: self.data[k].get("t", 0))[:len(self.data) - self.MAX_ITEMS]:
                 del self.data[k]
 
     def recent(self, kinds=None, limit=40):
         """'Continue watching': items of the current server (and downloaded files), newest first.
         kinds: "vod" = movies, "episode" = series episodes, "catchup", "download"; None = all."""
         own, now, out = server_key() + u"|", time.time(), []
-        for key, entry in sorted(
-                self.data.items(), key=lambda kv: -kv[1].get("t", 0)):
+        for key, entry in sorted(self.data.items(), key=lambda kv: -kv[1].get("t", 0)):
             if not (key.startswith(own) or key.startswith(u"local|")):
                 continue
             if entry.get("expires") and entry["expires"] < now:
@@ -1116,11 +957,7 @@ def load_keymap():
     if _keymap_state is None:
         try:
             import keymapparser
-            keymapparser.readKeymap(
-                os.path.join(
-                    os.path.dirname(
-                        os.path.abspath(__file__)),
-                    "keymap.xml"))
+            keymapparser.readKeymap(os.path.join(os.path.dirname(os.path.abspath(__file__)), "keymap.xml"))
             _keymap_state = True
         except Exception as e:
             print("[XCDiamond] keymap: %s" % e)
