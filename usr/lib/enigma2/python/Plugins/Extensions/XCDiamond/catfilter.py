@@ -14,7 +14,10 @@ from .net import run_async
 from .ui import (T, XCDList, scale_skin, footer, clock, BG, PANEL, TEXT, DIM,
                  ACCENT, SEL, GOLD, C_TEXT, C_DIM, C_GOLD)
 
-_TITLES = {"live": _("Live channels"), "vod": _("Movies"), "series": _("TV series")}
+_TITLES = {
+    "live": _("Live channels"),
+    "vod": _("Movies"),
+    "series": _("TV series")}
 
 
 class CategoryFilterScreen(Screen):
@@ -37,10 +40,12 @@ class CategoryFilterScreen(Screen):
         self.kind = kind
         self.cats = []
         self.selected = set(core.visible_categories(kind))
-        self["header"] = Label(T(_("Categories to show") + u"  —  " + _TITLES.get(kind, u"")))
+        self["header"] = Label(
+            T(_("Categories to show") + u"  —  " + _TITLES.get(kind, u"")))
         self["count"] = Label("")
         self["list"] = XCDList(font_size=30, item_height=60)
-        self["hint"] = Label(T(_("OK: tick / untick   YELLOW: all / none   GREEN: save   RED: cancel")))
+        self["hint"] = Label(
+            T(_("OK: tick / untick   YELLOW: all / none   GREEN: save   RED: cancel")))
         self["key_red"] = Label(T(_("Cancel")))
         self["key_green"] = Label(T(_("Save")))
         self["key_yellow"] = Label(T(_("All / none")))
@@ -60,20 +65,27 @@ class CategoryFilterScreen(Screen):
         self.alive = False
 
     def _start(self):
-        self["list"].set_entries([self["list"].entry(None, _("Loading categories..."), color=C_DIM)])
-        run_async(lambda: core.client().categories(self.kind), callback=self._loaded, errback=self._error)
+        self["list"].set_entries([self["list"].entry(
+            None, _("Loading categories..."), color=C_DIM)])
+        run_async(
+            lambda: core.client().categories(
+                self.kind),
+            callback=self._loaded,
+            errback=self._error)
 
     def _loaded(self, cats):
         if not self.alive:
             return
         self.cats = cats or []
         ids = set(c["id"] for c in self.cats)
-        self.selected = set(x for x in self.selected if x in ids)   # drop categories gone from the server
+        # drop categories gone from the server
+        self.selected = set(x for x in self.selected if x in ids)
         self._redraw()
 
     def _error(self, err):
         if self.alive:
-            self["list"].set_entries([self["list"].entry(None, _("Error: %s") % err, color=C_DIM)])
+            self["list"].set_entries(
+                [self["list"].entry(None, _("Error: %s") % err, color=C_DIM)])
 
     def _redraw(self, keep_index=True):
         lst = self["list"]
@@ -81,8 +93,12 @@ class CategoryFilterScreen(Screen):
         entries = []
         for cat in self.cats:
             on = cat["id"] in self.selected
-            entries.append(lst.entry(cat, (u"✓   " if on else u"      ") + cat["name"],
-                                     color=C_TEXT if on else C_DIM))
+            entries.append(
+                lst.entry(
+                    cat,
+                    (u"✓   " if on else u"      ") +
+                    cat["name"],
+                    color=C_TEXT if on else C_DIM))
         if not entries:
             entries = [lst.entry(None, _("No categories"), color=C_DIM)]
         lst.set_entries(entries, index)
@@ -114,7 +130,8 @@ class CategoryFilterScreen(Screen):
         self._redraw()
 
     def save(self):
-        # all ticked == none ticked == "show all": store empty so new categories appear too
+        # all ticked == none ticked == "show all": store empty so new
+        # categories appear too
         ids = set() if len(self.selected) >= len(self.cats) else self.selected
         core.save_visible_categories(self.kind, ids)
         self.close(True)

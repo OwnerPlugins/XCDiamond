@@ -40,7 +40,8 @@ def quote_part(text):
 
 USER_AGENT = "Mozilla/5.0 (Linux; Enigma2) XCDiamond/1.0"
 CACHE_DIR = "/tmp/xcdiamond"
-MAX_IMAGE_BYTES = 5 * 1024 * 1024        # a poster bigger than this is not a poster
+# a poster bigger than this is not a poster
+MAX_IMAGE_BYTES = 5 * 1024 * 1024
 CACHE_MAX_BYTES = 40 * 1024 * 1024       # /tmp is RAM on most receivers
 CACHE_MAX_AGE = 7 * 86400
 
@@ -90,8 +91,10 @@ def verified_context():
         _CTX_VERIFIED = _ssl_context(True)
         if _CTX_VERIFIED is not None:
             # Some images ship the CA bundle in a non-standard place
-            for bundle in ("/etc/ssl/certs/ca-certificates.crt", "/etc/pki/tls/certs/ca-bundle.crt",
-                           "/usr/lib/ssl/certs/ca-certificates.crt"):
+            for bundle in (
+                "/etc/ssl/certs/ca-certificates.crt",
+                "/etc/pki/tls/certs/ca-bundle.crt",
+                    "/usr/lib/ssl/certs/ca-certificates.crt"):
                 if os.path.exists(bundle):
                     try:
                         _CTX_VERIFIED.load_verify_locations(bundle)
@@ -107,13 +110,17 @@ def has_ca_certificates():
         paths = ssl.get_default_verify_paths()
         if paths.cafile and os.path.exists(paths.cafile):
             return True
-        if paths.capath and os.path.isdir(paths.capath) and os.listdir(paths.capath):
+        if paths.capath and os.path.isdir(
+                paths.capath) and os.listdir(
+                paths.capath):
             return True
     except Exception:
         pass
-    return any(os.path.exists(b) for b in ("/etc/ssl/certs/ca-certificates.crt",
-                                            "/etc/pki/tls/certs/ca-bundle.crt",
-                                            "/usr/lib/ssl/certs/ca-certificates.crt"))
+    return any(
+        os.path.exists(b) for b in (
+            "/etc/ssl/certs/ca-certificates.crt",
+            "/etc/pki/tls/certs/ca-bundle.crt",
+            "/usr/lib/ssl/certs/ca-certificates.crt"))
 
 
 def _open(url, timeout, headers, data=None, verify=False):
@@ -136,7 +143,13 @@ def _open(url, timeout, headers, data=None, verify=False):
     return urlopen(req, timeout=timeout)
 
 
-def http_get(url, timeout=15, headers=None, max_bytes=0, verify=False, data=None):
+def http_get(
+        url,
+        timeout=15,
+        headers=None,
+        max_bytes=0,
+        verify=False,
+        data=None):
     """GET (POST when data is given) and return the response bytes. Raises on error.
     max_bytes: stop with TooLarge beyond that size (0 = no limit).
     verify: check the HTTPS certificate (always for code and licences)."""
@@ -219,7 +232,8 @@ def download(url, timeout=15):
         data = http_get(url, timeout, max_bytes=MAX_IMAGE_BYTES)
         if not data or len(data) < 100:
             return ""
-        if image_kind(data) is None:          # WebP, error pages...: the decoder would hang
+        if image_kind(
+                data) is None:          # WebP, error pages...: the decoder would hang
             return ""
         tmp = "%s.%d.part" % (path, threading.current_thread().ident or 0)
         with open(tmp, "wb") as f:
@@ -248,7 +262,12 @@ def note_cached(nbytes):
         prune_cache()
 
 
-def prune_cache(max_bytes=CACHE_MAX_BYTES, max_age=CACHE_MAX_AGE, folders=("img", "tmdb")):
+def prune_cache(
+    max_bytes=CACHE_MAX_BYTES,
+    max_age=CACHE_MAX_AGE,
+    folders=(
+        "img",
+        "tmdb")):
     """Delete expired files, then the least recently used ones until the cache fits in max_bytes.
     Returns (files removed, bytes kept)."""
     now = time.time()
@@ -266,7 +285,8 @@ def prune_cache(max_bytes=CACHE_MAX_BYTES, max_age=CACHE_MAX_AGE, folders=("img"
             except OSError:
                 continue
             last = max(st.st_mtime, st.st_atime)
-            if now - last > max_age or name.endswith(".part") and now - st.st_mtime > 600:
+            if now - \
+                    last > max_age or name.endswith(".part") and now - st.st_mtime > 600:
                 try:
                     os.remove(path)
                     removed += 1
@@ -307,7 +327,9 @@ def on_main(func, *args):
 
 def _log_failure(failure):
     try:
-        print("[XCDiamond] background task error: %s" % failure.getErrorMessage())
+        print(
+            "[XCDiamond] background task error: %s" %
+            failure.getErrorMessage())
     except Exception:
         pass
     return None
@@ -344,5 +366,6 @@ def run_async(func, args=(), callback=None, errback=None):
             _log_failure(failure)
 
     d.addCallbacks(ok, failed)
-    d.addErrback(_log_failure)             # errors of callback/errback themselves: logged only
+    # errors of callback/errback themselves: logged only
+    d.addErrback(_log_failure)
     return d

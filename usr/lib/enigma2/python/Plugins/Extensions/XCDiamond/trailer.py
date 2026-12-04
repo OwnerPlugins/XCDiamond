@@ -149,7 +149,8 @@ def trailer_url(key):
     key = (key or u"").strip()
     if key.startswith(("http://", "https://")):
         return key if not re.search(r"\s", key) else u""
-    return u"https://www.youtube.com/watch?v=%s" % key if _YT_KEY.match(key) else u""
+    return u"https://www.youtube.com/watch?v=%s" % key if _YT_KEY.match(
+        key) else u""
 
 
 def resolve(key):
@@ -172,7 +173,8 @@ def resolve(key):
     error = ""
     for extra in CLIENT_ATTEMPTS:
         try:
-            code, out, err = _run(base + list(extra) + ["--", url], RESOLVE_TIMEOUT)
+            code, out, err = _run(base + list(extra) +
+                                  ["--", url], RESOLVE_TIMEOUT)
         except Exception as e:
             error = "yt-dlp timeout" if "imeout" in type(
                 e).__name__ else str(e)

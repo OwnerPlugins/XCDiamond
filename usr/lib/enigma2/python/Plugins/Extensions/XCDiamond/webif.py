@@ -19,9 +19,11 @@ from .store import write_private
 
 PORT = 8765
 TOKEN_FILE = os.path.join(core.DATA_DIR, "webif.token")
-TOKEN_LEN = 32                 # hex characters = 128 bits (the old 8-character tokens are replaced)
+# hex characters = 128 bits (the old 8-character tokens are replaced)
+TOKEN_LEN = 32
 MAX_FAILS = 10                 # wrong tokens from one address...
-FAIL_WINDOW = 300              # ...within this many seconds lock that address out for as long
+# ...within this many seconds lock that address out for as long
+FAIL_WINDOW = 300
 _fails = {}                    # ip -> [times of the failed attempts]
 
 try:
@@ -152,13 +154,15 @@ def info():
 
 
 def _sid(srv):
-    raw = u"%s|%s|%s" % (srv["server"].rstrip("/").lower(), srv["username"], srv["password"])
+    raw = u"%s|%s|%s" % (srv["server"].rstrip(
+        "/").lower(), srv["username"], srv["password"])
     return hashlib.md5(raw.encode("utf-8")).hexdigest()[:12]
 
 
 def _status_key(srv):
     """Full md5 used by servers.py as the cache key (same formula)."""
-    raw = u"%s|%s|%s" % (srv["server"].rstrip("/").lower(), srv["username"], srv["password"])
+    raw = u"%s|%s|%s" % (srv["server"].rstrip(
+        "/").lower(), srv["username"], srv["password"])
     return hashlib.md5(raw.encode("utf-8")).hexdigest()
 
 
@@ -197,8 +201,10 @@ def _server_list():
             "username": srv["username"],
             "has_pw": bool(srv.get("password")),
             "active": _is_active(srv),
-            "status": res.get("state") or "",       # on | warn | ban | off | "" (never checked)
-            "checked": int(hit.get("t", 0)),        # when the TV last checked it (0 = never)
+            # on | warn | ban | off | "" (never checked)
+            "status": res.get("state") or "",
+            # when the TV last checked it (0 = never)
+            "checked": int(hit.get("t", 0)),
         })
     return out
 
@@ -209,7 +215,8 @@ def _api(path, data):
     """Return (dict, http_status). data: parsed JSON body for POST actions."""
     if path == "/api/servers":
         servers = _server_list()
-        return {"ok": True, "servers": servers, "active_count": len(servers)}, 200
+        return {"ok": True, "servers": servers,
+                "active_count": len(servers)}, 200
 
     if path == "/api/add":
         name = _to_text(data.get("name")).strip()
@@ -290,7 +297,8 @@ if _HAVE_TWISTED:
                 if not check_token(got, ip):
                     request.setResponseCode(403)
                     request.setHeader(b"Content-Type", b"application/json")
-                    return json.dumps({"ok": False, "error": "bad token"}).encode("utf-8")
+                    return json.dumps(
+                        {"ok": False, "error": "bad token"}).encode("utf-8")
 
                 data = {}
                 try:
@@ -304,11 +312,13 @@ if _HAVE_TWISTED:
                     data = {}
                 try:
                     result, status = _api(path, data)
-                except ValueError as e:              # invalid field (see check_account_fields)
+                # invalid field (see check_account_fields)
+                except ValueError as e:
                     result, status = {"ok": False, "error": u"%s" % e}, 400
                 except Exception as e:
                     print("[XCDiamond] webif %s: %s" % (path, e))
-                    result, status = {"ok": False, "error": "internal error"}, 500
+                    result, status = {
+                        "ok": False, "error": "internal error"}, 500
                 request.setResponseCode(status)
                 request.setHeader(b"Content-Type", b"application/json")
                 return json.dumps(result).encode("utf-8")
@@ -338,7 +348,8 @@ def start():
         return False
     try:
         _listener = reactor.listenTCP(PORT, _tw_server.Site(_Root()))
-        print("[XCDiamond] webif on port %d" % PORT)     # the token is never written to the log
+        # the token is never written to the log
+        print("[XCDiamond] webif on port %d" % PORT)
         return True
     except Exception as e:
         print("[XCDiamond] webif start failed: %s" % e)

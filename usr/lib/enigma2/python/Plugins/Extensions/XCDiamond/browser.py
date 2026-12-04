@@ -20,19 +20,47 @@ from .net import run_async
 from .vodseries import organize, summary, SEP, GROUP
 from .epg import progress
 from .tmdb import clean_title
-from .ui import (T, XCDList, ImageLoader, icon, scale_skin, footer, clock, new_timer, merge_info, meta_line,
-                 BG, PANEL, TEXT, DIM, ACCENT, SEL, GOLD, C_GOLD, C_DIM, C_ACCENT, C_TEXT)
+from .ui import (
+    T,
+    XCDList,
+    ImageLoader,
+    icon,
+    scale_skin,
+    footer,
+    clock,
+    new_timer,
+    merge_info,
+    meta_line,
+    BG,
+    PANEL,
+    TEXT,
+    DIM,
+    ACCENT,
+    SEL,
+    GOLD,
+    C_GOLD,
+    C_DIM,
+    C_ACCENT,
+    C_TEXT)
+
 
 def titles():
-    return {LIVE: _("Live channels"), VOD: _("Movies"), SERIES: _("TV series"), "fav": _("Favorites"), "search": _("Search")}
+    return {
+        LIVE: _("Live channels"),
+        VOD: _("Movies"),
+        SERIES: _("TV series"),
+        "fav": _("Favorites"),
+        "search": _("Search")}
 
 
 def search_kinds():
-    return [(LIVE, _("Channels")), (VOD, _("Movies")), (SERIES, _("TV series"))]
+    return [(LIVE, _("Channels")), (VOD, _("Movies")),
+            (SERIES, _("TV series"))]
 
 
 def fav_kinds():
-    return [(LIVE, _("Live channels")), (VOD, _("Movies")), (SERIES, _("TV series"))]
+    return [(LIVE, _("Live channels")),
+            (VOD, _("Movies")), (SERIES, _("TV series"))]
 
 
 class BrowserScreen(Screen):
@@ -54,7 +82,7 @@ class BrowserScreen(Screen):
         <widget name="p_plot" position="1360,824" size="480,140" font="Regular;22" foregroundColor="%(dim)s" backgroundColor="%(panel)s" transparent="1" />
         %(footer)s
     </screen>""" % dict(bg=BG, panel=PANEL, text=TEXT, dim=DIM, accent=ACCENT, sel=SEL, gold=GOLD,
-                       clock=clock(), footer=footer()))
+                        clock=clock(), footer=footer()))
 
     def __init__(self, session, kind, favorites_only=False, search=None):
         Screen.__init__(self, session)
@@ -70,14 +98,18 @@ class BrowserScreen(Screen):
         self.items_view = []     # the visible part (after search/sorting)
         self.category_name = ""
         self.search_text = ""
-        self.sort_mode = core.sort_config("live" if favorites_only else kind).value
+        self.sort_mode = core.sort_config(
+            "live" if favorites_only else kind).value
         self.info_cache = {}
         self.load_token = 0
 
         self["header"] = Label(T(titles()[self._mode()]))
         self["count"] = Label("")
         self["cats"] = XCDList(font_size=30, item_height=60)
-        self["items"] = XCDList(font_size=30, item_height=60, lazy=True)   # rows built when drawn
+        self["items"] = XCDList(
+            font_size=30,
+            item_height=60,
+            lazy=True)   # rows built when drawn
         self["poster"] = Pixmap()
         self["p_title"] = Label("")
         self["p_meta"] = Label("")
@@ -94,19 +126,21 @@ class BrowserScreen(Screen):
         self.poster = ImageLoader(self, "poster", fallback=None, bg=BG)
         self.panel_timer = new_timer(self._fill_panel)
         self.cat_timer = new_timer(lambda: self._load_category(auto=True))
-        self.minute_timer = new_timer(self._tick_epg)     # moves the programme bars forward
-        self.wait_timer = new_timer(self._wait_tick)      # moving dots while searching
+        # moves the programme bars forward
+        self.minute_timer = new_timer(self._tick_epg)
+        # moving dots while searching
+        self.wait_timer = new_timer(self._wait_tick)
         self.wait_step = 0
         self.loaded_cat = None     # category shown now (so it is not reloaded)
 
-        self["epg_keys"] = ActionMap(["NumberActions"], {
-            "7": lambda: self._epg_shift(-1), "8": lambda: self._epg_shift(0), "9": lambda: self._epg_shift(1),
-        }, -1)
+        self["epg_keys"] = ActionMap(["NumberActions"], {"7": lambda: self._epg_shift(
+            -1), "8": lambda: self._epg_shift(0), "9": lambda: self._epg_shift(1), }, -1)
         self["actions"] = ActionMap(["OkCancelActions", "ColorActions", "DirectionActions", "XCDActions"], {
             "ok": self.ok, "cancel": self.back, "red": self.back,
             "green": self.play_direct, "yellow": self.search, "blue": self.toggle_fav,
             "info": self.open_details, "menu": self.menu, "help": lambda: open_help(self.session, "lists"),
-            "search": lambda: core.open_search(self.session),   # TEXT: search everywhere (YELLOW: in this category)
+            # TEXT: search everywhere (YELLOW: in this category)
+            "search": lambda: core.open_search(self.session),
             "up": lambda: self.move("up"), "down": lambda: self.move("down"),
             "pageUp": lambda: self.move("pageUp"), "pageDown": lambda: self.move("pageDown"),
             "left": self.focus_cats, "right": self.right,
@@ -115,7 +149,8 @@ class BrowserScreen(Screen):
         self.onClose.append(self._closed)
 
     def _mode(self):
-        return "search" if self.search_query else ("fav" if self.fav_mode else self.kind)
+        return "search" if self.search_query else (
+            "fav" if self.fav_mode else self.kind)
 
     def _closed(self):
         self.alive = False
@@ -133,31 +168,52 @@ class BrowserScreen(Screen):
         self["poster"].hide()
         self._set_focus("cats")
         if self.kind == LIVE or self.fav_mode or self.search_query:
-            core.ensure_epg(self._epg_changed)       # full guide in the background
+            # full guide in the background
+            core.ensure_epg(self._epg_changed)
             self.minute_timer.start(60000, False)
         if self.search_query:
-            self["cats"].set_entries([self["cats"].entry(None, u"%s  (\u2026)" % label, color=C_DIM)
-                                      for _kind, label in search_kinds()])
-            self["header"].setText(T(_("Search") + u"  \u203a  \u201c%s\u201d" % self.search_query))
+            self["cats"].set_entries([self["cats"].entry(
+                None, u"%s  (\u2026)" % label, color=C_DIM) for _kind, label in search_kinds()])
+            self["header"].setText(T(_("Search") +
+                                     u"  \u203a  \u201c%s\u201d" %
+                                     self.search_query))
             self._wait_tick()
             self.wait_timer.start(400, False)
-            run_async(core.search_all, (self.search_query,), callback=self._search_ok, errback=self._search_failed)
+            run_async(core.search_all, (self.search_query,),
+                      callback=self._search_ok, errback=self._search_failed)
             return
         if self.fav_mode:
-            self["cats"].set_entries([self["cats"].entry({"special": "continue"}, u"\u25b6  " + _("Continue watching"), color=C_GOLD)] +
-                                     [self["cats"].entry({"fav": k}, u"\u2665  " + n) for k, n in fav_kinds()], 1)
+            self["cats"].set_entries([self["cats"].entry({"special": "continue"},
+                                                         u"\u25b6  " + _("Continue watching"),
+                                                         color=C_GOLD)] + [self["cats"].entry({"fav": k},
+                                                                                              u"\u2665  " + n) for k,
+                                                                           n in fav_kinds()],
+                                     1)
             self._load_category()
             return
-        self["cats"].set_entries([self["cats"].entry(None, _("Loading categories..."), color=C_DIM)])
-        run_async(core.client().categories, (self.kind,), callback=self._cats_ok, errback=self._error)
+        self["cats"].set_entries([self["cats"].entry(
+            None, _("Loading categories..."), color=C_DIM)])
+        run_async(core.client().categories, (self.kind,),
+                  callback=self._cats_ok, errback=self._error)
 
     def _wait_tick(self):
         """'Searching...' with moving dots: shows that it is working."""
         self.wait_step = (self.wait_step + 1) % 4
         dots = u"." * self.wait_step + u" " * (3 - self.wait_step)
-        self["items"].set_entries([self["items"].entry(None, _("Searching") + dots, color=C_GOLD),
-                                   self["items"].entry(None, _("The first time it downloads the full server lists:"), color=C_DIM),
-                                   self["items"].entry(None, _("with many titles it takes a few seconds."), color=C_DIM)])
+        self["items"].set_entries(
+            [
+                self["items"].entry(
+                    None,
+                    _("Searching") + dots,
+                    color=C_GOLD),
+                self["items"].entry(
+                    None,
+                    _("The first time it downloads the full server lists:"),
+                    color=C_DIM),
+                self["items"].entry(
+                    None,
+                    _("with many titles it takes a few seconds."),
+                    color=C_DIM)])
         self["count"].setText(T(_("Searching") + dots))
 
     def _search_failed(self, err):
@@ -170,46 +226,59 @@ class BrowserScreen(Screen):
             return
         self.search_results = results
         cl = self["cats"]
-        entries = [cl.entry({"search": k}, u"%s  (%d)" % (label, len(results.get(k, []))),
-                            color=C_TEXT if results.get(k) else C_DIM) for k, label in search_kinds()]
-        first = next((i for i, (k, _l) in enumerate(search_kinds()) if results.get(k)), 0)
+        entries = [cl.entry({"search": k}, u"%s  (%d)" % (label, len(results.get(
+            k, []))), color=C_TEXT if results.get(k) else C_DIM) for k, label in search_kinds()]
+        first = next(
+            (i for i, (k, _l) in enumerate(
+                search_kinds()) if results.get(k)), 0)
         cl.set_entries(entries, first)
         total = sum(len(v) for v in results.values())
         self["count"].setText(T(_("%d results") % total))
         if total:
             self._load_category()
         else:
-            self["items"].set_entries([self["items"].entry(None, _("No results"), color=C_DIM)])
+            self["items"].set_entries(
+                [self["items"].entry(None, _("No results"), color=C_DIM)])
 
     def _cats_ok(self, cats):
         if not self.alive:
             return
         cl = self["cats"]
-        entries = [cl.entry({"special": "fav"}, u"\u2665  " + _("Favorites"), color=C_ACCENT)]
+        entries = [cl.entry({"special": "fav"},
+                            u"\u2665  " + _("Favorites"),
+                            color=C_ACCENT)]
         if self.kind in (VOD, SERIES):
-            entries.append(cl.entry({"special": "continue"}, u"\u25b6  " + _("Continue watching"), color=C_GOLD))
+            entries.append(cl.entry(
+                {"special": "continue"}, u"\u25b6  " + _("Continue watching"), color=C_GOLD))
         entries.append(cl.entry({"special": "all"}, _("All")))
         self.all_index = len(entries) - 1
-        cats = core.filter_visible(self.kind, cats)      # show only the chosen categories (all when none chosen)
+        # show only the chosen categories (all when none chosen)
+        cats = core.filter_visible(self.kind, cats)
         self.categories = cats
         entries += [self._cat_entry(c) for c in cats]
         cl.set_entries(entries, self.all_index + 1 if cats else self.all_index)
         self["count"].setText(T(_("%d categories") % len(cats)))
-        self.cat_timer.start(500, True)          # show the titles of the first category right away
+        # show the titles of the first category right away
+        self.cat_timer.start(500, True)
 
     def _cat_entry(self, cat):
         """Category row; with a padlock when it is PIN protected."""
         cl = self["cats"]
         if core.is_protected(self.kind, cat):
-            return cl.entry(cat, cat["name"], icon=icon("lock", 32), icon_size=32)
+            return cl.entry(
+                cat, cat["name"], icon=icon(
+                    "lock", 32), icon_size=32)
         return cl.entry(cat, cat["name"])
 
     def _cat_locked(self, cat):
-        return bool(cat.get("id")) and "special" not in cat and core.locked() and core.is_protected(self.kind, cat)
+        return bool(
+            cat.get("id")) and "special" not in cat and core.locked() and core.is_protected(
+            self.kind, cat)
 
     @staticmethod
     def _cat_key(cat):
-        return cat.get("search") or cat.get("fav") or cat.get("special") or cat.get("id")
+        return cat.get("search") or cat.get(
+            "fav") or cat.get("special") or cat.get("id")
 
     def _load_category(self, auto=False):
         """auto=True: loaded because the cursor stopped on it (focus stays on the categories)."""
@@ -221,10 +290,13 @@ class BrowserScreen(Screen):
             if auto:                                    # passing over it does not open it: the PIN is needed
                 self.loaded_cat = None
                 self.items_all = self.items_view = []
-                self["items"].set_entries([self["items"].entry(None, _("Protected category: press OK and enter the PIN"), color=C_DIM)])
+                self["items"].set_entries([self["items"].entry(
+                    None, _("Protected category: press OK and enter the PIN"), color=C_DIM)])
                 self._clear_panel()
                 return
-            return core.ask_pin(self.session, lambda ok: ok and self.alive and self._unlocked())
+            return core.ask_pin(
+                self.session,
+                lambda ok: ok and self.alive and self._unlocked())
         key = self._cat_key(cat)
         if key == self.loaded_cat and self.items_all:
             if not auto:
@@ -243,7 +315,11 @@ class BrowserScreen(Screen):
             return
         self.continue_mode = cat.get("special") == "continue"
         if self.continue_mode:                              # "Continue watching": from the resume points
-            kinds = {VOD: ("vod",), SERIES: ("episode",)}.get(self.kind) if not self.fav_mode else None
+            kinds = {
+                VOD: (
+                    "vod",), SERIES: (
+                    "episode",)}.get(
+                self.kind) if not self.fav_mode else None
             self.category_name = _("Continue watching")
             self._items_ok(core.resume.recent(kinds), token)
             return
@@ -254,15 +330,27 @@ class BrowserScreen(Screen):
         elif cat.get("special") == "fav":
             self.category_name = _("Favorites")
         if "fav" in cat or cat.get("special") == "fav":
-            kind = self.kind                                # favorites from protected categories stay locked too
-            run_async(core.filter_locked, (kind, core.favorites.items(kind)),
-                      callback=lambda items: self._items_ok(items, token), errback=self._error)
+            # favorites from protected categories stay locked too
+            kind = self.kind
+            run_async(
+                core.filter_locked,
+                (kind,
+                 core.favorites.items(kind)),
+                callback=lambda items: self._items_ok(
+                    items,
+                    token),
+                errback=self._error)
             return
-        self.category_name = _("All") if cat.get("special") == "all" else cat["name"]
-        self["items"].set_entries([self["items"].entry(None, _("Loading..."), color=C_DIM)])
+        self.category_name = _("All") if cat.get(
+            "special") == "all" else cat["name"]
+        self["items"].set_entries(
+            [self["items"].entry(None, _("Loading..."), color=C_DIM)])
         kind, cat_id = self.kind, cat.get("id")
-        run_async(lambda: core.filter_locked(kind, core.client().items(kind, cat_id)),
-                  callback=lambda items: self._items_ok(items, token), errback=self._error)
+        run_async(
+            lambda: core.filter_locked(
+                kind, core.client().items(
+                    kind, cat_id)), callback=lambda items: self._items_ok(
+                items, token), errback=self._error)
 
     def _unlocked(self):
         """Right PIN: redraw the categories without the closed padlock and open the chosen one."""
@@ -274,10 +362,12 @@ class BrowserScreen(Screen):
             return
         items = items or []
         if self.kind == VOD and not getattr(self, "continue_mode", False):
-            items = organize(items)    # "==...==" headers and series inside VOD grouped
+            # "==...==" headers and series inside VOD grouped
+            items = organize(items)
         self.items_all = items
         live = self.kind == LIVE and not getattr(self, "continue_mode", False)
-        self["items"].set_item_height(84 if live else 60)   # channels have 2 lines
+        self["items"].set_item_height(
+            84 if live else 60)   # channels have 2 lines
         self._refresh_items()
         if self.items_all and not getattr(self, "auto_load", False):
             self._set_focus("items")
@@ -289,30 +379,46 @@ class BrowserScreen(Screen):
     def _refresh_items(self, keep_index=False):
         items = self.items_all
         if self.search_text or self.sort_mode != "server":
-            items = [i for i in items if i.get("kind") != SEP]   # headers only make sense in the server order
+            # headers only make sense in the server order
+            items = [i for i in items if i.get("kind") != SEP]
         if self.search_text:
             needle = self.search_text.lower()
-            items = [i for i in items if needle in (i.get("name") or "").lower()]
+            items = [
+                i for i in items if needle in (
+                    i.get("name") or "").lower()]
         if self.sort_mode == "az":
             items = sorted(items, key=_sort_name)
         elif self.sort_mode == "za":
             items = sorted(items, key=_sort_name, reverse=True)
         elif self.sort_mode == "year":
-            items = sorted(items, key=lambda i: (i.get("year") or "0000", _sort_name(i)), reverse=True)
+            items = sorted(
+                items,
+                key=lambda i: (
+                    i.get("year") or "0000",
+                    _sort_name(i)),
+                reverse=True)
         elif self.sort_mode == "new":
-            items = sorted(items, key=lambda i: i.get("added") or "", reverse=True)
+            items = sorted(
+                items,
+                key=lambda i: i.get("added") or "",
+                reverse=True)
         elif self.sort_mode == "rating":
-            items = sorted(items, key=lambda i: float(self._tmdb_rating(i) or 0), reverse=True)
+            items = sorted(
+                items,
+                key=lambda i: float(
+                    self._tmdb_rating(i) or 0),
+                reverse=True)
         self.items_view = items
         lst = self["items"]
         index = lst.getSelectedIndex() if keep_index else 0
         if not items:
-            msg = (_(u"No results for \u201c%s\u201d") % self.search_text) if self.search_text else _("No content")
+            msg = (_(u"No results for \u201c%s\u201d") %
+                   self.search_text) if self.search_text else _("No content")
             lst.set_entries([lst.entry(None, msg, color=C_DIM)])
         else:
             lst.set_items(items, self._entry, index)
-        title = titles()[self._mode()] + u"  \u203a  " + (
-            u"\u201c%s\u201d  \u203a  %s" % (self.search_query, self.category_name) if self.search_query else self.category_name)
+        title = titles()[self._mode()] + u"  \u203a  " + (u"\u201c%s\u201d  \u203a  %s" %
+                                                          (self.search_query, self.category_name) if self.search_query else self.category_name)
         if self.search_text:
             title += u"  \u203a  \u201c%s\u201d" % self.search_text
         self["header"].setText(T(title))
@@ -321,8 +427,11 @@ class BrowserScreen(Screen):
     def _update_count(self):
         """'13 titles • A → Z  (MENU)': how many and in which order."""
         n = len([i for i in self.items_view if i.get("kind") != SEP])
-        label = _("Relevance") if (self.search_query and self.sort_mode == "server") else core.sort_label(self.sort_mode)
-        self["count"].setText(T(_(u"%d titles   \u2022   %s  (MENU)") % (n, label)))
+        label = _("Relevance") if (
+            self.search_query and self.sort_mode == "server") else core.sort_label(
+            self.sort_mode)
+        self["count"].setText(
+            T(_(u"%d titles   \u2022   %s  (MENU)") % (n, label)))
 
     def _key(self, item):
         return "%s:%s" % (item.get("kind"), item.get("id"))
@@ -332,10 +441,22 @@ class BrowserScreen(Screen):
         if item.get("kind") == LIVE:
             cur, nxt = core.epg().now_next(item.get("epg_id"))
             event = cur or nxt
-            sub = (u"%s  %s" % (_hm(event["start"]), event["title"])) if event else u""
-            return lst.entry_two(item, self._label(item), sub, progress(cur) if cur else None)
+            sub = (
+                u"%s  %s" %
+                (_hm(
+                    event["start"]),
+                    event["title"])) if event else u""
+            return lst.entry_two(
+                item,
+                self._label(item),
+                sub,
+                progress(cur) if cur else None)
         if item.get("kind") == SEP:
-            return lst.entry(item, u"\u2014  %s  \u2014" % item["name"], color=C_DIM)
+            return lst.entry(
+                item,
+                u"\u2014  %s  \u2014" %
+                item["name"],
+                color=C_DIM)
         return lst.entry(item, self._label(item), self._right(item), C_GOLD)
 
     def _label(self, item):
@@ -353,7 +474,8 @@ class BrowserScreen(Screen):
     def _right(self, item):
         """Right column: TMDB rating (as soon as it is known), otherwise year or number of episodes."""
         kind = item.get("kind")
-        if item.get("resume_entry") or (kind in (VOD, SERIES) and core.resume.percent(item)):
+        if item.get("resume_entry") or (kind in (VOD, SERIES)
+                                        and core.resume.percent(item)):
             pct = core.resume.percent(item)
             return (u"\u25b6 %d%%" % pct) if pct else u""
         if kind in (LIVE, SEP):
@@ -385,7 +507,8 @@ class BrowserScreen(Screen):
         if self.focus == "items":
             self._schedule_panel()
         else:
-            self.cat_timer.start(500, True)      # half a second on a category: it loads by itself
+            # half a second on a category: it loads by itself
+            self.cat_timer.start(500, True)
 
     def focus_cats(self):
         self._set_focus("cats")
@@ -427,29 +550,39 @@ class BrowserScreen(Screen):
             return self.play_direct()
         if item["kind"] == LIVE:
             return self.play_direct()
-        # hand the details page what the quick panel already found (poster at once, no waiting)
+        # hand the details page what the quick panel already found (poster at
+        # once, no waiting)
         info = self.info_cache.get(self._key(item))
         if item["kind"] == VOD:
             from .details import MovieScreen
-            self.session.openWithCallback(self._after_details, MovieScreen, item, info)
+            self.session.openWithCallback(
+                self._after_details, MovieScreen, item, info)
         else:
             from .details import SeriesScreen
-            self.session.openWithCallback(self._after_details, SeriesScreen, item, info)
+            self.session.openWithCallback(
+                self._after_details, SeriesScreen, item, info)
 
     def _after_details(self, *args):
         if not self.alive:
             return
-        if getattr(self, "continue_mode", False):    # positions changed: rebuild the list
-            self.items_all = core.resume.recent({VOD: ("vod",), SERIES: ("episode",)}.get(self.kind) if not self.fav_mode else None)
-        self._refresh_items(keep_index=True)       # update hearts and resume marks
+        if getattr(
+            self,
+            "continue_mode",
+                False):    # positions changed: rebuild the list
+            self.items_all = core.resume.recent({VOD: ("vod",), SERIES: (
+                "episode",)}.get(self.kind) if not self.fav_mode else None)
+        # update hearts and resume marks
+        self._refresh_items(keep_index=True)
 
     def play_direct(self):
         item = self.current_item()
         if not item:
             return
         from .player import XCDPlayer
-        if item.get("resume_entry"):                # continue where it stopped (the player asks)
-            return self.session.openWithCallback(self._after_details, XCDPlayer, [dict(item)], 0)
+        if item.get(
+                "resume_entry"):                # continue where it stopped (the player asks)
+            return self.session.openWithCallback(
+                self._after_details, XCDPlayer, [dict(item)], 0)
         if item["kind"] in (SERIES, GROUP):
             return self.open_details()
         if item["kind"] == LIVE:
@@ -457,9 +590,13 @@ class BrowserScreen(Screen):
             index = playlist.index(item) if item in playlist else 0
             self.session.open(XCDPlayer, playlist, index, self._after_zap)
         else:
-            # the player shows poster and details (INFO key) with the data already found
-            self.session.openWithCallback(self._after_details, XCDPlayer,
-                                          [dict(item, info=self.info_cache.get(self._key(item)))], 0)
+            # the player shows poster and details (INFO key) with the data
+            # already found
+            self.session.openWithCallback(
+                self._after_details, XCDPlayer, [
+                    dict(
+                        item, info=self.info_cache.get(
+                            self._key(item)))], 0)
 
     def _after_zap(self, index):
         """After zapping, move the list to the last watched channel."""
@@ -472,11 +609,12 @@ class BrowserScreen(Screen):
         if not item:
             return
         added = core.favorites.toggle(item)
-        if self.fav_mode or (self["cats"].current() or {}).get("special") == "fav":
+        if self.fav_mode or (
+                self["cats"].current() or {}).get("special") == "fav":
             self.items_all = core.favorites.items(self.kind)
         self._refresh_items(keep_index=True)
-        self.session.open(MessageBox, T(_("Added to favorites") if added else _("Removed from favorites")),
-                          MessageBox.TYPE_INFO, timeout=2)
+        self.session.open(MessageBox, T(_("Added to favorites") if added else _(
+            "Removed from favorites")), MessageBox.TYPE_INFO, timeout=2)
 
     def search(self):
         def done(text):
@@ -490,13 +628,22 @@ class BrowserScreen(Screen):
                 token = self.load_token
                 self.category_name = _("All")
                 search = self.search_text
-                run_async(core.client().items, (self.kind, None),
-                          callback=lambda items: self._search_loaded(items, token, search), errback=self._error)
+                run_async(
+                    core.client().items,
+                    (self.kind,
+                     None),
+                    callback=lambda items: self._search_loaded(
+                        items,
+                        token,
+                        search),
+                    errback=self._error)
                 return
             self._refresh_items()
             self._set_focus("items")
             self._schedule_panel()
-        self.session.openWithCallback(done, VirtualKeyBoard, title=T(_("Search in the title")), text=self.search_text)
+        self.session.openWithCallback(
+            done, VirtualKeyBoard, title=T(
+                _("Search in the title")), text=self.search_text)
 
     def _search_loaded(self, items, token, search):
         self._items_ok(items, token)
@@ -506,19 +653,22 @@ class BrowserScreen(Screen):
     def menu(self):
         """MENU: categories -> choose which to show, sort, PIN-protect; titles -> sort (+catchup/download)."""
         item = self.current_item()
-        if self.focus == "items" and item and (item.get("archive") or item.get("kind") == VOD or item.get("resume_entry")):
+        if self.focus == "items" and item and (
+                item.get("archive") or item.get("kind") == VOD or item.get("resume_entry")):
             return self.item_menu(item)
         if self.focus != "cats" or self.search_query:
             return self.sort_menu()
         cat = self["cats"].current()
-        is_real = bool(cat and cat.get("id") and "special" not in cat and "fav" not in cat and "search" not in cat)
+        is_real = bool(cat and cat.get(
+            "id") and "special" not in cat and "fav" not in cat and "search" not in cat)
         choices = []
         if not self.fav_mode:
             choices.append((T(_("Choose categories to show...")), "choose"))
         choices.append((T(_("Sort the list...")), "sort"))
         protected = core.is_protected(self.kind, cat) if is_real else False
         if is_real:
-            choices.append((T(_("Remove the PIN protection") if protected else _("Protect this category with the PIN")), "pin"))
+            choices.append((T(_("Remove the PIN protection") if protected else _(
+                "Protect this category with the PIN")), "pin"))
 
         def done(choice):
             if not choice or not self.alive:
@@ -528,21 +678,25 @@ class BrowserScreen(Screen):
             if choice[1] == "sort":
                 return self.sort_menu()
             if not core.parental_active():
-                return self.session.open(MessageBox, T(_("First enable parental control and choose a PIN in Settings.")),
-                                         MessageBox.TYPE_INFO)
+                return self.session.open(
+                    MessageBox, T(
+                        _("First enable parental control and choose a PIN in Settings.")), MessageBox.TYPE_INFO)
 
             def toggle(ok):
                 if not ok or not self.alive:
                     return
-                core.protection().set_protected(core.server_key(), self.kind, cat, not protected)
+                core.protection().set_protected(
+                    core.server_key(), self.kind, cat, not protected)
                 index = self["cats"].getSelectedIndex()
                 self["cats"].update_entry(index, self._cat_entry(cat))
-            # removing a protection always asks for the PIN, even when already unlocked
+            # removing a protection always asks for the PIN, even when already
+            # unlocked
             if protected:
                 core.protection().unlocked = False
             core.ask_pin(self.session, toggle)
         title = cat["name"] if is_real else titles()[self._mode()]
-        self.session.openWithCallback(done, ChoiceBox, title=T(title), list=choices)
+        self.session.openWithCallback(
+            done, ChoiceBox, title=T(title), list=choices)
 
     def choose_categories(self):
         """Open the category picker; on save, reload the (now filtered) category list."""
@@ -559,7 +713,8 @@ class BrowserScreen(Screen):
         if item.get("resume_entry") or core.resume.get(item):
             choices.append((T(_("Remove from Continue watching")), "forget"))
         if item.get("archive"):
-            choices.append((T(_("Catchup (archive of %d days)") % item.get("archive_days", 0)), "catchup"))
+            choices.append((T(_("Catchup (archive of %d days)") %
+                           item.get("archive_days", 0)), "catchup"))
         if item.get("kind") == VOD and not item.get("resume_entry"):
             choices.append((T(_("Add to downloads")), "download"))
         choices.append((T(_("Sort the list...")), "sort"))
@@ -577,19 +732,26 @@ class BrowserScreen(Screen):
                 self._after_details()
             else:
                 self.sort_menu()
-        self.session.openWithCallback(done, ChoiceBox, title=T(item.get("name", u"")), list=choices)
+        self.session.openWithCallback(
+            done, ChoiceBox, title=T(
+                item.get(
+                    "name", u"")), list=choices)
 
     def sort_menu(self):
         modes = core.SORT_MODES[:4] if self.kind == LIVE else core.SORT_MODES
-        choices = [(T((u"\u2713 " if key == self.sort_mode else u"   ") + core.sort_label(key)), key) for key, _label in modes]
+        choices = [(T((u"\u2713 " if key == self.sort_mode else u"   ") +
+                    core.sort_label(key)), key) for key, _label in modes]
 
         def done(choice):
             if choice:
                 self.sort_mode = choice[1]
-                core.save_sort(self.kind, self.sort_mode)     # remembered for next time
+                # remembered for next time
+                core.save_sort(self.kind, self.sort_mode)
                 self._refresh_items()
                 self._schedule_panel()
-        self.session.openWithCallback(done, ChoiceBox, title=T(_("Sort by")), list=choices)
+        self.session.openWithCallback(
+            done, ChoiceBox, title=T(
+                _("Sort by")), list=choices)
 
     def _epg_changed(self):
         """The guide arrived (or changed): redraw channels and panel."""
@@ -602,22 +764,26 @@ class BrowserScreen(Screen):
         if not self.alive or self.kind != LIVE or not self.items_view:
             return
         center = self["items"].getSelectedIndex()
-        for index in range(max(0, center - 15), min(len(self.items_view), center + 16)):
+        for index in range(max(0, center - 15),
+                           min(len(self.items_view), center + 16)):
             self["items"].refresh_row(index)
 
     def _epg_shift(self, step):
         """7 = one hour back, 8 = automatic, 9 = one hour forward (live channels only)."""
         if self.kind != LIVE:
             return
-        hours = core.set_epg_offset(0 if step == 0 else core.epg_offset_hours() + step)
+        hours = core.set_epg_offset(
+            0 if step == 0 else core.epg_offset_hours() + step)
         self._refresh_items(keep_index=True)
-        self["count"].setText(T(_("EPG time: automatic") if hours == 0 else _("EPG time: %+d h") % hours))
+        self["count"].setText(
+            T(_("EPG time: automatic") if hours == 0 else _("EPG time: %+d h") % hours))
         self._schedule_panel()
 
     def _error(self, err):
         if not self.alive:
             return
-        self["items"].set_entries([self["items"].entry(None, _("Error: %s") % err, color=C_DIM)])
+        self["items"].set_entries(
+            [self["items"].entry(None, _("Error: %s") % err, color=C_DIM)])
         self["count"].setText("")
 
     # ------------------------------------------------------------------
@@ -661,8 +827,10 @@ class BrowserScreen(Screen):
             if cur or nxt:                       # full guide: immediate answer
                 return self._show_epg(key, [e for e in (cur, nxt) if e])
             self["p_plot"].setText(T(_("Loading the guide...")))
-            run_async(core.client().short_epg, (item["id"], 3),
-                      callback=lambda epg: self._show_epg(key, epg), errback=lambda e: self._show_epg(key, []))
+            run_async(
+                core.client().short_epg, (item["id"], 3), callback=lambda epg: self._show_epg(
+                    key, epg), errback=lambda e: self._show_epg(
+                    key, []))
             return
         if key in self.info_cache:
             return self._show_info(key, self.info_cache[key])
@@ -674,8 +842,11 @@ class BrowserScreen(Screen):
             self.poster.load(item.get("icon"))
         self["p_meta"].setText(T(self._right(item)))
         self["p_plot"].setText(T(_("Looking up the details...")))
-        run_async(_panel_info, (item,), callback=lambda info: self._got_info(key, info),
-                  errback=lambda e: self._got_info(key, merge_info({}, {}, item.get("name"))))
+        run_async(
+            _panel_info, (item,), callback=lambda info: self._got_info(
+                key, info), errback=lambda e: self._got_info(
+                key, merge_info(
+                    {}, {}, item.get("name"))))
 
     def _show_resume(self, item):
         """Continue watching: everything is in the saved copy, no requests to the server."""
@@ -683,13 +854,15 @@ class BrowserScreen(Screen):
         self["p_title"].setText(T(item.get("name", u"")))
         pos = core.resume.get(item)
         pct = core.resume.percent(item)
-        meta = _("Stopped at %d min") % (pos // 60) + ((u"  (%d%%)" % pct) if pct else u"")
+        meta = _("Stopped at %d min") % (pos // 60) + \
+            ((u"  (%d%%)" % pct) if pct else u"")
         self["p_meta"].setText(T(meta))
         self["progress"].setValue(pct or 0)
         self["progress"].show()
         plot = item.get("plot") or u""
         self["p_extra"].setText(T(item.get("subtitle") or u""))
-        self["p_plot"].setText(T(plot[:240] + u"\n" + _("OK: continue   MENU: remove from the list")))
+        self["p_plot"].setText(
+            T(plot[:240] + u"\n" + _("OK: continue   MENU: remove from the list")))
 
     def _is_current(self, key):
         item = self["items"].current()
@@ -700,20 +873,24 @@ class BrowserScreen(Screen):
             return
         self.info_cache[key] = info
         if info.get("rating"):
-            self._update_row(key)              # the TMDB rating shows in the list too
+            # the TMDB rating shows in the list too
+            self._update_row(key)
         if self._is_current(key):
             self._show_info(key, info)
 
     def _show_info(self, key, info):
         self["p_title"].setText(T(info["title"]))
-        # gold line: year / certification / runtime / rating(votes) -- genres go in the extra lines
+        # gold line: year / certification / runtime / rating(votes) -- genres
+        # go in the extra lines
         self["p_meta"].setText(T(meta_line(info, genres=False)))
-        self["p_extra"].setText(T(detail_lines(info, self["items"].current() or {})))
+        self["p_extra"].setText(
+            T(detail_lines(info, self["items"].current() or {})))
         plot = info["overview"] or _("Plot not available.")
         tag = info.get("tagline")
         if tag and tag.lower() != (info.get("title") or u"").lower():
             plot = u"\u201c%s\u201d\n%s" % (tag, plot)
-        self["p_plot"].setText(T(plot[:260] + (u"\u2026" if len(plot) > 260 else u"")))
+        self["p_plot"].setText(
+            T(plot[:260] + (u"\u2026" if len(plot) > 260 else u"")))
         self.poster.load(info["poster"])
 
     def _show_epg(self, key, epg):
@@ -723,21 +900,29 @@ class BrowserScreen(Screen):
         cur = [e for e in epg if e["start"] <= now < e["stop"]]
         nxt = [e for e in epg if e["start"] >= now]
         item = self.current_item()
-        hint = (u"\n" + _("Catchup: %d days of archive (MENU)") % item.get("archive_days", 0)) if item and item.get("archive") else u""
+        hint = (
+            u"\n" +
+            _("Catchup: %d days of archive (MENU)") %
+            item.get(
+                "archive_days",
+                0)) if item and item.get("archive") else u""
         if not cur and not nxt:
             self["p_plot"].setText(T(_("No guide for this channel.") + hint))
             return
         lines = []
         if cur:
             e = cur[0]
-            self["p_meta"].setText(T(u"%s - %s   %s" % (_hm(e["start"]), _hm(e["stop"]), e["title"])))
+            self["p_meta"].setText(T(u"%s - %s   %s" %
+                                     (_hm(e["start"]), _hm(e["stop"]), e["title"])))
             total = max(1, e["stop"] - e["start"])
             self["progress"].setValue(int(100 * (now - e["start"]) / total))
             self["progress"].show()
             if e["desc"]:
-                self["p_extra"].setText(T(e["desc"][:160] + (u"\u2026" if len(e["desc"]) > 160 else u"")))
+                self["p_extra"].setText(
+                    T(e["desc"][:160] + (u"\u2026" if len(e["desc"]) > 160 else u"")))
         if nxt:
-            lines.append(_("Next:") + u"  %s  %s" % (_hm(nxt[0]["start"]), nxt[0]["title"]))
+            lines.append(_("Next:") + u"  %s  %s" %
+                         (_hm(nxt[0]["start"]), nxt[0]["title"]))
         if hint:
             lines.append(hint)
         self["p_plot"].setText(T(u"\n".join(lines)))
@@ -745,7 +930,8 @@ class BrowserScreen(Screen):
 
 def _short(text, limit=44):
     text = u" ".join((text or u"").split())
-    return text if len(text) <= limit else text[:limit - 1].rstrip(u" ,") + u"\u2026"
+    return text if len(
+        text) <= limit else text[:limit - 1].rstrip(u" ,") + u"\u2026"
 
 
 def detail_lines(info, item):
@@ -771,7 +957,10 @@ def detail_lines(info, item):
             run.append(ngettext("%d episode", "%d episodes", ne) % ne)
         line = u"  •  ".join(run)
         if info.get("status"):
-            line = (line + u"  •  " + info["status"]) if line else info["status"]
+            line = (
+                line +
+                u"  •  " +
+                info["status"]) if line else info["status"]
         if line:
             lines.append(_short(line))
 
@@ -782,7 +971,8 @@ def detail_lines(info, item):
         label = _("Created by:") if is_series else _("Director:")
         lines.append(_short(label + u" " + info["director"]))
     if info.get("cast"):
-        cast = u", ".join([c.strip() for c in info["cast"].split(",") if c.strip()][:3])
+        cast = u", ".join([c.strip()
+                          for c in info["cast"].split(",") if c.strip()][:3])
         lines.append(_short(_("Cast:") + u" " + cast))
     fmt = (info.get("ext") or item.get("ext") or u"").upper()
     if fmt and kind == VOD:
@@ -807,4 +997,5 @@ def _panel_info(item):
         xt, info = movie_info(core.client(), core.tmdb(), item)
         info["ext"] = xt.get("ext", "")
         return info
-    return series_info(core.tmdb(), item)     # series (real ones or grouped from VOD)
+    # series (real ones or grouped from VOD)
+    return series_info(core.tmdb(), item)

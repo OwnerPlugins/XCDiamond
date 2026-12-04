@@ -280,7 +280,10 @@ class BouquetScreen(Screen):
         self.progress_text = _("Preparing the bouquets...")
         self._show_progress()
         self.progress_timer.start(300, False)
-        core.export_bouquets(self._progress, callback=self._done, errback=self._failed)
+        core.export_bouquets(
+            self._progress,
+            callback=self._done,
+            errback=self._failed)
 
     def _progress(self, number, total, name):
         """Called from the thread: the text is stored, the timer shows it (the GUI is touched only from its thread)."""
