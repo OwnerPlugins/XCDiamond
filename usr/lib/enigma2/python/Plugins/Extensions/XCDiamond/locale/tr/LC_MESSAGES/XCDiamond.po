@@ -353,9 +353,11 @@ msgstr "Döküm"
 msgid "Cast:"
 msgstr "Döküm:"
 
-#, fuzzy
 msgid "Catch-up"
-msgstr "Ketçap"
+msgstr "Yetişmek"
+
+msgid "Catch-up and EPG now work on portals too"
+msgstr ""
 
 msgid "Catchup"
 msgstr "Ketçap"
@@ -406,6 +408,9 @@ msgstr "En az bir kategori seçin (Tamam)."
 
 msgid "Choose categories to show..."
 msgstr "Gösterilecek kategorileri seçin..."
+
+msgid "Choose which categories to show: select all / none, then save"
+msgstr ""
 
 msgid "Completed"
 msgstr "Tamamlanmış"
@@ -572,6 +577,9 @@ msgstr "Dosyalar"
 msgid "First enable parental control and choose a PIN in Settings."
 msgstr "Öncelikle ebeveyn kontrolünü etkinleştirin ve Ayarlar'da bir PIN seçin."
 
+msgid "Fixes: posters, QR code and portal playback; debug off by default"
+msgstr ""
+
 msgid "Folder of playlist.txt"
 msgstr "Playlist.txt klasörü"
 
@@ -735,7 +743,6 @@ msgstr "Olduğu yeri bırak"
 msgid "Leave where it is (if you move it by hand)"
 msgstr "Olduğu yerde bırakın (elle hareket ettirirseniz)"
 
-#, fuzzy
 msgid ""
 "Left: categories. Right: titles. Stopping half a second on a category opens it.\n"
 "\n"
@@ -752,9 +759,9 @@ msgstr ""
 "\n"
 "OK: ayrıntılar (kanallar: oynat) YEŞİL: oynat\n"
 "SARI: bu kategoride ara TEXT: her yerde ara\n"
-"BLUE: favorilere ekle / favorilerden kaldır\n"
-"MENU: listeyi sırala, bir kategoriyi PIN ile koru, bir kanalı yakala, indirilenlere film ekle, şuradan kaldır İzlemeye devam et\n"
-"CH+ / CH-: sayfa yukarı / down\n"
+"MAVİ: favorilere ekle / favorilerden kaldır\n"
+"MENU: hangi kategorilerin gösterileceğini seç (hepsi / hiçbiri ile işaretleyin), listeyi sıralayın, bir kategoriyi PIN ile koruyun, bir kanalı yakalayın, indirilenlere film ekleyin, Devam'dan kaldırın izleme\n"
+"CH+ / CH-: sayfa yukarı / aşağı\n"
 "7 / 8 / 9: EPG zamanı bir saat geri / otomatik / bir saat ileri (kanallar)\n"
 "\n"
 "♥ Favoriler ve ▶ İzlemeye devam et kategorilerin başında gelir. ▶ Bir başlıkta %43 almak, orada kaldığınız anlamına gelir."
@@ -815,7 +822,6 @@ msgstr "FİLMLER"
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr "Hesapları aynı ağdaki bir telefondan veya bilgisayardan yönetin (Ana Sayfa > Sunucular QR'yi gösterir). Kullanmıyorsanız kapatın."
 
-#, fuzzy
 msgid ""
 "Manage your accounts from a browser on the same network, without the remote.\n"
 "\n"
@@ -835,7 +841,9 @@ msgstr ""
 "Telefonda: kamerayla QR'yi tarayın.\n"
 "El ile: tarayıcıda IP:8765/?t=CODE yazın (örneğin 192.168.1.50:8765/?t=a1b2c3d4).\n"
 "\n"
-"Buradan hesapları ekleyebilir, düzenleyebilir, silebilir ve etkinleştirebilirsiniz. Kod gereklidir: O olmadan ağdaki hiç kimse hiçbir şeyi okuyamaz veya değiştiremez ve şifreler hiçbir zaman gösterilmez."
+"Buradan hesapları ekleyebilir, düzenleyebilir, silebilir ve etkinleştirebilirsiniz. Kod gereklidir: Bu olmadan ağdaki hiç kimse hiçbir şeyi okuyamaz veya değiştiremez ve parolalar hiçbir zaman gösterilmez.\n"
+"\n"
+"Ayarlar > Web arayüzü güvenliği kod türünü seçer: Basit, 6 basamaklı kısa bir koddur, elle yazılması kolaydır (panel daha sonra yazılacak tam adresi gösterir); Strong uzun bir belirteçtir, daha güvenlidir ancak yazmak için çok uzundur, bu nedenle QR'yi kullanın. Sayfada ayrıca kaç hesap olduğu ve her birinin durumu da gösterilir (Sunucu ekranındaki son kontrolden itibaren)."
 
 msgid "Manually only (YELLOW)"
 msgstr "Yalnızca manuel olarak (SARI)"
@@ -873,6 +881,9 @@ msgstr "Ad: satır sonlarına izin verilmiyor"
 
 msgid "Network speed"
 msgstr "Ağ hızı"
+
+msgid "Network speed option (safe / fast / turbo) to tune list loading"
+msgstr ""
 
 msgid "New search..."
 msgstr "Yeni arama..."
@@ -1098,6 +1109,9 @@ msgstr "Alıcı modeli"
 msgid "Recently added"
 msgstr "Son eklenen"
 
+msgid "Recover or cancel a box registration without the author"
+msgstr ""
+
 msgid "Recover this box"
 msgstr "Bu kutuyu kurtar"
 
@@ -1192,7 +1206,7 @@ msgid "Saving to: %s"
 msgstr "Şuraya kaydediliyor: %s"
 
 msgid "Scan the QR with your phone to open the page. The code is too long to type by hand; for a short 6-digit code, set the web interface security to Simple."
-msgstr ""
+msgstr "Sayfayı açmak için QR'yi telefonunuzla tarayın. Kod elle yazılmayacak kadar uzun; 6 haneli kısa bir kod için web arayüzü güvenliğini Basit olarak ayarlayın."
 
 msgid "Schedule"
 msgstr "Takvim"
@@ -1219,7 +1233,7 @@ msgid "Season %d"
 msgstr "Sezon %d"
 
 msgid "Security code too long to type."
-msgstr ""
+msgstr "Güvenlik kodu yazılamayacak kadar uzun."
 
 msgid "Series hidden inside movie lists are grouped by season"
 msgstr ""
@@ -1260,7 +1274,6 @@ msgstr "Sunucuya ulaşılamıyor: %s"
 msgid "Servers"
 msgstr "Sunucular"
 
-#, fuzzy
 msgid ""
 "Servers block accounts that make too many requests or use more connections than allowed.\n"
 "\n"
@@ -1273,6 +1286,8 @@ msgstr ""
 "Sunucular, çok fazla istekte bulunan veya izin verilenden daha fazla bağlantı kullanan hesapları engeller.\n"
 "\n"
 "XC Diamond, sunucu başına aynı anda bir şey sorar, yanıtları bir süre saklar ve sunucu \"çok fazla istek\" dediğinde iki dakika durur.\n"
+"\n"
+"Ayarlar > Ağ hızı, istekler arasındaki duraklamayı ayarlar: Güvenlidir (önerilir), Hızlı ve Turbo listeleri daha hızlı yükler ancak katı bir sunucu \"çok fazla isteğe\" daha fazla yanıt verebilir sık sık.\n"
 "\n"
 "Tek bağlantılı bir hesapla: izleme, devam eden indirme işlemini duraklatır (oynatıcıyı kapattığınızda yeniden başlar) ve planlanmış indirmeler, TV aynı sunucunun bir kanalını gösterirken bekler."
 
@@ -1305,6 +1320,9 @@ msgstr "Listeyi sıralayın..."
 
 msgid "Specials"
 msgstr "Özel ürünler"
+
+msgid "Stalker / MAG portal support: live, movies and series"
+msgstr ""
 
 msgid "Starts %s"
 msgstr "%s başlıyor"
@@ -1512,9 +1530,8 @@ msgstr ""
 msgid "Turbo (risk of ban)"
 msgstr "Turbo (yasaklanma riski)"
 
-#, fuzzy
 msgid "Type the full address above in the browser, or scan the QR, to add, edit or activate accounts."
-msgstr "Hesap eklemek, düzenlemek veya etkinleştirmek için QR'yi tarayın veya tarayıcıya bu adresi yazın."
+msgstr "Hesap eklemek, düzenlemek veya etkinleştirmek için yukarıdaki tam adresi tarayıcıya yazın veya QR'yi tarayın."
 
 msgid "Unexpected reply"
 msgstr "Beklenmeyen yanıt"
@@ -1599,6 +1616,9 @@ msgstr "Web arayüzü güvenliği"
 
 msgid "Web interface switched off (Settings)."
 msgstr "Web arayüzü kapatıldı (Ayarlar)."
+
+msgid "Web interface: server count and status, plus a security choice (6-digit code or long token)"
+msgstr ""
 
 msgid "Wed"
 msgstr ""

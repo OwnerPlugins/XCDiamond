@@ -250,6 +250,9 @@ msgstr "Obsazení"
 msgid "Cast:"
 msgstr "Obsazení:"
 
+msgid "Catch-up"
+msgstr "Dohonění"
+
 msgid "Catchup"
 msgstr "Kečup"
 
@@ -589,8 +592,8 @@ msgstr "Nechte, kde to je"
 msgid "Leave where it is (if you move it by hand)"
 msgstr "Nechte tam, kde to je (pokud to přesunete ručně)"
 
-msgid "Left: categories. Right: titles. Stopping half a second on a category opens it.\n\nOK: details (channels: play)   GREEN: play\nYELLOW: search in this category   TEXT: search everywhere\nBLUE: add to / remove from favorites\nMENU: sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\nCH+ / CH-: page up / down\n7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n\n♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
-msgstr "Vlevo: kategorie. Vpravo: tituly. Zastavením půl sekundy na kategorii se otevře.\n\nOK: podrobnosti (kanály: přehrát) ZELENÁ: přehrát\nŽLUTÁ: hledat v této kategorii TEXT: hledat všude\nBLUE: přidat do/odebrat z oblíbených\nMENU: seřadit seznam, chránit kategorii pomocí PIN, dohnat kanál, přidat film ze stránky ke stažení+/CH-CH-5 pokračovat ve stahování+ down\n7 / 8 / 9: Čas EPG o hodinu zpět / automaticky / o hodinu vpřed (kanály)\n\n♥ Oblíbené a ▶ Pokračovat ve sledování jsou v horní části kategorií. ▶ 43 % u titulu znamená, že jste se tam zastavili."
+msgid "Left: categories. Right: titles. Stopping half a second on a category opens it.\n\nOK: details (channels: play)   GREEN: play\nYELLOW: search in this category   TEXT: search everywhere\nBLUE: add to / remove from favorites\nMENU: choose which categories to show (tick them, with all / none), sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\nCH+ / CH-: page up / down\n7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n\n♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
+msgstr "Vlevo: kategorie. Vpravo: tituly. Zastavením půl sekundy na kategorii se otevře.\n\nOK: podrobnosti (kanály: přehrát) ZELENÁ: přehrát\nŽLUTÁ: hledat v této kategorii TEXT: hledat všude\nBLUE: přidat do/odebrat z oblíbených\nMENU: vybrat, které kategorie se mají zobrazit (zaškrtnout je, se všemi/nepřidat), seřadit seznam, chránit film před kódem PIN sledování\nCH+ / CH-: stránka nahoru / dolů\n7 / 8 / 9: Čas EPG o hodinu zpět / automaticky / o hodinu vpřed (kanály)\n\n♥ Oblíbené a ▶ Pokračovat ve sledování jsou v horní části kategorií. ▶ 43 % u titulu znamená, že jste se tam zastavili."
 
 msgid "License server unreachable"
 msgstr "Licenční server je nedostupný"
@@ -637,8 +640,8 @@ msgstr "Vyhledat podrobnosti..."
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr "Spravujte účty z telefonu nebo počítače ve stejné síti (Domů > Servery zobrazuje QR). Pokud jej nepoužíváte, vypněte jej."
 
-msgid "Manage your accounts from a browser on the same network, without the remote.\n\nOpen Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n\nOn the phone: scan the QR with the camera.\nBy hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n\nFrom there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown."
-msgstr "Spravujte své účty z prohlížeče ve stejné síti bez dálkového ovládání.\n\nOtevřít Domů > Servery: panel vpravo zobrazuje adresu a 8místný kód s QR.\n\nNa telefonu: naskenujte QR fotoaparátem.\nRučně: v prohlížeči zadejte IP:8765/?t=CO 192.168.1.50:8765/?t=a1b2c3d4).\n\nOdtud můžete přidávat, upravovat, mazat a aktivovat účty. Kód je vyžadován: bez něj nemůže nikdo v síti nic číst ani měnit a hesla se nikdy nezobrazují."
+msgid "Manage your accounts from a browser on the same network, without the remote.\n\nOpen Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n\nOn the phone: scan the QR with the camera.\nBy hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n\nFrom there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown.\n\nSettings > Web interface security chooses the code type: Simple is a short 6-digit code, easy to type by hand (the panel then shows the full address to type); Strong is a long token, safer but too long to type, so use the QR. The page also shows how many accounts there are and the state of each (from the last check on the Servers screen)."
+msgstr "Spravujte své účty z prohlížeče ve stejné síti bez dálkového ovládání.\n\nOtevřít Domů > Servery: panel vpravo zobrazuje adresu a 8místný kód s QR.\n\nNa telefonu: naskenujte QR fotoaparátem.\nRučně: v prohlížeči zadejte IP:8765/?t=CO 192.168.1.50:8765/?t=a1b2c3d4).\n\nOdtud můžete přidávat, upravovat, mazat a aktivovat účty. Kód je vyžadován: bez něj nemůže nikdo v síti nic číst ani měnit a hesla se nikdy nezobrazují.\n\nNastavení > Zabezpečení webového rozhraní volí typ kódu: Jednoduchý je krátký 6místný kód, který se snadno zadává rukou (na panelu se pak zobrazí úplná adresa k zadání); Strong je dlouhý token, bezpečnější, ale příliš dlouhý na psaní, takže použijte QR. Stránka také zobrazuje počet účtů a stav každého z nich (od poslední kontroly na obrazovce Servery)."
 
 msgid "Manually only (YELLOW)"
 msgstr "Pouze ručně (ŽLUTÁ)"
@@ -943,8 +946,8 @@ msgstr "Uložit"
 msgid "Saving to: %s"
 msgstr "Ukládání do: %s"
 
-msgid "Scan the QR, or type this address in the browser, to add, edit or activate accounts."
-msgstr "Chcete-li přidat, upravit nebo aktivovat účty, naskenujte QR kód nebo zadejte tuto adresu do prohlížeče."
+msgid "Scan the QR with your phone to open the page. The code is too long to type by hand; for a short 6-digit code, set the web interface security to Simple."
+msgstr "Naskenujte QR kód pomocí telefonu a otevřete stránku. Kód je příliš dlouhý na ruční psaní; pro krátký 6místný kód nastavte zabezpečení webového rozhraní na Jednoduché."
 
 msgid "Schedule"
 msgstr "Naplánovat"
@@ -966,6 +969,9 @@ msgstr "Hledání"
 
 msgid "Season %d"
 msgstr "Sezóna %d"
+
+msgid "Security code too long to type."
+msgstr "Bezpečnostní kód je příliš dlouhý na zadání."
 
 msgid "Series order"
 msgstr "Pořadí série"
@@ -1003,8 +1009,8 @@ msgstr "Server nedostupný: %s"
 msgid "Servers"
 msgstr "Servery"
 
-msgid "Servers block accounts that make too many requests or use more connections than allowed.\n\nXC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n\nWith a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
-msgstr "Servery blokují účty, které odesílají příliš mnoho požadavků nebo používají více připojení, než je povoleno. \n\nXC Diamond se na server ptá vždy po jedné věci, odpovědi na chvíli uchovává a na dvě minuty se zastaví, když server oznámí „příliš mnoho požadavků“.\n\nS účtem s jedním připojením: sledování pozastaví běžící stahování pořadů (restartuje se, když zavřete přehrávač a čekáte na TV server)."
+msgid "Servers block accounts that make too many requests or use more connections than allowed.\n\nXC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n\nSettings > Network speed sets the pause between requests: Safe is gentle (recommended), Fast and Turbo load the lists quicker but a strict server may answer “too many requests” more often.\n\nWith a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
+msgstr "Servery blokují účty, které odesílají příliš mnoho požadavků nebo používají více připojení, než je povoleno. \n\nXC Diamond se na server ptá po jedné věci, odpovědi na chvíli uchovává a na dvě minuty se zastaví, když server řekne „příliš mnoho požadavků“. často.\n\nS účtem s jedním připojením: sledování pozastaví probíhající stahování (restartuje se, když zavřete přehrávač) a plánovaná stahování čekají, dokud televizor neukáže kanál stejného serveru."
 
 msgid "Settings"
 msgstr "Nastavení"
@@ -1197,6 +1203,9 @@ msgstr "Turbo (riziko banu)"
 
 msgid "TV series"
 msgstr "televizní seriál"
+
+msgid "Type the full address above in the browser, or scan the QR, to add, edit or activate accounts."
+msgstr "Chcete-li přidat, upravit nebo aktivovat účty, zadejte celou adresu výše do prohlížeče nebo naskenujte QR kód."
 
 msgid "unexpected package size"
 msgstr "neočekávaná velikost balíku"

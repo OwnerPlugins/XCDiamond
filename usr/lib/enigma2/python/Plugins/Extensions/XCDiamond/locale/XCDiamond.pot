@@ -253,6 +253,9 @@ msgstr ""
 msgid "Catch-up"
 msgstr ""
 
+msgid "Catch-up and EPG now work on portals too"
+msgstr ""
+
 msgid "Catchup"
 msgstr ""
 
@@ -293,6 +296,9 @@ msgid "Choose at least one category (OK)."
 msgstr ""
 
 msgid "Choose categories to show..."
+msgstr ""
+
+msgid "Choose which categories to show: select all / none, then save"
 msgstr ""
 
 msgid "Completed"
@@ -458,6 +464,9 @@ msgid "Files"
 msgstr ""
 
 msgid "First enable parental control and choose a PIN in Settings."
+msgstr ""
+
+msgid "Fixes: posters, QR code and portal playback; debug off by default"
 msgstr ""
 
 msgid "Folder of playlist.txt"
@@ -646,6 +655,9 @@ msgstr ""
 msgid "Network speed"
 msgstr ""
 
+msgid "Network speed option (safe / fast / turbo) to tune list loading"
+msgstr ""
+
 msgid "New search..."
 msgstr ""
 
@@ -823,6 +835,9 @@ msgstr ""
 msgid "Recently added"
 msgstr ""
 
+msgid "Recover or cancel a box registration without the author"
+msgstr ""
+
 msgid "Recover this box"
 msgstr ""
 
@@ -995,6 +1010,9 @@ msgid "Sort the list..."
 msgstr ""
 
 msgid "Specials"
+msgstr ""
+
+msgid "Stalker / MAG portal support: live, movies and series"
 msgstr ""
 
 msgid "Starts %s"
@@ -1214,6 +1232,9 @@ msgid "Web interface security"
 msgstr ""
 
 msgid "Web interface switched off (Settings)."
+msgstr ""
+
+msgid "Web interface: server count and status, plus a security choice (6-digit code or long token)"
 msgstr ""
 
 msgid "Wed"

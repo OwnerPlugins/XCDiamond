@@ -350,6 +350,9 @@ msgstr "কাস্ট:"
 msgid "Catch-up"
 msgstr "কেচাপ"
 
+msgid "Catch-up and EPG now work on portals too"
+msgstr ""
+
 msgid "Catchup"
 msgstr "কেচাপ"
 
@@ -401,6 +404,9 @@ msgstr "অন্তত একটি বিভাগ নির্বাচন �
 #, fuzzy
 msgid "Choose categories to show..."
 msgstr "বিভাগগুলি লোড হচ্ছে..."
+
+msgid "Choose which categories to show: select all / none, then save"
+msgstr ""
 
 msgid "Completed"
 msgstr "সম্পন্ন"
@@ -566,6 +572,9 @@ msgstr "ফাইল"
 
 msgid "First enable parental control and choose a PIN in Settings."
 msgstr "প্রথমে অভিভাবকীয় নিয়ন্ত্রণ সক্ষম করুন এবং সেটিংসে একটি পিন চয়ন করুন৷"
+
+msgid "Fixes: posters, QR code and portal playback; debug off by default"
+msgstr ""
 
 msgid "Folder of playlist.txt"
 msgstr "playlist.txt এর ফোল্ডার"
@@ -865,6 +874,9 @@ msgstr ""
 msgid "Network speed"
 msgstr ""
 
+msgid "Network speed option (safe / fast / turbo) to tune list loading"
+msgstr ""
+
 msgid "New search..."
 msgstr "নতুন অনুসন্ধান..."
 
@@ -1089,6 +1101,9 @@ msgstr "রিসিভার মডেল"
 msgid "Recently added"
 msgstr "সম্প্রতি যোগ করা হয়েছে"
 
+msgid "Recover or cancel a box registration without the author"
+msgstr ""
+
 msgid "Recover this box"
 msgstr "এই বক্স পুনরুদ্ধার করুন"
 
@@ -1295,6 +1310,9 @@ msgstr "তালিকা সাজান..."
 
 msgid "Specials"
 msgstr "বিশেষ"
+
+msgid "Stalker / MAG portal support: live, movies and series"
+msgstr ""
 
 msgid "Starts %s"
 msgstr "%s শুরু হয়"
@@ -1583,6 +1601,9 @@ msgid "Web interface security"
 msgstr "ওয়েব ইন্টারফেস (ফোন/পিসি)"
 
 msgid "Web interface switched off (Settings)."
+msgstr ""
+
+msgid "Web interface: server count and status, plus a security choice (6-digit code or long token)"
 msgstr ""
 
 msgid "Wed"

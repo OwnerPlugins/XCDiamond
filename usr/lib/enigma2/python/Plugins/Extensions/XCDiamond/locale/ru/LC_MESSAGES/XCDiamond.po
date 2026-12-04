@@ -28,8 +28,9 @@ msgstr "%d категории"
 msgid "%d categories chosen"
 msgstr "Выбрано %d категорий"
 
+#, fuzzy
 msgid "%d channel with archive"
-msgstr "%d канал с архивом"
+msgstr "Загрузка каналов с архивом..."
 
 msgid "%d channels, downloaded %s"
 msgstr "%d каналов, скачано %s"
@@ -38,13 +39,14 @@ msgid "%d chosen"
 msgstr "%d выбрано"
 
 msgid "%d day"
-msgstr "%d день"
+msgstr ""
 
 msgid "%d ep."
 msgstr "%d эпизод."
 
+#, fuzzy
 msgid "%d episode"
-msgstr "%d эпизод"
+msgstr "Нет серий"
 
 msgid ""
 "%d episodes added to the downloads.\n"
@@ -68,20 +70,24 @@ msgstr "%d из %d показано"
 msgid "%d results"
 msgstr "%d результатов"
 
+#, fuzzy
 msgid "%d seas. • %d ep."
-msgstr "%d морей. • %d эпизод."
+msgstr "%d морей. u2022 %d эп."
 
 msgid "%d season"
-msgstr "%d сезон"
+msgstr ""
 
+#, fuzzy
 msgid "%d servers   •   %d online"
-msgstr "%d серверов • %d в сети"
+msgstr "%d серверов = %d онлайн"
 
+#, fuzzy
 msgid "%d servers   •   checking %d/%d"
-msgstr "%d серверов • проверка %d/%d"
+msgstr "%d серверов u2022 проверка %d/%d"
 
+#, fuzzy
 msgid "%d titles   •   %s  (MENU)"
-msgstr "%d заголовков • %s (МЕНЮ)"
+msgstr "%d заголовков u2022 %s (МЕНЮ)"
 
 msgid ""
 "%s\n"
@@ -279,8 +285,9 @@ msgstr "Назад"
 msgid "Banned"
 msgstr "Запрещено"
 
+#, fuzzy
 msgid "Bouquet export with EPGImporter guide and scheduled update"
-msgstr "Экспорт букетов с помощью руководства EPGImporter и запланированного обновления"
+msgstr "Букет: создайте руководство EPGImporter"
 
 msgid "Bouquet moved: %s."
 msgstr "Букет перемещен: %s."
@@ -345,9 +352,11 @@ msgstr "Бросать"
 msgid "Cast:"
 msgstr "Бросать:"
 
-#, fuzzy
 msgid "Catch-up"
-msgstr "Кетчуп"
+msgstr "Настигнуть"
+
+msgid "Catch-up and EPG now work on portals too"
+msgstr ""
 
 msgid "Catchup"
 msgstr "Кетчуп"
@@ -398,6 +407,9 @@ msgstr "Выберите хотя бы одну категорию (ОК)."
 
 msgid "Choose categories to show..."
 msgstr "Выберите категории для отображения..."
+
+msgid "Choose which categories to show: select all / none, then save"
+msgstr ""
 
 msgid "Completed"
 msgstr "Завершенный"
@@ -564,6 +576,9 @@ msgstr "Файлы"
 msgid "First enable parental control and choose a PIN in Settings."
 msgstr "Сначала включите родительский контроль и выберите PIN-код в настройках."
 
+msgid "Fixes: posters, QR code and portal playback; debug off by default"
+msgstr ""
+
 msgid "Folder of playlist.txt"
 msgstr "Папка playlist.txt"
 
@@ -577,10 +592,10 @@ msgid "Format:"
 msgstr "Формат:"
 
 msgid "Fri"
-msgstr "Пт"
+msgstr ""
 
 msgid "Full EPG guide in the lists and in the player"
-msgstr "Полное руководство по EPG в списках и в плеере"
+msgstr ""
 
 msgid ""
 "GREEN or OK: play   YELLOW: favorite   BLUE: trailer (needs yt-dlp)\n"
@@ -602,12 +617,13 @@ msgstr "Начиная"
 msgid "Guide for EPGImporter: %s"
 msgstr "Руководство по EPGImporter: %s"
 
+#, fuzzy
 msgid ""
 "Guide: %d channels linked.\n"
 "In EPGImporter enable the source “XC Diamond”."
 msgstr ""
-"Руководство: %d связанных каналов.\n"
-"В EPGImporter включите источник «XC Diamond»."
+"Руководство: связанных каналов %d.\n"
+"В EPGImporter включите источник u201cXC Diamond=."
 
 msgid "Guide: in EPGImporter enable the source"
 msgstr "Руководство: в EPGImporter включите источник"
@@ -647,8 +663,9 @@ msgstr ""
 msgid "How fast the lists are fetched. Safe keeps the servers happy; Fast and Turbo are quicker but a strict server may answer 'too many requests' and pause for a while."
 msgstr "Насколько быстро загружаются списки. Safe обеспечивает бесперебойную работу серверов; Fast и Turbo работают быстрее, но строгий сервер может ответить на «слишком много запросов» и приостановить работу на некоторое время."
 
+#, fuzzy
 msgid "INFO: details   1/3: ±1 min   4/6: ±5 min   7/9: ±10 min   EXIT: exit"
-msgstr "ИНФОРМАЦИЯ: подробности 1/3: ±1 мин 4/6: ±5 мин 7/9: ±10 мин ВЫХОД: выход"
+msgstr "ИНФО: подробности 1/3: 11 мин 4/6: 15 мин 7/9: 110 мин ВЫХОД: выход"
 
 msgid ""
 "INFO: details panel (channels: guide)   EXIT: close\n"
@@ -659,8 +676,9 @@ msgstr ""
 "Каналы: CH+/CH- или вверх/вниз изменить канал. Если поток останавливается, проигрыватель самостоятельно подключается.\n"
 "Фильмы и серии: 1/3 = 1 минута назад/вперед, 4/6 = 5 минут, 7/9 = 10 минут. При закрытии позиция сохраняется: в следующий раз можно возобновить с нее."
 
+#, fuzzy
 msgid "INFO: guide   CH+/CH- or ▲▼: channel   EXIT: exit"
-msgstr "INFO: руководство CH+/CH- или ▲▼: канал EXIT: выход"
+msgstr "ИНФО: руководство CH+/CH- или 2c: канал ВЫХОД: выход"
 
 msgid "IPTV server"
 msgstr "IPTV-сервер"
@@ -724,7 +742,6 @@ msgstr "Оставь там, где есть"
 msgid "Leave where it is (if you move it by hand)"
 msgstr "Оставьте там, где оно есть (если перемещаете вручную)"
 
-#, fuzzy
 msgid ""
 "Left: categories. Right: titles. Stopping half a second on a category opens it.\n"
 "\n"
@@ -737,16 +754,16 @@ msgid ""
 "\n"
 "♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
 msgstr ""
-"Слева: категории. Справа: титулы. Остановка на полсекунды на категории открывает ее.\n"
+"Слева: категории. Справа: титулы. Остановка на полсекунды в категории открывает ее.\n"
 "\n"
 "OK: подробности (каналы: воспроизведение) ЗЕЛЕНЫЙ: воспроизведение\n"
 "ЖЕЛТЫЙ: поиск в этой категории ТЕКСТ: поиск повсюду\n"
-"СИНИЙ: добавить в избранное или удалить из него\n"
-"MENU: отсортировать список, защитить категорию с помощью PIN-кода, подхватить канал, добавить фильм в загрузки, удалить из Продолжить просмотр\n"
-"CH+ / CH-: перейти на страницу вверх / вниз\n"
-"7 / 8 / 9: время EPG на час назад / автоматически / на час вперед (каналы) \n"
+"BLUE: добавить в избранное или удалить из него\n"
+"MENU: выбрать, какие категории показывать (отметить их, со всеми/нет), отсортировать список, защитить категорию с помощью PIN-кода, подхватить канал, добавить фильм в загрузки, удалить из «Продолжить» просмотр\n"
+"CH+ / CH-: страница вверх/вниз\n"
+"7/8/9: время EPG на час назад/автоматически/на час вперед (каналы)\n"
 "\n"
-" ♥ Избранное и ▶ Продолжить просмотр находятся в верхней части категорий. ▶ 43% на титуле означает, что вы на этом остановились."
+"♥ Избранное и ▶ Продолжить просмотр находятся вверху категорий. ▶ 43% на титуле означает, что вы на этом остановились."
 
 msgid "License server unreachable"
 msgstr "Сервер лицензий недоступен"
@@ -754,12 +771,13 @@ msgstr "Сервер лицензий недоступен"
 msgid "Lists: live, movies, series"
 msgstr "Списки: концерты, фильмы, сериалы"
 
+#, fuzzy
 msgid ""
 "Live  •  Movies  •  TV series\n"
 "TMDB details  •  v%s"
 msgstr ""
-"Прямой эфир • Фильмы • Телесериалы\n"
-"Подробности в TMDB • v%s"
+"Прямой эфир u2022 Фильмы u2022 Телесериалы\n"
+"Информация о TMDB u2022 v%s"
 
 msgid "Live channel format"
 msgstr "Формат живого канала"
@@ -771,7 +789,7 @@ msgid "Live channels"
 msgstr "Живые каналы"
 
 msgid "Live channels, movies and series from Xtream servers, with TMDB details"
-msgstr "Прямые каналы, фильмы и сериалы с серверов Xtream, с подробностями TMDB"
+msgstr ""
 
 msgid "Loading categories..."
 msgstr "Загрузка категорий..."
@@ -803,7 +821,6 @@ msgstr "ФИЛЬМЫ"
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr "Управляйте учетными записями с телефона или компьютера в той же сети (Домой > Серверы отображается QR). Выключите его, если вы им не пользуетесь."
 
-#, fuzzy
 msgid ""
 "Manage your accounts from a browser on the same network, without the remote.\n"
 "\n"
@@ -823,7 +840,9 @@ msgstr ""
 "На телефоне: отсканируйте QR с помощью камеры.\n"
 "Вручную: в браузере введите IP:8765/?t=CODE (например) 192.168.1.50:8765/?t=a1b2c3d4).\n"
 "\n"
-"Оттуда вы можете добавлять, редактировать, удалять и активировать учетные записи. Код обязателен: без него никто в сети не сможет ничего прочитать или изменить, а пароли никогда не отображаются."
+"Оттуда вы можете добавлять, редактировать, удалять и активировать учетные записи. Требуется код: без него никто в сети не сможет ничего прочитать или изменить, а пароли никогда не отображаются. \n"
+"\n"
+"Настройки > Безопасность веб-интерфейса выбирает тип кода: Простой — короткий 6-значный код, который легко ввести вручную (на панели затем отображается полный адрес для ввода); Strong — длинный токен, более безопасный, но его слишком долго печатать, поэтому используйте QR. На странице также показано количество учетных записей и состояние каждой (с момента последней проверки на экране «Серверы»)."
 
 msgid "Manually only (YELLOW)"
 msgstr "Только вручную (ЖЕЛТЫЙ)"
@@ -832,7 +851,7 @@ msgid "Message"
 msgstr "Сообщение"
 
 msgid "Mon"
-msgstr "Пн."
+msgstr ""
 
 msgid ""
 "Movie and series details: TMDB (themoviedb.org).\n"
@@ -861,6 +880,9 @@ msgstr "Название: разрывы строк не допускаются"
 
 msgid "Network speed"
 msgstr "Скорость сети"
+
+msgid "Network speed option (safe / fast / turbo) to tune list loading"
+msgstr ""
 
 msgid "New search..."
 msgstr "Новый поиск..."
@@ -926,8 +948,9 @@ msgstr "Для этого канала нет руководства."
 msgid "No results"
 msgstr "Нет результатов"
 
+#, fuzzy
 msgid "No results for “%s”"
-msgstr "Нет результатов по запросу «%s»"
+msgstr "Нет результатов по запросу u201c%s="
 
 msgid ""
 "No server configured.\n"
@@ -1084,6 +1107,9 @@ msgstr "Модель приемника"
 msgid "Recently added"
 msgstr "Недавно добавлено"
 
+msgid "Recover or cancel a box registration without the author"
+msgstr ""
+
 msgid "Recover this box"
 msgstr "Восстановить этот ящик"
 
@@ -1167,8 +1193,9 @@ msgstr "Возобновить работу с %s?"
 msgid "Safe (recommended)"
 msgstr "Безопасно (рекомендуется)"
 
+#, fuzzy
 msgid "Sat"
-msgstr "Суббота"
+msgstr "Статус"
 
 msgid "Save"
 msgstr "Сохранять"
@@ -1177,7 +1204,7 @@ msgid "Saving to: %s"
 msgstr "Сохранение в: %s"
 
 msgid "Scan the QR with your phone to open the page. The code is too long to type by hand; for a short 6-digit code, set the web interface security to Simple."
-msgstr ""
+msgstr "Отсканируйте QR-код своим телефоном, чтобы открыть страницу. Код слишком длинный, чтобы его можно было набирать вручную; для короткого 6-значного кода установите для безопасности веб-интерфейса значение Simple."
 
 msgid "Schedule"
 msgstr "Расписание"
@@ -1192,7 +1219,7 @@ msgid "Search channels, movies and series"
 msgstr "Поиск каналов, фильмов и сериалов"
 
 msgid "Search everywhere, favorites, resume, parental control with PIN"
-msgstr "Поиск повсюду, избранное, резюме, родительский контроль с помощью PIN-кода"
+msgstr ""
 
 msgid "Search in the title"
 msgstr "Искать в названии"
@@ -1204,10 +1231,10 @@ msgid "Season %d"
 msgstr "Сезон %d"
 
 msgid "Security code too long to type."
-msgstr ""
+msgstr "Защитный код слишком длинный для ввода."
 
 msgid "Series hidden inside movie lists are grouped by season"
-msgstr "Серии, скрытые в списках фильмов, сгруппированы по сезонам."
+msgstr ""
 
 msgid "Series order"
 msgstr "Заказ серии"
@@ -1225,7 +1252,7 @@ msgid "Server from file"
 msgstr "Сервер из файла"
 
 msgid "Server list with background checks; updates from GitHub"
-msgstr "Список серверов с проверкой данных; обновления с GitHub"
+msgstr ""
 
 msgid "Server name"
 msgstr "Имя сервера"
@@ -1245,7 +1272,6 @@ msgstr "Сервер недоступен: %s"
 msgid "Servers"
 msgstr "Серверы"
 
-#, fuzzy
 msgid ""
 "Servers block accounts that make too many requests or use more connections than allowed.\n"
 "\n"
@@ -1257,9 +1283,11 @@ msgid ""
 msgstr ""
 "Серверы блокируют учетные записи, которые отправляют слишком много запросов или используют больше подключений, чем разрешено. \n"
 "\n"
-"XC Diamond задает по одному запросу на каждый сервер, некоторое время сохраняет ответы и останавливается на две минуты, когда сервер сообщает «слишком много запросов». \n"
+"XC Diamond запрашивает по одному запросу на каждый сервер, некоторое время сохраняет ответы и останавливается на две минуты, когда сервер говорит «слишком много запросов». \n"
 "\n"
-" С учетной записью с одним подключением: просмотр приостанавливает текущую загрузку (она возобновляется при закрытии проигрывателя), а запланированные загрузки ждут, пока телевизор показывает канал того же сервера."
+"Настройки > Скорость сети устанавливает паузу между запросами: Безопасно (рекомендуется), Быстрая и Турбо загрузка списков быстрее, но строгий сервер может ответить «слишком много запросов» подробнее часто.\n"
+"\n"
+"При учетной записи с одним подключением: просмотр ставит на паузу текущую загрузку (она возобновляется при закрытии плеера), а запланированные загрузки ждут, пока телевизор покажет канал того же сервера."
 
 msgid "Settings"
 msgstr "Настройки"
@@ -1291,6 +1319,9 @@ msgstr "Отсортировать список..."
 msgid "Specials"
 msgstr "Специальные предложения"
 
+msgid "Stalker / MAG portal support: live, movies and series"
+msgstr ""
+
 msgid "Starts %s"
 msgstr "Начинается %s"
 
@@ -1313,7 +1344,7 @@ msgid "Strong (long token)"
 msgstr "Сильный (длинный токен)"
 
 msgid "Sun"
-msgstr "Солнце"
+msgstr ""
 
 msgid "TMDB details language"
 msgstr "Подробный язык TMDB"
@@ -1439,7 +1470,7 @@ msgid "This programme is not in the archive."
 msgstr "Этой программы нет в архиве."
 
 msgid "Thu"
-msgstr "Чт"
+msgstr ""
 
 msgid "Time zone"
 msgstr "Часовой пояс"
@@ -1492,14 +1523,13 @@ msgid "Try again"
 msgstr "Попробуйте еще раз"
 
 msgid "Tue"
-msgstr "Вт"
+msgstr ""
 
 msgid "Turbo (risk of ban)"
 msgstr "Турбо (риск бана)"
 
-#, fuzzy
 msgid "Type the full address above in the browser, or scan the QR, to add, edit or activate accounts."
-msgstr "Отсканируйте QR или введите этот адрес в браузере, чтобы добавить, изменить или активировать учетные записи."
+msgstr "Введите полный адрес выше в браузере или отсканируйте QR-код, чтобы добавить, изменить или активировать учетные записи."
 
 msgid "Unexpected reply"
 msgstr "Неожиданный ответ"
@@ -1585,8 +1615,11 @@ msgstr "Безопасность веб-интерфейса"
 msgid "Web interface switched off (Settings)."
 msgstr "Веб-интерфейс отключен (Настройки)."
 
+msgid "Web interface: server count and status, plus a security choice (6-digit code or long token)"
+msgstr ""
+
 msgid "Wed"
-msgstr "Обвенчались"
+msgstr ""
 
 msgid "What's new"
 msgstr "Что нового"
@@ -1616,12 +1649,13 @@ msgstr ""
 "XC Diamond %s установлен.\n"
 "Перезапустить графический интерфейс сейчас?"
 
+#, fuzzy
 msgid ""
 "XC Diamond %s is available.\n"
 "Open XC Diamond → Info to install it."
 msgstr ""
-"Доступен XC Diamond %s. \n"
-"Откройте XC Diamond → Информация, чтобы установить его."
+"XC Diamond %s доступен. \n"
+"Откройте XC Diamond u2192 Info, чтобы установить его."
 
 msgid "XC Diamond bouquet created: %d lists, %d items."
 msgstr "Создан букет XC Diamond: %d списков, %d элементов."
@@ -1770,5 +1804,6 @@ msgstr "вчера %s"
 msgid "your key"
 msgstr "твой ключ"
 
+#, fuzzy
 msgid "“XC Diamond” and start the import."
-msgstr "«XC Diamond» и начните импорт."
+msgstr "u201cXC Diamond= и начните импорт."

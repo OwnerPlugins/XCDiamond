@@ -13,14 +13,26 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgid "(empty)"
+msgstr "（空的）"
+
+msgid "(one sub-bouquet for each category)"
+msgstr "（每个类别一束）"
+
+msgid "(set the TMDB key)"
+msgstr "（设置TMDB密钥）"
+
+msgid "/etc/enigma2/xc/\n  playlist.txt  servers (and the other .txt of the folder)\n  tmdb.txt  your TMDB key (optional)\n  favorites.json  resume.json  downloads.json\n  searches.json  protected.json  server_cache.json\n  webif.token  web interface code\n\n/etc/epgimport/xcd_*.xml  EPGImporter guide (one per account)\n/etc/enigma2/userbouquet.xcd_*.tv  bouquets (one per account)\n/media/hdd/movie  downloads (can be changed)"
+msgstr "/etc/enigma2/xc/\n playlist.txt 服务器（以及文件夹中的其他 .txt）\n tmdb.txt 您的 TMDB 密钥（可选）\n favorites.jsonresume.jsondownloads.json\nsearchs.jsonprotected.jsonserver_cache.json\nwebif.token Web 界面代码\n\n/etc/epgimport/xcd_*.xml EPGI 导入器指南（每个 1 个）帐户）\n/etc/enigma2/userbouquet.xcd_*.tv 花束（每个帐户一束）\n/media/hdd/电影下载（可以更改）"
+
+msgid "u201cXC Diamondu201d and start the import."
+msgstr "u201cXC Diamondu201d 并开始导入。"
+
 msgid "%+d hour"
 msgstr "%+d小时"
 
 msgid "%+d hours"
 msgstr "%+d 小时"
-
-msgid "%d GB free"
-msgstr "%d GB 可用空间"
 
 msgid "%d categories"
 msgstr "%d 个类别"
@@ -28,26 +40,20 @@ msgstr "%d 个类别"
 msgid "%d categories chosen"
 msgstr "已选择 %d 个类别"
 
-msgid "%d channel with archive"
-msgstr "%d 个频道有存档"
-
 msgid "%d channels, downloaded %s"
 msgstr "%d 个频道，已下载 %s"
 
 msgid "%d chosen"
 msgstr "%d 已选择"
 
-msgid "%d day"
-msgstr "%d 天"
-
 msgid "%d ep."
 msgstr "%d EP。"
 
-msgid "%d episode"
-msgstr "%d 集"
-
 msgid "%d episodes added to the downloads.\nOpen Home > Downloads to choose when."
 msgstr "%d 集已添加到下载中。\n打开主页 > 下载以选择时间。"
+
+msgid "%d GB free"
+msgstr "%d GB 可用空间"
 
 msgid "%d in the list"
 msgstr "列表中的 %d 个"
@@ -64,38 +70,23 @@ msgstr "显示了 %d 个，共 %d 个"
 msgid "%d results"
 msgstr "%d 个结果"
 
-msgid "%d seas. • %d ep."
-msgstr "%d 个海域。 • %d ep。"
+msgid "%d seas. u2022 %d ep."
+msgstr "%d 个海域。 u2022 %d EP。"
 
-msgid "%d season"
-msgstr "%d 赛季"
+msgid "%d servers   u2022   %d online"
+msgstr "%d 个服务器u2022 %d 在线"
 
-msgid "%d servers   •   %d online"
-msgstr "%d 台服务器 • %d 台在线"
+msgid "%d servers   u2022   checking %d/%d"
+msgstr "%d 个服务器u2022 检查 %d/%d"
 
-msgid "%d servers   •   checking %d/%d"
-msgstr "%d 个服务器 • 检查 %d/%d"
-
-msgid "%d titles   •   %s  (MENU)"
-msgstr "%d 个标题 • %s（菜单）"
-
-msgid "%s\n\n%s\n\nChoose another server from the Servers menu."
-msgstr "%s\n\n%s\n\n从服务器菜单中选择另一个服务器。"
+msgid "%d titles   u2022   %s  (MENU)"
+msgstr "%d 个标题u2022 %s（菜单）"
 
 msgid "%s: spaces and line breaks are not allowed"
 msgstr "%s：不允许有空格和换行符"
 
-msgid "(empty)"
-msgstr "（空的）"
-
-msgid "(one sub-bouquet for each category)"
-msgstr "（每个类别一束）"
-
-msgid "(set the TMDB key)"
-msgstr "（设置TMDB密钥）"
-
-msgid "/etc/enigma2/xc/\n  playlist.txt  servers (and the other .txt of the folder)\n  tmdb.txt  your TMDB key (optional)\n  favorites.json  resume.json  downloads.json\n  searches.json  protected.json  server_cache.json\n  webif.token  web interface code\n\n/etc/epgimport/xcd_*.xml  EPGImporter guide (one per account)\n/etc/enigma2/userbouquet.xcd_*.tv  bouquets (one per account)\n/media/hdd/movie  downloads (can be changed)"
-msgstr "/etc/enigma2/xc/\n playlist.txt 服务器（以及文件夹中的其他 .txt）\n tmdb.txt 您的 TMDB 密钥（可选）\n favorites.jsonresume.jsondownloads.json\nsearchs.jsonprotected.jsonserver_cache.json\nwebif.token Web 界面代码\n\n/etc/epgimport/xcd_*.xml EPGI 导入器指南（每个 1 个）帐户）\n/etc/enigma2/userbouquet.xcd_*.tv 花束（每个帐户一束）\n/media/hdd/电影下载（可以更改）"
+msgid "%s\n\n%s\n\nChoose another server from the Servers menu."
+msgstr "%s\n\n%s\n\n从服务器菜单中选择另一个服务器。"
 
 msgid "1. Add your server: Home > Servers > MENU > Add a server, or write it in the file /etc/enigma2/xc/playlist.txt (one per line).\n\nAccepted lines:\n  http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n  http://server.com:8080 USER PASS\n  Name | http://server.com:8080 USER PASS\n\nStalker / MAG portal (URL + MAC address):\n  http://portal.com:8080 00:1A:79:AA:BB:CC\n  Name | http://portal.com/c/ 00:1A:79:AA:BB:CC\nA line whose “user” is a MAC is read as a portal (see “Stalker / MAG portals”).\n\nThe other .txt files of the folder are read too, e.g. xclink.txt of the old XC. The folder can be changed in Settings.\n\n2. In Servers choose the server with OK.\n\n3. Movie and series details come from TMDB: a key is already included. You can use your own free key in Settings or in /etc/enigma2/xc/tmdb.txt."
 msgstr "1. 添加您的服务器：主页 > 服务器 > 菜单 > 添加服务器，或将其写入文件 /etc/enigma2/xc/playlist.txt（每行一个）。\n\n接受的行：\n http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n http://server.com:8080 USER PASS\n 名称 | 密码http://server.com:8080 USER PASS\n\nStalker / MAG 门户（URL + MAC 地址）：\n http://portal.com:8080 00:1A:79:AA:BB:CC\n 名称 | http://portal.com/c/ 00:1A:79:AA:BB:CC\n“用户”为 MAC 的行被读取为门户（请参阅“Stalker / MAG 门户”）。\n0\n1 文件夹中的其他 .txt 文件也会被读取，例如旧 XC 的 xclink.txt。可以在 Settings.\n2\n32 中更改该文件夹。在服务器中选择带有 OK.\n4\n53 的服务器。电影和系列详细信息来自 TMDB：已包含密钥。您可以在“设置”或 /etc/enigma2/xc/tmdb.txt 中使用自己的免费密钥。"
@@ -105,6 +96,9 @@ msgstr "拒绝访问"
 
 msgid "Account"
 msgstr "帐户"
+
+msgid "active"
+msgstr "积极的"
 
 msgid "Active"
 msgstr "积极的"
@@ -135,6 +129,9 @@ msgstr "全部"
 
 msgid "All / none"
 msgstr "全部/无"
+
+msgid "all %d shown"
+msgstr "显示全部 %d 个"
 
 msgid "All the servers of the playlist folder, checked in the background: Active, Banned, Disabled, Expired, Wrong credentials, Unreachable.\n\nOK/GREEN: use this server   YELLOW: check all again   BLUE: reload the files\nMENU: add, edit, rename, remove a server, playlist folder.\n\nOn the right: address, code and QR to manage the accounts from a phone or computer (see “Web interface”).\n\nLines of xclink.txt (old XC) stay in the XC format, so XC can still read them."
 msgstr "播放列表文件夹的所有服务器，在后台检查：活动、禁止、禁用、过期、错误凭据、无法访问。\n\n确定/绿色：使用此服务器黄色：再次检查所有蓝色：重新加载文件\n菜单：添加、编辑、重命名、删除服务器、播放列表文件夹。\n\n右侧：地址、代码和二维码，用于从手机或计算机管理帐户（请参阅“Web”接口”）。\n\nxclink.txt（旧XC）的行保留XC格式，因此XC仍然可以读取它们。"
@@ -184,9 +181,6 @@ msgstr "后退"
 msgid "Banned"
 msgstr "禁止"
 
-msgid "Bouquet export with EPGImporter guide and scheduled update"
-msgstr "使用 EPGImporter 指南导出花束并定期更新"
-
 msgid "Bouquet moved: %s."
 msgstr "花束已移动：%s。"
 
@@ -223,6 +217,12 @@ msgstr "盒子授权"
 msgid "Box not recognized"
 msgstr "盒子无法识别"
 
+msgid "built-in key"
+msgstr "内置钥匙"
+
+msgid "by %s"
+msgstr "由 %s 提供"
+
 msgid "Cancel"
 msgstr "取消"
 
@@ -250,6 +250,9 @@ msgstr "投掷"
 msgid "Cast:"
 msgstr "投掷："
 
+msgid "Catch-up"
+msgstr "追赶"
+
 msgid "Catchup"
 msgstr "番茄酱"
 
@@ -276,6 +279,9 @@ msgstr "检查失败：\n%s\n\n稍后重试（绿色）。"
 
 msgid "Check now"
 msgstr "立即查看"
+
+msgid "checked %s"
+msgstr "已检查 %s"
 
 msgid "Checked on %s."
 msgstr "已检查 %s。"
@@ -331,17 +337,17 @@ msgstr "创建者："
 msgid "Creating the bouquets: %d of %d"
 msgstr "正在创建花束：%d，共 %d"
 
-msgid "DEMO   OK: enter the plugin   YELLOW: next state"
-msgstr "DEMO OK：进入插件 黄色：下一个状态"
-
-msgid "DEMO: made-up data, no server"
-msgstr "DEMO：虚构数据，无服务器"
-
 msgid "Data: %s"
 msgstr "数据：%s"
 
 msgid "Default (server)"
 msgstr "默认（服务器）"
+
+msgid "DEMO   OK: enter the plugin   YELLOW: next state"
+msgstr "DEMO OK：进入插件 黄色：下一个状态"
+
+msgid "DEMO: made-up data, no server"
+msgstr "DEMO：虚构数据，无服务器"
 
 msgid "Director"
 msgstr "导演"
@@ -364,14 +370,35 @@ msgstr "立即下载全部（一个接一个）"
 msgid "Download folder"
 msgstr "下载文件夹"
 
+msgid "download interrupted at %d%%"
+msgstr "下载在 %d%% 中断"
+
 msgid "Downloading"
 msgstr "正在下载"
 
 msgid "Downloading version %s..."
 msgstr "正在下载版本 %s..."
 
+msgid "downloading..."
+msgstr "正在下载..."
+
 msgid "Downloads"
 msgstr "下载"
+
+msgid "Edit address, username and password"
+msgstr "编辑地址、用户名和密码"
+
+msgid "Email"
+msgstr "电子邮件"
+
+msgid "empty download"
+msgstr "空下载"
+
+msgid "empty reply from GitHub"
+msgstr "来自 GitHub 的空回复"
+
+msgid "Enter the parental PIN"
+msgstr "输入家长 PIN 码"
 
 msgid "EPG guide"
 msgstr "电子节目指南"
@@ -385,15 +412,6 @@ msgstr "EPG时间：%+d h"
 msgid "EPG time: automatic"
 msgstr "EPG时间：自动"
 
-msgid "Edit address, username and password"
-msgstr "编辑地址、用户名和密码"
-
-msgid "Email"
-msgstr "电子邮件"
-
-msgid "Enter the parental PIN"
-msgstr "输入家长 PIN 码"
-
 msgid "Episode %d"
 msgstr "第 %d 集"
 
@@ -403,14 +421,23 @@ msgstr "错误"
 msgid "Error while creating: %s"
 msgstr "创建时出错：%s"
 
+msgid "error: %s"
+msgstr "错误：%s"
+
 msgid "Error: %s"
 msgstr "错误：%s"
+
+msgid "every %s hours"
+msgstr "每 %s 小时"
 
 msgid "Every %s hours"
 msgstr "每 %s 小时"
 
 msgid "Every 6 hours"
 msgstr "每 6 小时"
+
+msgid "every day at %s"
+msgstr "每天在 %s"
 
 msgid "Every day at %s"
 msgstr "每天 %s"
@@ -435,9 +462,6 @@ msgstr "过期"
 
 msgid "Expires %s"
 msgstr "%s 到期"
-
-msgid "FROM YOUR PHONE OR COMPUTER"
-msgstr "通过您的手机或计算机"
 
 msgid "Fast"
 msgstr "快速地"
@@ -469,11 +493,11 @@ msgstr "文件夹：%s"
 msgid "Format:"
 msgstr "格式："
 
-msgid "Fri"
-msgstr "周五"
+msgid "FROM YOUR PHONE OR COMPUTER"
+msgstr "通过您的手机或计算机"
 
-msgid "Full EPG guide in the lists and in the player"
-msgstr "列表和播放器中的完整 EPG 指南"
+msgid "Getting started"
+msgstr "入门"
 
 msgid "GREEN or OK: play   YELLOW: favorite   BLUE: trailer (needs yt-dlp)\nMENU: add the movie, the episode or the whole season to the downloads\n\nSeries: Left/Right switches between seasons and episodes. ▶ 12 min on an episode = you stopped there."
 msgstr "绿色或确定：播放黄色：最喜欢的蓝色：预告片（需要 yt-dlp）\nMENU：将电影、剧集或整个季节添加到下载\n\n系列：左/右在季节和剧集之间切换。 ▶ 一集 12 分钟 = 你停在那里。"
@@ -481,14 +505,11 @@ msgstr "绿色或确定：播放黄色：最喜欢的蓝色：预告片（需要
 msgid "GREEN: create/update the XC Diamond bouquet"
 msgstr "绿色：创建/更新 XC 钻石花束"
 
-msgid "Getting started"
-msgstr "入门"
-
 msgid "Guide for EPGImporter: %s"
 msgstr "EPGImporter 指南：%s"
 
-msgid "Guide: %d channels linked.\nIn EPGImporter enable the source “XC Diamond”."
-msgstr "指南：%d 个通道已链接。\n在 EPGImporter 中启用源“XC Diamond”。"
+msgid "Guide: %d channels linked.\nIn EPGImporter enable the source u201cXC Diamondu201d."
+msgstr "指南：已链接 %d 个通道。\n在 EPGImporter 中启用源“XC Diamond”。"
 
 msgid "Guide: in EPGImporter enable the source"
 msgstr "指南：在 EPGImporter 中启用源"
@@ -508,18 +529,6 @@ msgstr "主页 > 追赶仅显示服务器在存档中保留的类别和频道（
 msgid "How fast the lists are fetched. Safe keeps the servers happy; Fast and Turbo are quicker but a strict server may answer 'too many requests' and pause for a while."
 msgstr "获取列表的速度有多快。安全让服务员满意； Fast 和 Turbo 更快，但严格的服务器可能会回答“太多请求”并暂停一段时间。"
 
-msgid "INFO: details   1/3: ±1 min   4/6: ±5 min   7/9: ±10 min   EXIT: exit"
-msgstr "INFO：详细信息 1/3：±1 分钟 4/6：±5 分钟 7/9：±10 分钟 EXIT：退出"
-
-msgid "INFO: details panel (channels: guide)   EXIT: close\nChannels: CH+/CH- or Up/Down change channel. If the stream stops, the player reconnects by itself.\nMovies and episodes: 1/3 = 1 minute back/forward, 4/6 = 5 minutes, 7/9 = 10 minutes. When you close, the position is saved: next time you can resume from there."
-msgstr "INFO：详细信息面板（频道：指南） EXIT：关闭\nChannels：CH+/CH- 或向上/向下更改频道。如果流停止，播放器会自行重新连接。\n电影和剧集：1/3 = 1 分钟后退/前进，4/6 = 5 分钟，7/9 = 10 分钟。当您平仓时，该仓位将被保存：下次您可以从那里继续。"
-
-msgid "INFO: guide   CH+/CH- or ▲▼: channel   EXIT: exit"
-msgstr "INFO：指南 CH+/CH- 或▲▼：频道 EXIT：退出"
-
-msgid "IPTV server"
-msgstr "网络电视服务器"
-
 msgid "In %d hours"
 msgstr "%d 小时内"
 
@@ -529,8 +538,20 @@ msgstr "在电影或系列页面中，按 MENU > 添加到下载：标题进入�
 msgid "In the list"
 msgstr "在列表中"
 
+msgid "in use"
+msgstr "使用中"
+
 msgid "Info"
 msgstr "信息"
+
+msgid "INFO: details   1/3: u00b11 min   4/6: u00b15 min   7/9: u00b110 min   EXIT: exit"
+msgstr "INFO：详细信息 1/3：u00b11 分钟 4/6：u00b15 分钟 7/9：u00b110 分钟 EXIT：退出"
+
+msgid "INFO: details panel (channels: guide)   EXIT: close\nChannels: CH+/CH- or Up/Down change channel. If the stream stops, the player reconnects by itself.\nMovies and episodes: 1/3 = 1 minute back/forward, 4/6 = 5 minutes, 7/9 = 10 minutes. When you close, the position is saved: next time you can resume from there."
+msgstr "INFO：详细信息面板（频道：指南） EXIT：关闭\nChannels：CH+/CH- 或向上/向下更改频道。如果流停止，播放器会自行重新连接。\n电影和剧集：1/3 = 1 分钟后退/前进，4/6 = 5 分钟，7/9 = 10 分钟。当您平仓时，该仓位将被保存：下次您可以从那里继续。"
+
+msgid "INFO: guide   CH+/CH- or u25b2u25bc: channel   EXIT: exit"
+msgstr "INFO：引导 CH+/CH- 或 u25b2u25bc：通道 EXIT：退出"
 
 msgid "Install %s"
 msgstr "安装%s"
@@ -544,11 +565,23 @@ msgstr "已安装：%s"
 msgid "Installing..."
 msgstr "正在安装..."
 
+msgid "invalid file name"
+msgstr "文件名无效"
+
+msgid "invalid package address"
+msgstr "包裹地址无效"
+
 msgid "Invalid reply from the server"
 msgstr "来自服务器的无效回复"
 
-msgid "LIVE CHANNELS"
-msgstr "直播频道"
+msgid "invalid version.json"
+msgstr "版本.json 无效"
+
+msgid "IPTV server"
+msgstr "网络电视服务器"
+
+msgid "key not set"
+msgstr "未设置密钥"
 
 msgid "Last bouquet created:"
 msgstr "最后创建的花束："
@@ -559,8 +592,8 @@ msgstr "离开它所在的地方"
 msgid "Leave where it is (if you move it by hand)"
 msgstr "离开它所在的位置（如果你用手移动它）"
 
-msgid "Left: categories. Right: titles. Stopping half a second on a category opens it.\n\nOK: details (channels: play)   GREEN: play\nYELLOW: search in this category   TEXT: search everywhere\nBLUE: add to / remove from favorites\nMENU: sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\nCH+ / CH-: page up / down\n7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n\n♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
-msgstr "左：类别。右：标题。在类别上停半秒即可打开它。\n\nOK：详细信息（频道：播放）绿色：播放\n黄色：在此类别中搜索文本：到处搜索\n蓝色：添加到收藏夹/从收藏夹中删除\nMENU：对列表进行排序，使用PIN保护类别，追赶频道，将电影添加到下载中，从中删除继续观看\nCH+/CH-：向上/向下翻页\n7/8/ 9：EPG 时间向后一小时/自动/向前一小时（频道）\n\n♥ 收藏夹和 ▶ 继续观看位于类别顶部。 ▶ 标题上的 43% 意味着您到此为止了。"
+msgid "Left: categories. Right: titles. Stopping half a second on a category opens it.\n\nOK: details (channels: play)   GREEN: play\nYELLOW: search in this category   TEXT: search everywhere\nBLUE: add to / remove from favorites\nMENU: choose which categories to show (tick them, with all / none), sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\nCH+ / CH-: page up / down\n7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n\n♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
+msgstr "左：类别。右：标题。在类别上停半秒即可打开它。\n\nOK：详细信息（频道：播放）绿色：播放\n黄色：在此类别中搜索文本：到处搜索\n蓝色：添加到收藏夹/从收藏夹中删除\n菜单：选择要显示的类别（勾选它们，全部/无），对列表进行排序，使用PIN保护类别，追赶频道，将电影添加到下载中，从继续观看中删除\nCH+/ CH-：向上/向下翻页\n7 / 8 / 9：EPG 时间向后一小时/自动/向前一小时（频道）\n\n♥ 收藏夹和 ▶ 继续观看位于类别顶部。 ▶ 标题上的 43% 意味着您到此为止了。"
 
 msgid "License server unreachable"
 msgstr "许可证服务器无法访问"
@@ -568,8 +601,8 @@ msgstr "许可证服务器无法访问"
 msgid "Lists: live, movies, series"
 msgstr "列表：现场、电影、连续剧"
 
-msgid "Live  •  Movies  •  TV series\nTMDB details  •  v%s"
-msgstr "直播•电影•电视剧\nTMDB详细信息•v%s"
+msgid "Live  u2022  Movies  u2022  TV series\nTMDB details  u2022  v%s"
+msgstr "直播u2022电影u2022电视剧\nTMDB详细信息u2022 v%s"
 
 msgid "Live channel format"
 msgstr "直播频道格式"
@@ -580,8 +613,8 @@ msgstr "直播频道顺序"
 msgid "Live channels"
 msgstr "直播频道"
 
-msgid "Live channels, movies and series from Xtream servers, with TMDB details"
-msgstr "来自 Xtream 服务器的直播频道、电影和连续剧，以及 TMDB 详细信息"
+msgid "LIVE CHANNELS"
+msgstr "直播频道"
 
 msgid "Loading categories..."
 msgstr "正在加载类别..."
@@ -604,26 +637,20 @@ msgstr "加载中..."
 msgid "Looking up the details..."
 msgstr "正在查找详细信息..."
 
-msgid "MENU: position and automatic update"
-msgstr "MENU：位置和自动更新"
-
-msgid "MOVIES"
-msgstr "电影"
-
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr "通过同一网络上的电话或计算机管理帐户（主页 > 服务器显示二维码）。如果不使用它，请将其关闭。"
 
-msgid "Manage your accounts from a browser on the same network, without the remote.\n\nOpen Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n\nOn the phone: scan the QR with the camera.\nBy hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n\nFrom there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown."
-msgstr "通过同一网络上的浏览器管理您的帐户，无需远程。\n\n打开主页 > 服务器：右侧面板显示地址和 8 个字符的代码，以及 QR。\n\n在手机上：用摄像头扫描 QR。\n手动：在浏览器中输入 IP:8765/?t=CODE（例如192.168.1.50:8765/?t=a1b2c3d4).\n\n您可以在此处添加、编辑、删除和激活帐户。该代码是必需的：没有它，网络上的任何人都无法读取或更改任何内容，并且永远不会显示密码。"
+msgid "Manage your accounts from a browser on the same network, without the remote.\n\nOpen Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n\nOn the phone: scan the QR with the camera.\nBy hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n\nFrom there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown.\n\nSettings > Web interface security chooses the code type: Simple is a short 6-digit code, easy to type by hand (the panel then shows the full address to type); Strong is a long token, safer but too long to type, so use the QR. The page also shows how many accounts there are and the state of each (from the last check on the Servers screen)."
+msgstr "通过同一网络上的浏览器管理您的帐户，无需远程。\n\n打开主页 > 服务器：右侧面板显示地址和 8 个字符的代码，以及 QR。\n\n在手机上：用摄像头扫描 QR。\n手动：在浏览器中输入 IP:8765/?t=CODE（例如192.168.1.50:8765/?t=a1b2c3d4).\n\n您可以在此处添加、编辑、删除和激活帐户。代码是必需的：没有它，网络上的任何人都无法读取或更改任何内容，并且永远不会显示密码。\n\n设置 > Web 界面安全性选择代码类型： 简单是一个简短的 6 位代码，易于手动输入（面板然后显示要输入的完整地址）； Strong 是一个长令牌，更安全，但打字太长，所以使用 QR。该页面还显示有多少个帐户以及每个帐户的状态（根据服务器屏幕上的最后一次检查）。"
 
 msgid "Manually only (YELLOW)"
 msgstr "仅手动（黄色）"
 
+msgid "MENU: position and automatic update"
+msgstr "MENU：位置和自动更新"
+
 msgid "Message"
 msgstr "信息"
-
-msgid "Mon"
-msgstr "周一"
 
 msgid "Movie and series details: TMDB (themoviedb.org).\nThis product uses the TMDB API but is not\nendorsed or certified by TMDB.\nNo lists included: servers and accounts\nare entered by the user."
 msgstr "电影和连续剧详细信息：TMDB (themoviedb.org)。\n本产品使用 TMDB API，但未经 TMDB \n认可或认证。\n不包含列表：服务器和帐户\n由用户输入。"
@@ -637,11 +664,17 @@ msgstr "电影订单"
 msgid "Movies"
 msgstr "电影"
 
+msgid "MOVIES"
+msgstr "电影"
+
 msgid "Name: line breaks are not allowed"
 msgstr "名称：不允许换行"
 
 msgid "Network speed"
 msgstr "网络速度"
+
+msgid "new %s"
+msgstr "消息"
 
 msgid "New search..."
 msgstr "新搜索..."
@@ -660,6 +693,9 @@ msgstr "下次更新：%s"
 
 msgid "Next:"
 msgstr "下一个："
+
+msgid "no"
+msgstr "不"
 
 msgid "No bouquet created."
 msgstr "没有创建花束。"
@@ -688,8 +724,8 @@ msgstr "该频道没有指南。"
 msgid "No results"
 msgstr "没有结果"
 
-msgid "No results for “%s”"
-msgstr "没有“%s”的结果"
+msgid "No results for u201c%su201d"
+msgstr "没有找到“u201c%su201d”的结果"
 
 msgid "No server configured.\n\nChoose Servers in the menu,\nor write it in the file\n%s"
 msgstr "未配置服务器。\n\n在菜单中选择服务器，\n或将其写入文件\n%s"
@@ -700,11 +736,26 @@ msgstr "%s\n\nMENU 中没有服务器：使用远程 \n 添加服务器，或在
 msgid "No version published on GitHub yet.\n\nYou have %s."
 msgstr "GitHub 上尚未发布版本。\n\n您有 %s。"
 
+msgid "not downloaded yet"
+msgstr "尚未下载"
+
+msgid "not enough free space (%d MB free)"
+msgstr "可用空间不足（可用 %d MB）"
+
 msgid "Not in the archive."
 msgstr "不在档案馆中。"
 
 msgid "Now (after the current one)"
 msgstr "现在（当前的之后）"
+
+msgid "off"
+msgstr "离开"
+
+msgid "Off"
+msgstr "离开"
+
+msgid "Offer to resume movies and episodes"
+msgstr "提议恢复电影和剧集"
 
 msgid "OK: choose the categories"
 msgstr "确定：选择类别"
@@ -718,11 +769,8 @@ msgstr "OK：文本字段的键盘。 左/右：更改值。 蓝色：从 %s 选
 msgid "OK: tick / untick   YELLOW: all / none   GREEN: save   RED: cancel"
 msgstr "确定：勾选/取消勾选 黄色：全部/无 绿色：保存 红色：取消"
 
-msgid "Off"
-msgstr "离开"
-
-msgid "Offer to resume movies and episodes"
-msgstr "提议恢复电影和剧集"
+msgid "on air"
+msgstr "正在播出"
 
 msgid "On air:"
 msgstr "播出："
@@ -745,29 +793,32 @@ msgstr "原标题："
 msgid "Other channels"
 msgstr "其他渠道"
 
-msgid "PIN for the settings"
-msgstr "设置 PIN 码"
-
-msgid "PIN too easy (0000, 1234...): choose another one."
-msgstr "PIN 码太简单（0000、1234...）：选择另一个。"
-
 msgid "Page down"
 msgstr "向下翻页"
 
 msgid "Page up"
 msgstr "向上翻页"
 
-msgid "Parental PIN (4 digits)"
-msgstr "家长 PIN（4 位数字）"
-
 msgid "Parental control"
 msgstr "家长控制"
+
+msgid "Parental PIN (4 digits)"
+msgstr "家长 PIN（4 位数字）"
 
 msgid "Password"
 msgstr "密码"
 
 msgid "Password: at least 6 characters"
 msgstr "密码：至少6位字符"
+
+msgid "per-channel guide (from the portal)"
+msgstr "每个频道指南（来自门户）"
+
+msgid "PIN for the settings"
+msgstr "设置 PIN 码"
+
+msgid "PIN too easy (0000, 1234...): choose another one."
+msgstr "PIN 码太简单（0000、1234...）：选择另一个。"
 
 msgid "Play"
 msgstr "玩"
@@ -790,11 +841,11 @@ msgstr "请稍等..."
 msgid "Plot not available."
 msgstr "情节不可用。"
 
-msgid "Position in the TV list"
-msgstr "在电视列表中的位置"
-
 msgid "Position in the list: %s"
 msgstr "在列表中的位置：%s"
+
+msgid "Position in the TV list"
+msgstr "在电视列表中的位置"
 
 msgid "Position of the XC Diamond bouquet"
 msgstr "XC钻石花束的位置"
@@ -889,17 +940,14 @@ msgstr "从 %s 继续吗？"
 msgid "Safe (recommended)"
 msgstr "安全（推荐）"
 
-msgid "Sat"
-msgstr "星期六"
-
 msgid "Save"
 msgstr "节省"
 
 msgid "Saving to: %s"
 msgstr "保存到：%s"
 
-msgid "Scan the QR, or type this address in the browser, to add, edit or activate accounts."
-msgstr "扫描二维码，或在浏览器中输入此地址，以添加、编辑或激活帐户。"
+msgid "Scan the QR with your phone to open the page. The code is too long to type by hand; for a short 6-digit code, set the web interface security to Simple."
+msgstr "用手机扫描二维码打开页面。代码太长，无法手写；对于简短的 6 位代码，请将 Web 界面安全性设置为“简单”。"
 
 msgid "Schedule"
 msgstr "日程"
@@ -913,9 +961,6 @@ msgstr "搜索"
 msgid "Search channels, movies and series"
 msgstr "搜索频道、电影和连续剧"
 
-msgid "Search everywhere, favorites, resume, parental control with PIN"
-msgstr "随处搜索、收藏夹、简历、使用 PIN 码进行家长控制"
-
 msgid "Search in the title"
 msgstr "在标题中搜索"
 
@@ -925,8 +970,8 @@ msgstr "搜寻中"
 msgid "Season %d"
 msgstr "第%d季"
 
-msgid "Series hidden inside movie lists are grouped by season"
-msgstr "隐藏在电影列表中的系列按季节分组"
+msgid "Security code too long to type."
+msgstr "安全代码太长，无法输入。"
 
 msgid "Series order"
 msgstr "系列订购"
@@ -943,9 +988,6 @@ msgstr "服务器地址，例如http://myserver.com:8080（用于测试：http:/
 msgid "Server from file"
 msgstr "从文件服务器"
 
-msgid "Server list with background checks; updates from GitHub"
-msgstr "带有背景调查的服务器列表；来自 GitHub 的更新"
-
 msgid "Server name"
 msgstr "服务器名称"
 
@@ -954,6 +996,9 @@ msgstr "服务器名称（可选）"
 
 msgid "Server not configured"
 msgstr "服务器未配置"
+
+msgid "server time %s"
+msgstr "服务器时间 %s"
 
 msgid "Server unreachable"
 msgstr "服务器无法访问"
@@ -964,14 +1009,17 @@ msgstr "无法访问服务器：%s"
 msgid "Servers"
 msgstr "服务器"
 
-msgid "Servers block accounts that make too many requests or use more connections than allowed.\n\nXC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n\nWith a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
-msgstr "服务器会阻止发出过多请求或使用的连接数超过允许数量的帐户。\n\nXC Diamond 每台服务器一次询问一件事，保留答案一段时间，并在服务器说“请求太多”时停止两分钟。\n\n使用单连接帐户：观看会暂停正在运行的下载（关闭播放器时会重新启动），预定下载会在电视显示同一服务器的频道时等待。"
+msgid "Servers block accounts that make too many requests or use more connections than allowed.\n\nXC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n\nSettings > Network speed sets the pause between requests: Safe is gentle (recommended), Fast and Turbo load the lists quicker but a strict server may answer “too many requests” more often.\n\nWith a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
+msgstr "服务器会阻止发出过多请求或使用的连接数超过允许数量的帐户。\n\nXC Diamond 每台服务器一次询问一件事，保留答案一段时间，并在服务器说“请求太多”时停止两分钟。\n\n设置 > 网络速度设置请求之间的暂停：安全是温和的（推荐）、快速和 Turbo 加载列表更快，但严格的服务器可能会更频繁地回答“太多请求”。\n\n单连接帐户：观看会暂停正在运行的下载（关闭播放器时会重新启动），预定下载会在电视显示同一服务器的频道时等待。"
 
 msgid "Settings"
 msgstr "设置"
 
 msgid "Settings > Parental control and a 4-digit PIN.\n\nAdult categories are locked by themselves; others with MENU on the category. The PIN is asked once, until you close the plugin. With parental control on, the settings ask for the PIN too."
 msgstr "设置 > 家长控制和 4 位 PIN。\n\n成人类别自行锁定；其他类别上带有菜单。系统会询问 PIN 一次，直到您关闭插件。启用家长控制后，设置也会要求输入 PIN 码。"
+
+msgid "sha256 check failed: damaged or different package"
+msgstr "sha256 检查失败：损坏或不同的包"
 
 msgid "Signal lost: reconnecting..."
 msgstr "信号丢失：正在重新连接..."
@@ -1012,24 +1060,6 @@ msgstr "在 %d 分钟停止"
 msgid "Strong (long token)"
 msgstr "强（长令牌）"
 
-msgid "Sun"
-msgstr "太阳"
-
-msgid "TMDB details language"
-msgstr "TMDB详细语言"
-
-msgid "TMDB has no trailer for this title."
-msgstr "TMDB 没有该游戏的预告片。"
-
-msgid "TMDB key"
-msgstr "TMDB密钥"
-
-msgid "TMDB rating"
-msgstr "TMDB评级"
-
-msgid "TV series"
-msgstr "电视剧"
-
 msgid "Tell me about new versions"
 msgstr "告诉我有关新版本的信息"
 
@@ -1038,9 +1068,6 @@ msgstr "测试连接"
 
 msgid "Testing the connection..."
 msgstr "测试连接..."
-
-msgid "The PIN must have 4 digits."
-msgstr "PIN 码必须为 4 位数字。"
 
 msgid "The categories for the bouquets are chosen in Home > Bouquets. The automatic update works while the receiver is on."
 msgstr "花束的类别在主页 > 花束中选择。自动更新在接收器开启时进行。"
@@ -1057,6 +1084,9 @@ msgstr "正在进行的下载保留其文件夹；下一个使用新的。"
 msgid "The first time it downloads the full server lists:"
 msgstr "第一次下载完整的服务器列表："
 
+msgid "the GitHub certificate cannot be checked on this receiver (install the package ca-certificates): %s"
+msgstr "无法在此接收器上检查 GitHub 证书（安装包 ca-certificates）：%s"
+
 msgid "The key built into XC Diamond is already set. You can replace it with your own free key from themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
 msgstr "XC Diamond 内置的密钥已经设置。您可以将其替换为来自 themoviedb.org 的您自己的免费密钥，或者将其清空并将您的密钥写入 /etc/enigma2/xc/tmdb.txt"
 
@@ -1068,6 +1098,12 @@ msgstr "无法访问许可证服务器。\n请检查互联网连接。\n\nGREEN�
 
 msgid "The license server sent an unexpected reply.\n\nGREEN: try again"
 msgstr "许可证服务器发送了意外回复。\n\nGREEN：重试"
+
+msgid "the package contains a misplaced file: %s"
+msgstr "该软件包包含一个放错位置的文件：%s"
+
+msgid "The PIN must have 4 digits."
+msgstr "PIN 码必须为 4 位数字。"
 
 msgid "The portal refused the handshake (check URL and MAC)"
 msgstr "门户拒绝握手（检查 URL 和 MAC）"
@@ -1081,14 +1117,20 @@ msgstr "服务器要求放慢速度：%d 秒后重试。"
 msgid "The server gave no address for this channel."
 msgstr "服务器没有提供该频道的地址。"
 
+msgid "the server gave no address for this video"
+msgstr "服务器没有提供该视频的地址"
+
 msgid "The server has no archive for this channel."
 msgstr "服务器没有该频道的存档。"
+
+msgid "the server has no full guide (using the per-channel one)"
+msgstr "服务器没有完整的指南（使用每个通道的指南）"
 
 msgid "The server is no longer in the file %s"
 msgstr "服务器不再位于文件 %s 中"
 
-msgid "This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n\nGREEN: recover this box (MAC %s) - a new key is issued and you keep your registration. If it stays blocked, contact:\n%s"
-msgstr "此 MAC 已注册，但保存在该盒子上的密钥丢失或不同（例如，重新安装映像后）。\n\nGREEN：恢复此盒子 (MAC %s) - 已颁发新密钥，您可以保留注册。如果仍然被阻止，请联系：\n%s"
+msgid "the update is not signed by the developer: not installed"
+msgstr "该更新未经开发人员签名：未安装"
 
 msgid "This box has been blocked.\n\nFor information:\n%s"
 msgstr "此邮箱已被屏蔽。\n\n有关信息：\n%s"
@@ -1099,14 +1141,26 @@ msgstr "此框已授权。\n\nOK：打开XC Diamond"
 msgid "This does not look like an Xtream server"
 msgstr "这看起来不像 Xtream 服务器"
 
+msgid "This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n\nGREEN: recover this box (MAC %s) - a new key is issued and you keep your registration. If it stays blocked, contact:\n%s"
+msgstr "此 MAC 已注册，但保存在该盒子上的密钥丢失或不同（例如，重新安装映像后）。\n\nGREEN：恢复此盒子 (MAC %s) - 已颁发新密钥，您可以保留注册。如果仍然被阻止，请联系：\n%s"
+
 msgid "This programme is not in the archive."
 msgstr "该程序不在存档中。"
 
-msgid "Thu"
-msgstr "星期四"
-
 msgid "Time zone"
 msgstr "时区"
+
+msgid "TMDB details language"
+msgstr "TMDB详细语言"
+
+msgid "TMDB has no trailer for this title."
+msgstr "TMDB 没有该游戏的预告片。"
+
+msgid "TMDB key"
+msgstr "TMDB密钥"
+
+msgid "TMDB rating"
+msgstr "TMDB评级"
 
 msgid "To use XC Diamond this box must be registered once.\n\nUp/Down: choose a field   OK: write it\nGREEN: send the registration\n\n* = optional. The password is not sent in clear: only its fingerprint (SHA-256)."
 msgstr "要使用 XC Diamond，此框必须注册一次。\n\n向上/向下：选择一个字段确定：写入\n绿色：发送注册\n\n* = 可选。密码不会以明文形式发送：仅发送其指纹 (SHA-256)。"
@@ -1114,8 +1168,14 @@ msgstr "要使用 XC Diamond，此框必须注册一次。\n\n向上/向下：�
 msgid "Today"
 msgstr "今天"
 
+msgid "today %s"
+msgstr "今天%s"
+
 msgid "Tomorrow"
 msgstr "明天"
+
+msgid "tomorrow %s"
+msgstr "明天%s"
 
 msgid "Too many requests: the server asked to wait"
 msgstr "请求过多：服务器要求等待"
@@ -1132,14 +1192,23 @@ msgstr "预告片：请稍等……"
 msgid "Trailers need yt-dlp.\n\nFrom Telnet:\nopkg update && opkg install python3-yt-dlp"
 msgstr "预告片需要 yt-dlp.\n\n来自 Telnet:\nopkg update && opkg install python3-yt-dlp"
 
+msgid "trial"
+msgstr "审判"
+
 msgid "Try again"
 msgstr "再试一次"
 
-msgid "Tue"
-msgstr "星期二"
-
 msgid "Turbo (risk of ban)"
 msgstr "Turbo（被封禁的风险）"
+
+msgid "TV series"
+msgstr "电视剧"
+
+msgid "Type the full address above in the browser, or scan the QR, to add, edit or activate accounts."
+msgstr "在浏览器中输入上面的完整地址，或扫描二维码，以添加、编辑或激活帐户。"
+
+msgid "unexpected package size"
+msgstr "意外的包裹尺寸"
 
 msgid "Unexpected reply"
 msgstr "意外的回复"
@@ -1153,6 +1222,9 @@ msgstr "无限"
 msgid "Unreachable"
 msgstr "无法到达"
 
+msgid "unreadable package: %s"
+msgstr "无法读取的包：%s"
+
 msgid "Up/Down: choose   OK or GREEN: open\nYELLOW: refresh account and EPG guide\nBLUE: settings   RED: exit\n\nOn the right: account state, expiry, connections in use, server time and EPG guide."
 msgstr "向上/向下：选择确定或绿色：打开\n黄色：刷新帐户和EPG指南\n蓝色：设置红色：退出\n\n右侧：帐户状态、到期时间、使用的连接、服务器时间和EPG指南。"
 
@@ -1161,6 +1233,9 @@ msgstr "更新失败：\n%s\n\n未触及已安装的插件。"
 
 msgid "Updates"
 msgstr "更新"
+
+msgid "updates are reserved for authorized boxes"
+msgstr "更新保留给授权框"
 
 msgid "Use this one"
 msgstr "用这个"
@@ -1179,6 +1254,9 @@ msgstr "版本 %s"
 
 msgid "Version %s installed."
 msgstr "已安装版本 %s。"
+
+msgid "version.json without a version"
+msgstr "version.json 没有版本"
 
 msgid "Video player"
 msgstr "视频播放器"
@@ -1207,9 +1285,6 @@ msgstr "网页界面安全"
 msgid "Web interface switched off (Settings)."
 msgstr "Web 界面已关闭（设置）。"
 
-msgid "Wed"
-msgstr "周三"
-
 msgid "What's new"
 msgstr "什么是新的"
 
@@ -1219,11 +1294,14 @@ msgstr "何时下载"
 msgid "Where the download panel saves movies and episodes. Empty = /media/hdd/movie. OK: choose the folder."
 msgstr "下载面板保存电影和剧集的位置。空 = /media/hdd/movie。确定：选择文件夹。"
 
-msgid "Wrong PIN."
-msgstr "PIN 码错误。"
+msgid "with many titles it takes a few seconds."
+msgstr "对于许多标题，需要几秒钟的时间。"
 
 msgid "Wrong credentials"
 msgstr "凭证错误"
+
+msgid "Wrong PIN."
+msgstr "PIN 码错误。"
 
 msgid "Wrong username or password"
 msgstr "用户名或密码错误"
@@ -1234,8 +1312,8 @@ msgstr "XC钻石"
 msgid "XC Diamond %s installed.\nRestart the GUI now?"
 msgstr "XC Diamond %s 已安装。\n现在重新启动 GUI 吗？"
 
-msgid "XC Diamond %s is available.\nOpen XC Diamond → Info to install it."
-msgstr "XC Diamond %s 可用。\n打开 XC Diamond → 信息进行安装。"
+msgid "XC Diamond %s is available.\nOpen XC Diamond u2192 Info to install it."
+msgstr "XC Diamond %s 可用。\n打开 XC Diamond u2192 信息进行安装。"
 
 msgid "XC Diamond bouquet created: %d lists, %d items."
 msgstr "XC 钻石花束已创建：%d 个列表，%d 个项目。"
@@ -1246,144 +1324,24 @@ msgstr "XC 钻石花束已删除（%d 个文件）。其他花束没有动。"
 msgid "Xtream IPTV with TMDB details"
 msgstr "具有 TMDB 详细信息的 Xtream IPTV"
 
-msgid "YELLOW: install"
-msgstr "黄色：安装"
-
 msgid "Year (newest)"
 msgstr "年份（最新）"
 
-msgid "Yesterday"
-msgstr "昨天"
-
-msgid "You have the latest version (%s)."
-msgstr "您拥有最新版本 (%s)。"
-
-msgid "active"
-msgstr "积极的"
-
-msgid "all %d shown"
-msgstr "显示全部 %d 个"
-
-msgid "built-in key"
-msgstr "内置钥匙"
-
-msgid "by %s"
-msgstr "由 %s 提供"
-
-msgid "checked %s"
-msgstr "已检查 %s"
-
-msgid "download interrupted at %d%%"
-msgstr "下载在 %d%% 中断"
-
-msgid "downloading..."
-msgstr "正在下载..."
-
-msgid "empty download"
-msgstr "空下载"
-
-msgid "empty reply from GitHub"
-msgstr "来自 GitHub 的空回复"
-
-msgid "error: %s"
-msgstr "错误：%s"
-
-msgid "every %s hours"
-msgstr "每 %s 小时"
-
-msgid "every day at %s"
-msgstr "每天在 %s"
-
-msgid "in use"
-msgstr "使用中"
-
-msgid "invalid file name"
-msgstr "文件名无效"
-
-msgid "invalid package address"
-msgstr "包裹地址无效"
-
-msgid "invalid version.json"
-msgstr "版本.json 无效"
-
-msgid "key not set"
-msgstr "未设置密钥"
-
-msgid "new %s"
-msgstr "消息"
-
-msgid "no"
-msgstr "不"
-
-msgid "not downloaded yet"
-msgstr "尚未下载"
-
-msgid "not enough free space (%d MB free)"
-msgstr "可用空间不足（可用 %d MB）"
-
-msgid "off"
-msgstr "离开"
-
-msgid "on air"
-msgstr "正在播出"
-
-msgid "per-channel guide (from the portal)"
-msgstr "每个频道指南（来自门户）"
-
-msgid "server time %s"
-msgstr "服务器时间 %s"
-
-msgid "sha256 check failed: damaged or different package"
-msgstr "sha256 检查失败：损坏或不同的包"
-
-msgid "the GitHub certificate cannot be checked on this receiver (install the package ca-certificates): %s"
-msgstr "无法在此接收器上检查 GitHub 证书（安装包 ca-certificates）：%s"
-
-msgid "the package contains a misplaced file: %s"
-msgstr "该软件包包含一个放错位置的文件：%s"
-
-msgid "the server gave no address for this video"
-msgstr "服务器没有提供该视频的地址"
-
-msgid "the server has no full guide (using the per-channel one)"
-msgstr "服务器没有完整的指南（使用每个通道的指南）"
-
-msgid "the update is not signed by the developer: not installed"
-msgstr "该更新未经开发人员签名：未安装"
-
-msgid "today %s"
-msgstr "今天%s"
-
-msgid "tomorrow %s"
-msgstr "明天%s"
-
-msgid "trial"
-msgstr "审判"
-
-msgid "unexpected package size"
-msgstr "意外的包裹尺寸"
-
-msgid "unreadable package: %s"
-msgstr "无法读取的包：%s"
-
-msgid "updates are reserved for authorized boxes"
-msgstr "更新保留给授权框"
-
-msgid "version.json without a version"
-msgstr "version.json 没有版本"
-
-msgid "with many titles it takes a few seconds."
-msgstr "对于许多标题，需要几秒钟的时间。"
+msgid "YELLOW: install"
+msgstr "黄色：安装"
 
 msgid "yes"
 msgstr "是的"
 
+msgid "Yesterday"
+msgstr "昨天"
+
 msgid "yesterday %s"
 msgstr "昨天%s"
 
+msgid "You have the latest version (%s)."
+msgstr "您拥有最新版本 (%s)。"
+
 msgid "your key"
 msgstr "你的钥匙"
-
-msgid "“XC Diamond” and start the import."
-msgstr "“XC Diamond”并开始导入。"
 

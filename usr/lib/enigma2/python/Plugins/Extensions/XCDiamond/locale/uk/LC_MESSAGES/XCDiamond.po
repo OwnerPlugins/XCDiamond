@@ -353,9 +353,11 @@ msgstr "акторський склад"
 msgid "Cast:"
 msgstr "У ролях:"
 
-#, fuzzy
 msgid "Catch-up"
-msgstr "Кетчуп"
+msgstr "Наздоганяє"
+
+msgid "Catch-up and EPG now work on portals too"
+msgstr ""
 
 msgid "Catchup"
 msgstr "Кетчуп"
@@ -406,6 +408,9 @@ msgstr "Виберіть хоча б одну категорію (ОК)."
 
 msgid "Choose categories to show..."
 msgstr "Виберіть категорії для показу..."
+
+msgid "Choose which categories to show: select all / none, then save"
+msgstr ""
 
 msgid "Completed"
 msgstr "Виконано"
@@ -572,6 +577,9 @@ msgstr "Файли"
 msgid "First enable parental control and choose a PIN in Settings."
 msgstr "Спочатку ввімкніть батьківський контроль і виберіть PIN-код у налаштуваннях."
 
+msgid "Fixes: posters, QR code and portal playback; debug off by default"
+msgstr ""
+
 msgid "Folder of playlist.txt"
 msgstr "Папка playlist.txt"
 
@@ -735,7 +743,6 @@ msgstr "Залиште там, де є"
 msgid "Leave where it is (if you move it by hand)"
 msgstr "Залиште там, де воно є (якщо ви пересунете його вручну)"
 
-#, fuzzy
 msgid ""
 "Left: categories. Right: titles. Stopping half a second on a category opens it.\n"
 "\n"
@@ -750,12 +757,12 @@ msgid ""
 msgstr ""
 "Зліва: категорії. Справа: заголовки. Зупинка на півсекунди на категорії відкриває її.\n"
 "\n"
-"OK: деталі (канали: відтворити) ЗЕЛЕНИЙ: відтворити\n"
+"OK: деталі (канали: відтворити) ЗЕЛЕНИЙ: відтворити \n"
 "ЖОВТИЙ: шукати в цій категорії ТЕКСТ: шукати скрізь\n"
-"СИНІЙ: додати до / видалити з вибраного\n"
-"MENU: сортувати список, захистити категорію за допомогою PIN-коду, надолужити канал, додати фільм до завантажень, видалити з Продовжити перегляд\n"
-"CH+ / CH-: сторінка вгору / вниз \n"
-"7 / 8 / 9: EPG час на одну годину назад / автоматично / на одну годину вперед (канали)\n"
+"СИНІЙ: додати до/видалити з вибраного\n"
+"MENU: вибрати, які категорії відображати (поставте прапорці біля них, усі/жодні), сортувати список, захистити категорію PIN-кодом, перейти до каналу, додати фільм до завантажень, видалити з Продовжити перегляд\n"
+"CH+ / CH-: сторінка вгору / вниз\n"
+"7 / 8 / 9: EPG час на годину назад / автоматично / на одну годину вперед (канали)\n"
 "\n"
 "♥ Вибране та ▶ Продовжити перегляд знаходяться вгорі категорій. ▶ 43% на назву означає, що ви зупинилися на досягнутому."
 
@@ -815,7 +822,6 @@ msgstr "ФІЛЬМИ"
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr "Керуйте обліковими записами з телефону чи комп’ютера в одній мережі (Домашня сторінка > Сервери показує QR). Вимкніть його, якщо не використовуєте його."
 
-#, fuzzy
 msgid ""
 "Manage your accounts from a browser on the same network, without the remote.\n"
 "\n"
@@ -835,7 +841,9 @@ msgstr ""
 "На телефоні: відскануйте QR за допомогою камери.\n"
 "Вручну: у браузері введіть IP:8765/?t=CODE (наприклад, 192.168.1.50:8765/?t=a1b2c3d4).\n"
 "\n"
-"Звідти ви можете додавати, редагувати, видаляти та активувати облікові записи. Код потрібен: без нього ніхто в мережі не зможе нічого прочитати чи змінити, а паролі ніколи не відображаються."
+"Звідти ви можете додавати, редагувати, видаляти та активувати облікові записи. Код потрібен: без нього ніхто в мережі не зможе нічого прочитати чи змінити, а паролі ніколи не відображаються.\n"
+"\n"
+"Параметри > Безпека веб-інтерфейсу вибирає тип коду: Простий — це короткий 6-значний код, який легко ввести вручну (потім на панелі відображається повна адреса для введення); Strong — це довгий маркер, безпечніший, але надто довгий для введення, тому використовуйте QR. На сторінці також показано, скільки є облікових записів і стан кожного (з моменту останньої перевірки на екрані серверів)."
 
 msgid "Manually only (YELLOW)"
 msgstr "Лише вручну (ЖОВТИЙ)"
@@ -873,6 +881,9 @@ msgstr "Назва: розриви рядків не допускаються"
 
 msgid "Network speed"
 msgstr "Швидкість мережі"
+
+msgid "Network speed option (safe / fast / turbo) to tune list loading"
+msgstr ""
 
 msgid "New search..."
 msgstr "Новий пошук..."
@@ -1098,6 +1109,9 @@ msgstr "Модель ресивера"
 msgid "Recently added"
 msgstr "Нещодавно доданий"
 
+msgid "Recover or cancel a box registration without the author"
+msgstr ""
+
 msgid "Recover this box"
 msgstr "Відновіть цю коробку"
 
@@ -1192,7 +1206,7 @@ msgid "Saving to: %s"
 msgstr "Збереження в: %s"
 
 msgid "Scan the QR with your phone to open the page. The code is too long to type by hand; for a short 6-digit code, set the web interface security to Simple."
-msgstr ""
+msgstr "Відскануйте QR за допомогою телефону, щоб відкрити сторінку. Код занадто довгий, щоб вводити його вручну; для короткого 6-значного коду встановіть захист веб-інтерфейсу на Простий."
 
 msgid "Schedule"
 msgstr "розклад"
@@ -1219,7 +1233,7 @@ msgid "Season %d"
 msgstr "Сезон %d"
 
 msgid "Security code too long to type."
-msgstr ""
+msgstr "Код безпеки задовгий для введення."
 
 msgid "Series hidden inside movie lists are grouped by season"
 msgstr ""
@@ -1260,7 +1274,6 @@ msgstr "Сервер недоступний: %s"
 msgid "Servers"
 msgstr "Сервери"
 
-#, fuzzy
 msgid ""
 "Servers block accounts that make too many requests or use more connections than allowed.\n"
 "\n"
@@ -1270,11 +1283,13 @@ msgid ""
 "\n"
 "With a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
 msgstr ""
-"Сервери блокують облікові записи, які надсилають забагато запитів або використовують більше з’єднань, ніж дозволено.\n"
+"Сервери блокують облікові записи, які надсилають забагато запитів або використовують більше з’єднань, ніж дозволено. \n"
 "\n"
-"XC Diamond запитує по одному на сервер, деякий час зберігає відповіді та зупиняється на дві хвилини, коли сервер каже «забагато запитів».\n"
+"XC Diamond запитує по одному на сервер, деякий час зберігає відповіді та зупиняється на дві хвилини, коли сервер каже «забагато запитів». \n"
 "\n"
-"З обліковим записом з одним підключенням: перегляд призупиняє поточне завантаження (воно перезапускається, коли ви закриваєте програвач), а заплановані завантаження чекають, поки телевізор покаже канал із той самий сервер."
+" «Налаштування» > «Швидкість мережі» встановлює паузу між запитами: «Безпечний» — м’який (рекомендовано), «Швидкий» і «Турбо» завантажують списки швидше, але суворо. сервер може відповідати на «забагато запитів» частіше.\n"
+"\n"
+"З обліковим записом з одним підключенням: перегляд призупиняє поточне завантаження (воно перезапускається, коли ви закриваєте плеєр), а заплановані завантаження чекають, поки телевізор покаже канал того самого сервера."
 
 msgid "Settings"
 msgstr "Налаштування"
@@ -1305,6 +1320,9 @@ msgstr "Відсортуйте список..."
 
 msgid "Specials"
 msgstr "Спец"
+
+msgid "Stalker / MAG portal support: live, movies and series"
+msgstr ""
 
 msgid "Starts %s"
 msgstr "Запускає %s"
@@ -1512,9 +1530,8 @@ msgstr ""
 msgid "Turbo (risk of ban)"
 msgstr "Турбо (ризик бану)"
 
-#, fuzzy
 msgid "Type the full address above in the browser, or scan the QR, to add, edit or activate accounts."
-msgstr "Відскануйте QR-код або введіть цю адресу в браузері, щоб додати, редагувати або активувати облікові записи."
+msgstr "Введіть повну адресу вище у веб-переглядачі або відскануйте QR-код, щоб додати, редагувати чи активувати облікові записи."
 
 msgid "Unexpected reply"
 msgstr "Неочікувана відповідь"
@@ -1599,6 +1616,9 @@ msgstr "Безпека веб-інтерфейсу"
 
 msgid "Web interface switched off (Settings)."
 msgstr "Веб-інтерфейс вимкнено (Налаштування)."
+
+msgid "Web interface: server count and status, plus a security choice (6-digit code or long token)"
+msgstr ""
 
 msgid "Wed"
 msgstr ""

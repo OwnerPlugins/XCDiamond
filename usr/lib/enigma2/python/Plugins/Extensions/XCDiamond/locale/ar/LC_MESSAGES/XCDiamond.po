@@ -353,9 +353,11 @@ msgstr "يقذف"
 msgid "Cast:"
 msgstr "يقذف:"
 
-#, fuzzy
 msgid "Catch-up"
-msgstr "كاتشب"
+msgstr "الحق"
+
+msgid "Catch-up and EPG now work on portals too"
+msgstr ""
 
 msgid "Catchup"
 msgstr "كاتشب"
@@ -406,6 +408,9 @@ msgstr "اختر فئة واحدة على الأقل (موافق)."
 
 msgid "Choose categories to show..."
 msgstr "اختر الفئات التي تريد إظهارها..."
+
+msgid "Choose which categories to show: select all / none, then save"
+msgstr ""
 
 msgid "Completed"
 msgstr "مكتمل"
@@ -572,6 +577,9 @@ msgstr "ملفات"
 msgid "First enable parental control and choose a PIN in Settings."
 msgstr "قم أولاً بتمكين الرقابة الأبوية واختيار رمز PIN في الإعدادات."
 
+msgid "Fixes: posters, QR code and portal playback; debug off by default"
+msgstr ""
+
 msgid "Folder of playlist.txt"
 msgstr "مجلد playlist.txt"
 
@@ -735,7 +743,6 @@ msgstr "اترك حيث هو"
 msgid "Leave where it is (if you move it by hand)"
 msgstr "اترك مكانه (إذا قمت بتحريكه باليد)"
 
-#, fuzzy
 msgid ""
 "Left: categories. Right: titles. Stopping half a second on a category opens it.\n"
 "\n"
@@ -748,16 +755,16 @@ msgid ""
 "\n"
 "♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
 msgstr ""
-"اليسار: الفئات. الصحيح: الألقاب. التوقف لمدة نصف ثانية على فئة ما يفتحها.\n"
+"اليسار: الفئات. الصحيح: الألقاب. إيقاف نصف ثانية على فئة ما يفتحها.\n"
 "\n"
-"موافق: التفاصيل (القنوات: تشغيل) الأخضر: تشغيل\n"
-"الأصفر: ابحث في هذه الفئة النص: ابحث في كل مكان\n"
-"أزرق: إضافة إلى/إزالة من المفضلة\n"
-"القائمة: فرز القائمة، وحماية فئة باستخدام رقم التعريف الشخصي، ومتابعة القناة، وإضافة فيلم إلى التنزيلات، والإزالة من متابعة المشاهدة\n"
-"CH+ / CH-: صفحة لأعلى/لأسفل\n"
-"7 / 8 / 9 : توقيت دليل البرامج الإلكتروني ساعة واحدة للخلف / تلقائي / ساعة واحدة للأمام (القنوات)\n"
+"موافق: التفاصيل (القنوات: تشغيل) أخضر: تشغيل\n"
+"أصفر: ابحث في هذه الفئة نص: ابحث في كل مكان\n"
+"BLUE: إضافة إلى / إزالة من المفضلة\n"
+"MENU: اختر الفئات التي تريد إظهارها (ضع علامة عليها، مع الكل / لا شيء)، وفرز القائمة، وحماية فئة باستخدام رقم التعريف الشخصي، ومتابعة القناة، وإضافة فيلم إلى التنزيلات، والإزالة من متابعة المشاهدة\n"
+"CH+ / CH-: صفحة لأعلى / لأسفل\n"
+"7 / 8 / 9: توقيت EPG ساعة واحدة للخلف / تلقائي / ساعة واحدة للأمام (القنوات)\n"
 "\n"
-"♥ المفضلة و ► متابعة المشاهدة موجودة في أعلى الفئات. ◀ 43% على العنوان يعني أنك توقفت عند هذا الحد."
+"♥ المفضلة و ► مواصلة المشاهدة موجودة في أعلى الفئات. ◀ 43% على العنوان يعني أنك توقفت عند هذا الحد."
 
 msgid "License server unreachable"
 msgstr "خادم الترخيص غير قابل للوصول"
@@ -815,7 +822,6 @@ msgstr "أفلام"
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr "إدارة الحسابات من هاتف أو كمبيوتر على نفس الشبكة (الصفحة الرئيسية > الخوادم تعرض QR). Switch it off if you do not use it."
 
-#, fuzzy
 msgid ""
 "Manage your accounts from a browser on the same network, without the remote.\n"
 "\n"
@@ -828,14 +834,16 @@ msgid ""
 "\n"
 "Settings > Web interface security chooses the code type: Simple is a short 6-digit code, easy to type by hand (the panel then shows the full address to type); Strong is a long token, safer but too long to type, so use the QR. The page also shows how many accounts there are and the state of each (from the last check on the Servers screen)."
 msgstr ""
-"إدارة حساباتك من متصفح على نفس الشبكة، دون جهاز التحكم عن بعد.\n"
+"قم بإدارة حساباتك من متصفح على نفس الشبكة، بدون جهاز التحكم عن بعد.\n"
 "\n"
-"افتح الصفحة الرئيسية > الخوادم: تعرض اللوحة الموجودة على اليمين العنوان والرمز المكون من 8 أحرف، مع QR.\n"
+"افتح الصفحة الرئيسية > الخوادم: تعرض اللوحة الموجودة على اليمين العنوان ورمز مكون من 8 أحرف، مع QR.\n"
 "\n"
-"على الهاتف: قم بمسح QR بالكاميرا.\n"
-"باليد: في المتصفح، اكتب IP:8765/?t=CODE (على سبيل المثال 192.168.1.50:8765/?t=a1b2c3d4).\n"
+"على الهاتف: امسح QR بالكاميرا.\n"
+"باليد: في المتصفح اكتب IP:8765/?t=CODE (على سبيل المثال 192.168.1.50:8765/?t=a1b2c3d4).\n"
 "\n"
-"ومن هناك يمكنك إضافة الحسابات وتعديلها وحذفها وتنشيطها. الرمز مطلوب: بدونه لا يمكن لأي شخص على الشبكة قراءة أو تغيير أي شيء، ولا تظهر كلمات المرور أبدًا."
+"ومن هناك يمكنك إضافة الحسابات وتعديلها وحذفها وتنشيطها. الرمز مطلوب: بدونه لا يمكن لأي شخص على الشبكة قراءة أي شيء أو تغييره، ولا تظهر كلمات المرور أبدًا. \n"
+"\n"
+"Settings > أمان واجهة الويب يختار نوع الرمز: Simple هو رمز قصير مكون من 6 أرقام، يسهل كتابته يدويًا (تعرض اللوحة بعد ذلك العنوان الكامل للكتابة)؛ يعد الرمز القوي رمزًا طويلًا، وأكثر أمانًا ولكنه طويل جدًا للكتابة، لذا استخدم QR. تعرض الصفحة أيضًا عدد الحسابات الموجودة وحالة كل منها (من آخر فحص على شاشة الخوادم)."
 
 msgid "Manually only (YELLOW)"
 msgstr "يدويًا فقط (أصفر)"
@@ -873,6 +881,9 @@ msgstr "الاسم: فواصل الأسطر غير مسموح بها"
 
 msgid "Network speed"
 msgstr "سرعة الشبكة"
+
+msgid "Network speed option (safe / fast / turbo) to tune list loading"
+msgstr ""
 
 msgid "New search..."
 msgstr "بحث جديد..."
@@ -1097,6 +1108,9 @@ msgstr "نموذج المتلقي"
 msgid "Recently added"
 msgstr "تمت إضافتها مؤخرًا"
 
+msgid "Recover or cancel a box registration without the author"
+msgstr ""
+
 msgid "Recover this box"
 msgstr "استعادة هذا المربع"
 
@@ -1191,7 +1205,7 @@ msgid "Saving to: %s"
 msgstr "الحفظ في: %s"
 
 msgid "Scan the QR with your phone to open the page. The code is too long to type by hand; for a short 6-digit code, set the web interface security to Simple."
-msgstr ""
+msgstr "قم بمسح QR باستخدام هاتفك لفتح الصفحة. الرمز طويل جدًا بحيث لا يمكن كتابته يدويًا؛ للحصول على رمز قصير مكون من 6 أرقام، قم بتعيين أمان واجهة الويب على بسيط."
 
 msgid "Schedule"
 msgstr "جدول"
@@ -1218,7 +1232,7 @@ msgid "Season %d"
 msgstr "الموسم %d"
 
 msgid "Security code too long to type."
-msgstr ""
+msgstr "رمز الحماية طويل جدًا بحيث لا يمكن كتابته."
 
 msgid "Series hidden inside movie lists are grouped by season"
 msgstr ""
@@ -1259,7 +1273,6 @@ msgstr "الخادم غير قابل للوصول: %s"
 msgid "Servers"
 msgstr "الخوادم"
 
-#, fuzzy
 msgid ""
 "Servers block accounts that make too many requests or use more connections than allowed.\n"
 "\n"
@@ -1269,9 +1282,11 @@ msgid ""
 "\n"
 "With a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
 msgstr ""
-"تحظر الخوادم الحسابات التي تقدم عددًا كبيرًا جدًا من الطلبات أو تستخدم اتصالات أكثر من المسموح به.\n"
+"تحظر الخوادم الحسابات التي تقدم طلبات كثيرة جدًا أو تستخدم اتصالات أكثر مما هو مسموح به.\n"
 "\n"
-"يسأل XC Diamond شيئًا واحدًا في كل مرة لكل خادم، ويحتفظ بالإجابات لفترة من الوقت، ويتوقف لمدة دقيقتين عندما يقول الخادم \"طلبات كثيرة جدًا\".\n"
+"XC يسأل Diamond شيئًا واحدًا في كل مرة لكل خادم، ويحتفظ بالإجابات لفترة من الوقت، ويتوقف لمدة دقيقتين عندما يقول الخادم \"طلبات كثيرة جدًا\".\n"
+"\n"
+"الإعدادات > تحدد سرعة الشبكة الإيقاف المؤقت بين الطلبات: الآمن لطيف (موصى به)، والسريع والسريع، يقوم بتحميل القوائم بشكل أسرع ولكن الخادم الصارم قد يجيب على \"عدد كبير جدًا من الطلبات\" المزيد \n"
 "\n"
 "باستخدام حساب اتصال واحد: تؤدي المشاهدة إلى إيقاف التنزيل قيد التشغيل مؤقتًا (يتم إعادة تشغيله عند إغلاق المشغل)، وتنتظر التنزيلات المجدولة بينما يعرض التلفزيون قناة من نفس الخادم."
 
@@ -1304,6 +1319,9 @@ msgstr "ترتيب القائمة..."
 
 msgid "Specials"
 msgstr "العروض الخاصة"
+
+msgid "Stalker / MAG portal support: live, movies and series"
+msgstr ""
 
 msgid "Starts %s"
 msgstr "يبدأ %s"
@@ -1513,9 +1531,8 @@ msgstr ""
 msgid "Turbo (risk of ban)"
 msgstr "توربو (خطر الحظر)"
 
-#, fuzzy
 msgid "Type the full address above in the browser, or scan the QR, to add, edit or activate accounts."
-msgstr "قم بمسح رمز الاستجابة السريعة ضوئيًا، أو اكتب هذا العنوان في المتصفح، لإضافة الحسابات أو تعديلها أو تنشيطها."
+msgstr "اكتب العنوان الكامل أعلاه في المتصفح، أو قم بمسح QR لإضافة الحسابات أو تعديلها أو تفعيلها."
 
 msgid "Unexpected reply"
 msgstr "رد غير متوقع"
@@ -1600,6 +1617,9 @@ msgstr "أمان واجهة الويب"
 
 msgid "Web interface switched off (Settings)."
 msgstr "تم إيقاف تشغيل واجهة الويب (الإعدادات)."
+
+msgid "Web interface: server count and status, plus a security choice (6-digit code or long token)"
+msgstr ""
 
 msgid "Wed"
 msgstr ""

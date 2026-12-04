@@ -350,6 +350,9 @@ msgstr "ढालना:"
 msgid "Catch-up"
 msgstr "केचप"
 
+msgid "Catch-up and EPG now work on portals too"
+msgstr ""
+
 msgid "Catchup"
 msgstr "केचप"
 
@@ -401,6 +404,9 @@ msgstr "कम से कम एक श्रेणी चुनें (ठी�
 #, fuzzy
 msgid "Choose categories to show..."
 msgstr "श्रेणियां लोड हो रही हैं..."
+
+msgid "Choose which categories to show: select all / none, then save"
+msgstr ""
 
 msgid "Completed"
 msgstr "पुरा होना।"
@@ -566,6 +572,9 @@ msgstr "फ़ाइलें"
 
 msgid "First enable parental control and choose a PIN in Settings."
 msgstr "सबसे पहले माता-पिता का नियंत्रण सक्षम करें और सेटिंग्स में एक पिन चुनें।"
+
+msgid "Fixes: posters, QR code and portal playback; debug off by default"
+msgstr ""
 
 msgid "Folder of playlist.txt"
 msgstr "Playlist.txt का फ़ोल्डर"
@@ -865,6 +874,9 @@ msgstr ""
 msgid "Network speed"
 msgstr ""
 
+msgid "Network speed option (safe / fast / turbo) to tune list loading"
+msgstr ""
+
 msgid "New search..."
 msgstr "नई खोज..."
 
@@ -1089,6 +1101,9 @@ msgstr "रिसीवर मॉडल"
 msgid "Recently added"
 msgstr "हाल ही में जोड़ा"
 
+msgid "Recover or cancel a box registration without the author"
+msgstr ""
+
 msgid "Recover this box"
 msgstr "यह बक्सा पुनः प्राप्त करें"
 
@@ -1295,6 +1310,9 @@ msgstr "सूची क्रमबद्ध करें..."
 
 msgid "Specials"
 msgstr "स्पेशल"
+
+msgid "Stalker / MAG portal support: live, movies and series"
+msgstr ""
 
 msgid "Starts %s"
 msgstr "%s प्रारंभ होता है"
@@ -1583,6 +1601,9 @@ msgid "Web interface security"
 msgstr "वेब इंटरफ़ेस (फोन/पीसी)"
 
 msgid "Web interface switched off (Settings)."
+msgstr ""
+
+msgid "Web interface: server count and status, plus a security choice (6-digit code or long token)"
 msgstr ""
 
 msgid "Wed"

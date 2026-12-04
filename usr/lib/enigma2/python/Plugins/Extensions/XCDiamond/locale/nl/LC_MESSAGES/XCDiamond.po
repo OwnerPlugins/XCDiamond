@@ -250,6 +250,9 @@ msgstr "Vorm"
 msgid "Cast:"
 msgstr "Vorm:"
 
+msgid "Catch-up"
+msgstr "Inhalen"
+
 msgid "Catchup"
 msgstr "Ketchup"
 
@@ -589,8 +592,8 @@ msgstr "Laat waar het is"
 msgid "Leave where it is (if you move it by hand)"
 msgstr "Laat het staan ​​waar het is (als u het met de hand verplaatst)"
 
-msgid "Left: categories. Right: titles. Stopping half a second on a category opens it.\n\nOK: details (channels: play)   GREEN: play\nYELLOW: search in this category   TEXT: search everywhere\nBLUE: add to / remove from favorites\nMENU: sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\nCH+ / CH-: page up / down\n7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n\n♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
-msgstr "Links: categorieën. Rechts: titels. Een halve seconde stoppen bij een categorie wordt geopend.\n\nOK: details (kanalen: afspelen) GROEN: afspelen\nYELLOW: zoeken in deze categorie TEXT: overal zoeken\nBLUE: toevoegen aan/verwijderen uit favorieten\nMENU: lijst sorteren, een categorie beveiligen met de pincode, kanaal inhalen, een film toevoegen aan de downloads, verwijderen uit Verder kijken\nCH+ / CH-: page up / down\n7 / 8 / 9: EPG-tijd één uur terug / automatisch / één uur vooruit (kanalen)\n\n♥ Favorieten en ▶ Doorgaan met kijken staan bovenaan de categorieën. ▶ 43% op een titel betekent dat je daar bent gestopt."
+msgid "Left: categories. Right: titles. Stopping half a second on a category opens it.\n\nOK: details (channels: play)   GREEN: play\nYELLOW: search in this category   TEXT: search everywhere\nBLUE: add to / remove from favorites\nMENU: choose which categories to show (tick them, with all / none), sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\nCH+ / CH-: page up / down\n7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n\n♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
+msgstr "Links: categorieën. Rechts: titels. Als u een halve seconde stopt bij een categorie, wordt deze geopend.\n\nOK: details (kanalen: afspelen) GROEN: afspelen\nYELLOW: zoeken in deze categorie TEXT: overal zoeken\nBLUE: toevoegen aan/verwijderen uit favorieten\nMENU: kiezen welke categorieën u wilt weergeven (vink ze aan, met alles/geen), sorteer de lijst, bescherm een categorie met de pincode, bekijk een kanaal, voeg een film toe aan de downloads, verwijder uit Doorgaan kijken\nCH+ / CH-: pagina omhoog / omlaag\n7 / 8 / 9: EPG-tijd een uur terug / automatisch / een uur vooruit (kanalen)\n\n♥ Favorieten en ▶ Doorgaan met kijken staan bovenaan de categorieën. ▶ 43% op een titel betekent dat je daar bent gestopt."
 
 msgid "License server unreachable"
 msgstr "Licentieserver onbereikbaar"
@@ -637,8 +640,8 @@ msgstr "De details opzoeken..."
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr "Beheer de accounts vanaf een telefoon of computer op hetzelfde netwerk (Thuis > Servers toont de QR). Schakel hem uit als u hem niet gebruikt."
 
-msgid "Manage your accounts from a browser on the same network, without the remote.\n\nOpen Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n\nOn the phone: scan the QR with the camera.\nBy hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n\nFrom there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown."
-msgstr "Beheer uw accounts vanuit een browser op hetzelfde netwerk, zonder de afstandsbediening.\n\nOpen Home > Servers: het paneel aan de rechterkant toont het adres en een code van 8 tekens, met een QR.\n\nOp de telefoon: scan de QR met de camera.\nMet de hand: typ in de browser IP:8765/?t=CODE (bijvoorbeeld 192.168.1.50:8765/?t=a1b2c3d4).\n\n Van daaruit kunt u accounts toevoegen, bewerken, verwijderen en activeren. De code is vereist: zonder deze kan niemand op het netwerk iets lezen of wijzigen en worden wachtwoorden nooit getoond."
+msgid "Manage your accounts from a browser on the same network, without the remote.\n\nOpen Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n\nOn the phone: scan the QR with the camera.\nBy hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n\nFrom there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown.\n\nSettings > Web interface security chooses the code type: Simple is a short 6-digit code, easy to type by hand (the panel then shows the full address to type); Strong is a long token, safer but too long to type, so use the QR. The page also shows how many accounts there are and the state of each (from the last check on the Servers screen)."
+msgstr "Beheer uw accounts vanuit een browser op hetzelfde netwerk, zonder de afstandsbediening.\n\nOpen Home > Servers: het paneel aan de rechterkant toont het adres en een code van 8 tekens, met een QR.\n\nOp de telefoon: scan de QR met de camera.\nMet de hand: typ in de browser IP:8765/?t=CODE (bijvoorbeeld 192.168.1.50:8765/?t=a1b2c3d4).\n\n Van daaruit kunt u accounts toevoegen, bewerken, verwijderen en activeren. De code is vereist: zonder deze code kan niemand op het netwerk iets lezen of wijzigen, en wachtwoorden worden nooit getoond. \n\nInstellingen > Webinterfacebeveiliging kiest het codetype: Eenvoudig is een korte code van 6 cijfers, gemakkelijk met de hand in te typen (het paneel toont dan het volledige adres dat moet worden getypt); Sterk is een lang token, veiliger maar te lang om te typen, dus gebruik de QR. De pagina laat ook zien hoeveel accounts er zijn en de status van elk (vanaf de laatste controle op het scherm Servers)."
 
 msgid "Manually only (YELLOW)"
 msgstr "Alleen handmatig (GEEL)"
@@ -943,8 +946,8 @@ msgstr "Redden"
 msgid "Saving to: %s"
 msgstr "Opslaan naar: %s"
 
-msgid "Scan the QR, or type this address in the browser, to add, edit or activate accounts."
-msgstr "Scan de QR of typ dit adres in de browser om accounts toe te voegen, te bewerken of te activeren."
+msgid "Scan the QR with your phone to open the page. The code is too long to type by hand; for a short 6-digit code, set the web interface security to Simple."
+msgstr "Scan de QR met uw telefoon om de pagina te openen. De code is te lang om met de hand te typen; voor een korte code van zes cijfers stelt u de beveiliging van de webinterface in op Eenvoudig."
 
 msgid "Schedule"
 msgstr "Schema"
@@ -966,6 +969,9 @@ msgstr "Zoeken"
 
 msgid "Season %d"
 msgstr "Seizoen %d"
+
+msgid "Security code too long to type."
+msgstr "Beveiligingscode te lang om te typen."
 
 msgid "Series order"
 msgstr "Serievolgorde"
@@ -1003,8 +1009,8 @@ msgstr "Server onbereikbaar: %s"
 msgid "Servers"
 msgstr "Servers"
 
-msgid "Servers block accounts that make too many requests or use more connections than allowed.\n\nXC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n\nWith a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
-msgstr "Servers blokkeren accounts die te veel verzoeken doen of meer verbindingen gebruiken dan toegestaan.\n\nXC Diamond vraagt ​​één ding tegelijk per server, bewaart de antwoorden een tijdje en stopt twee minuten als de server 'te veel verzoeken' zegt. \n\nMet een account met één verbinding: tijdens het kijken wordt de actieve download gepauzeerd (deze wordt opnieuw gestart wanneer u de speler sluit) en geplande downloads wachten terwijl de tv een kanaal van dezelfde server weergeeft."
+msgid "Servers block accounts that make too many requests or use more connections than allowed.\n\nXC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n\nSettings > Network speed sets the pause between requests: Safe is gentle (recommended), Fast and Turbo load the lists quicker but a strict server may answer “too many requests” more often.\n\nWith a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
+msgstr "Servers blokkeren accounts die te veel verzoeken indienen of meer verbindingen gebruiken dan toegestaan.\n\nXC Diamond vraagt één ding tegelijk per server, bewaart de antwoorden een tijdje en stopt twee minuten wanneer de server “te veel verzoeken” zegt. \n\nInstellingen > Netwerksnelheid stelt de pauze tussen verzoeken in: Veilig is zacht (aanbevolen), Snel en Turbo laden de lijsten sneller, maar een strikte server kan “te veel verzoeken” beantwoorden meer vaak.\n\nMet een account met één verbinding: tijdens het kijken wordt de lopende download gepauzeerd (deze wordt opnieuw gestart wanneer u de speler sluit) en geplande downloads wachten terwijl de tv een kanaal van dezelfde server weergeeft."
 
 msgid "Settings"
 msgstr "Instellingen"
@@ -1197,6 +1203,9 @@ msgstr "Turbo (risico van verbod)"
 
 msgid "TV series"
 msgstr "TV-serie"
+
+msgid "Type the full address above in the browser, or scan the QR, to add, edit or activate accounts."
+msgstr "Typ het volledige adres hierboven in de browser, of scan de QR, om accounts toe te voegen, te bewerken of te activeren."
 
 msgid "unexpected package size"
 msgstr "onverwachte pakketgrootte"

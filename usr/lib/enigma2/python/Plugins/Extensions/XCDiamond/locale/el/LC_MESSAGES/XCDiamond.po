@@ -250,6 +250,9 @@ msgstr "Εκμαγείο"
 msgid "Cast:"
 msgstr "Εκμαγείο:"
 
+msgid "Catch-up"
+msgstr "Σάλτσα ντομάτας"
+
 msgid "Catchup"
 msgstr "Κέτσαπ"
 
@@ -589,8 +592,8 @@ msgstr "Αφήστε εκεί που είναι"
 msgid "Leave where it is (if you move it by hand)"
 msgstr "Αφήστε εκεί που είναι (αν το μετακινήσετε με το χέρι)"
 
-msgid "Left: categories. Right: titles. Stopping half a second on a category opens it.\n\nOK: details (channels: play)   GREEN: play\nYELLOW: search in this category   TEXT: search everywhere\nBLUE: add to / remove from favorites\nMENU: sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\nCH+ / CH-: page up / down\n7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n\n♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
-msgstr "Αριστερά: κατηγορίες. Δεξιά: τίτλοι. Αν σταματήσετε για μισό δευτερόλεπτο σε μια κατηγορία, το ανοίγει.\n\nOK: λεπτομέρειες (κανάλια: αναπαραγωγή) ΠΡΑΣΙΝΟ: play\nYELLOW: αναζήτηση σε αυτήν την κατηγορία ΚΕΙΜΕΝΟ: αναζήτηση παντού\nΜΠΛΕ: προσθήκη στα/αφαίρεση από τα αγαπημένα\nMENU: ταξινόμηση της λίστας, προστασία μιας κατηγορίας με το PIN, προσθήκη μιας ταινίας από τη λήψη, συνέχιση λήψης. παρακολούθηση\nCH+ / CH-: σελίδα επάνω / κάτω\n7 / 8 / 9: χρόνος EPG μία ώρα πίσω / αυτόματη / μία ώρα μπροστά (κανάλια)\n\n♥ Τα αγαπημένα και ▶ Συνέχεια παρακολούθησης βρίσκονται στην κορυφή των κατηγοριών. ▶ 43% σε έναν τίτλο σημαίνει ότι σταματήσατε εκεί."
+msgid "Left: categories. Right: titles. Stopping half a second on a category opens it.\n\nOK: details (channels: play)   GREEN: play\nYELLOW: search in this category   TEXT: search everywhere\nBLUE: add to / remove from favorites\nMENU: choose which categories to show (tick them, with all / none), sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\nCH+ / CH-: page up / down\n7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n\n♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
+msgstr "Αριστερά: κατηγορίες. Δεξιά: τίτλοι. Η διακοπή για μισό δευτερόλεπτο σε μια κατηγορία το ανοίγει.\n\nOK: λεπτομέρειες (κανάλια: αναπαραγωγή) ΠΡΑΣΙΝΟ: play\nYELLOW: αναζήτηση σε αυτήν την κατηγορία ΚΕΙΜΕΝΟ: αναζήτηση παντού\nΜΠΛΕ: προσθήκη στα / αφαιρέστε από τα αγαπημένα\nMENU: επιλέξτε ποιες κατηγορίες θα εμφανιστούν (επιλέξτε τις, με όλα / κανένα, προσθέστε μια κατηγορία, προστατέψτε μια ταινία με τη λίστα τις λήψεις, αφαιρέστε από Συνέχεια παρακολούθησης\nCH+ / CH-: σελίδα επάνω / κάτω\n7 / 8 / 9: χρόνος EPG μία ώρα πίσω / αυτόματη / μία ώρα μπροστά (κανάλια)\n\n♥ Τα αγαπημένα και ▶ Συνέχεια παρακολούθησης βρίσκονται στην κορυφή των κατηγοριών. ▶ 43% σε έναν τίτλο σημαίνει ότι σταματήσατε εκεί."
 
 msgid "License server unreachable"
 msgstr "Ο διακομιστής άδειας δεν είναι προσβάσιμος"
@@ -637,8 +640,8 @@ msgstr "Ψάχνοντας τις λεπτομέρειες..."
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr "Διαχειριστείτε τους λογαριασμούς από τηλέφωνο ή υπολογιστή στο ίδιο δίκτυο (Αρχική > Διακομιστές εμφανίζει το QR). Απενεργοποιήστε το εάν δεν το χρησιμοποιείτε."
 
-msgid "Manage your accounts from a browser on the same network, without the remote.\n\nOpen Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n\nOn the phone: scan the QR with the camera.\nBy hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n\nFrom there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown."
-msgstr "Διαχειριστείτε τους λογαριασμούς σας από ένα πρόγραμμα περιήγησης στο ίδιο δίκτυο, χωρίς το τηλεχειριστήριο.\n\nΆνοιγμα αρχικής σελίδας > Διακομιστές: ο πίνακας στα δεξιά δείχνει τη διεύθυνση και έναν κωδικό 8 χαρακτήρων, με ένα QR.\n\nΣτο τηλέφωνο: σαρώστε το QR με την κάμερα.\nΜε το χέρι: στο πρόγραμμα περιήγησης πληκτρολογήστε IP:8765 (για παράδειγμα, για παράδειγμα? 192.168.1.50:8765/?t=a1b2c3d4).\n\nΑπό εκεί μπορείτε να προσθέσετε, να επεξεργαστείτε, να διαγράψετε και να ενεργοποιήσετε λογαριασμούς. Απαιτείται ο κωδικός: χωρίς αυτόν κανένας στο δίκτυο δεν μπορεί να διαβάσει ή να αλλάξει οτιδήποτε και οι κωδικοί πρόσβασης δεν εμφανίζονται ποτέ."
+msgid "Manage your accounts from a browser on the same network, without the remote.\n\nOpen Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n\nOn the phone: scan the QR with the camera.\nBy hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n\nFrom there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown.\n\nSettings > Web interface security chooses the code type: Simple is a short 6-digit code, easy to type by hand (the panel then shows the full address to type); Strong is a long token, safer but too long to type, so use the QR. The page also shows how many accounts there are and the state of each (from the last check on the Servers screen)."
+msgstr "Διαχειριστείτε τους λογαριασμούς σας από ένα πρόγραμμα περιήγησης στο ίδιο δίκτυο, χωρίς το τηλεχειριστήριο.\n\nΆνοιγμα αρχικής σελίδας > Διακομιστές: ο πίνακας στα δεξιά δείχνει τη διεύθυνση και έναν κωδικό 8 χαρακτήρων, με ένα QR.\n\nΣτο τηλέφωνο: σαρώστε το QR με την κάμερα.\nΜε το χέρι: στο πρόγραμμα περιήγησης πληκτρολογήστε IP:8765 (για παράδειγμα, για παράδειγμα? 192.168.1.50:8765/?t=a1b2c3d4).\n\nΑπό εκεί μπορείτε να προσθέσετε, να επεξεργαστείτε, να διαγράψετε και να ενεργοποιήσετε λογαριασμούς. Απαιτείται ο κωδικός: χωρίς αυτόν κανένας στο δίκτυο δεν μπορεί να διαβάσει ή να αλλάξει οτιδήποτε και οι κωδικοί πρόσβασης δεν εμφανίζονται ποτέ.\n\nΡυθμίσεις > Η ασφάλεια διεπαφής Ιστού επιλέγει τον τύπο κωδικού: Ο απλός είναι ένας σύντομος 6ψήφιος κωδικός, που πληκτρολογείται εύκολα με το χέρι (ο πίνακας εμφανίζει στη συνέχεια την πλήρη διεύθυνση προς πληκτρολόγηση). Το Strong είναι ένα μακρύ διακριτικό, πιο ασφαλές αλλά πολύ μεγάλο για να πληκτρολογήσετε, γι' αυτό χρησιμοποιήστε το QR. Η σελίδα δείχνει επίσης πόσοι λογαριασμοί υπάρχουν και την κατάσταση του καθενός (από τον τελευταίο έλεγχο στην οθόνη Διακομιστές)."
 
 msgid "Manually only (YELLOW)"
 msgstr "Μόνο χειροκίνητα (ΚΙΤΡΙΝΟ)"
@@ -943,8 +946,8 @@ msgstr "Εκτός"
 msgid "Saving to: %s"
 msgstr "Αποθήκευση σε: %s"
 
-msgid "Scan the QR, or type this address in the browser, to add, edit or activate accounts."
-msgstr "Σαρώστε το QR ή πληκτρολογήστε αυτήν τη διεύθυνση στο πρόγραμμα περιήγησης, για να προσθέσετε, να επεξεργαστείτε ή να ενεργοποιήσετε λογαριασμούς."
+msgid "Scan the QR with your phone to open the page. The code is too long to type by hand; for a short 6-digit code, set the web interface security to Simple."
+msgstr "Σαρώστε το QR με το τηλέφωνό σας για να ανοίξετε τη σελίδα. Ο κωδικός είναι πολύ μεγάλος για να πληκτρολογήσετε με το χέρι. για έναν σύντομο 6ψήφιο κωδικό, ορίστε την ασφάλεια διεπαφής web σε Simple."
 
 msgid "Schedule"
 msgstr "Πρόγραμμα"
@@ -966,6 +969,9 @@ msgstr "Ερευνητικός"
 
 msgid "Season %d"
 msgstr "Σεζόν %d"
+
+msgid "Security code too long to type."
+msgstr "Ο κωδικός ασφαλείας είναι πολύ μεγάλος για να πληκτρολογήσετε."
 
 msgid "Series order"
 msgstr "Παραγγελία σειράς"
@@ -1003,8 +1009,8 @@ msgstr "Μη προσβάσιμος διακομιστής: %s"
 msgid "Servers"
 msgstr "Διακομιστές"
 
-msgid "Servers block accounts that make too many requests or use more connections than allowed.\n\nXC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n\nWith a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
-msgstr "Οι διακομιστές μπλοκάρουν λογαριασμούς που κάνουν πάρα πολλά αιτήματα ή χρησιμοποιούν περισσότερες συνδέσεις από τις επιτρεπόμενες.\n\nXC Το Diamond ρωτά ένα πράγμα κάθε φορά ανά διακομιστή, κρατά τις απαντήσεις για λίγο και σταματά για δύο λεπτά όταν ο διακομιστής λέει \"πάρα πολλά αιτήματα\".\n\nΜε έναν λογαριασμό μίας σύνδεσης: η παρακολούθηση διακόπτει την εκτέλεση της τηλεόρασης ενώ η τηλεόραση προγραμματίζει να κλείνει το πρόγραμμα αναπαραγωγής. του ίδιου διακομιστή."
+msgid "Servers block accounts that make too many requests or use more connections than allowed.\n\nXC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n\nSettings > Network speed sets the pause between requests: Safe is gentle (recommended), Fast and Turbo load the lists quicker but a strict server may answer “too many requests” more often.\n\nWith a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
+msgstr "Οι διακομιστές μπλοκάρουν λογαριασμούς που κάνουν πάρα πολλά αιτήματα ή χρησιμοποιούν περισσότερες συνδέσεις από τις επιτρεπόμενες.\n\nXC Το Diamond ρωτά ένα πράγμα κάθε φορά ανά διακομιστή, κρατά τις απαντήσεις για λίγο και σταματά για δύο λεπτά όταν ο διακομιστής λέει \"πάρα πολλά αιτήματα\".\n\nΡυθμίσεις > Ταχύτητα δικτύου ορίζει την παύση μεταξύ αιτημάτων: Ασφαλής και γρήγορη φόρτωση λίστας: ένας αυστηρός διακομιστής μπορεί να απαντά σε \"πάρα πολλά αιτήματα\" πιο συχνά.\n\nΜε έναν λογαριασμό μίας σύνδεσης: η παρακολούθηση διακόπτει την τρέχουσα λήψη (ξεκινά ξανά όταν κλείσετε τη συσκευή αναπαραγωγής) και οι προγραμματισμένες λήψεις περιμένουν ενώ η τηλεόραση εμφανίζει ένα κανάλι του ίδιου διακομιστή."
 
 msgid "Settings"
 msgstr "Ρυθμίσεις"
@@ -1197,6 +1203,9 @@ msgstr "Turbo (κίνδυνος απαγόρευσης)"
 
 msgid "TV series"
 msgstr "Τηλεοπτική σειρά"
+
+msgid "Type the full address above in the browser, or scan the QR, to add, edit or activate accounts."
+msgstr "Πληκτρολογήστε την πλήρη διεύθυνση παραπάνω στο πρόγραμμα περιήγησης ή σαρώστε το QR, για να προσθέσετε, να επεξεργαστείτε ή να ενεργοποιήσετε λογαριασμούς."
 
 msgid "unexpected package size"
 msgstr "απροσδόκητο μέγεθος συσκευασίας"

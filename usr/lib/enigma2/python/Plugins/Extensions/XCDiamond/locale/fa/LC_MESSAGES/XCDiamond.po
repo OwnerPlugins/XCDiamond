@@ -353,9 +353,11 @@ msgstr "بازیگران"
 msgid "Cast:"
 msgstr "بازیگران:"
 
-#, fuzzy
 msgid "Catch-up"
-msgstr "سس کچاپ"
+msgstr "جبران"
+
+msgid "Catch-up and EPG now work on portals too"
+msgstr ""
 
 msgid "Catchup"
 msgstr "سس کچاپ"
@@ -406,6 +408,9 @@ msgstr "حداقل یک دسته را انتخاب کنید (OK)."
 
 msgid "Choose categories to show..."
 msgstr "انتخاب دسته برای نمایش..."
+
+msgid "Choose which categories to show: select all / none, then save"
+msgstr ""
 
 msgid "Completed"
 msgstr "تکمیل شد"
@@ -572,6 +577,9 @@ msgstr "فایل ها"
 msgid "First enable parental control and choose a PIN in Settings."
 msgstr "ابتدا کنترل والدین را فعال کنید و یک پین را در تنظیمات انتخاب کنید."
 
+msgid "Fixes: posters, QR code and portal playback; debug off by default"
+msgstr ""
+
 msgid "Folder of playlist.txt"
 msgstr "پوشه playlist.txt"
 
@@ -735,7 +743,6 @@ msgstr "جایی که هست را رها کن"
 msgid "Leave where it is (if you move it by hand)"
 msgstr "جایی را که هست رها کنید (اگر آن را با دست حرکت دهید)"
 
-#, fuzzy
 msgid ""
 "Left: categories. Right: titles. Stopping half a second on a category opens it.\n"
 "\n"
@@ -748,16 +755,16 @@ msgid ""
 "\n"
 "♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
 msgstr ""
-"سمت چپ: دسته ها. سمت راست: عناوین توقف نیم ثانیه روی یک دسته، آن را باز می کند.\n"
+"سمت چپ: دسته ها. سمت راست: عناوین توقف نیم ثانیه روی یک دسته، آن را باز می‌کند.\n"
 "\n"
-"خوب: جزئیات (کانال ها: پخش) سبز: پخش\n"
+"OK: جزئیات (کانال‌ها: پخش) سبز: play\n"
 "زرد: جستجو در این دسته TEXT: جستجو در همه جا\n"
-"BLUE: اضافه کردن / حذف از موارد دلخواه\n"
-"MENU: فهرست را مرتب کنید، یک دسته را با پین محافظت کنید، یک کانال را دریافت کنید، یک فیلم را به دانلودها اضافه کنید، از ادامه تماشا حذف کنید\n"
-"CH+ / CH-: صفحه به بالا / پایین\n"
-"7 / 8 / 9: زمان EPG یک ساعت به عقب / خودکار / یک ساعت به جلو (کانال)\n"
+"BLUE: افزودن به / حذف از موارد دلخواه\n"
+"MENU: انتخاب کنید کدام دسته‌ها نمایش داده شوند (آنها را علامت بزنید، با همه / هیچ کدام، یک دسته را با فهرست اضافه کنید، یک دسته را با فهرست اضافه کنید، یک دسته را اضافه کنید. دانلودها را از ادامه تماشا حذف کنید\n"
+"CH+ / CH-: صفحه بالا / پایین \n"
+"7 / 8 / 9: زمان EPG یک ساعت به عقب / خودکار / یک ساعت به جلو (کانال ها)\n"
 "\n"
-"♥ موارد دلخواه و ▶ ادامه تماشا در بالای دسته بندی ها قرار دارند. ▶ 43٪ در عنوان به این معنی است که شما در آنجا توقف کرده اید."
+"♥ موارد دلخواه و ▶ ادامه تماشا در بالای دسته ها قرار دارند. ▶ 43٪ در عنوان به این معنی است که شما در آنجا توقف کرده اید."
 
 msgid "License server unreachable"
 msgstr "سرور مجوز قابل دسترسی نیست"
@@ -815,7 +822,6 @@ msgstr "فیلم ها"
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr "حساب‌ها را از طریق تلفن یا رایانه در همان شبکه مدیریت کنید (صفحه اصلی > سرورها QR را نشان می‌دهد). اگر از آن استفاده نمی کنید آن را خاموش کنید."
 
-#, fuzzy
 msgid ""
 "Manage your accounts from a browser on the same network, without the remote.\n"
 "\n"
@@ -828,14 +834,16 @@ msgid ""
 "\n"
 "Settings > Web interface security chooses the code type: Simple is a short 6-digit code, easy to type by hand (the panel then shows the full address to type); Strong is a long token, safer but too long to type, so use the QR. The page also shows how many accounts there are and the state of each (from the last check on the Servers screen)."
 msgstr ""
-"حساب های خود را از یک مرورگر در همان شبکه، بدون کنترل از راه دور مدیریت کنید.\n"
+"حساب‌های خود را از یک مرورگر در همان شبکه، بدون کنترل از راه دور مدیریت کنید.\n"
 "\n"
-"صفحه اصلی > سرورها را باز کنید: پانل سمت راست آدرس و یک کد 8 کاراکتری را با یک QR نشان می دهد.\n"
+"باز کردن صفحه اصلی > سرورها: پانل سمت راست آدرس و یک کد 8 نویسه‌ای را با یک QR.\n"
 "\n"
-"در تلفن: QR را با دوربین اسکن کنید.\n"
-"با دست: در مرورگر IP:8765/?t=CODE را تایپ کنید (به عنوان مثال 192.168.1.50:8765/?t=a1b2c3d4).\n"
+"در تلفن نشان می‌دهد: QR را با دوربین اسکن کنید.\n"
+"با دست: در مرورگر تایپ کنید IP: نمونه:876DE5 192.168.1.50:8765/?t=a1b2c3d4).\n"
 "\n"
-"از آنجا می توانید حساب ها را اضافه، ویرایش، حذف و فعال کنید. کد مورد نیاز است: بدون آن هیچ کس در شبکه نمی تواند چیزی را بخواند یا تغییر دهد و رمزهای عبور هرگز نشان داده نمی شوند."
+"از آنجا می‌توانید حساب‌ها را اضافه، ویرایش، حذف و فعال کنید. کد مورد نیاز است: بدون آن هیچ‌کس در شبکه نمی‌تواند چیزی را بخواند یا تغییر دهد، و گذرواژه‌ها هرگز نشان داده نمی‌شوند.\n"
+"\n"
+"Settings > امنیت رابط وب نوع کد را انتخاب می‌کند: Simple یک کد کوتاه 6 رقمی است که به راحتی با دست تایپ می‌شود (سپس پانل آدرس کامل را برای تایپ نشان می‌دهد). Strong نشانه طولانی‌تری است، امن‌تر اما برای تایپ طولانی‌تر است، بنابراین از QR استفاده کنید. این صفحه همچنین تعداد حساب‌ها و وضعیت هر کدام را نشان می‌دهد (از آخرین بررسی در صفحه سرورها)."
 
 msgid "Manually only (YELLOW)"
 msgstr "فقط دستی (زرد)"
@@ -872,6 +880,9 @@ msgstr "نام: شکست خط مجاز نیست"
 
 msgid "Network speed"
 msgstr "سرعت شبکه"
+
+msgid "Network speed option (safe / fast / turbo) to tune list loading"
+msgstr ""
 
 msgid "New search..."
 msgstr "جستجوی جدید..."
@@ -1097,6 +1108,9 @@ msgstr "مدل گیرنده"
 msgid "Recently added"
 msgstr "اخیرا اضافه شده است"
 
+msgid "Recover or cancel a box registration without the author"
+msgstr ""
+
 msgid "Recover this box"
 msgstr "این جعبه را بازیابی کنید"
 
@@ -1191,7 +1205,7 @@ msgid "Saving to: %s"
 msgstr "ذخیره در: %s"
 
 msgid "Scan the QR with your phone to open the page. The code is too long to type by hand; for a short 6-digit code, set the web interface security to Simple."
-msgstr ""
+msgstr "QR را با تلفن خود اسکن کنید تا صفحه باز شود. کد برای تایپ دستی خیلی طولانی است. برای یک کد کوتاه 6 رقمی، امنیت رابط وب را روی Simple تنظیم کنید."
 
 msgid "Schedule"
 msgstr "برنامه ریزی کنید"
@@ -1218,7 +1232,7 @@ msgid "Season %d"
 msgstr "فصل %d"
 
 msgid "Security code too long to type."
-msgstr ""
+msgstr "کد امنیتی برای تایپ خیلی طولانی است."
 
 msgid "Series hidden inside movie lists are grouped by season"
 msgstr ""
@@ -1259,7 +1273,6 @@ msgstr "سرور غیرقابل دسترسی: %s"
 msgid "Servers"
 msgstr "سرورها"
 
-#, fuzzy
 msgid ""
 "Servers block accounts that make too many requests or use more connections than allowed.\n"
 "\n"
@@ -1269,9 +1282,11 @@ msgid ""
 "\n"
 "With a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
 msgstr ""
-"سرورها حساب هایی را مسدود می کنند که درخواست های زیادی دارند یا از اتصالات بیش از حد مجاز استفاده می کنند.\n"
+"سرورها حساب‌هایی را که درخواست‌های بیش از حد مجاز می‌دهند یا از اتصالات بیشتری استفاده می‌کنند مسدود می‌کنند.\n"
 "\n"
 "XC Diamond هر بار یک چیز را از هر سرور می‌پرسد، پاسخ‌ها را برای مدتی نگه می‌دارد، و زمانی که سرور می‌گوید «درخواست‌های زیادی» به مدت دو دقیقه متوقف می‌شود.\n"
+"\n"
+"Settings > Network speed، توقف بین درخواست‌ها را تنظیم می‌کند (Safe و Recommended list F. یک سرور سختگیر ممکن است اغلب به \"تعداد زیادی درخواست\" پاسخ دهد.\n"
 "\n"
 "با یک حساب یک اتصال: تماشای دانلود در حال اجرا را متوقف می کند (وقتی پخش کننده را می بندید دوباره شروع می شود)، و دانلودهای برنامه ریزی شده منتظر می مانند تا تلویزیون کانالی از همان سرور را نشان دهد."
 
@@ -1304,6 +1319,9 @@ msgstr "مرتب کردن لیست ..."
 
 msgid "Specials"
 msgstr "ویژه"
+
+msgid "Stalker / MAG portal support: live, movies and series"
+msgstr ""
 
 msgid "Starts %s"
 msgstr "%s را شروع می کند"
@@ -1513,9 +1531,8 @@ msgstr ""
 msgid "Turbo (risk of ban)"
 msgstr "توربو (خطر ممنوعیت)"
 
-#, fuzzy
 msgid "Type the full address above in the browser, or scan the QR, to add, edit or activate accounts."
-msgstr "برای افزودن، ویرایش یا فعال کردن حساب‌ها، QR را اسکن کنید یا این آدرس را در مرورگر تایپ کنید."
+msgstr "آدرس کامل بالا را در مرورگر تایپ کنید، یا QR را اسکن کنید تا حساب‌ها را اضافه، ویرایش یا فعال کنید."
 
 msgid "Unexpected reply"
 msgstr "پاسخ غیر منتظره"
@@ -1600,6 +1617,9 @@ msgstr "امنیت رابط وب"
 
 msgid "Web interface switched off (Settings)."
 msgstr "رابط وب خاموش شد (تنظیمات)."
+
+msgid "Web interface: server count and status, plus a security choice (6-digit code or long token)"
+msgstr ""
 
 msgid "Wed"
 msgstr ""

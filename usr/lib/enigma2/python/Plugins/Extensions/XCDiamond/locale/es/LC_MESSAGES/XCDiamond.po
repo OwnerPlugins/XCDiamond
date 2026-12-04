@@ -353,9 +353,11 @@ msgstr "Elenco"
 msgid "Cast:"
 msgstr "Elenco:"
 
-#, fuzzy
 msgid "Catch-up"
-msgstr "Ketchup"
+msgstr "Ponerse al día"
+
+msgid "Catch-up and EPG now work on portals too"
+msgstr ""
 
 msgid "Catchup"
 msgstr "Ketchup"
@@ -406,6 +408,9 @@ msgstr "Elija al menos una categoría (Aceptar)."
 
 msgid "Choose categories to show..."
 msgstr "Elija categorías para mostrar..."
+
+msgid "Choose which categories to show: select all / none, then save"
+msgstr ""
 
 msgid "Completed"
 msgstr "Terminado"
@@ -572,6 +577,9 @@ msgstr "Archivos"
 msgid "First enable parental control and choose a PIN in Settings."
 msgstr "Primero habilite el control parental y elija un PIN en Configuración."
 
+msgid "Fixes: posters, QR code and portal playback; debug off by default"
+msgstr ""
+
 msgid "Folder of playlist.txt"
 msgstr "Carpeta de lista de reproducción.txt"
 
@@ -735,7 +743,6 @@ msgstr "Deja donde esta"
 msgid "Leave where it is (if you move it by hand)"
 msgstr "Déjalo donde está (si lo mueves con la mano)"
 
-#, fuzzy
 msgid ""
 "Left: categories. Right: titles. Stopping half a second on a category opens it.\n"
 "\n"
@@ -748,14 +755,14 @@ msgid ""
 "\n"
 "♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
 msgstr ""
-"Izquierda: categorías. Derecha: títulos. Detenerse medio segundo en una categoría la abre.\n"
+"Izquierda: categorías. Derecha: títulos. Al detenerse medio segundo en una categoría, se abre.\n"
 "\n"
 "OK: detalles (canales: reproducir) VERDE: reproducir\n"
-"AMARILLO: busca en esta categoría TEXTO: busca en todas partes\n"
-"AZUL: agregar/eliminar de favoritos\n"
-"MENÚ: ordenar la lista, proteger una categoría con el PIN, ponerse al día de un canal, agregar una película a las descargas, eliminar de Continuar viendo\n"
+"YELLOW: buscar en esta categoría TEXTO: buscar en todas partes\n"
+"BLUE: agregar o eliminar de favoritos\n"
+"MENU: elegir qué categorías mostrar (márquelas, con todas/ninguna), ordenar la lista, proteger una categoría con el PIN, ponerse al día de un canal, agregar una película a las descargas, eliminar de Continuar viendo\n"
 "CH+ / CH-: página arriba / abajo\n"
-"7 / 8 / 9: Hora EPG una hora atrás / automática / una hora adelante (canales)\n"
+"7 / 8 / 9: tiempo EPG una hora atrás / automático / una hora adelante (canales)\n"
 "\n"
 "♥ Favoritos y ▶ Continuar viendo están en la parte superior de las categorías. ▶ 43% en un título significa que te detuviste ahí."
 
@@ -815,7 +822,6 @@ msgstr "CINE"
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr "Administre las cuentas desde un teléfono o computadora en la misma red (Inicio > Servidores muestra el QR). Apágalo si no lo utilizas."
 
-#, fuzzy
 msgid ""
 "Manage your accounts from a browser on the same network, without the remote.\n"
 "\n"
@@ -830,12 +836,14 @@ msgid ""
 msgstr ""
 "Gestiona tus cuentas desde un navegador en la misma red, sin el mando.\n"
 "\n"
-"Abrir Inicio > Servidores: el panel de la derecha muestra la dirección y un código de 8 caracteres, con un QR.\n"
+"Abre Inicio > Servidores: el panel de la derecha muestra la dirección y un código de 8 caracteres, con un QR.\n"
 "\n"
 "En el teléfono: escanea el QR con la cámara.\n"
-"A mano: en el navegador escriba IP:8765/?t=CODE (por ejemplo 192.168.1.50:8765/?t=a1b2c3d4).\n"
+"A mano: en el navegador escribe IP:8765/?t=CODE (por ejemplo 192.168.1.50:8765/?t=a1b2c3d4).\n"
 "\n"
-"Desde allí puedes agregar, editar, eliminar y activar cuentas. El código es obligatorio: sin él, nadie en la red puede leer ni cambiar nada, y las contraseñas nunca se muestran."
+"Desde allí puedes agregar, editar, eliminar y activar cuentas. El código es obligatorio: sin él, nadie en la red puede leer ni cambiar nada, y las contraseñas nunca se muestran.\n"
+"\n"
+"Configuración > Seguridad de la interfaz web elige el tipo de código: Simple es un código corto de 6 dígitos, fácil de escribir a mano (el panel luego muestra la dirección completa para escribir); Fuerte es un token largo, más seguro pero demasiado largo para escribirlo, así que use el QR. La página también muestra cuántas cuentas hay y el estado de cada una (desde la última verificación en la pantalla Servidores)."
 
 msgid "Manually only (YELLOW)"
 msgstr "Sólo manualmente (AMARILLO)"
@@ -872,6 +880,9 @@ msgstr "Nombre: no se permiten saltos de línea"
 
 msgid "Network speed"
 msgstr "Velocidad de la red"
+
+msgid "Network speed option (safe / fast / turbo) to tune list loading"
+msgstr ""
 
 msgid "New search..."
 msgstr "Nueva búsqueda..."
@@ -1097,6 +1108,9 @@ msgstr "Modelo de receptor"
 msgid "Recently added"
 msgstr "Agregado recientemente"
 
+msgid "Recover or cancel a box registration without the author"
+msgstr ""
+
 msgid "Recover this box"
 msgstr "Recuperar esta caja"
 
@@ -1191,7 +1205,7 @@ msgid "Saving to: %s"
 msgstr "Guardando en: %s"
 
 msgid "Scan the QR with your phone to open the page. The code is too long to type by hand; for a short 6-digit code, set the web interface security to Simple."
-msgstr ""
+msgstr "Escanea el QR con tu teléfono para abrir la página. El código es demasiado largo para escribirlo a mano; para obtener un código corto de 6 dígitos, configure la seguridad de la interfaz web en Simple."
 
 msgid "Schedule"
 msgstr "Cronograma"
@@ -1218,7 +1232,7 @@ msgid "Season %d"
 msgstr "Temporada %d"
 
 msgid "Security code too long to type."
-msgstr ""
+msgstr "El código de seguridad es demasiado largo para escribirlo."
 
 msgid "Series hidden inside movie lists are grouped by season"
 msgstr ""
@@ -1259,7 +1273,6 @@ msgstr "Servidor inalcanzable: %s"
 msgid "Servers"
 msgstr "Servidores"
 
-#, fuzzy
 msgid ""
 "Servers block accounts that make too many requests or use more connections than allowed.\n"
 "\n"
@@ -1269,9 +1282,11 @@ msgid ""
 "\n"
 "With a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
 msgstr ""
-"Los servidores bloquean cuentas que realizan demasiadas solicitudes o utilizan más conexiones de las permitidas.\n"
+"Los servidores bloquean las cuentas que realizan demasiadas solicitudes o usan más conexiones de las permitidas.\n"
 "\n"
-"XC Diamond pregunta una cosa a la vez por servidor, guarda las respuestas por un tiempo y se detiene durante dos minutos cuando el servidor dice \"demasiadas solicitudes\".\n"
+"XC Diamond pregunta una cosa a la vez por servidor, guarda las respuestas por un tiempo y se detiene durante dos minutos cuando el servidor dice \"demasiadas solicitudes\". \n"
+"\n"
+"Configuración > La velocidad de la red establece la pausa entre solicitudes: Seguro es suave (recomendado), Rápido y Turbo cargan las listas más rápido, pero un servidor estricto puede responder a \"demasiadas solicitudes\" más a menudo.\n"
 "\n"
 "Con una cuenta de una sola conexión: mirar pausa la descarga en ejecución (se reinicia cuando cierras el reproductor) y las descargas programadas esperan mientras el televisor muestra un canal del mismo servidor."
 
@@ -1304,6 +1319,9 @@ msgstr "Ordenar la lista..."
 
 msgid "Specials"
 msgstr "Especiales"
+
+msgid "Stalker / MAG portal support: live, movies and series"
+msgstr ""
 
 msgid "Starts %s"
 msgstr "Inicia %s"
@@ -1513,9 +1531,8 @@ msgstr ""
 msgid "Turbo (risk of ban)"
 msgstr "Turbo (riesgo de prohibición)"
 
-#, fuzzy
 msgid "Type the full address above in the browser, or scan the QR, to add, edit or activate accounts."
-msgstr "Escanee el QR, o escriba esta dirección en el navegador, para agregar, editar o activar cuentas."
+msgstr "Escriba la dirección completa arriba en el navegador, o escanee el QR para agregar, editar o activar cuentas."
 
 msgid "Unexpected reply"
 msgstr "Respuesta inesperada"
@@ -1600,6 +1617,9 @@ msgstr "Seguridad de la interfaz web"
 
 msgid "Web interface switched off (Settings)."
 msgstr "Interfaz web apagada (Configuración)."
+
+msgid "Web interface: server count and status, plus a security choice (6-digit code or long token)"
+msgstr ""
 
 msgid "Wed"
 msgstr ""
