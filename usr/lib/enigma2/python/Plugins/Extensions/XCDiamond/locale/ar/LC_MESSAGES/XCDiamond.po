@@ -353,6 +353,10 @@ msgstr "يقذف"
 msgid "Cast:"
 msgstr "يقذف:"
 
+#, fuzzy
+msgid "Catch-up"
+msgstr "كاتشب"
+
 msgid "Catchup"
 msgstr "كاتشب"
 
@@ -731,13 +735,14 @@ msgstr "اترك حيث هو"
 msgid "Leave where it is (if you move it by hand)"
 msgstr "اترك مكانه (إذا قمت بتحريكه باليد)"
 
+#, fuzzy
 msgid ""
 "Left: categories. Right: titles. Stopping half a second on a category opens it.\n"
 "\n"
 "OK: details (channels: play)   GREEN: play\n"
 "YELLOW: search in this category   TEXT: search everywhere\n"
 "BLUE: add to / remove from favorites\n"
-"MENU: sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\n"
+"MENU: choose which categories to show (tick them, with all / none), sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\n"
 "CH+ / CH-: page up / down\n"
 "7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n"
 "\n"
@@ -810,6 +815,7 @@ msgstr "أفلام"
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr "إدارة الحسابات من هاتف أو كمبيوتر على نفس الشبكة (الصفحة الرئيسية > الخوادم تعرض QR). Switch it off if you do not use it."
 
+#, fuzzy
 msgid ""
 "Manage your accounts from a browser on the same network, without the remote.\n"
 "\n"
@@ -818,7 +824,9 @@ msgid ""
 "On the phone: scan the QR with the camera.\n"
 "By hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n"
 "\n"
-"From there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown."
+"From there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown.\n"
+"\n"
+"Settings > Web interface security chooses the code type: Simple is a short 6-digit code, easy to type by hand (the panel then shows the full address to type); Strong is a long token, safer but too long to type, so use the QR. The page also shows how many accounts there are and the state of each (from the last check on the Servers screen)."
 msgstr ""
 "إدارة حساباتك من متصفح على نفس الشبكة، دون جهاز التحكم عن بعد.\n"
 "\n"
@@ -1182,8 +1190,8 @@ msgstr "يحفظ"
 msgid "Saving to: %s"
 msgstr "الحفظ في: %s"
 
-msgid "Scan the QR, or type this address in the browser, to add, edit or activate accounts."
-msgstr "قم بمسح رمز الاستجابة السريعة ضوئيًا، أو اكتب هذا العنوان في المتصفح، لإضافة الحسابات أو تعديلها أو تنشيطها."
+msgid "Scan the QR with your phone to open the page. The code is too long to type by hand; for a short 6-digit code, set the web interface security to Simple."
+msgstr ""
 
 msgid "Schedule"
 msgstr "جدول"
@@ -1208,6 +1216,9 @@ msgstr "البحث"
 
 msgid "Season %d"
 msgstr "الموسم %d"
+
+msgid "Security code too long to type."
+msgstr ""
 
 msgid "Series hidden inside movie lists are grouped by season"
 msgstr ""
@@ -1248,10 +1259,13 @@ msgstr "الخادم غير قابل للوصول: %s"
 msgid "Servers"
 msgstr "الخوادم"
 
+#, fuzzy
 msgid ""
 "Servers block accounts that make too many requests or use more connections than allowed.\n"
 "\n"
 "XC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n"
+"\n"
+"Settings > Network speed sets the pause between requests: Safe is gentle (recommended), Fast and Turbo load the lists quicker but a strict server may answer “too many requests” more often.\n"
 "\n"
 "With a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
 msgstr ""
@@ -1498,6 +1512,10 @@ msgstr ""
 
 msgid "Turbo (risk of ban)"
 msgstr "توربو (خطر الحظر)"
+
+#, fuzzy
+msgid "Type the full address above in the browser, or scan the QR, to add, edit or activate accounts."
+msgstr "قم بمسح رمز الاستجابة السريعة ضوئيًا، أو اكتب هذا العنوان في المتصفح، لإضافة الحسابات أو تعديلها أو تنشيطها."
 
 msgid "Unexpected reply"
 msgstr "رد غير متوقع"
