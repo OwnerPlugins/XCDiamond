@@ -230,24 +230,9 @@ class MovieScreen(_InfoScreen):
         run_async(self._fetch, callback=self._show, errback=self._error)
 
     def _fetch(self):
+        from .metadata import movie_info
         it = self.item
-        xt = {}
-        try:
-            xt = core.client().vod_info(it["id"])
-        except Exception:
-            pass
-        xt.setdefault("icon", it.get("icon"))
-        tm = {}
-        if core.tmdb().enabled:
-            try:
-                tm = core.tmdb().lookup(
-                    "movie",
-                    xt.get("name") or it["name"],
-                    xt.get("year") or it.get("year"),
-                    xt.get("tmdb") or it.get("tmdb"))
-            except Exception:
-                tm = {}
-        info = merge_info(xt, tm, it["name"])
+        xt, info = movie_info(core.client(), core.tmdb(), it)
         if xt.get("ext"):
             it["ext"] = xt["ext"]
         return info
@@ -410,15 +395,8 @@ class SeriesScreen(_InfoScreen):
                 "seasons": seasons_of(it)}
         else:
             xt = core.client().series_info(it["id"])
-        tm = {}
-        if core.tmdb().enabled:
-            try:
-                tm = core.tmdb().lookup("tv", xt.get("name") or it["name"], xt.get(
-                    "year") or it.get("year"), xt.get("tmdb") or it.get("tmdb"))
-            except Exception:
-                tm = {}
-        xt.setdefault("icon", it.get("icon"))
-        return xt, merge_info(xt, tm, it["name"])
+        from .metadata import series_info
+        return xt, series_info(core.tmdb(), it, xt)
 
     def _show(self, result):
         if not self.alive:

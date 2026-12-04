@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Network: HTTP requests, JSON, image downloads, background execution.
+"""Network: HTTP requests, JSON, image downloads, background execution, /tmp cache upkeep.
 No Enigma2 dependency except twisted (present on every image)."""
 
 import hashlib
@@ -7,6 +7,8 @@ import json
 import os
 import ssl
 import sys
+import threading
+import time
 
 PY3 = sys.version_info[0] >= 3
 
@@ -28,8 +30,19 @@ def urlencode(params):
     return _urlencode(list(items))
 
 
+def quote_part(text):
+    """One URL path segment (username, password...): '/', '#', '?', '&' and spaces are escaped."""
+    text = u"%s" % (text or u"")
+    if not PY3:
+        text = text.encode("utf-8")
+    return quote(text, safe="")
+
+
 USER_AGENT = "Mozilla/5.0 (Linux; Enigma2) XCDiamond/1.0"
 CACHE_DIR = "/tmp/xcdiamond"
+MAX_IMAGE_BYTES = 5 * 1024 * 1024        # a poster bigger than this is not a poster
+CACHE_MAX_BYTES = 40 * 1024 * 1024       # /tmp is RAM on most receivers
+CACHE_MAX_AGE = 7 * 86400
 
 __all__ = [
     "http_get",
@@ -37,60 +50,127 @@ __all__ = [
     "open_stream",
     "download",
     "run_async",
+    "on_main",
+    "prune_cache",
     "urlencode",
     "quote",
+    "quote_part",
     "CACHE_DIR"]
 
 
-def _ssl_context():
-    # Many receivers have old CA certificates: without this HTTPS fails.
+class TooLarge(IOError):
+    pass
+
+
+def _ssl_context(verify):
+    """verify=False: many receivers have old CA certificates and IPTV panels often use
+    self-signed certificates, so content requests do not check them.
+    verify=True: used for code and licence (updater, license_box), where checking is a must."""
     try:
-        ctx = ssl.create_default_context()
-        ctx.check_hostname = False
-        ctx.verify_mode = ssl.CERT_NONE
+        if verify:
+            ctx = ssl.create_default_context()
+            ctx.check_hostname = True
+            ctx.verify_mode = ssl.CERT_REQUIRED
+        else:
+            ctx = ssl.create_default_context()
+            ctx.check_hostname = False
+            ctx.verify_mode = ssl.CERT_NONE
         return ctx
     except Exception:
         return None
 
 
-_CTX = _ssl_context()
+_CTX = _ssl_context(False)
+_CTX_VERIFIED = None
 
 
-def http_get(url, timeout=15, headers=None):
-    """GET and return the response bytes. Raises on error."""
+def verified_context():
+    global _CTX_VERIFIED
+    if _CTX_VERIFIED is None:
+        _CTX_VERIFIED = _ssl_context(True)
+        if _CTX_VERIFIED is not None:
+            # Some images ship the CA bundle in a non-standard place
+            for bundle in ("/etc/ssl/certs/ca-certificates.crt", "/etc/pki/tls/certs/ca-bundle.crt",
+                           "/usr/lib/ssl/certs/ca-certificates.crt"):
+                if os.path.exists(bundle):
+                    try:
+                        _CTX_VERIFIED.load_verify_locations(bundle)
+                    except Exception:
+                        pass
+                    break
+    return _CTX_VERIFIED
+
+
+def has_ca_certificates():
+    """True when the receiver has a CA bundle, so HTTPS certificates can be checked."""
+    try:
+        paths = ssl.get_default_verify_paths()
+        if paths.cafile and os.path.exists(paths.cafile):
+            return True
+        if paths.capath and os.path.isdir(paths.capath) and os.listdir(paths.capath):
+            return True
+    except Exception:
+        pass
+    return any(os.path.exists(b) for b in ("/etc/ssl/certs/ca-certificates.crt",
+                                            "/etc/pki/tls/certs/ca-bundle.crt",
+                                            "/usr/lib/ssl/certs/ca-certificates.crt"))
+
+
+def _open(url, timeout, headers, data=None, verify=False):
     h = {"User-Agent": USER_AGENT, "Accept": "*/*"}
     if headers:
         h.update(headers)
-    req = Request(url, headers=h)
-    if _CTX is not None and url.startswith("https"):
+    req = Request(url, data=data, headers=h)
+    if url.startswith("https"):
+        ctx = verified_context() if verify else _CTX
+        if ctx is None:
+            if verify:
+                raise IOError("TLS not available on this receiver")
+            return urlopen(req, timeout=timeout)
         try:
-            resp = urlopen(req, timeout=timeout, context=_CTX)
-        except TypeError:
-            resp = urlopen(req, timeout=timeout)
-    else:
-        resp = urlopen(req, timeout=timeout)
+            return urlopen(req, timeout=timeout, context=ctx)
+        except TypeError:                     # very old Python 2.7 without context=
+            if verify:
+                raise IOError("this Python cannot verify HTTPS certificates")
+            return urlopen(req, timeout=timeout)
+    return urlopen(req, timeout=timeout)
+
+
+def http_get(url, timeout=15, headers=None, max_bytes=0, verify=False, data=None):
+    """GET (POST when data is given) and return the response bytes. Raises on error.
+    max_bytes: stop with TooLarge beyond that size (0 = no limit).
+    verify: check the HTTPS certificate (always for code and licences)."""
+    resp = _open(url, timeout, headers, data=data, verify=verify)
     try:
-        return resp.read()
+        if not max_bytes:
+            return resp.read()
+        try:
+            declared = int(resp.headers.get("Content-Length") or 0)
+        except (TypeError, ValueError, AttributeError):
+            declared = 0
+        if declared > max_bytes:
+            raise TooLarge("reply too large (%d bytes)" % declared)
+        chunks, size = [], 0
+        while True:
+            chunk = resp.read(64 * 1024)
+            if not chunk:
+                break
+            size += len(chunk)
+            if size > max_bytes:
+                raise TooLarge("reply too large (> %d bytes)" % max_bytes)
+            chunks.append(chunk)
+        return b"".join(chunks)
     finally:
         resp.close()
 
 
 def open_stream(url, timeout=60, headers=None):
     """Open an HTTP response to read in chunks (EPG guide, downloads). headers: e.g. Range."""
-    h = {"User-Agent": USER_AGENT, "Accept": "*/*"}
-    if headers:
-        h.update(headers)
-    req = Request(url, headers=h)
-    if _CTX is not None and url.startswith("https"):
-        try:
-            return urlopen(req, timeout=timeout, context=_CTX)
-        except TypeError:
-            pass
-    return urlopen(req, timeout=timeout)
+    return _open(url, timeout, headers)
 
 
-def get_json(url, timeout=15, headers=None):
-    data = http_get(url, timeout, headers)
+def get_json(url, timeout=15, headers=None, verify=False):
+    data = http_get(url, timeout, headers, verify=verify)
     if not data:
         return None
     if PY3 or isinstance(data, bytes):
@@ -136,33 +216,112 @@ def download(url, timeout=15):
     if os.path.exists(path) and os.path.getsize(path) > 0:
         return path
     try:
-        data = http_get(url, timeout)
+        data = http_get(url, timeout, max_bytes=MAX_IMAGE_BYTES)
         if not data or len(data) < 100:
             return ""
-        if image_kind(
-                data) is None:          # WebP, error pages...: the decoder would hang
-            print("[XCDiamond] unsupported image format: %s" % url)
+        if image_kind(data) is None:          # WebP, error pages...: the decoder would hang
             return ""
-        tmp = path + ".part"
+        tmp = "%s.%d.part" % (path, threading.current_thread().ident or 0)
         with open(tmp, "wb") as f:
             f.write(data)
         os.rename(tmp, path)
+        note_cached(len(data))
         return path
     except Exception:
         return ""
 
 
+# ------------------------------------------------------------------
+# /tmp/xcdiamond upkeep: posters and TMDB answers would otherwise fill the RAM
+# ------------------------------------------------------------------
+_prune_state = {"written": 0, "lock": threading.Lock()}
+
+
+def note_cached(nbytes):
+    """Count the bytes added to the cache; prune now and then (in the calling worker thread)."""
+    with _prune_state["lock"]:
+        _prune_state["written"] += nbytes
+        due = _prune_state["written"] > 4 * 1024 * 1024
+        if due:
+            _prune_state["written"] = 0
+    if due:
+        prune_cache()
+
+
+def prune_cache(max_bytes=CACHE_MAX_BYTES, max_age=CACHE_MAX_AGE, folders=("img", "tmdb")):
+    """Delete expired files, then the least recently used ones until the cache fits in max_bytes.
+    Returns (files removed, bytes kept)."""
+    now = time.time()
+    files, removed = [], 0
+    for sub in folders:
+        base = os.path.join(CACHE_DIR, sub)
+        try:
+            names = os.listdir(base)
+        except OSError:
+            continue
+        for name in names:
+            path = os.path.join(base, name)
+            try:
+                st = os.stat(path)
+            except OSError:
+                continue
+            last = max(st.st_mtime, st.st_atime)
+            if now - last > max_age or name.endswith(".part") and now - st.st_mtime > 600:
+                try:
+                    os.remove(path)
+                    removed += 1
+                except OSError:
+                    pass
+                continue
+            files.append((last, st.st_size, path))
+    total = sum(f[1] for f in files)
+    if total > max_bytes:
+        files.sort()                       # oldest first
+        for last, size, path in files:
+            if total <= max_bytes * 0.8:   # leave some room, so it does not run at every image
+                break
+            try:
+                os.remove(path)
+                total -= size
+                removed += 1
+            except OSError:
+                pass
+    return removed, total
+
+
+# ------------------------------------------------------------------
+# Threads
+# ------------------------------------------------------------------
+def on_main(func, *args):
+    """Run func(*args) in the Enigma2 GUI thread (the Enigma2 API is not thread safe).
+    Called from the GUI thread it runs at the next reactor turn; outside Enigma2 it runs now."""
+    try:
+        from twisted.internet import reactor
+        if getattr(reactor, "running", False):
+            reactor.callFromThread(func, *args)
+            return
+    except ImportError:
+        pass
+    func(*args)
+
+
+def _log_failure(failure):
+    try:
+        print("[XCDiamond] background task error: %s" % failure.getErrorMessage())
+    except Exception:
+        pass
+    return None
+
+
 def run_async(func, args=(), callback=None, errback=None):
     """Run func(*args) in a thread; callback/errback run in the GUI thread.
+    An exception raised by the callback is logged, it does not call errback as well.
     Outside Enigma2 (tests) everything runs immediately."""
     try:
         from twisted.internet import threads
-        d = threads.deferToThread(func, *args)
-        if callback:
-            d.addCallback(callback)
-        d.addErrback(lambda f: errback(f.value) if errback else None)
-        return d
     except ImportError:
+        threads = None
+    if threads is None:
         try:
             result = func(*args)
         except Exception as e:
@@ -172,3 +331,18 @@ def run_async(func, args=(), callback=None, errback=None):
         if callback:
             callback(result)
         return None
+    d = threads.deferToThread(func, *args)
+
+    def ok(result):
+        if callback:
+            callback(result)
+
+    def failed(failure):
+        if errback:
+            errback(failure.value)
+        else:
+            _log_failure(failure)
+
+    d.addCallbacks(ok, failed)
+    d.addErrback(_log_failure)             # errors of callback/errback themselves: logged only
+    return d

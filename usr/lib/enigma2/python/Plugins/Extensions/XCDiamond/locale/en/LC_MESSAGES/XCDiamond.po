@@ -63,6 +63,9 @@ msgstr "%d lists, %d items, %d channels with guide"
 msgid "%d min left"
 msgstr "%d min left"
 
+msgid "%d of %d shown"
+msgstr ""
+
 msgid "%d results"
 msgstr "%d results"
 
@@ -93,6 +96,9 @@ msgstr ""
 "%s\n"
 "\n"
 "Choose another server from the Servers menu."
+
+msgid "%s: spaces and line breaks are not allowed"
+msgstr ""
 
 msgid "(empty)"
 msgstr "(empty)"
@@ -126,6 +132,7 @@ msgstr ""
 "/etc/enigma2/userbouquet.xcd_*.tv  bouquets (one per account)\n"
 "/media/hdd/movie  downloads (can be changed)"
 
+#, fuzzy
 msgid ""
 "1. Add your server: Home > Servers > MENU > Add a server, or write it in the file /etc/enigma2/xc/playlist.txt (one per line).\n"
 "\n"
@@ -133,6 +140,11 @@ msgid ""
 "  http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n"
 "  http://server.com:8080 USER PASS\n"
 "  Name | http://server.com:8080 USER PASS\n"
+"\n"
+"Stalker / MAG portal (URL + MAC address):\n"
+"  http://portal.com:8080 00:1A:79:AA:BB:CC\n"
+"  Name | http://portal.com/c/ 00:1A:79:AA:BB:CC\n"
+"A line whose “user” is a MAC is read as a portal (see “Stalker / MAG portals”).\n"
 "\n"
 "The other .txt files of the folder are read too, e.g. xclink.txt of the old XC. The folder can be changed in Settings.\n"
 "\n"
@@ -307,11 +319,18 @@ msgstr "Box not recognized"
 msgid "Cancel"
 msgstr "Cancel"
 
+#, fuzzy
+msgid "Cancel registration"
+msgstr "Registration"
+
 msgid "Cannot load the details: %s"
 msgstr "Cannot load the details: %s"
 
 msgid "Cannot load the series: %s"
 msgstr "Cannot load the series: %s"
+
+msgid "Cannot play: %s"
+msgstr ""
 
 msgid "Cannot read the MAC address"
 msgstr "Cannot read the MAC address"
@@ -333,6 +352,10 @@ msgstr "Catchup (archive of %d days)"
 
 msgid "Catchup: %d days of archive (MENU)"
 msgstr "Catchup: %d days of archive (MENU)"
+
+#, fuzzy
+msgid "Categories to show"
+msgstr "%d categories chosen"
 
 msgid "Channels"
 msgstr "Channels"
@@ -368,6 +391,10 @@ msgstr "Checking..."
 
 msgid "Choose at least one category (OK)."
 msgstr "Choose at least one category (OK)."
+
+#, fuzzy
+msgid "Choose categories to show..."
+msgstr "Loading categories..."
 
 msgid "Completed"
 msgstr "Completed"
@@ -516,6 +543,9 @@ msgstr "Expires %s"
 msgid "FROM YOUR PHONE OR COMPUTER"
 msgstr "FROM YOUR PHONE OR COMPUTER"
 
+msgid "Fast"
+msgstr ""
+
 msgid "Favorite"
 msgstr "Favorite"
 
@@ -610,6 +640,9 @@ msgstr ""
 "OK on a channel: days and programmes. Bright programmes are in the archive and play with OK; dim ones are not recorded.\n"
 "\n"
 "From the channel list: MENU on a channel with archive."
+
+msgid "How fast the lists are fetched. Safe keeps the servers happy; Fast and Turbo are quicker but a strict server may answer 'too many requests' and pause for a while."
+msgstr ""
 
 msgid "INFO: details   1/3: ±1 min   4/6: ±5 min   7/9: ±10 min   EXIT: exit"
 msgstr "INFO: details   1/3: ±1 min   4/6: ±5 min   7/9: ±10 min   EXIT: exit"
@@ -763,6 +796,9 @@ msgstr "MENU: position and automatic update"
 msgid "MOVIES"
 msgstr "MOVIES"
 
+msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
+msgstr ""
+
 msgid ""
 "Manage your accounts from a browser on the same network, without the remote.\n"
 "\n"
@@ -813,6 +849,12 @@ msgstr "Movie order"
 msgid "Movies"
 msgstr "Movies"
 
+msgid "Name: line breaks are not allowed"
+msgstr ""
+
+msgid "Network speed"
+msgstr ""
+
 msgid "New search..."
 msgstr "New search..."
 
@@ -833,6 +875,10 @@ msgstr "Next:"
 
 msgid "No bouquet created."
 msgstr "No bouquet created."
+
+#, fuzzy
+msgid "No categories"
+msgstr "%d categories"
 
 msgid ""
 "No channel with catchup (archive) on this server.\n"
@@ -927,6 +973,9 @@ msgstr "OK: continue   MENU: remove from the list"
 
 msgid "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a server from %s"
 msgstr "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a server from %s"
+
+msgid "OK: tick / untick   YELLOW: all / none   GREEN: save   RED: cancel"
+msgstr ""
 
 msgid "Off"
 msgstr "Off"
@@ -1030,6 +1079,9 @@ msgstr "Receiver model"
 msgid "Recently added"
 msgstr "Recently added"
 
+msgid "Recover this box"
+msgstr ""
+
 msgid "Refresh"
 msgstr "Refresh"
 
@@ -1089,6 +1141,9 @@ msgstr "Remove from the list and delete the file"
 msgid "Remove the PIN protection"
 msgstr "Remove the PIN protection"
 
+msgid "Remove the registration of this box (MAC %s) from the server?"
+msgstr ""
+
 msgid "Remove the server %s from %s?"
 msgstr "Remove the server %s from %s?"
 
@@ -1103,6 +1158,9 @@ msgstr "Required field: %s"
 
 msgid "Resume from %s?"
 msgstr "Resume from %s?"
+
+msgid "Safe (recommended)"
+msgstr ""
 
 msgid "Sat"
 msgstr "Sat"
@@ -1207,6 +1265,12 @@ msgstr ""
 msgid "Signal lost: reconnecting..."
 msgstr "Signal lost: reconnecting..."
 
+msgid "Simple (6-digit code)"
+msgstr ""
+
+msgid "Simple = a short 6-digit code, easy to type in the browser (fine on your home network). Strong = a long token, harder to type but safer. Changing this makes a new code/QR."
+msgstr ""
+
 msgid "Sort by"
 msgstr "Sort by"
 
@@ -1233,6 +1297,9 @@ msgstr "Stopped"
 
 msgid "Stopped at %d min"
 msgstr "Stopped at %d min"
+
+msgid "Strong (long token)"
+msgstr ""
 
 msgid "Sun"
 msgstr "Sun"
@@ -1282,6 +1349,9 @@ msgstr "The first time it downloads the full server lists:"
 msgid "The key built into XC Diamond is already set. You can replace it with your own free key from themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
 msgstr "The key built into XC Diamond is already set. You can replace it with your own free key from themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
 
+msgid "The licence check failed: %s"
+msgstr ""
+
 msgid ""
 "The license server cannot be reached.\n"
 "Check the internet connection.\n"
@@ -1301,9 +1371,18 @@ msgstr ""
 "The license server sent an unexpected reply.\n"
 "\n"
 "GREEN: try again"
+
+msgid "The portal refused the handshake (check URL and MAC)"
+msgstr ""
+
+msgid "The portal refused the session (check URL and MAC)"
+msgstr ""
 
 msgid "The server asked to slow down: try again in %d seconds."
 msgstr "The server asked to slow down: try again in %d seconds."
+
+msgid "The server gave no address for this channel."
+msgstr ""
 
 msgid "The server has no archive for this channel."
 msgstr "The server has no archive for this channel."
@@ -1311,12 +1390,11 @@ msgstr "The server has no archive for this channel."
 msgid "The server is no longer in the file %s"
 msgstr "The server is no longer in the file %s"
 
+#, fuzzy
 msgid ""
 "This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n"
 "\n"
-"Ask the developer to reset the registration of the MAC:\n"
-"%s\n"
-"\n"
+"GREEN: recover this box (MAC %s) - a new key is issued and you keep your registration. If it stays blocked, contact:\n"
 "%s"
 msgstr ""
 "This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n"
@@ -1364,14 +1442,8 @@ msgid ""
 "Up/Down: choose a field   OK: write it\n"
 "GREEN: send the registration\n"
 "\n"
-"* = optional. The password is sent encrypted."
+"* = optional. The password is not sent in clear: only its fingerprint (SHA-256)."
 msgstr ""
-"To use XC Diamond this box must be registered once.\n"
-"\n"
-"Up/Down: choose a field   OK: write it\n"
-"GREEN: send the registration\n"
-"\n"
-"* = optional. The password is sent encrypted."
 
 msgid "Today"
 msgstr "Today"
@@ -1407,6 +1479,9 @@ msgstr "Try again"
 
 msgid "Tue"
 msgstr "Tue"
+
+msgid "Turbo (risk of ban)"
+msgstr ""
 
 msgid "Unexpected reply"
 msgstr "Unexpected reply"
@@ -1480,8 +1555,18 @@ msgstr "Waiting: the only connection of the account is in use (TV)"
 msgid "Web interface (phone/PC)"
 msgstr "Web interface (phone/PC)"
 
+msgid "Web interface for the accounts (port 8765)"
+msgstr ""
+
 msgid "Web interface not available."
 msgstr "Web interface not available."
+
+#, fuzzy
+msgid "Web interface security"
+msgstr "Web interface (phone/PC)"
+
+msgid "Web interface switched off (Settings)."
+msgstr ""
 
 msgid "Wed"
 msgstr "Wed"
@@ -1545,6 +1630,9 @@ msgstr "You have the latest version (%s)."
 msgid "active"
 msgstr "active"
 
+msgid "all %d shown"
+msgstr ""
+
 msgid "built-in key"
 msgstr "built-in key"
 
@@ -1578,6 +1666,9 @@ msgstr "every day at %s"
 msgid "in use"
 msgstr "in use"
 
+msgid "invalid file name"
+msgstr ""
+
 msgid "invalid package address"
 msgstr "invalid package address"
 
@@ -1605,17 +1696,29 @@ msgstr "off"
 msgid "on air"
 msgstr "on air"
 
+msgid "per-channel guide (from the portal)"
+msgstr ""
+
 msgid "server time %s"
 msgstr "server time %s"
 
 msgid "sha256 check failed: damaged or different package"
 msgstr "sha256 check failed: damaged or different package"
 
+msgid "the GitHub certificate cannot be checked on this receiver (install the package ca-certificates): %s"
+msgstr ""
+
 msgid "the package contains a misplaced file: %s"
 msgstr "the package contains a misplaced file: %s"
 
+msgid "the server gave no address for this video"
+msgstr ""
+
 msgid "the server has no full guide (using the per-channel one)"
 msgstr "the server has no full guide (using the per-channel one)"
+
+msgid "the update is not signed by the developer: not installed"
+msgstr ""
 
 msgid "today %s"
 msgstr "today %s"
@@ -1652,3 +1755,26 @@ msgstr "your key"
 
 msgid "“XC Diamond” and start the import."
 msgstr "“XC Diamond” and start the import."
+
+#, fuzzy
+#~ msgid "The license server cannot be reached."
+#~ msgstr "License server unreachable"
+
+#~ msgid ""
+#~ "To use XC Diamond this box must be registered once.\n"
+#~ "\n"
+#~ "Up/Down: choose a field   OK: write it\n"
+#~ "GREEN: send the registration\n"
+#~ "\n"
+#~ "* = optional. The password is sent encrypted."
+#~ msgstr ""
+#~ "To use XC Diamond this box must be registered once.\n"
+#~ "\n"
+#~ "Up/Down: choose a field   OK: write it\n"
+#~ "GREEN: send the registration\n"
+#~ "\n"
+#~ "* = optional. The password is sent encrypted."
+
+#, fuzzy
+#~ msgid "Register again"
+#~ msgstr "Registration"

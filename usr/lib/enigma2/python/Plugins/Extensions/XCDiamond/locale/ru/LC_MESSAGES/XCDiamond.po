@@ -1,1472 +1,1389 @@
-# XCDiamond translations
+# ru translations
 # Copyright (C) 2026 Lululla Team
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: enigma 2\n"
+"Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-11-28 11:57+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Russian <gnu@d07.ru>\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: ru <ekekaz@gmail.com>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
 msgid "%+d hour"
-msgstr ""
+msgstr "%+d час"
 
 msgid "%+d hours"
-msgstr ""
+msgstr "%+d часов"
 
 msgid "%d GB free"
-msgstr ""
+msgstr "%d ГБ бесплатно"
 
 msgid "%d categories"
-msgstr ""
+msgstr "%d категории"
 
 msgid "%d categories chosen"
-msgstr ""
+msgstr "Выбрано %d категорий"
 
 msgid "%d channel with archive"
-msgstr ""
+msgstr "%d канал с архивом"
 
 msgid "%d channels, downloaded %s"
-msgstr ""
+msgstr "%d каналов, скачано %s"
 
 msgid "%d chosen"
-msgstr ""
+msgstr "%d выбрано"
 
 msgid "%d day"
-msgstr ""
+msgstr "%d день"
 
 msgid "%d ep."
-msgstr ""
+msgstr "%d эпизод."
 
 msgid "%d episode"
-msgstr ""
+msgstr "%d эпизод"
 
-msgid ""
-"%d episodes added to the downloads.\n"
-"Open Home > Downloads to choose when."
-msgstr ""
+msgid "%d episodes added to the downloads.\nOpen Home > Downloads to choose when."
+msgstr "В список загрузок добавлено %d серий.\nОткройте «Домой» > «Загрузки», чтобы выбрать время."
 
 msgid "%d in the list"
-msgstr ""
+msgstr "%d в списке"
 
 msgid "%d lists, %d items, %d channels with guide"
-msgstr ""
+msgstr "%d списков, %d элементов, %d каналов с гидом"
 
 msgid "%d min left"
-msgstr ""
+msgstr "Осталось %d минута"
+
+msgid "%d of %d shown"
+msgstr "%d из %d показано"
 
 msgid "%d results"
-msgstr ""
+msgstr "%d результатов"
 
 msgid "%d seas. • %d ep."
-msgstr ""
+msgstr "%d морей. • %d эпизод."
 
 msgid "%d season"
-msgstr ""
+msgstr "%d сезон"
 
 msgid "%d servers   •   %d online"
-msgstr ""
+msgstr "%d серверов • %d в сети"
 
 msgid "%d servers   •   checking %d/%d"
-msgstr ""
+msgstr "%d серверов • проверка %d/%d"
 
 msgid "%d titles   •   %s  (MENU)"
-msgstr ""
+msgstr "%d заголовков • %s (МЕНЮ)"
 
-msgid ""
-"%s\n"
-"\n"
-"%s\n"
-"\n"
-"Choose another server from the Servers menu."
-msgstr ""
+msgid "%s\n\n%s\n\nChoose another server from the Servers menu."
+msgstr "%s\n\n%s\n\nВыберите другой сервер в меню «Серверы»."
+
+msgid "%s: spaces and line breaks are not allowed"
+msgstr "%s: пробелы и разрывы строк не допускаются."
 
 msgid "(empty)"
-msgstr ""
+msgstr "(пустой)"
 
 msgid "(one sub-bouquet for each category)"
-msgstr ""
+msgstr "(по одному подбукету на каждую категорию)"
 
 msgid "(set the TMDB key)"
-msgstr ""
+msgstr "(установите ключ TMDB)"
 
-msgid ""
-"/etc/enigma2/xc/\n"
-"  playlist.txt  servers (and the other .txt of the folder)\n"
-"  tmdb.txt  your TMDB key (optional)\n"
-"  favorites.json  resume.json  downloads.json\n"
-"  searches.json  protected.json  server_cache.json\n"
-"  webif.token  web interface code\n"
-"\n"
-"/etc/epgimport/xcd_*.xml  EPGImporter guide (one per account)\n"
-"/etc/enigma2/userbouquet.xcd_*.tv  bouquets (one per account)\n"
-"/media/hdd/movie  downloads (can be changed)"
-msgstr ""
+msgid "/etc/enigma2/xc/\n  playlist.txt  servers (and the other .txt of the folder)\n  tmdb.txt  your TMDB key (optional)\n  favorites.json  resume.json  downloads.json\n  searches.json  protected.json  server_cache.json\n  webif.token  web interface code\n\n/etc/epgimport/xcd_*.xml  EPGImporter guide (one per account)\n/etc/enigma2/userbouquet.xcd_*.tv  bouquets (one per account)\n/media/hdd/movie  downloads (can be changed)"
+msgstr "/etc/enigma2/xc/\n серверы playlist.txt (и другие файлы .txt папки)\n tmdb.txt ваш ключ TMDB (необязательно)\n избранное.json резюме.json загрузки.json\n поиск.json protected.json server_cache.json\n веб-интерфейс webif.token code\n\n/etc/epgimport/xcd_*.xml Руководство по импорту EPGI (по одному на каждую учетную запись)\n/etc/enigma2/userbouquet.xcd_*.tv букеты (по одному на каждую учетную запись)\n/media/hdd/Загрузки фильмов (можно изменить)"
 
-msgid ""
-"1. Add your server: Home > Servers > MENU > Add a server, or write it in the file /etc/enigma2/xc/playlist.txt (one per line).\n"
-"\n"
-"Accepted lines:\n"
-"  http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n"
-"  http://server.com:8080 USER PASS\n"
-"  Name | http://server.com:8080 USER PASS\n"
-"\n"
-"The other .txt files of the folder are read too, e.g. xclink.txt of the old XC. The folder can be changed in Settings.\n"
-"\n"
-"2. In Servers choose the server with OK.\n"
-"\n"
-"3. Movie and series details come from TMDB: a key is already included. You can use your own free key in Settings or in /etc/enigma2/xc/tmdb.txt."
-msgstr ""
+msgid "1. Add your server: Home > Servers > MENU > Add a server, or write it in the file /etc/enigma2/xc/playlist.txt (one per line).\n\nAccepted lines:\n  http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n  http://server.com:8080 USER PASS\n  Name | http://server.com:8080 USER PASS\n\nStalker / MAG portal (URL + MAC address):\n  http://portal.com:8080 00:1A:79:AA:BB:CC\n  Name | http://portal.com/c/ 00:1A:79:AA:BB:CC\nA line whose “user” is a MAC is read as a portal (see “Stalker / MAG portals”).\n\nThe other .txt files of the folder are read too, e.g. xclink.txt of the old XC. The folder can be changed in Settings.\n\n2. In Servers choose the server with OK.\n\n3. Movie and series details come from TMDB: a key is already included. You can use your own free key in Settings or in /etc/enigma2/xc/tmdb.txt."
+msgstr "1. Добавьте свой сервер: Главная > Серверы > МЕНЮ > Добавить сервер или запишите его в файле /etc/enigma2/xc/playlist.txt (по одной в каждой строке).\n\nПринимаемые строки:\n http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n http://server.com:8080 USER PASS\n Имя | http://server.com:8080 ПАРОЛЬ ПОЛЬЗОВАТЕЛЯ_5\nStalker/MAG портал (URL + MAC-адрес):\n http://portal.com:8080 00:1A:79:AA:BB:CC\n Имя | http://portal.com/c/ 00:1A:79:AA:BB:CC\nСтрока, «пользователем» которой является MAC, считывается как портал (см. «Порталы Сталкер/МАГ»).\n0\n1Другие файлы .txt папки также читаются, например. xclink.txt старого XC. Папку можно изменить в Settings.\n2\n32. В разделе Серверы выберите сервер с помощью OK.\n4\n53. Подробности о фильмах и сериалах взяты из TMDB: ключ уже включен. Вы можете использовать свой собственный бесплатный ключ в Настройках или в /etc/enigma2/xc/tmdb.txt."
 
 msgid "Access denied"
-msgstr ""
+msgstr "Доступ запрещен"
 
 msgid "Account"
-msgstr ""
+msgstr "Счет"
 
 msgid "Active"
-msgstr ""
+msgstr "Активный"
 
 msgid "Add a server"
-msgstr ""
+msgstr "Добавить сервер"
 
 msgid "Add the whole season %d to the downloads"
-msgstr ""
+msgstr "Добавить весь сезон %d в список загрузок"
 
 msgid "Add this episode to the downloads"
-msgstr ""
+msgstr "Добавьте этот выпуск в загрузки"
 
 msgid "Add to downloads"
-msgstr ""
+msgstr "Добавить в загрузки"
 
 msgid "Added to favorites"
-msgstr ""
+msgstr "Добавлено в избранное"
 
-msgid ""
-"Added to the downloads:\n"
-"%s\n"
-"\n"
-"Open Home > Downloads to choose when."
-msgstr ""
+msgid "Added to the downloads:\n%s\n\nOpen Home > Downloads to choose when."
+msgstr "Добавлено в загрузки: \n%s\n\nОткройте «Домой» > «Загрузки», чтобы выбрать время."
 
 msgid "Adult categories lock by themselves; others are protected from the list with MENU. The PIN is asked once per session."
-msgstr ""
+msgstr "Категории для взрослых блокируются сами по себе; другие защищены от списка с помощью МЕНЮ. PIN-код запрашивается один раз за сеанс."
 
 msgid "All"
-msgstr ""
+msgstr "Все"
 
 msgid "All / none"
-msgstr ""
+msgstr "Все/нет"
 
-msgid ""
-"All the servers of the playlist folder, checked in the background: Active, Banned, Disabled, Expired, Wrong credentials, Unreachable.\n"
-"\n"
-"OK/GREEN: use this server   YELLOW: check all again   BLUE: reload the files\n"
-"MENU: add, edit, rename, remove a server, playlist folder.\n"
-"\n"
-"On the right: address, code and QR to manage the accounts from a phone or computer (see “Web interface”).\n"
-"\n"
-"Lines of xclink.txt (old XC) stay in the XC format, so XC can still read them."
-msgstr ""
+msgid "All the servers of the playlist folder, checked in the background: Active, Banned, Disabled, Expired, Wrong credentials, Unreachable.\n\nOK/GREEN: use this server   YELLOW: check all again   BLUE: reload the files\nMENU: add, edit, rename, remove a server, playlist folder.\n\nOn the right: address, code and QR to manage the accounts from a phone or computer (see “Web interface”).\n\nLines of xclink.txt (old XC) stay in the XC format, so XC can still read them."
+msgstr "Все серверы папки плейлиста, проверенные в фоновом режиме: активные, запрещенные, отключенные, истекшие, неправильные учетные данные, недоступные.\n\nОК/ЗЕЛЕНЫЙ: использовать этот сервер ЖЕЛТЫЙ: проверить все еще раз СИНИЙ: перезагрузить файлы\nMENU: добавить, изменить, переименовать, удалить сервер, папку плейлиста.\n\nСправа: адрес, код и QR для управления учетными записями с телефона или компьютер (см. «Веб-интерфейс»).\n\nСтроки файла xclink.txt (старый XC) остаются в формате XC, поэтому XC все еще может их читать."
 
-msgid ""
-"Already in the downloads:\n"
-"%s"
-msgstr ""
+msgid "Already in the downloads:\n%s"
+msgstr "Уже в загрузках:\n%s"
 
 msgid "At %s"
-msgstr ""
+msgstr "В %s"
 
 msgid "At the bottom"
-msgstr ""
+msgstr "Внизу"
 
 msgid "At the bottom of the list"
-msgstr ""
+msgstr "Внизу списка"
 
 msgid "At the top"
-msgstr ""
+msgstr "Наверху"
 
 msgid "At the top of the list"
-msgstr ""
+msgstr "В верхней части списка"
 
 msgid "Authorized"
-msgstr ""
+msgstr "Авторизованный"
 
 msgid "Automatic"
-msgstr ""
+msgstr "Автоматический"
 
 msgid "Automatic is right almost always. If programmes are a few hours ahead or behind, correct it here (or with 7/8/9 in the channel list)."
-msgstr ""
+msgstr "Автомат прав почти всегда. Если программы опережают или отстают на несколько часов, исправьте это здесь (или с помощью 7/8/9 в списке каналов)."
 
 msgid "Automatic server check"
-msgstr ""
+msgstr "Автоматическая проверка сервера"
 
 msgid "Automatic update"
-msgstr ""
+msgstr "Автоматическое обновление"
 
 msgid "Automatic update of the bouquets"
-msgstr ""
+msgstr "Автоматическое обновление букетов"
 
 msgid "Automatic update: %s"
-msgstr ""
+msgstr "Автоматическое обновление: %s"
 
 msgid "Back"
-msgstr ""
+msgstr "Назад"
 
 msgid "Banned"
-msgstr ""
+msgstr "Запрещено"
 
 msgid "Bouquet export with EPGImporter guide and scheduled update"
-msgstr ""
+msgstr "Экспорт букетов с помощью руководства EPGImporter и запланированного обновления"
 
 msgid "Bouquet moved: %s."
-msgstr ""
+msgstr "Букет перемещен: %s."
 
 msgid "Bouquet options"
-msgstr ""
+msgstr "Варианты букетов"
 
 msgid "Bouquet: add Favorites"
-msgstr ""
+msgstr "Букет: добавить в избранное"
 
 msgid "Bouquet: automatic update"
-msgstr ""
+msgstr "Букет: автоматическое обновление"
 
 msgid "Bouquet: create the EPGImporter guide"
-msgstr ""
+msgstr "Букет: создайте руководство EPGImporter"
 
 msgid "Bouquet: position in the TV list"
-msgstr ""
+msgstr "Букет: позиция в списке ТВ"
 
 msgid "Bouquet: update every"
-msgstr ""
+msgstr "Букет: обновлять каждый"
 
 msgid "Bouquet: update time"
-msgstr ""
+msgstr "Букет: время обновления"
 
 msgid "Bouquets"
-msgstr ""
+msgstr "Букеты"
 
 msgid "Bouquets and EPG guide"
-msgstr ""
+msgstr "Букеты и гид EPG"
 
 msgid "Box authorization"
-msgstr ""
+msgstr "Авторизация ящика"
 
 msgid "Box not recognized"
-msgstr ""
+msgstr "Ящик не распознан"
 
 msgid "Cancel"
-msgstr ""
+msgstr "Отмена"
+
+msgid "Cancel registration"
+msgstr "Отменить регистрацию"
 
 msgid "Cannot load the details: %s"
-msgstr ""
+msgstr "Невозможно загрузить данные: %s"
 
 msgid "Cannot load the series: %s"
-msgstr ""
+msgstr "Невозможно загрузить серию: %s"
+
+msgid "Cannot play: %s"
+msgstr "Не могу играть: %s"
 
 msgid "Cannot read the MAC address"
-msgstr ""
+msgstr "Невозможно прочитать MAC-адрес"
 
 msgid "Cannot write the file: %s"
-msgstr ""
+msgstr "Невозможно записать файл: %s"
 
 msgid "Cast"
-msgstr ""
+msgstr "Бросать"
 
 msgid "Cast:"
-msgstr ""
+msgstr "Бросать:"
 
 msgid "Catchup"
-msgstr ""
+msgstr "Кетчуп"
 
 msgid "Catchup (archive of %d days)"
-msgstr ""
+msgstr "Catchup (архив за %d дней)"
 
 msgid "Catchup: %d days of archive (MENU)"
-msgstr ""
+msgstr "Обзор: %d дней архива (МЕНЮ)"
+
+msgid "Categories to show"
+msgstr "Категории для показа"
 
 msgid "Channels"
-msgstr ""
+msgstr "Каналы"
 
 msgid "Check"
-msgstr ""
+msgstr "Проверять"
 
 msgid "Check all again"
-msgstr ""
+msgstr "Проверьте все еще раз"
 
-msgid ""
-"Check failed:\n"
-"%s\n"
-"\n"
-"Try again later (GREEN)."
-msgstr ""
+msgid "Check failed:\n%s\n\nTry again later (GREEN)."
+msgstr "Проверка не удалась: \n%s\n\nПовторите попытку позже (ЗЕЛЕНЫЙ)."
 
 msgid "Check now"
-msgstr ""
+msgstr "Проверьте сейчас"
 
 msgid "Checked on %s."
-msgstr ""
+msgstr "Проверено на %s."
 
 msgid "Checking GitHub..."
-msgstr ""
+msgstr "Проверяю GitHub..."
 
 msgid "Checking..."
-msgstr ""
+msgstr "Проверка..."
 
 msgid "Choose at least one category (OK)."
-msgstr ""
+msgstr "Выберите хотя бы одну категорию (ОК)."
+
+msgid "Choose categories to show..."
+msgstr "Выберите категории для отображения..."
 
 msgid "Completed"
-msgstr ""
+msgstr "Завершенный"
 
 msgid "Configure the server first (BLUE key)."
-msgstr ""
+msgstr "Сначала настройте сервер (СИНЯЯ клавиша)."
 
 msgid "Connected: account %s, expires %s, connections %s"
-msgstr ""
+msgstr "Подключено: учетная запись %s, срок действия истекает %s, соединения %s"
 
 msgid "Connecting..."
-msgstr ""
+msgstr "Подключение..."
 
 msgid "Connection failed: %s"
-msgstr ""
+msgstr "Не удалось подключиться: %s"
 
 msgid "Connections"
-msgstr ""
+msgstr "Соединения"
 
 msgid "Connections %s"
-msgstr ""
+msgstr "Соединения %s"
 
 msgid "Connections and bans"
-msgstr ""
+msgstr "Связи и запреты"
 
 msgid "Continue watching"
-msgstr ""
+msgstr "Продолжить просмотр"
 
 msgid "Country"
-msgstr ""
+msgstr "Страна"
 
 msgid "Create bouquets"
-msgstr ""
+msgstr "Создавать букеты"
 
 msgid "Created by:"
-msgstr ""
+msgstr "Создано:"
 
 msgid "Creating the bouquets: %d of %d"
-msgstr ""
+msgstr "Создание букетов: %d из %d"
 
 msgid "DEMO   OK: enter the plugin   YELLOW: next state"
-msgstr ""
+msgstr "ДЕМО ОК: введите плагин ЖЕЛТЫЙ: следующее состояние"
 
 msgid "DEMO: made-up data, no server"
-msgstr ""
+msgstr "ДЕМО: выдуманные данные, без сервера"
 
 msgid "Data: %s"
-msgstr ""
+msgstr "Данные: %s"
 
 msgid "Default (server)"
-msgstr ""
+msgstr "По умолчанию (сервер)"
 
 msgid "Director"
-msgstr ""
+msgstr "Директор"
 
 msgid "Director:"
-msgstr ""
+msgstr "Режиссер:"
 
 msgid "Disabled"
-msgstr ""
+msgstr "Неполноценный"
 
 msgid "Do you like XC Diamond? Buy me a coffee"
-msgstr ""
+msgstr "Вам нравится XC Diamond? Купи мне кофе"
 
 msgid "Download"
-msgstr ""
+msgstr "Скачать"
 
 msgid "Download all now (one after the other)"
-msgstr ""
+msgstr "Загрузите все сейчас (одну за другой)"
 
 msgid "Download folder"
-msgstr ""
+msgstr "Папка загрузки"
 
 msgid "Downloading"
-msgstr ""
+msgstr "Загрузка"
 
 msgid "Downloading version %s..."
-msgstr ""
+msgstr "Загрузка версии %s..."
 
 msgid "Downloads"
-msgstr ""
+msgstr "Загрузки"
 
 msgid "EPG guide"
-msgstr ""
+msgstr "Электронный гид-гид"
 
 msgid "EPG time correction"
-msgstr ""
+msgstr "Коррекция времени EPG"
 
 msgid "EPG time: %+d h"
-msgstr ""
+msgstr "Время EPG: %+d ч"
 
 msgid "EPG time: automatic"
-msgstr ""
+msgstr "Время EPG: автоматический"
 
 msgid "Edit address, username and password"
-msgstr ""
+msgstr "Изменить адрес, имя пользователя и пароль"
 
 msgid "Email"
-msgstr ""
+msgstr "Электронная почта"
 
 msgid "Enter the parental PIN"
-msgstr ""
+msgstr "Введите родительский PIN-код"
 
 msgid "Episode %d"
-msgstr ""
+msgstr "Эпизод %d"
 
 msgid "Error"
-msgstr ""
+msgstr "Ошибка"
 
 msgid "Error while creating: %s"
-msgstr ""
+msgstr "Ошибка при создании: %s"
 
 msgid "Error: %s"
-msgstr ""
+msgstr "Ошибка: %s"
 
 msgid "Every %s hours"
-msgstr ""
+msgstr "Каждые %s часов"
 
 msgid "Every 6 hours"
-msgstr ""
+msgstr "Каждые 6 часов"
 
 msgid "Every day at %s"
-msgstr ""
+msgstr "Каждый день в %s"
 
 msgid "Every day at a fixed time"
-msgstr ""
+msgstr "Каждый день в фиксированное время"
 
 msgid "Every few hours"
-msgstr ""
+msgstr "Каждые несколько часов"
 
 msgid "Every hour"
-msgstr ""
+msgstr "Каждый час"
 
 msgid "Exit"
-msgstr ""
+msgstr "Выход"
 
 msgid "Expired"
-msgstr ""
+msgstr "Истекший"
 
 msgid "Expires"
-msgstr ""
+msgstr "Срок действия истекает"
 
 msgid "Expires %s"
-msgstr ""
+msgstr "Срок действия истекает %s"
 
 msgid "FROM YOUR PHONE OR COMPUTER"
-msgstr ""
+msgstr "С ВАШЕГО ТЕЛЕФОНА ИЛИ КОМПЬЮТЕРА"
+
+msgid "Fast"
+msgstr "Быстрый"
 
 msgid "Favorite"
-msgstr ""
+msgstr "Любимый"
 
 msgid "Favorites"
-msgstr ""
+msgstr "Избранное"
 
 msgid "Favorites in the bouquet: %s"
-msgstr ""
+msgstr "Фавориты в букете: %s"
 
 msgid "Files"
-msgstr ""
+msgstr "Файлы"
 
 msgid "First enable parental control and choose a PIN in Settings."
-msgstr ""
+msgstr "Сначала включите родительский контроль и выберите PIN-код в настройках."
 
 msgid "Folder of playlist.txt"
-msgstr ""
+msgstr "Папка playlist.txt"
 
 msgid "Folder with playlist.txt (servers added from the plugin) and the other .txt lists, e.g. xclink.txt of XC. OK: choose the folder."
-msgstr ""
+msgstr "Папка с playlist.txt (серверы, добавленные из плагина) и другими списками .txt, например. xclink.txt из XC. ОК: выберите папку."
 
 msgid "Folder: %s"
-msgstr ""
+msgstr "Папка: %s"
 
 msgid "Format:"
-msgstr ""
+msgstr "Формат:"
 
 msgid "Fri"
-msgstr ""
+msgstr "Пт"
 
 msgid "Full EPG guide in the lists and in the player"
-msgstr ""
+msgstr "Полное руководство по EPG в списках и в плеере"
 
-msgid ""
-"GREEN or OK: play   YELLOW: favorite   BLUE: trailer (needs yt-dlp)\n"
-"MENU: add the movie, the episode or the whole season to the downloads\n"
-"\n"
-"Series: Left/Right switches between seasons and episodes. ▶ 12 min on an episode = you stopped there."
-msgstr ""
+msgid "GREEN or OK: play   YELLOW: favorite   BLUE: trailer (needs yt-dlp)\nMENU: add the movie, the episode or the whole season to the downloads\n\nSeries: Left/Right switches between seasons and episodes. ▶ 12 min on an episode = you stopped there."
+msgstr "ЗЕЛЕНЫЙ или ОК: воспроизвести ЖЕЛТЫЙ: избранное СИНИЙ: трейлер (требуется yt-dlp)\nMENU: добавить фильм, серию или весь сезон в загрузки\n\nSeries: переключение между сезонами и сериями влево/вправо. ▶ 12 минут в выпуске = вы на этом остановились."
 
 msgid "GREEN: create/update the XC Diamond bouquet"
-msgstr ""
+msgstr "ЗЕЛЕНЫЙ: создать/обновить букет XC Diamond."
 
 msgid "Getting started"
-msgstr ""
+msgstr "Начиная"
 
 msgid "Guide for EPGImporter: %s"
-msgstr ""
+msgstr "Руководство по EPGImporter: %s"
 
-msgid ""
-"Guide: %d channels linked.\n"
-"In EPGImporter enable the source “XC Diamond”."
-msgstr ""
+msgid "Guide: %d channels linked.\nIn EPGImporter enable the source “XC Diamond”."
+msgstr "Руководство: %d связанных каналов.\nВ EPGImporter включите источник «XC Diamond»."
 
 msgid "Guide: in EPGImporter enable the source"
-msgstr ""
+msgstr "Руководство: в EPGImporter включите источник"
 
 msgid "Help"
-msgstr ""
+msgstr "Помощь"
 
 msgid "Home"
-msgstr ""
+msgstr "Дом"
 
-msgid ""
-"Home > Bouquets: OK ticks the categories, GREEN creates the bouquet of the active account (named after it, one sub-bouquet per category) in the TV list. BLUE removes it. Each account keeps its own bouquet, so several servers do not overwrite each other.\n"
-"\n"
-"MENU: position in the TV list (top, bottom, leave where it is) and automatic update (every day at a time or every few hours).\n"
-"\n"
-"Guide: in EPGImporter enable the source “XC Diamond” and start the import."
-msgstr ""
+msgid "Home > Bouquets: OK ticks the categories, GREEN creates the bouquet of the active account (named after it, one sub-bouquet per category) in the TV list. BLUE removes it. Each account keeps its own bouquet, so several servers do not overwrite each other.\n\nMENU: position in the TV list (top, bottom, leave where it is) and automatic update (every day at a time or every few hours).\n\nGuide: in EPGImporter enable the source “XC Diamond” and start the import."
+msgstr "Главная > Букеты: ОК отмечает категории, ЗЕЛЕНЫЙ создает букет активной учетной записи (названный в ее честь, по одному подбукету на категорию) в списке ТВ. СИНИЙ удаляет его. Каждая учетная запись сохраняет свой букет, поэтому несколько серверов не перезаписывают друг друга. \n\nMENU: положение в списке ТВ (сверху, снизу, оставить там, где оно есть) и автоматическое обновление (каждый день или каждые несколько часов).\n\nGuide: в EPGImporter включите источник «XC Diamond» и начните импорт."
 
-msgid ""
-"Home > Catchup shows only the categories and channels the server keeps in the archive (the number of days is on the right).\n"
-"\n"
-"OK on a channel: days and programmes. Bright programmes are in the archive and play with OK; dim ones are not recorded.\n"
-"\n"
-"From the channel list: MENU on a channel with archive."
-msgstr ""
+msgid "Home > Catchup shows only the categories and channels the server keeps in the archive (the number of days is on the right).\n\nOK on a channel: days and programmes. Bright programmes are in the archive and play with OK; dim ones are not recorded.\n\nFrom the channel list: MENU on a channel with archive."
+msgstr "Домой > Catchup показывает только те категории и каналы, которые сервер хранит в архиве (количество дней указано справа).\n\nОК на канале: дни и программы. Яркие программы лежат в архиве и играются с ОК; тусклые не записываются.\n\nИз списка каналов: МЕНЮ на канале с архивом."
+
+msgid "How fast the lists are fetched. Safe keeps the servers happy; Fast and Turbo are quicker but a strict server may answer 'too many requests' and pause for a while."
+msgstr "Насколько быстро загружаются списки. Safe обеспечивает бесперебойную работу серверов; Fast и Turbo работают быстрее, но строгий сервер может ответить на «слишком много запросов» и приостановить работу на некоторое время."
 
 msgid "INFO: details   1/3: ±1 min   4/6: ±5 min   7/9: ±10 min   EXIT: exit"
-msgstr ""
+msgstr "ИНФОРМАЦИЯ: подробности 1/3: ±1 мин 4/6: ±5 мин 7/9: ±10 мин ВЫХОД: выход"
 
-msgid ""
-"INFO: details panel (channels: guide)   EXIT: close\n"
-"Channels: CH+/CH- or Up/Down change channel. If the stream stops, the player reconnects by itself.\n"
-"Movies and episodes: 1/3 = 1 minute back/forward, 4/6 = 5 minutes, 7/9 = 10 minutes. When you close, the position is saved: next time you can resume from there."
-msgstr ""
+msgid "INFO: details panel (channels: guide)   EXIT: close\nChannels: CH+/CH- or Up/Down change channel. If the stream stops, the player reconnects by itself.\nMovies and episodes: 1/3 = 1 minute back/forward, 4/6 = 5 minutes, 7/9 = 10 minutes. When you close, the position is saved: next time you can resume from there."
+msgstr "ИНФОРМАЦИЯ: панель подробностей (каналы: руководство) ВЫХОД: закрыть\nКаналы: CH+/CH- или вверх/вниз изменить канал. Если поток останавливается, проигрыватель самостоятельно подключается.\nФильмы и серии: 1/3 = 1 минута назад/вперед, 4/6 = 5 минут, 7/9 = 10 минут. При закрытии позиция сохраняется: в следующий раз можно возобновить с нее."
 
 msgid "INFO: guide   CH+/CH- or ▲▼: channel   EXIT: exit"
-msgstr ""
+msgstr "INFO: руководство CH+/CH- или ▲▼: канал EXIT: выход"
 
 msgid "IPTV server"
-msgstr ""
+msgstr "IPTV-сервер"
 
 msgid "In %d hours"
-msgstr ""
+msgstr "Через %d часов"
 
-msgid ""
-"In a movie or series page press MENU > Add to downloads: the title goes into the panel (Home > Downloads) and you decide there.\n"
-"\n"
-"GREEN: download now / stop / play when completed\n"
-"YELLOW: schedule (at night or in a few hours)\n"
-"BLUE: remove from the list (also the file, if you want)\n"
-"MENU: download all, stop all, clear completed, folder\n"
-"\n"
-"One download at a time, also with the plugin closed. A stopped download restarts where it stopped."
-msgstr ""
+msgid "In a movie or series page press MENU > Add to downloads: the title goes into the panel (Home > Downloads) and you decide there.\n\nGREEN: download now / stop / play when completed\nYELLOW: schedule (at night or in a few hours)\nBLUE: remove from the list (also the file, if you want)\nMENU: download all, stop all, clear completed, folder\n\nOne download at a time, also with the plugin closed. A stopped download restarts where it stopped."
+msgstr "На странице фильма или сериала нажмите MENU > Добавить в загрузки: заголовок появится на панели (Домой > Загрузки), и там вы решите. \n\nGREEN: загрузить сейчас / остановить / воспроизвести после завершения \nYELLOW: расписание (ночью или через несколько часов)\nBLUE: удалить из списка (также файл, если хотите)\nMENU: загрузить все, остановить все, очистить завершено, папка\n\nЗагрузка по одной, также с закрытым плагином. Остановленная загрузка возобновляется с того места, где она была остановлена."
 
 msgid "In the list"
-msgstr ""
+msgstr "В списке"
 
 msgid "Info"
-msgstr ""
+msgstr "Информация"
 
 msgid "Install %s"
-msgstr ""
+msgstr "Установить %s"
 
-msgid ""
-"Install XC Diamond %s?\n"
-"The GUI restarts at the end."
-msgstr ""
+msgid "Install XC Diamond %s?\nThe GUI restarts at the end."
+msgstr "Установите XC Diamond %s?\nВ конце графический интерфейс перезапустится."
 
 msgid "Installed: %s"
-msgstr ""
+msgstr "Установлено: %s"
 
 msgid "Installing..."
-msgstr ""
+msgstr "Установка..."
 
 msgid "Invalid reply from the server"
-msgstr ""
+msgstr "Неверный ответ от сервера"
 
 msgid "LIVE CHANNELS"
-msgstr ""
+msgstr "ЖИВЫЕ КАНАЛЫ"
 
 msgid "Last bouquet created:"
-msgstr ""
+msgstr "Последний созданный букет:"
 
 msgid "Leave where it is"
-msgstr ""
+msgstr "Оставь там, где есть"
 
 msgid "Leave where it is (if you move it by hand)"
-msgstr ""
+msgstr "Оставьте там, где оно есть (если перемещаете вручную)"
 
-msgid ""
-"Left: categories. Right: titles. Stopping half a second on a category opens it.\n"
-"\n"
-"OK: details (channels: play)   GREEN: play\n"
-"YELLOW: search in this category   TEXT: search everywhere\n"
-"BLUE: add to / remove from favorites\n"
-"MENU: sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\n"
-"CH+ / CH-: page up / down\n"
-"7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n"
-"\n"
-"♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
-msgstr ""
+msgid "Left: categories. Right: titles. Stopping half a second on a category opens it.\n\nOK: details (channels: play)   GREEN: play\nYELLOW: search in this category   TEXT: search everywhere\nBLUE: add to / remove from favorites\nMENU: sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\nCH+ / CH-: page up / down\n7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n\n♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
+msgstr "Слева: категории. Справа: титулы. Остановка на полсекунды на категории открывает ее.\n\nOK: подробности (каналы: воспроизведение) ЗЕЛЕНЫЙ: воспроизведение\nЖЕЛТЫЙ: поиск в этой категории ТЕКСТ: поиск повсюду\nСИНИЙ: добавить в избранное или удалить из него\nMENU: отсортировать список, защитить категорию с помощью PIN-кода, подхватить канал, добавить фильм в загрузки, удалить из Продолжить просмотр\nCH+ / CH-: перейти на страницу вверх / вниз\n7 / 8 / 9: время EPG на час назад / автоматически / на час вперед (каналы) \n\n ♥ Избранное и ▶ Продолжить просмотр находятся в верхней части категорий. ▶ 43% на титуле означает, что вы на этом остановились."
 
 msgid "License server unreachable"
-msgstr ""
+msgstr "Сервер лицензий недоступен"
 
 msgid "Lists: live, movies, series"
-msgstr ""
+msgstr "Списки: концерты, фильмы, сериалы"
 
-msgid ""
-"Live  •  Movies  •  TV series\n"
-"TMDB details  •  v%s"
-msgstr ""
+msgid "Live  •  Movies  •  TV series\nTMDB details  •  v%s"
+msgstr "Прямой эфир • Фильмы • Телесериалы\nПодробности в TMDB • v%s"
 
 msgid "Live channel format"
-msgstr ""
+msgstr "Формат живого канала"
 
 msgid "Live channel order"
-msgstr ""
+msgstr "Порядок прямых каналов"
 
 msgid "Live channels"
-msgstr ""
+msgstr "Живые каналы"
 
 msgid "Live channels, movies and series from Xtream servers, with TMDB details"
-msgstr ""
+msgstr "Прямые каналы, фильмы и сериалы с серверов Xtream, с подробностями TMDB"
 
 msgid "Loading categories..."
-msgstr ""
+msgstr "Загрузка категорий..."
 
 msgid "Loading details..."
-msgstr ""
+msgstr "Загрузка деталей..."
 
 msgid "Loading the archive..."
-msgstr ""
+msgstr "Загружаю архив..."
 
 msgid "Loading the channels with archive..."
-msgstr ""
+msgstr "Загрузка каналов с архивом..."
 
 msgid "Loading the guide..."
-msgstr ""
+msgstr "Загрузка руководства..."
 
 msgid "Loading..."
-msgstr ""
+msgstr "Загрузка..."
 
 msgid "Looking up the details..."
-msgstr ""
+msgstr "Ищем подробности..."
 
 msgid "MENU: position and automatic update"
-msgstr ""
+msgstr "МЕНЮ: положение и автоматическое обновление"
 
 msgid "MOVIES"
-msgstr ""
+msgstr "ФИЛЬМЫ"
 
-msgid ""
-"Manage your accounts from a browser on the same network, without the remote.\n"
-"\n"
-"Open Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n"
-"\n"
-"On the phone: scan the QR with the camera.\n"
-"By hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n"
-"\n"
-"From there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown."
-msgstr ""
+msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
+msgstr "Управляйте учетными записями с телефона или компьютера в той же сети (Домой > Серверы отображается QR). Выключите его, если вы им не пользуетесь."
+
+msgid "Manage your accounts from a browser on the same network, without the remote.\n\nOpen Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n\nOn the phone: scan the QR with the camera.\nBy hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n\nFrom there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown."
+msgstr "Управляйте своими учетными записями из браузера в той же сети, без пульта.\n\nОткройте Домой > Серверы: на панели справа отображается адрес и 8-значный код с QR.\n\nНа телефоне: отсканируйте QR с помощью камеры.\nВручную: в браузере введите IP:8765/?t=CODE (например) 192.168.1.50:8765/?t=a1b2c3d4).\n\nОттуда вы можете добавлять, редактировать, удалять и активировать учетные записи. Код обязателен: без него никто в сети не сможет ничего прочитать или изменить, а пароли никогда не отображаются."
 
 msgid "Manually only (YELLOW)"
-msgstr ""
+msgstr "Только вручную (ЖЕЛТЫЙ)"
 
 msgid "Message"
-msgstr ""
+msgstr "Сообщение"
 
 msgid "Mon"
-msgstr ""
+msgstr "Пн."
 
-msgid ""
-"Movie and series details: TMDB (themoviedb.org).\n"
-"This product uses the TMDB API but is not\n"
-"endorsed or certified by TMDB.\n"
-"No lists included: servers and accounts\n"
-"are entered by the user."
-msgstr ""
+msgid "Movie and series details: TMDB (themoviedb.org).\nThis product uses the TMDB API but is not\nendorsed or certified by TMDB.\nNo lists included: servers and accounts\nare entered by the user."
+msgstr "Подробности о фильмах и сериалах: TMDB (themoviedb.org).\nЭтот продукт использует API TMDB, но не \n одобрен или сертифицирован TMDB.\nСписки не включены: серверы и учетные записи\nвводятся пользователем."
 
 msgid "Movie and series pages"
-msgstr ""
+msgstr "Страницы фильмов и сериалов"
 
 msgid "Movie order"
-msgstr ""
+msgstr "Заказ фильма"
 
 msgid "Movies"
-msgstr ""
+msgstr "Фильмы"
+
+msgid "Name: line breaks are not allowed"
+msgstr "Название: разрывы строк не допускаются"
+
+msgid "Network speed"
+msgstr "Скорость сети"
 
 msgid "New search..."
-msgstr ""
+msgstr "Новый поиск..."
 
 msgid "New version: %s"
-msgstr ""
+msgstr "Новая версия: %s"
 
 msgid "Next"
-msgstr ""
+msgstr "Следующий"
 
 msgid "Next state"
-msgstr ""
+msgstr "Следующее состояние"
 
 msgid "Next update: %s"
-msgstr ""
+msgstr "Следующее обновление: %s"
 
 msgid "Next:"
-msgstr ""
+msgstr "Следующий:"
 
 msgid "No bouquet created."
-msgstr ""
+msgstr "Букет не создан."
 
-msgid ""
-"No channel with catchup (archive) on this server.\n"
-"\n"
-"Checked: %d live channels of %s\n"
-"Only the server in use is checked: choose another one in Servers."
-msgstr ""
+msgid "No categories"
+msgstr "Нет категорий"
 
-msgid ""
-"No check done yet.\n"
-"GREEN: check now."
-msgstr ""
+msgid "No channel with catchup (archive) on this server.\n\nChecked: %d live channels of %s\nOnly the server in use is checked: choose another one in Servers."
+msgstr "На этом сервере нет канала с подхватом (архивом).\n\nПроверено: %d живых каналов %s\nПроверяется только используемый сервер: выберите другой в разделе Серверы."
+
+msgid "No check done yet.\nGREEN: check now."
+msgstr "Проверка еще не выполнена.\nGREEN: проверьте сейчас."
 
 msgid "No content"
-msgstr ""
+msgstr "Нет контента"
 
-msgid ""
-"No downloads.\n"
-"\n"
-"In a movie or series page press MENU\n"
-"and choose “Add to downloads”."
-msgstr ""
+msgid "No downloads.\n\nIn a movie or series page press MENU\nand choose “Add to downloads”."
+msgstr "Нет загрузок.\n\nНа странице фильма или сериала нажмите MENUSC_2 и выберите «Добавить в загрузки»."
 
 msgid "No episodes"
-msgstr ""
+msgstr "Нет серий"
 
 msgid "No guide for this channel."
-msgstr ""
+msgstr "Для этого канала нет руководства."
 
 msgid "No results"
-msgstr ""
+msgstr "Нет результатов"
 
 msgid "No results for “%s”"
-msgstr ""
+msgstr "Нет результатов по запросу «%s»"
 
-msgid ""
-"No server configured.\n"
-"\n"
-"Choose Servers in the menu,\n"
-"or write it in the file\n"
-"%s"
-msgstr ""
+msgid "No server configured.\n\nChoose Servers in the menu,\nor write it in the file\n%s"
+msgstr "Сервер не настроен.\n\nВыберите «Серверы» в меню,\nили пропишите его в файле\n%s."
 
-msgid ""
-"No servers in %s\n"
-"\n"
-"MENU: add a server with the remote,\n"
-"or write one per line in %s\n"
-"and press BLUE to reload."
-msgstr ""
+msgid "No servers in %s\n\nMENU: add a server with the remote,\nor write one per line in %s\nand press BLUE to reload."
+msgstr "В %s\n\nMENU нет серверов: добавьте сервер с удаленным управлением, \n или напишите по одному в строке в %s\n и нажмите СИНЮЮ кнопку для перезагрузки."
 
-msgid ""
-"No version published on GitHub yet.\n"
-"\n"
-"You have %s."
-msgstr ""
+msgid "No version published on GitHub yet.\n\nYou have %s."
+msgstr "Ни одна версия еще не опубликована на GitHub.\n\nУ вас есть %s."
 
 msgid "Not in the archive."
-msgstr ""
+msgstr "Нет в архиве."
 
 msgid "Now (after the current one)"
-msgstr ""
+msgstr "Сейчас (после текущего)"
 
 msgid "OK: choose the categories"
-msgstr ""
+msgstr "ОК: выберите категории"
 
 msgid "OK: continue   MENU: remove from the list"
-msgstr ""
+msgstr "ОК: продолжить МЕНЮ: удалить из списка"
 
 msgid "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a server from %s"
-msgstr ""
+msgstr "ОК: клавиатура для текстовых полей. Влево/вправо: изменить значение. СИНИЙ: выберите сервер из %s"
+
+msgid "OK: tick / untick   YELLOW: all / none   GREEN: save   RED: cancel"
+msgstr "ОК: поставить/снять галочку ЖЕЛТЫЙ: все/нет ЗЕЛЕНЫЙ: сохранить КРАСНЫЙ: отменить"
 
 msgid "Off"
-msgstr ""
+msgstr "Выключенный"
 
 msgid "Offer to resume movies and episodes"
-msgstr ""
+msgstr "Предложение возобновить просмотр фильмов и серий"
 
 msgid "On air:"
-msgstr ""
+msgstr "В эфире:"
 
 msgid "Once a day"
-msgstr ""
+msgstr "Один раз в день"
 
 msgid "Once a day it checks GitHub (OwnerPlugins/XCDiamond) for a new version. Install it from Home > Info."
-msgstr ""
+msgstr "Раз в день он проверяет GitHub (OwnerPlugins/XCDiamond) на наличие новой версии. Установите его из Домашняя страница > Информация."
 
 msgid "Open"
-msgstr ""
+msgstr "Открыть"
 
 msgid "Order the lists open with. It can also be changed from the list with the MENU key (and is remembered)."
-msgstr ""
+msgstr "Заказать списки, открытые с помощью. Его также можно изменить из списка клавишей MENU (и запоминается)."
 
 msgid "Original title:"
-msgstr ""
+msgstr "Оригинальное название:"
 
 msgid "Other channels"
-msgstr ""
+msgstr "Другие каналы"
 
 msgid "PIN for the settings"
-msgstr ""
+msgstr "ПИН для настроек"
 
 msgid "PIN too easy (0000, 1234...): choose another one."
-msgstr ""
+msgstr "PIN-код слишком прост (0000, 1234...): выберите другой."
 
 msgid "Page down"
-msgstr ""
+msgstr "Страница вниз"
 
 msgid "Page up"
-msgstr ""
+msgstr "Страница вверх"
 
 msgid "Parental PIN (4 digits)"
-msgstr ""
+msgstr "Родительский PIN-код (4 цифры)"
 
 msgid "Parental control"
-msgstr ""
+msgstr "Родительский контроль"
 
 msgid "Password"
-msgstr ""
+msgstr "Пароль"
 
 msgid "Password: at least 6 characters"
-msgstr ""
+msgstr "Пароль: минимум 6 символов"
 
 msgid "Play"
-msgstr ""
+msgstr "Играть"
 
 msgid "Play next episode automatically"
-msgstr ""
+msgstr "Воспроизвести следующий выпуск автоматически"
 
 msgid "Player"
-msgstr ""
+msgstr "Игрок"
 
 msgid "Playlist folder"
-msgstr ""
+msgstr "Папка плейлиста"
 
 msgid "Playlist folder (playlist.txt)"
-msgstr ""
+msgstr "Папка плейлиста (playlist.txt)"
 
 msgid "Please wait..."
-msgstr ""
+msgstr "Пожалуйста, подождите..."
 
 msgid "Plot not available."
-msgstr ""
+msgstr "Участок недоступен."
 
 msgid "Position in the TV list"
-msgstr ""
+msgstr "Позиция в списке ТВ"
 
 msgid "Position in the list: %s"
-msgstr ""
+msgstr "Позиция в списке: %s"
 
 msgid "Position of the XC Diamond bouquet"
-msgstr ""
+msgstr "Положение букета XC Diamond"
 
 msgid "Preparing the bouquets..."
-msgstr ""
+msgstr "Готовим букеты..."
 
 msgid "Preparing the update..."
-msgstr ""
+msgstr "Готовим обновление..."
 
 msgid "Protect this category with the PIN"
-msgstr ""
+msgstr "Защитите эту категорию с помощью PIN-кода"
 
 msgid "Protected category: press OK and enter the PIN"
-msgstr ""
+msgstr "Защищенная категория: нажмите ОК и введите PIN-код."
 
 msgid "Provider header"
-msgstr ""
+msgstr "Заголовок поставщика"
 
 msgid "Receiver model"
-msgstr ""
+msgstr "Модель приемника"
 
 msgid "Recently added"
-msgstr ""
+msgstr "Недавно добавлено"
+
+msgid "Recover this box"
+msgstr "Восстановить этот ящик"
 
 msgid "Refresh"
-msgstr ""
+msgstr "Обновить"
 
 msgid "Register"
-msgstr ""
+msgstr "Зарегистрироваться"
 
 msgid "Registered"
-msgstr ""
+msgstr "Зарегистрирован"
 
 msgid "Registration"
-msgstr ""
+msgstr "Регистрация"
 
-msgid ""
-"Registration received.\n"
-"\n"
-"The box will be activated by the developer%s.\n"
-"\n"
-"This screen checks again by itself every 30 seconds; GREEN checks now.\n"
-"\n"
-"%s"
-msgstr ""
+msgid "Registration received.\n\nThe box will be activated by the developer%s.\n\nThis screen checks again by itself every 30 seconds; GREEN checks now.\n\n%s"
+msgstr "Регистрация получена.\n\nЭтот ящик будет активирован разработчиком%s.\n\nЭтот экран снова проверяется каждые 30 секунд; ЗЕЛЕНЫЙ проверяет сейчас.\n\n%s"
 
 msgid "Relevance"
-msgstr ""
+msgstr "Актуальность"
 
 msgid "Reload files"
-msgstr ""
+msgstr "Перезагрузить файлы"
 
 msgid "Remove"
-msgstr ""
+msgstr "Удалять"
 
 msgid "Remove all XC Diamond bouquets and the EPGImporter guide?"
-msgstr ""
+msgstr "Удалить все букеты XC Diamond и руководство EPGImporter?"
 
 msgid "Remove bouquets"
-msgstr ""
+msgstr "Убрать букеты"
 
 msgid "Remove completed from the list"
-msgstr ""
+msgstr "Удалить завершенное из списка"
 
 msgid "Remove from Continue watching"
-msgstr ""
+msgstr "Удалить из Продолжить просмотр"
 
 msgid "Remove from the list"
-msgstr ""
+msgstr "Удалить из списка"
 
 msgid "Remove from the list and delete the file"
-msgstr ""
+msgstr "Удалить из списка и удалить файл"
 
 msgid "Remove the PIN protection"
-msgstr ""
+msgstr "Снимите защиту PIN-кодом"
+
+msgid "Remove the registration of this box (MAC %s) from the server?"
+msgstr "Удалить регистрацию этого ящика (MAC %s) с сервера?"
 
 msgid "Remove the server %s from %s?"
-msgstr ""
+msgstr "Удалить сервер %s из %s?"
 
 msgid "Removed from favorites"
-msgstr ""
+msgstr "Удалено из избранного"
 
 msgid "Rename"
-msgstr ""
+msgstr "Переименовать"
 
 msgid "Required field: %s"
-msgstr ""
+msgstr "Обязательное поле: %s"
 
 msgid "Resume from %s?"
-msgstr ""
+msgstr "Возобновить работу с %s?"
+
+msgid "Safe (recommended)"
+msgstr "Безопасно (рекомендуется)"
 
 msgid "Sat"
-msgstr ""
+msgstr "Суббота"
 
 msgid "Save"
-msgstr ""
+msgstr "Сохранять"
 
 msgid "Saving to: %s"
-msgstr ""
+msgstr "Сохранение в: %s"
 
 msgid "Scan the QR, or type this address in the browser, to add, edit or activate accounts."
-msgstr ""
+msgstr "Отсканируйте QR или введите этот адрес в браузере, чтобы добавить, изменить или активировать учетные записи."
 
 msgid "Schedule"
-msgstr ""
+msgstr "Расписание"
 
 msgid "Scheduled"
-msgstr ""
+msgstr "Запланировано"
 
 msgid "Search"
-msgstr ""
+msgstr "Поиск"
 
 msgid "Search channels, movies and series"
-msgstr ""
+msgstr "Поиск каналов, фильмов и сериалов"
 
 msgid "Search everywhere, favorites, resume, parental control with PIN"
-msgstr ""
+msgstr "Поиск повсюду, избранное, резюме, родительский контроль с помощью PIN-кода"
 
 msgid "Search in the title"
-msgstr ""
+msgstr "Искать в названии"
 
 msgid "Searching"
-msgstr ""
+msgstr "Идет поиск"
 
 msgid "Season %d"
-msgstr ""
+msgstr "Сезон %d"
 
 msgid "Series hidden inside movie lists are grouped by season"
-msgstr ""
+msgstr "Серии, скрытые в списках фильмов, сгруппированы по сезонам."
 
 msgid "Series order"
-msgstr ""
+msgstr "Заказ серии"
 
 msgid "Server"
-msgstr ""
+msgstr "Сервер"
 
 msgid "Server address (e.g. http://myserver.com:8080) or full get.php link"
-msgstr ""
+msgstr "Адрес сервера (например, http://myserver.com:8080) или полная ссылка на get.php."
 
 msgid "Server address, e.g. http://myserver.com:8080  (for testing: http://PC-IP:8080)"
-msgstr ""
+msgstr "Адрес сервера, например. http://myserver.com:8080 (для тестирования: http://PC-IP:8080)"
 
 msgid "Server from file"
-msgstr ""
+msgstr "Сервер из файла"
 
 msgid "Server list with background checks; updates from GitHub"
-msgstr ""
+msgstr "Список серверов с проверкой данных; обновления с GitHub"
 
 msgid "Server name"
-msgstr ""
+msgstr "Имя сервера"
 
 msgid "Server name (optional)"
-msgstr ""
+msgstr "Имя сервера (необязательно)"
 
 msgid "Server not configured"
-msgstr ""
+msgstr "Сервер не настроен"
 
 msgid "Server unreachable"
-msgstr ""
+msgstr "Сервер недоступен"
 
 msgid "Server unreachable: %s"
-msgstr ""
+msgstr "Сервер недоступен: %s"
 
 msgid "Servers"
-msgstr ""
+msgstr "Серверы"
 
-msgid ""
-"Servers block accounts that make too many requests or use more connections than allowed.\n"
-"\n"
-"XC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n"
-"\n"
-"With a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
-msgstr ""
+msgid "Servers block accounts that make too many requests or use more connections than allowed.\n\nXC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n\nWith a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
+msgstr "Серверы блокируют учетные записи, которые отправляют слишком много запросов или используют больше подключений, чем разрешено. \n\nXC Diamond задает по одному запросу на каждый сервер, некоторое время сохраняет ответы и останавливается на две минуты, когда сервер сообщает «слишком много запросов». \n\n С учетной записью с одним подключением: просмотр приостанавливает текущую загрузку (она возобновляется при закрытии проигрывателя), а запланированные загрузки ждут, пока телевизор показывает канал того же сервера."
 
 msgid "Settings"
-msgstr ""
+msgstr "Настройки"
 
-msgid ""
-"Settings > Parental control and a 4-digit PIN.\n"
-"\n"
-"Adult categories are locked by themselves; others with MENU on the category. The PIN is asked once, until you close the plugin. With parental control on, the settings ask for the PIN too."
-msgstr ""
+msgid "Settings > Parental control and a 4-digit PIN.\n\nAdult categories are locked by themselves; others with MENU on the category. The PIN is asked once, until you close the plugin. With parental control on, the settings ask for the PIN too."
+msgstr "Настройки > Родительский контроль и 4-значный PIN-код.\n\nКатегории для взрослых блокируются сами по себе; другие с МЕНЮ в категории. PIN-код запрашивается один раз, пока вы не закроете плагин. При включенном родительском контроле настройки также запрашивают PIN-код."
 
 msgid "Signal lost: reconnecting..."
-msgstr ""
+msgstr "Потерян сигнал: повторное подключение..."
+
+msgid "Simple (6-digit code)"
+msgstr "Простой (6-значный код)"
+
+msgid "Simple = a short 6-digit code, easy to type in the browser (fine on your home network). Strong = a long token, harder to type but safer. Changing this makes a new code/QR."
+msgstr "Простой = короткий 6-значный код, который легко ввести в браузере (подходит для вашей домашней сети). Strong = длинный токен, его труднее набирать, но безопаснее. Изменение этого значения приводит к созданию нового кода/QR."
 
 msgid "Sort by"
-msgstr ""
+msgstr "Сортировать по"
 
 msgid "Sort the list..."
-msgstr ""
+msgstr "Отсортировать список..."
 
 msgid "Specials"
-msgstr ""
+msgstr "Специальные предложения"
 
 msgid "Starts %s"
-msgstr ""
+msgstr "Начинается %s"
 
 msgid "Status"
-msgstr ""
+msgstr "Статус"
 
 msgid "Stop"
-msgstr ""
+msgstr "Останавливаться"
 
 msgid "Stop all"
-msgstr ""
+msgstr "Остановить все"
 
 msgid "Stopped"
-msgstr ""
+msgstr "Остановлено"
 
 msgid "Stopped at %d min"
-msgstr ""
+msgstr "Остановлено на %d минуте"
+
+msgid "Strong (long token)"
+msgstr "Сильный (длинный токен)"
 
 msgid "Sun"
-msgstr ""
+msgstr "Солнце"
 
 msgid "TMDB details language"
-msgstr ""
+msgstr "Подробный язык TMDB"
 
 msgid "TMDB has no trailer for this title."
-msgstr ""
+msgstr "У TMDB нет трейлера к этой игре."
 
 msgid "TMDB key"
-msgstr ""
+msgstr "ключ TMDB"
 
 msgid "TMDB rating"
-msgstr ""
+msgstr "Рейтинг TMDB"
 
 msgid "TV series"
-msgstr ""
+msgstr "Сериал"
 
 msgid "Tell me about new versions"
-msgstr ""
+msgstr "Расскажите мне о новых версиях"
 
 msgid "Test connection"
-msgstr ""
+msgstr "Тестовое соединение"
 
 msgid "Testing the connection..."
-msgstr ""
+msgstr "Тестирование соединения..."
 
 msgid "The PIN must have 4 digits."
-msgstr ""
+msgstr "PIN-код должен состоять из 4 цифр."
 
 msgid "The categories for the bouquets are chosen in Home > Bouquets. The automatic update works while the receiver is on."
-msgstr ""
+msgstr "Категории букетов выбираются в разделе Главная > Букеты. Автоматическое обновление работает, пока ресивер включен."
 
 msgid "The channel keeps stopping: try another channel or the m3u8 format in Settings."
-msgstr ""
+msgstr "Канал постоянно останавливается: попробуйте другой канал или формат m3u8 в настройках."
 
 msgid "The download in progress is paused: your account allows only one connection. It restarts when you close the player."
-msgstr ""
+msgstr "Идущая загрузка приостановлена: ваша учетная запись разрешает только одно соединение. Он перезапускается, когда вы закрываете плеер."
 
 msgid "The download in progress keeps its folder; the next ones use the new one."
-msgstr ""
+msgstr "Идущая загрузка сохраняет свою папку; следующие используют новый."
 
 msgid "The first time it downloads the full server lists:"
-msgstr ""
+msgstr "В первый раз он загружает полные списки серверов:"
 
 msgid "The key built into XC Diamond is already set. You can replace it with your own free key from themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
-msgstr ""
+msgstr "Ключ, встроенный в XC Diamond, уже установлен. Вы можете заменить его своим бесплатным ключом с сайта themoviedb.org или очистить его и записать свой в /etc/enigma2/xc/tmdb.txt."
 
-msgid ""
-"The license server cannot be reached.\n"
-"Check the internet connection.\n"
-"\n"
-"GREEN: try again"
-msgstr ""
+msgid "The licence check failed: %s"
+msgstr "Проверка лицензии не удалась: %s"
 
-msgid ""
-"The license server sent an unexpected reply.\n"
-"\n"
-"GREEN: try again"
-msgstr ""
+msgid "The license server cannot be reached.\nCheck the internet connection.\n\nGREEN: try again"
+msgstr "Невозможно связаться с сервером лицензий.\nПроверьте подключение к Интернету.\n\nGREEN: повторите попытку."
+
+msgid "The license server sent an unexpected reply.\n\nGREEN: try again"
+msgstr "Сервер лицензий отправил неожиданный ответ.\n\nGREEN: повторите попытку."
+
+msgid "The portal refused the handshake (check URL and MAC)"
+msgstr "Портал отклонил рукопожатие (проверьте URL и MAC)"
+
+msgid "The portal refused the session (check URL and MAC)"
+msgstr "Портал отклонил сеанс (проверьте URL и MAC)"
 
 msgid "The server asked to slow down: try again in %d seconds."
-msgstr ""
+msgstr "Сервер попросил снизить скорость: повторите попытку через %d секунд."
+
+msgid "The server gave no address for this channel."
+msgstr "Сервер не предоставил адрес для этого канала."
 
 msgid "The server has no archive for this channel."
-msgstr ""
+msgstr "На сервере нет архива для этого канала."
 
 msgid "The server is no longer in the file %s"
-msgstr ""
+msgstr "Сервера больше нет в файле %s"
 
-msgid ""
-"This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n"
-"\n"
-"Ask the developer to reset the registration of the MAC:\n"
-"%s\n"
-"\n"
-"%s"
-msgstr ""
+msgid "This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n\nGREEN: recover this box (MAC %s) - a new key is issued and you keep your registration. If it stays blocked, contact:\n%s"
+msgstr "Этот MAC-адрес зарегистрирован, но ключ, сохраненный в этом ящике, отсутствует или отличается (например, после переустановки образа).\n\nGREEN: восстановить этот ящик (MAC %s) — выдается новый ключ, и вы сохраняете свою регистрацию. Если он остается заблокированным, свяжитесь с: \n%s."
 
-msgid ""
-"This box has been blocked.\n"
-"\n"
-"For information:\n"
-"%s"
-msgstr ""
+msgid "This box has been blocked.\n\nFor information:\n%s"
+msgstr "Этот ящик заблокирован.\n\nДля информации:\n%s."
 
-msgid ""
-"This box is authorized.\n"
-"\n"
-"OK: open XC Diamond"
-msgstr ""
+msgid "This box is authorized.\n\nOK: open XC Diamond"
+msgstr "Это поле авторизовано.\n\nOK: откройте XC Diamond."
 
 msgid "This does not look like an Xtream server"
-msgstr ""
+msgstr "Это не похоже на сервер Xtream"
 
 msgid "This programme is not in the archive."
-msgstr ""
+msgstr "Этой программы нет в архиве."
 
 msgid "Thu"
-msgstr ""
+msgstr "Чт"
 
 msgid "Time zone"
-msgstr ""
+msgstr "Часовой пояс"
 
-msgid ""
-"To use XC Diamond this box must be registered once.\n"
-"\n"
-"Up/Down: choose a field   OK: write it\n"
-"GREEN: send the registration\n"
-"\n"
-"* = optional. The password is sent encrypted."
-msgstr ""
+msgid "To use XC Diamond this box must be registered once.\n\nUp/Down: choose a field   OK: write it\nGREEN: send the registration\n\n* = optional. The password is not sent in clear: only its fingerprint (SHA-256)."
+msgstr "Чтобы использовать XC Diamond, это поле необходимо зарегистрировать один раз. \n\nВверх/Вниз: выберите поле ОК: напишите его\nGREEN: отправьте регистрацию\n\n* = необязательно. Пароль не отправляется в открытом виде: только его отпечаток пальца (SHA-256)."
 
 msgid "Today"
-msgstr ""
+msgstr "Сегодня"
 
 msgid "Tomorrow"
-msgstr ""
+msgstr "Завтра"
 
 msgid "Too many requests: the server asked to wait"
-msgstr ""
+msgstr "Слишком много запросов: сервер попросил подождать"
 
 msgid "Trailer"
-msgstr ""
+msgstr "Трейлер"
 
 msgid "Trailer not available."
-msgstr ""
+msgstr "Трейлер недоступен."
 
 msgid "Trailer: please wait..."
-msgstr ""
+msgstr "Трейлер: Пожалуйста, подождите..."
 
-msgid ""
-"Trailers need yt-dlp.\n"
-"\n"
-"From Telnet:\n"
-"opkg update && opkg install python3-yt-dlp"
-msgstr ""
+msgid "Trailers need yt-dlp.\n\nFrom Telnet:\nopkg update && opkg install python3-yt-dlp"
+msgstr "Для трейлеров требуется yt-dlp.\n\n из Telnet:\nopkg update && opkg install python3-yt-dlp"
 
 msgid "Try again"
-msgstr ""
+msgstr "Попробуйте еще раз"
 
 msgid "Tue"
-msgstr ""
+msgstr "Вт"
+
+msgid "Turbo (risk of ban)"
+msgstr "Турбо (риск бана)"
 
 msgid "Unexpected reply"
-msgstr ""
+msgstr "Неожиданный ответ"
 
 msgid "Unknown"
-msgstr ""
+msgstr "Неизвестный"
 
 msgid "Unlimited"
-msgstr ""
+msgstr "Безлимитный"
 
 msgid "Unreachable"
-msgstr ""
+msgstr "недостижимый"
 
-msgid ""
-"Up/Down: choose   OK or GREEN: open\n"
-"YELLOW: refresh account and EPG guide\n"
-"BLUE: settings   RED: exit\n"
-"\n"
-"On the right: account state, expiry, connections in use, server time and EPG guide."
-msgstr ""
+msgid "Up/Down: choose   OK or GREEN: open\nYELLOW: refresh account and EPG guide\nBLUE: settings   RED: exit\n\nOn the right: account state, expiry, connections in use, server time and EPG guide."
+msgstr "Вверх/Вниз: выберите ОК или ЗЕЛЕНЫЙ: открыть\nЖЕЛТЫЙ: обновить учетную запись и руководство EPG\nСИНИЙ: настройки КРАСНЫЙ: выход\n\nСправа: состояние учетной записи, срок действия, используемые подключения, время сервера и руководство EPG."
 
-msgid ""
-"Update failed:\n"
-"%s\n"
-"\n"
-"The installed plugin was not touched."
-msgstr ""
+msgid "Update failed:\n%s\n\nThe installed plugin was not touched."
+msgstr "Обновление не выполнено: \n%s\n\nУстановленный плагин не был затронут."
 
 msgid "Updates"
-msgstr ""
+msgstr "Обновления"
 
 msgid "Use this one"
-msgstr ""
+msgstr "Используйте этот"
 
 msgid "User %s"
-msgstr ""
+msgstr "Пользователь %s"
 
 msgid "Username"
-msgstr ""
+msgstr "Имя пользователя"
 
 msgid "Username: at least 3 characters"
-msgstr ""
+msgstr "Имя пользователя: минимум 3 символа"
 
 msgid "Version %s"
-msgstr ""
+msgstr "Версия %s"
 
 msgid "Version %s installed."
-msgstr ""
+msgstr "Версия %s установлена."
 
 msgid "Video player"
-msgstr ""
+msgstr "Видеоплеер"
 
 msgid "Waiting for approval"
-msgstr ""
+msgstr "Ожидание одобрения"
 
 msgid "Waiting for the current download"
-msgstr ""
+msgstr "Ожидание текущей загрузки"
 
 msgid "Waiting: the only connection of the account is in use (TV)"
-msgstr ""
+msgstr "Ожидание: используется единственное подключение учетной записи (ТВ)"
 
 msgid "Web interface (phone/PC)"
-msgstr ""
+msgstr "Веб-интерфейс (телефон/ПК)"
+
+msgid "Web interface for the accounts (port 8765)"
+msgstr "Веб-интерфейс для учетных записей (порт 8765)"
 
 msgid "Web interface not available."
-msgstr ""
+msgstr "Веб-интерфейс недоступен."
+
+msgid "Web interface security"
+msgstr "Безопасность веб-интерфейса"
+
+msgid "Web interface switched off (Settings)."
+msgstr "Веб-интерфейс отключен (Настройки)."
 
 msgid "Wed"
-msgstr ""
+msgstr "Обвенчались"
 
 msgid "What's new"
-msgstr ""
+msgstr "Что нового"
 
 msgid "When to download"
-msgstr ""
+msgstr "Когда скачивать"
 
 msgid "Where the download panel saves movies and episodes. Empty = /media/hdd/movie. OK: choose the folder."
-msgstr ""
+msgstr "Где панель загрузки сохраняет фильмы и серии. Пусто = /media/hdd/movie. ОК: выберите папку."
 
 msgid "Wrong PIN."
-msgstr ""
+msgstr "Неправильный ПИН-код."
 
 msgid "Wrong credentials"
-msgstr ""
+msgstr "Неправильные учетные данные"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Неверное имя пользователя или пароль"
 
 msgid "XC Diamond"
-msgstr ""
+msgstr "ХС Даймонд"
 
-msgid ""
-"XC Diamond %s installed.\n"
-"Restart the GUI now?"
-msgstr ""
+msgid "XC Diamond %s installed.\nRestart the GUI now?"
+msgstr "XC Diamond %s установлен.\nПерезапустить графический интерфейс сейчас?"
 
-msgid ""
-"XC Diamond %s is available.\n"
-"Open XC Diamond → Info to install it."
-msgstr ""
+msgid "XC Diamond %s is available.\nOpen XC Diamond → Info to install it."
+msgstr "Доступен XC Diamond %s. \nОткройте XC Diamond → Информация, чтобы установить его."
 
 msgid "XC Diamond bouquet created: %d lists, %d items."
-msgstr ""
+msgstr "Создан букет XC Diamond: %d списков, %d элементов."
 
 msgid "XC Diamond bouquets removed (%d files). The other bouquets were not touched."
-msgstr ""
+msgstr "Удалены букеты XC Diamond (%d файлов). Остальные букеты не трогали."
 
 msgid "Xtream IPTV with TMDB details"
-msgstr ""
+msgstr "Xtream IPTV с подробностями TMDB"
 
 msgid "YELLOW: install"
-msgstr ""
+msgstr "ЖЕЛТЫЙ: установить"
 
 msgid "Year (newest)"
-msgstr ""
+msgstr "Год (самый новый)"
 
 msgid "Yesterday"
-msgstr ""
+msgstr "Вчера"
 
 msgid "You have the latest version (%s)."
-msgstr ""
+msgstr "У вас установлена ​​последняя версия (%s)."
 
 msgid "active"
-msgstr ""
+msgstr "активный"
+
+msgid "all %d shown"
+msgstr "показаны все %d"
 
 msgid "built-in key"
-msgstr ""
+msgstr "встроенный ключ"
 
 msgid "by %s"
-msgstr ""
+msgstr "от %s"
 
 msgid "checked %s"
-msgstr ""
+msgstr "проверил %s"
 
 msgid "download interrupted at %d%%"
-msgstr ""
+msgstr "загрузка прервана на %d%%"
 
 msgid "downloading..."
-msgstr ""
+msgstr "скачивание..."
 
 msgid "empty download"
-msgstr ""
+msgstr "пустая загрузка"
 
 msgid "empty reply from GitHub"
-msgstr ""
+msgstr "пустой ответ от GitHub"
 
 msgid "error: %s"
-msgstr ""
+msgstr "ошибка: %s"
 
 msgid "every %s hours"
-msgstr ""
+msgstr "каждые %s часов"
 
 msgid "every day at %s"
-msgstr ""
+msgstr "каждый день в %s"
 
 msgid "in use"
-msgstr ""
+msgstr "в использовании"
+
+msgid "invalid file name"
+msgstr "неверное имя файла"
 
 msgid "invalid package address"
-msgstr ""
+msgstr "неверный адрес пакета"
 
 msgid "invalid version.json"
-msgstr ""
+msgstr "неверная версия.json"
 
 msgid "key not set"
-msgstr ""
+msgstr "ключ не установлен"
 
 msgid "new %s"
-msgstr ""
+msgstr "новый %s"
 
 msgid "no"
-msgstr ""
+msgstr "нет"
 
 msgid "not downloaded yet"
-msgstr ""
+msgstr "еще не загружен"
 
 msgid "not enough free space (%d MB free)"
-msgstr ""
+msgstr "недостаточно свободного места (свободно %d МБ)"
 
 msgid "off"
-msgstr ""
+msgstr "выключенный"
 
 msgid "on air"
-msgstr ""
+msgstr "в эфире"
+
+msgid "per-channel guide (from the portal)"
+msgstr "поканальное руководство (с портала)"
 
 msgid "server time %s"
-msgstr ""
+msgstr "время сервера %s"
 
 msgid "sha256 check failed: damaged or different package"
-msgstr ""
+msgstr "Проверка sha256 не удалась: повреждена или другая упаковка"
+
+msgid "the GitHub certificate cannot be checked on this receiver (install the package ca-certificates): %s"
+msgstr "сертификат GitHub не может быть проверен на этом приемнике (установите пакет ca-certificates): %s"
 
 msgid "the package contains a misplaced file: %s"
-msgstr ""
+msgstr "пакет содержит неуместный файл: %s"
+
+msgid "the server gave no address for this video"
+msgstr "сервер не дал адреса для этого видео"
 
 msgid "the server has no full guide (using the per-channel one)"
-msgstr ""
+msgstr "на сервере нет полного руководства (используется поканальное)"
+
+msgid "the update is not signed by the developer: not installed"
+msgstr "обновление не подписано разработчиком: не установлено"
 
 msgid "today %s"
-msgstr ""
+msgstr "сегодня %s"
 
 msgid "tomorrow %s"
-msgstr ""
+msgstr "завтра %s"
 
 msgid "trial"
-msgstr ""
+msgstr "пробный"
 
 msgid "unexpected package size"
-msgstr ""
+msgstr "неожиданный размер упаковки"
 
 msgid "unreadable package: %s"
-msgstr ""
+msgstr "нечитаемый пакет: %s"
 
 msgid "updates are reserved for authorized boxes"
-msgstr ""
+msgstr "обновления зарезервированы для авторизованных ящиков"
 
 msgid "version.json without a version"
-msgstr ""
+msgstr "version.json без версии"
 
 msgid "with many titles it takes a few seconds."
-msgstr ""
+msgstr "со многими заголовками это занимает несколько секунд."
 
 msgid "yes"
-msgstr ""
+msgstr "да"
 
 msgid "yesterday %s"
-msgstr ""
+msgstr "вчера %s"
 
 msgid "your key"
-msgstr ""
+msgstr "твой ключ"
 
 msgid "“XC Diamond” and start the import."
-msgstr ""
+msgstr "«XC Diamond» и начните импорт."
+

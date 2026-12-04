@@ -8,14 +8,14 @@ when to download them: now, at a chosen time, or never.
 - The list is saved in /etc/enigma2/xc/downloads.json and survives reboots.
 No Enigma2 dependency except the timer started by start_scheduler(): it can be tested on a PC."""
 
-import json
 import os
 import re
 import threading
 import time
 
 from . import _
-from .net import open_stream
+from .net import open_stream, on_main
+from .store import load_json, save_json
 
 CHUNK = 256 * 1024
 SAVE_EVERY = 10            # seconds between saves of the list while downloading
@@ -33,6 +33,13 @@ def state_text(state):
         ERROR: _("Error")}.get(
         state,
         state)
+
+
+def safe_ext(ext, default="mp4"):
+    """Extension from the server (container_extension): letters and digits only, so it can never
+    carry a path ("mp4/../../etc/...")."""
+    ext = re.sub(r"[^a-z0-9]", "", (u"%s" % (ext or u"")).lower())[:5]
+    return ext or default
 
 
 def safe_name(text):
@@ -65,11 +72,15 @@ class DownloadManager(object):
             self,
             list_file,
             folder_getter=default_folder,
-            can_start=None):
+            can_start=None,
+            resolver=None):
         self.list_file = list_file
         self.folder_getter = folder_getter
         # callable: False = wait (e.g. the only connection is in use)
         self.can_start = can_start
+        # callable(src) -> url, run in the download thread for entries without a fixed url
+        # (Stalker portals: the link is made just before downloading, as it expires)
+        self.resolver = resolver
         self.lock = threading.RLock()
         self.items = self._load()
         self.worker = None
@@ -80,24 +91,24 @@ class DownloadManager(object):
 
     # ---------- list ----------
     def _load(self):
-        try:
-            with open(self.list_file) as f:
-                data = json.load(f)
-            return data if isinstance(data, list) else []
-        except (IOError, OSError, ValueError):
-            return []
+        data = load_json(self.list_file, [])
+        items = [it for it in data if isinstance(it, dict) and it.get("uid")] if isinstance(data, list) else []
+        for it in items:                             # lists written by older versions
+            it["file"] = self._clean_file(it.get("file") or u"video.mp4")
+            if it.get("subfolder"):
+                it["subfolder"] = safe_name(it["subfolder"])
+        return items
+
+    @staticmethod
+    def _clean_file(name):
+        base, dot, ext = (name or u"").rpartition(".")
+        if not dot:
+            base, ext = name, u"mp4"
+        return safe_name(base) + u"." + safe_ext(ext)
 
     def save(self):
         with self.lock:
-            try:
-                folder = os.path.dirname(self.list_file)
-                if folder and not os.path.isdir(folder):
-                    os.makedirs(folder)
-                with open(self.list_file + ".tmp", "w") as f:
-                    json.dump(self.items, f)
-                os.rename(self.list_file + ".tmp", self.list_file)
-            except (IOError, OSError) as e:
-                print("[XCDiamond] downloads: cannot save the list: %s" % e)
+            save_json(self.list_file, self.items, private=True)
 
     def find(self, uid):
         for it in self.items:
@@ -105,9 +116,10 @@ class DownloadManager(object):
                 return it
         return None
 
-    def add(self, url, title, ext="mp4", subfolder=u""):
-        """Add a movie or episode. Returns (entry, added): added False when it was already there."""
-        uid = url.split("?")[0]
+    def add(self, url, title, ext="mp4", subfolder=u"", src=None, uid=None):
+        """Add a movie or episode. Returns (entry, added): added False when it was already there.
+        src: data for the resolver when the url is made only at download time (url empty)."""
+        uid = uid or url.split("?")[0]
         with self.lock:
             old = self.find(uid)
             if old:
@@ -116,7 +128,7 @@ class DownloadManager(object):
             entry = {"uid": uid,
                      "url": url,
                      "title": title,
-                     "file": name + "." + (ext or "mp4"),
+                     "file": name + "." + safe_ext(ext),
                      "subfolder": safe_name(subfolder) if subfolder else u"",
                      "state": QUEUED,
                      "start_at": 0,
@@ -124,6 +136,8 @@ class DownloadManager(object):
                      "done": 0,
                      "error": u"",
                      "added": int(time.time())}
+            if src:
+                entry["src"] = src
             self.items.append(entry)
         self.save()
         return entry, True
@@ -151,10 +165,13 @@ class DownloadManager(object):
         self.save()
 
     def path(self, it):
-        folder = self.folder_getter()
-        if it.get("subfolder"):
-            folder = os.path.join(folder, it["subfolder"])
-        return os.path.join(folder, it["file"])
+        base = self.folder_getter()
+        folder = os.path.join(base, safe_name(it["subfolder"])) if it.get("subfolder") else base
+        path = os.path.join(folder, self._clean_file(it["file"]))
+        # never outside the download folder, whatever the list file says
+        if not os.path.abspath(path).startswith(os.path.abspath(base).rstrip(os.sep) + os.sep):
+            raise IOError(_("invalid file name"))
+        return path
 
     def schedule(self, uid, start_at):
         with self.lock:
@@ -224,7 +241,17 @@ class DownloadManager(object):
         self.save()
         with self.lock:
             self.worker = None
-        self.tick()                                  # the next one in the list, if due
+        # the next one in the list, if due: tick() asks the Enigma2 player (can_start), so it
+        # runs in the GUI thread, never in this one
+        on_main(self.tick)
+
+    def _url(self, it):
+        if it.get("src") and self.resolver is not None:
+            url = self.resolver(it["src"])
+            if not url:
+                raise IOError(_("the server gave no address for this video"))
+            return url
+        return it["url"]
 
     def _download(self, it):
         path = self.path(it)
@@ -234,7 +261,7 @@ class DownloadManager(object):
         part = path + ".part"
         have = os.path.getsize(part) if os.path.exists(part) else 0
         headers = {"Range": "bytes=%d-" % have} if have else None
-        resp = open_stream(it["url"], timeout=30, headers=headers)
+        resp = open_stream(self._url(it), timeout=30, headers=headers)
         try:
             code = getattr(resp, "status", None) or resp.getcode()
             length = int(resp.headers.get("Content-Length") or 0)

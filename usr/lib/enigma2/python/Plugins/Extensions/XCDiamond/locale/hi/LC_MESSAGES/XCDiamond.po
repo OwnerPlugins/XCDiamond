@@ -14,69 +14,74 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "%+d hour"
-msgstr ""
+msgstr "%+d घंटा"
 
 msgid "%+d hours"
-msgstr ""
+msgstr "%+d घंटे"
 
 msgid "%d GB free"
-msgstr ""
+msgstr "%d जीबी मुफ़्त"
 
 msgid "%d categories"
-msgstr ""
+msgstr "%d श्रेणियां"
 
 msgid "%d categories chosen"
-msgstr ""
+msgstr "%d श्रेणियां चुनी गईं"
 
 msgid "%d channel with archive"
-msgstr ""
+msgstr "संग्रह के साथ %d चैनल"
 
 msgid "%d channels, downloaded %s"
-msgstr ""
+msgstr "%d चैनल, डाउनलोड %s"
 
 msgid "%d chosen"
-msgstr ""
+msgstr "%d चुना गया"
 
 msgid "%d day"
-msgstr ""
+msgstr "%d दिन"
 
 msgid "%d ep."
-msgstr ""
+msgstr "%d ईपी."
 
 msgid "%d episode"
-msgstr ""
+msgstr "%d एपिसोड"
 
 msgid ""
 "%d episodes added to the downloads.\n"
 "Open Home > Downloads to choose when."
 msgstr ""
+"%d एपिसोड डाउनलोड में जोड़े गए।\n"
+"यह चुनने के लिए कि कब डाउनलोड करें, होम > डाउनलोड खोलें।"
 
 msgid "%d in the list"
-msgstr ""
+msgstr "सूची में %d"
 
 msgid "%d lists, %d items, %d channels with guide"
-msgstr ""
+msgstr "%d सूचियाँ, %d आइटम, %d चैनल गाइड के साथ"
 
 msgid "%d min left"
+msgstr "%d मिनट शेष"
+
+msgid "%d of %d shown"
 msgstr ""
 
 msgid "%d results"
-msgstr ""
+msgstr "%d परिणाम"
 
 msgid "%d seas. • %d ep."
-msgstr ""
+msgstr "%d समुद्र. • %d ईपी."
 
 msgid "%d season"
-msgstr ""
+msgstr "%d सीज़न"
 
 msgid "%d servers   •   %d online"
-msgstr ""
+msgstr "%d सर्वर • %d ऑनलाइन"
 
 msgid "%d servers   •   checking %d/%d"
-msgstr ""
+msgstr "%d सर्वर • %d/%d की जाँच कर रहा है"
 
 msgid "%d titles   •   %s  (MENU)"
-msgstr ""
+msgstr "%d शीर्षक • %s (मेनू)"
 
 msgid ""
 "%s\n"
@@ -85,15 +90,23 @@ msgid ""
 "\n"
 "Choose another server from the Servers menu."
 msgstr ""
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+"सर्वर मेनू से कोई अन्य सर्वर चुनें।"
+
+msgid "%s: spaces and line breaks are not allowed"
+msgstr ""
 
 msgid "(empty)"
-msgstr ""
+msgstr "(खाली)"
 
 msgid "(one sub-bouquet for each category)"
-msgstr ""
+msgstr "(प्रत्येक श्रेणी के लिए एक उप-गुलदस्ता)"
 
 msgid "(set the TMDB key)"
-msgstr ""
+msgstr "(टीएमडीबी कुंजी सेट करें)"
 
 msgid ""
 "/etc/enigma2/xc/\n"
@@ -107,6 +120,16 @@ msgid ""
 "/etc/enigma2/userbouquet.xcd_*.tv  bouquets (one per account)\n"
 "/media/hdd/movie  downloads (can be changed)"
 msgstr ""
+"/etc/enigma2/xc/\n"
+" प्लेलिस्ट.txt सर्वर (और फ़ोल्डर के अन्य .txt)\n"
+" tmdb.txt अपनी TMDB कुंजी (वैकल्पिक)\n"
+" पसंदीदा.json बायोडाटा.json डाउनलोड.json\n"
+" search.json संरक्षित.json सर्वर_cache.json\n"
+" webif.टोकन वेब इंटरफ़ेस कोड\n"
+"\n"
+"/etc/epgimport/xcd_*.xml EPGImporter गाइड (प्रति खाता एक)\n"
+"/etc/enigma2/userbouquet.xcd_*.tv गुलदस्ते (प्रति खाता एक)\n"
+"/मीडिया/एचडीडी/मूवी डाउनलोड (बदले जा सकते हैं)"
 
 msgid ""
 "1. Add your server: Home > Servers > MENU > Add a server, or write it in the file /etc/enigma2/xc/playlist.txt (one per line).\n"
@@ -116,36 +139,58 @@ msgid ""
 "  http://server.com:8080 USER PASS\n"
 "  Name | http://server.com:8080 USER PASS\n"
 "\n"
+"Stalker / MAG portal (URL + MAC address):\n"
+"  http://portal.com:8080 00:1A:79:AA:BB:CC\n"
+"  Name | http://portal.com/c/ 00:1A:79:AA:BB:CC\n"
+"A line whose “user” is a MAC is read as a portal (see “Stalker / MAG portals”).\n"
+"\n"
 "The other .txt files of the folder are read too, e.g. xclink.txt of the old XC. The folder can be changed in Settings.\n"
 "\n"
 "2. In Servers choose the server with OK.\n"
 "\n"
 "3. Movie and series details come from TMDB: a key is already included. You can use your own free key in Settings or in /etc/enigma2/xc/tmdb.txt."
 msgstr ""
+"1. अपना सर्वर जोड़ें: होम > सर्वर > मेनू > एक सर्वर जोड़ें, या इसे फ़ाइल /etc/enigma2/xc/playlist.txt (प्रति पंक्ति एक) में लिखें।\n"
+"\n"
+"स्वीकृत पंक्तियाँ:\n"
+" http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n"
+" http://server.com:8080 यूजर पास\n"
+" नाम | http://server.com:8080 यूजर पास\n"
+"\n"
+"स्टॉकर/एमएजी पोर्टल (यूआरएल + मैक पता):\n"
+" http://portal.com:8080 00:1A:79:AA:BB:CC\n"
+" नाम | http://portal.com/c/ 00:1A:79:AA:BB:CC\n"
+"एक पंक्ति जिसका \"उपयोगकर्ता\" एक मैक है, को एक पोर्टल के रूप में पढ़ा जाता है (देखें \"स्टॉकर / एमएजी पोर्टल\")।\n"
+"\n"
+"फ़ोल्डर की अन्य .txt फ़ाइलें भी पढ़ी जाती हैं, उदा. पुराने XC का xclink.txt। फ़ोल्डर को सेटिंग्स में बदला जा सकता है.\n"
+"\n"
+"2. सर्वर में ओके के साथ सर्वर चुनें।\n"
+"\n"
+"3. मूवी और श्रृंखला का विवरण टीएमडीबी से आता है: एक कुंजी पहले से ही शामिल है। आप सेटिंग्स में या /etc/enigma2/xc/tmdb.txt में अपनी स्वयं की निःशुल्क कुंजी का उपयोग कर सकते हैं।"
 
 msgid "Access denied"
-msgstr ""
+msgstr "पहुंच अस्वीकृत"
 
 msgid "Account"
-msgstr ""
+msgstr "खाता"
 
 msgid "Active"
-msgstr ""
+msgstr "सक्रिय"
 
 msgid "Add a server"
-msgstr ""
+msgstr "एक सर्वर जोड़ें"
 
 msgid "Add the whole season %d to the downloads"
-msgstr ""
+msgstr "पूरे सीज़न %d को डाउनलोड में जोड़ें"
 
 msgid "Add this episode to the downloads"
-msgstr ""
+msgstr "इस एपिसोड को डाउनलोड में जोड़ें"
 
 msgid "Add to downloads"
-msgstr ""
+msgstr "डाउनलोड में जोड़ें"
 
 msgid "Added to favorites"
-msgstr ""
+msgstr "पसंदीदा में जोड़ा गया"
 
 msgid ""
 "Added to the downloads:\n"
@@ -153,15 +198,19 @@ msgid ""
 "\n"
 "Open Home > Downloads to choose when."
 msgstr ""
+"डाउनलोड में जोड़ा गया:\n"
+"%s\n"
+"\n"
+"यह चुनने के लिए कि कब डाउनलोड करें, होम > डाउनलोड खोलें।"
 
 msgid "Adult categories lock by themselves; others are protected from the list with MENU. The PIN is asked once per session."
-msgstr ""
+msgstr "वयस्क श्रेणियाँ स्वयं लॉक हो जाती हैं; अन्य लोग MENU के साथ सूची से सुरक्षित हैं। प्रति सत्र एक बार पिन पूछा जाता है।"
 
 msgid "All"
-msgstr ""
+msgstr "सभी"
 
 msgid "All / none"
-msgstr ""
+msgstr "सभी/कोई नहीं"
 
 msgid ""
 "All the servers of the playlist folder, checked in the background: Active, Banned, Disabled, Expired, Wrong credentials, Unreachable.\n"
@@ -173,131 +222,151 @@ msgid ""
 "\n"
 "Lines of xclink.txt (old XC) stay in the XC format, so XC can still read them."
 msgstr ""
+"प्लेलिस्ट फ़ोल्डर के सभी सर्वर, पृष्ठभूमि में जांचे गए: सक्रिय, प्रतिबंधित, अक्षम, समाप्त, गलत क्रेडेंशियल, पहुंच योग्य नहीं।\n"
+"\n"
+"ठीक/हरा: इस सर्वर का उपयोग करें पीला: सभी को फिर से जांचें नीला: फ़ाइलों को पुनः लोड करें\n"
+"मेनू: सर्वर, प्लेलिस्ट फ़ोल्डर जोड़ें, संपादित करें, नाम बदलें, हटाएं।\n"
+"\n"
+"दाईं ओर: फ़ोन या कंप्यूटर से खातों को प्रबंधित करने के लिए पता, कोड और क्यूआर (\"वेब इंटरफ़ेस\" देखें)।\n"
+"\n"
+"xclink.txt (पुरानी XC) की पंक्तियाँ XC प्रारूप में रहती हैं, इसलिए XC अभी भी उन्हें पढ़ सकता है।"
 
 msgid ""
 "Already in the downloads:\n"
 "%s"
 msgstr ""
+"पहले से ही डाउनलोड में:\n"
+"%s"
 
 msgid "At %s"
-msgstr ""
+msgstr "%s पर"
 
 msgid "At the bottom"
-msgstr ""
+msgstr "तल पर"
 
 msgid "At the bottom of the list"
-msgstr ""
+msgstr "सूची में सबसे नीचे"
 
 msgid "At the top"
-msgstr ""
+msgstr "शीर्ष पर"
 
 msgid "At the top of the list"
-msgstr ""
+msgstr "सूची में सबसे ऊपर"
 
 msgid "Authorized"
-msgstr ""
+msgstr "अधिकृत"
 
 msgid "Automatic"
-msgstr ""
+msgstr "स्वचालित"
 
 msgid "Automatic is right almost always. If programmes are a few hours ahead or behind, correct it here (or with 7/8/9 in the channel list)."
-msgstr ""
+msgstr "स्वचालित लगभग हमेशा सही होता है. यदि कार्यक्रम कुछ घंटे आगे या पीछे हैं, तो इसे यहां ठीक करें (या चैनल सूची में 7/8/9 के साथ)।"
 
 msgid "Automatic server check"
-msgstr ""
+msgstr "स्वचालित सर्वर जाँच"
 
 msgid "Automatic update"
-msgstr ""
+msgstr "स्वचालित अद्यतन"
 
 msgid "Automatic update of the bouquets"
-msgstr ""
+msgstr "गुलदस्ते का स्वचालित अद्यतन"
 
 msgid "Automatic update: %s"
-msgstr ""
+msgstr "स्वचालित अद्यतन: %s"
 
 msgid "Back"
-msgstr ""
+msgstr "पीछे"
 
 msgid "Banned"
-msgstr ""
+msgstr "प्रतिबंधित"
 
 msgid "Bouquet export with EPGImporter guide and scheduled update"
-msgstr ""
+msgstr "ईपीजीइम्पोर्टर गाइड और निर्धारित अद्यतन के साथ गुलदस्ता निर्यात"
 
 msgid "Bouquet moved: %s."
-msgstr ""
+msgstr "गुलदस्ता स्थानांतरित: %s."
 
 msgid "Bouquet options"
-msgstr ""
+msgstr "गुलदस्ता विकल्प"
 
 msgid "Bouquet: add Favorites"
-msgstr ""
+msgstr "गुलदस्ता: पसंदीदा जोड़ें"
 
 msgid "Bouquet: automatic update"
-msgstr ""
+msgstr "गुलदस्ता: स्वचालित अद्यतन"
 
 msgid "Bouquet: create the EPGImporter guide"
-msgstr ""
+msgstr "गुलदस्ता: ईपीजीइम्पोर्टर गाइड बनाएं"
 
 msgid "Bouquet: position in the TV list"
-msgstr ""
+msgstr "गुलदस्ता: टीवी सूची में स्थिति"
 
 msgid "Bouquet: update every"
-msgstr ""
+msgstr "गुलदस्ता: हर अद्यतन करें"
 
 msgid "Bouquet: update time"
-msgstr ""
+msgstr "गुलदस्ता: अद्यतन समय"
 
 msgid "Bouquets"
-msgstr ""
+msgstr "गुलदस्ते"
 
 msgid "Bouquets and EPG guide"
-msgstr ""
+msgstr "गुलदस्ते और ईपीजी गाइड"
 
 msgid "Box authorization"
-msgstr ""
+msgstr "बॉक्स प्राधिकरण"
 
 msgid "Box not recognized"
-msgstr ""
+msgstr "बॉक्स पहचाना नहीं गया"
 
 msgid "Cancel"
-msgstr ""
+msgstr "रद्द करना"
+
+msgid "Cancel registration"
+msgstr "पंजीकरण रद्द करें"
 
 msgid "Cannot load the details: %s"
-msgstr ""
+msgstr "विवरण लोड नहीं किया जा सकता: %s"
 
 msgid "Cannot load the series: %s"
+msgstr "श्रृंखला लोड नहीं कर सकता: %s"
+
+msgid "Cannot play: %s"
 msgstr ""
 
 msgid "Cannot read the MAC address"
-msgstr ""
+msgstr "मैक पता नहीं पढ़ सकता"
 
 msgid "Cannot write the file: %s"
-msgstr ""
+msgstr "फ़ाइल नहीं लिख सकता: %s"
 
 msgid "Cast"
-msgstr ""
+msgstr "ढालना"
 
 msgid "Cast:"
-msgstr ""
+msgstr "ढालना:"
 
 msgid "Catchup"
-msgstr ""
+msgstr "केचप"
 
 msgid "Catchup (archive of %d days)"
-msgstr ""
+msgstr "कैचअप (%d दिनों का संग्रह)"
 
 msgid "Catchup: %d days of archive (MENU)"
-msgstr ""
+msgstr "कैचअप: संग्रह के %d दिन (मेनू)"
+
+#, fuzzy
+msgid "Categories to show"
+msgstr "%d श्रेणियां चुनी गईं"
 
 msgid "Channels"
-msgstr ""
+msgstr "चैनल"
 
 msgid "Check"
-msgstr ""
+msgstr "जाँच करना"
 
 msgid "Check all again"
-msgstr ""
+msgstr "सब फिर से जांचें"
 
 msgid ""
 "Check failed:\n"
@@ -305,201 +374,212 @@ msgid ""
 "\n"
 "Try again later (GREEN)."
 msgstr ""
+"जाँच विफल:\n"
+"%s\n"
+"\n"
+"बाद में पुनः प्रयास करें (हरा)।"
 
 msgid "Check now"
-msgstr ""
+msgstr "अब जांचें"
 
 msgid "Checked on %s."
-msgstr ""
+msgstr "%s पर जांच की गई."
 
 msgid "Checking GitHub..."
-msgstr ""
+msgstr "GitHub की जाँच हो रही है..."
 
 msgid "Checking..."
-msgstr ""
+msgstr "जाँच हो रही है..."
 
 msgid "Choose at least one category (OK)."
-msgstr ""
+msgstr "कम से कम एक श्रेणी चुनें (ठीक है)।"
+
+#, fuzzy
+msgid "Choose categories to show..."
+msgstr "श्रेणियां लोड हो रही हैं..."
 
 msgid "Completed"
-msgstr ""
+msgstr "पुरा होना।"
 
 msgid "Configure the server first (BLUE key)."
-msgstr ""
+msgstr "पहले सर्वर को कॉन्फ़िगर करें (नीली कुंजी)।"
 
 msgid "Connected: account %s, expires %s, connections %s"
-msgstr ""
+msgstr "कनेक्टेड: खाता %s, समाप्त %s, कनेक्शन %s"
 
 msgid "Connecting..."
-msgstr ""
+msgstr "कनेक्ट हो रहा है..."
 
 msgid "Connection failed: %s"
-msgstr ""
+msgstr "कनेक्शन विफल: %s"
 
 msgid "Connections"
-msgstr ""
+msgstr "कनेक्शन"
 
 msgid "Connections %s"
-msgstr ""
+msgstr "कनेक्शंस %s"
 
 msgid "Connections and bans"
-msgstr ""
+msgstr "कनेक्शन और प्रतिबंध"
 
 msgid "Continue watching"
-msgstr ""
+msgstr "देखना जारी रखें"
 
 msgid "Country"
-msgstr ""
+msgstr "देश"
 
 msgid "Create bouquets"
-msgstr ""
+msgstr "गुलदस्ते बनाएँ"
 
 msgid "Created by:"
-msgstr ""
+msgstr "के द्वारा बनाई गई:"
 
 msgid "Creating the bouquets: %d of %d"
-msgstr ""
+msgstr "गुलदस्ते बनाना: %d का %d"
 
 msgid "DEMO   OK: enter the plugin   YELLOW: next state"
-msgstr ""
+msgstr "डेमो ठीक है: प्लगइन दर्ज करें पीला: अगली स्थिति"
 
 msgid "DEMO: made-up data, no server"
-msgstr ""
+msgstr "डेमो: बना-बनाया डेटा, कोई सर्वर नहीं"
 
 msgid "Data: %s"
-msgstr ""
+msgstr "डेटा: %s"
 
 msgid "Default (server)"
-msgstr ""
+msgstr "डिफ़ॉल्ट (सर्वर)"
 
 msgid "Director"
-msgstr ""
+msgstr "निदेशक"
 
 msgid "Director:"
-msgstr ""
+msgstr "निदेशक:"
 
 msgid "Disabled"
-msgstr ""
+msgstr "अक्षम"
 
 msgid "Do you like XC Diamond? Buy me a coffee"
-msgstr ""
+msgstr "क्या आपको एक्ससी डायमंड पसंद है? मेरे लिए एक कॉफ़ी खरीदो"
 
 msgid "Download"
-msgstr ""
+msgstr "डाउनलोड करना"
 
 msgid "Download all now (one after the other)"
-msgstr ""
+msgstr "अभी सभी डाउनलोड करें (एक के बाद एक)"
 
 msgid "Download folder"
-msgstr ""
+msgstr "डाउनलोड फ़ोल्डर"
 
 msgid "Downloading"
-msgstr ""
+msgstr "डाउनलोड"
 
 msgid "Downloading version %s..."
-msgstr ""
+msgstr "संस्करण %s डाउनलोड हो रहा है..."
 
 msgid "Downloads"
-msgstr ""
+msgstr "डाउनलोड"
 
 msgid "EPG guide"
-msgstr ""
+msgstr "ईपीजी गाइड"
 
 msgid "EPG time correction"
-msgstr ""
+msgstr "ईपीजी समय सुधार"
 
 msgid "EPG time: %+d h"
-msgstr ""
+msgstr "ईपीजी समय: %+d घंटा"
 
 msgid "EPG time: automatic"
-msgstr ""
+msgstr "ईपीजी समय: स्वचालित"
 
 msgid "Edit address, username and password"
-msgstr ""
+msgstr "पता, उपयोगकर्ता नाम और पासवर्ड संपादित करें"
 
 msgid "Email"
-msgstr ""
+msgstr "ईमेल"
 
 msgid "Enter the parental PIN"
-msgstr ""
+msgstr "पैतृक पिन दर्ज करें"
 
 msgid "Episode %d"
-msgstr ""
+msgstr "प्रकरण %d"
 
 msgid "Error"
-msgstr ""
+msgstr "गलती"
 
 msgid "Error while creating: %s"
-msgstr ""
+msgstr "बनाते समय त्रुटि: %s"
 
 msgid "Error: %s"
-msgstr ""
+msgstr "त्रुटि: %s"
 
 msgid "Every %s hours"
-msgstr ""
+msgstr "हर %s घंटे"
 
 msgid "Every 6 hours"
-msgstr ""
+msgstr "हर 6 घंटे में"
 
 msgid "Every day at %s"
-msgstr ""
+msgstr "हर दिन %s पर"
 
 msgid "Every day at a fixed time"
-msgstr ""
+msgstr "हर दिन एक निश्चित समय पर"
 
 msgid "Every few hours"
-msgstr ""
+msgstr "हर कुछ घंटों में"
 
 msgid "Every hour"
-msgstr ""
+msgstr "हर घंटे"
 
 msgid "Exit"
-msgstr ""
+msgstr "बाहर निकलना"
 
 msgid "Expired"
-msgstr ""
+msgstr "खत्म हो चुका"
 
 msgid "Expires"
-msgstr ""
+msgstr "समय-सीमा समाप्त"
 
 msgid "Expires %s"
-msgstr ""
+msgstr "%s समाप्त हो रहा है"
 
 msgid "FROM YOUR PHONE OR COMPUTER"
+msgstr "आपके फ़ोन या कंप्यूटर से"
+
+msgid "Fast"
 msgstr ""
 
 msgid "Favorite"
-msgstr ""
+msgstr "पसंदीदा"
 
 msgid "Favorites"
-msgstr ""
+msgstr "पसंदीदा"
 
 msgid "Favorites in the bouquet: %s"
-msgstr ""
+msgstr "गुलदस्ते में पसंदीदा: %s"
 
 msgid "Files"
-msgstr ""
+msgstr "फ़ाइलें"
 
 msgid "First enable parental control and choose a PIN in Settings."
-msgstr ""
+msgstr "सबसे पहले माता-पिता का नियंत्रण सक्षम करें और सेटिंग्स में एक पिन चुनें।"
 
 msgid "Folder of playlist.txt"
-msgstr ""
+msgstr "Playlist.txt का फ़ोल्डर"
 
 msgid "Folder with playlist.txt (servers added from the plugin) and the other .txt lists, e.g. xclink.txt of XC. OK: choose the folder."
-msgstr ""
+msgstr "Playlist.txt वाला फ़ोल्डर (प्लगइन से जोड़े गए सर्वर) और अन्य .txt सूचियाँ, जैसे। XC का xclink.txt. ठीक है: फ़ोल्डर चुनें."
 
 msgid "Folder: %s"
-msgstr ""
+msgstr "फ़ोल्डर: %s"
 
 msgid "Format:"
-msgstr ""
+msgstr "प्रारूप:"
 
 msgid "Fri"
-msgstr ""
+msgstr "शुक्र"
 
 msgid "Full EPG guide in the lists and in the player"
-msgstr ""
+msgstr "सूचियों और प्लेयर में पूर्ण ईपीजी गाइड"
 
 msgid ""
 "GREEN or OK: play   YELLOW: favorite   BLUE: trailer (needs yt-dlp)\n"
@@ -507,29 +587,35 @@ msgid ""
 "\n"
 "Series: Left/Right switches between seasons and episodes. ▶ 12 min on an episode = you stopped there."
 msgstr ""
+"हरा या ठीक: पीला खेलें: पसंदीदा नीला: ट्रेलर (yt-dlp की आवश्यकता है)\n"
+"मेनू: डाउनलोड में मूवी, एपिसोड या पूरा सीज़न जोड़ें\n"
+"\n"
+"श्रृंखला: सीज़न और एपिसोड के बीच बाएँ/दाएँ स्विच। ▶ एक एपिसोड पर 12 मिनट = आप वहां रुके।"
 
 msgid "GREEN: create/update the XC Diamond bouquet"
-msgstr ""
+msgstr "हरा: XC डायमंड गुलदस्ता बनाएं/अपडेट करें"
 
 msgid "Getting started"
-msgstr ""
+msgstr "शुरू करना"
 
 msgid "Guide for EPGImporter: %s"
-msgstr ""
+msgstr "ईपीजीइम्पोर्टर के लिए गाइड: %s"
 
 msgid ""
 "Guide: %d channels linked.\n"
 "In EPGImporter enable the source “XC Diamond”."
 msgstr ""
+"गाइड: %d चैनल जुड़े हुए हैं।\n"
+"ईपीजीइम्पोर्टर में स्रोत \"एक्ससी डायमंड\" को सक्षम करें।"
 
 msgid "Guide: in EPGImporter enable the source"
-msgstr ""
+msgstr "गाइड: ईपीजीइम्पोर्टर में स्रोत को सक्षम करें"
 
 msgid "Help"
-msgstr ""
+msgstr "मदद"
 
 msgid "Home"
-msgstr ""
+msgstr "घर"
 
 msgid ""
 "Home > Bouquets: OK ticks the categories, GREEN creates the bouquet of the active account (named after it, one sub-bouquet per category) in the TV list. BLUE removes it. Each account keeps its own bouquet, so several servers do not overwrite each other.\n"
@@ -538,6 +624,11 @@ msgid ""
 "\n"
 "Guide: in EPGImporter enable the source “XC Diamond” and start the import."
 msgstr ""
+"होम > गुलदस्ते: ओके श्रेणियों पर टिक करता है, ग्रीन टीवी सूची में सक्रिय खाते का गुलदस्ता (इसके नाम पर, प्रति श्रेणी एक उप-गुलदस्ता) बनाता है। नीला इसे हटा देता है. प्रत्येक खाता अपना स्वयं का गुलदस्ता रखता है, इसलिए कई सर्वर एक-दूसरे को अधिलेखित नहीं करते हैं।\n"
+"\n"
+"मेनू: टीवी सूची में स्थिति (ऊपर, नीचे, जहां है वहीं छोड़ दें) और स्वचालित अपडेट (हर दिन एक समय पर या हर कुछ घंटों में)।\n"
+"\n"
+"गाइड: ईपीजीइम्पोर्टर में स्रोत \"एक्ससी डायमंड\" को सक्षम करें और आयात शुरू करें।"
 
 msgid ""
 "Home > Catchup shows only the categories and channels the server keeps in the archive (the number of days is on the right).\n"
@@ -546,24 +637,35 @@ msgid ""
 "\n"
 "From the channel list: MENU on a channel with archive."
 msgstr ""
+"होम > कैचअप केवल उन श्रेणियों और चैनलों को दिखाता है जिन्हें सर्वर संग्रह में रखता है (दिनों की संख्या दाईं ओर है)।\n"
+"\n"
+"एक चैनल पर ठीक है: दिन और कार्यक्रम। उज्ज्वल कार्यक्रम संग्रह में हैं और ओके के साथ खेलते हैं; मंद लोगों को रिकॉर्ड नहीं किया जाता है।\n"
+"\n"
+"चैनल सूची से: संग्रह वाले चैनल पर मेनू।"
+
+msgid "How fast the lists are fetched. Safe keeps the servers happy; Fast and Turbo are quicker but a strict server may answer 'too many requests' and pause for a while."
+msgstr ""
 
 msgid "INFO: details   1/3: ±1 min   4/6: ±5 min   7/9: ±10 min   EXIT: exit"
-msgstr ""
+msgstr "जानकारी: विवरण 1/3: ±1 मिनट 4/6: ±5 मिनट 7/9: ±10 मिनट निकास: बाहर निकलें"
 
 msgid ""
 "INFO: details panel (channels: guide)   EXIT: close\n"
 "Channels: CH+/CH- or Up/Down change channel. If the stream stops, the player reconnects by itself.\n"
 "Movies and episodes: 1/3 = 1 minute back/forward, 4/6 = 5 minutes, 7/9 = 10 minutes. When you close, the position is saved: next time you can resume from there."
 msgstr ""
+"जानकारी: विवरण पैनल (चैनल: गाइड) बाहर निकलें: बंद करें\n"
+"चैनल: सीएच+/सीएच- या ऊपर/नीचे परिवर्तन चैनल। यदि स्ट्रीम रुक जाती है, तो प्लेयर अपने आप पुनः कनेक्ट हो जाता है।\n"
+"फ़िल्में और एपिसोड: 1/3 = 1 मिनट आगे/पीछे, 4/6 = 5 मिनट, 7/9 = 10 मिनट। जब आप बंद करते हैं, तो स्थिति बच जाती है: अगली बार आप वहां से फिर से शुरू कर सकते हैं।"
 
 msgid "INFO: guide   CH+/CH- or ▲▼: channel   EXIT: exit"
-msgstr ""
+msgstr "जानकारी: गाइड CH+/CH- या ▲▼: चैनल निकास: बाहर निकलें"
 
 msgid "IPTV server"
-msgstr ""
+msgstr "आईपीटीवी सर्वर"
 
 msgid "In %d hours"
-msgstr ""
+msgstr "%d घंटे में"
 
 msgid ""
 "In a movie or series page press MENU > Add to downloads: the title goes into the panel (Home > Downloads) and you decide there.\n"
@@ -575,41 +677,51 @@ msgid ""
 "\n"
 "One download at a time, also with the plugin closed. A stopped download restarts where it stopped."
 msgstr ""
+"किसी मूवी या श्रृंखला पृष्ठ में मेनू > डाउनलोड में जोड़ें दबाएँ: शीर्षक पैनल में चला जाता है (होम > डाउनलोड) और आप वहां निर्णय लेते हैं।\n"
+"\n"
+"हरा: अभी डाउनलोड करें / बंद करें / पूरा होने पर चलाएं\n"
+"पीला: शेड्यूल (रात में या कुछ घंटों में)\n"
+"नीला: सूची से हटाएं (यदि आप चाहें तो फ़ाइल भी)\n"
+"मेनू: सभी डाउनलोड करें, सभी को रोकें, पूर्ण साफ़ करें, फ़ोल्डर\n"
+"\n"
+"एक समय में एक डाउनलोड, वह भी प्लगइन बंद होने पर। रुका हुआ डाउनलोड वहीं से पुनः प्रारंभ होता है जहां वह रुका था।"
 
 msgid "In the list"
-msgstr ""
+msgstr "सूची में"
 
 msgid "Info"
-msgstr ""
+msgstr "जानकारी"
 
 msgid "Install %s"
-msgstr ""
+msgstr "%s स्थापित करें"
 
 msgid ""
 "Install XC Diamond %s?\n"
 "The GUI restarts at the end."
 msgstr ""
+"XC डायमंड %s स्थापित करें?\n"
+"GUI अंत में पुनः आरंभ होता है।"
 
 msgid "Installed: %s"
-msgstr ""
+msgstr "स्थापित: %s"
 
 msgid "Installing..."
-msgstr ""
+msgstr "स्थापित किया जा रहा है..."
 
 msgid "Invalid reply from the server"
-msgstr ""
+msgstr "सर्वर से अमान्य उत्तर"
 
 msgid "LIVE CHANNELS"
-msgstr ""
+msgstr "लाइव चैनल"
 
 msgid "Last bouquet created:"
-msgstr ""
+msgstr "अंतिम गुलदस्ता बनाया गया:"
 
 msgid "Leave where it is"
-msgstr ""
+msgstr "जहां है वहीं छोड़ दो"
 
 msgid "Leave where it is (if you move it by hand)"
-msgstr ""
+msgstr "यह जहां है वहीं छोड़ दें (यदि आप इसे हाथ से हिलाते हैं)"
 
 msgid ""
 "Left: categories. Right: titles. Stopping half a second on a category opens it.\n"
@@ -623,55 +735,70 @@ msgid ""
 "\n"
 "♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
 msgstr ""
+"बाएँ: श्रेणियाँ। दाएँ: शीर्षक. किसी श्रेणी पर आधा सेकंड रुकने से वह खुल जाती है।\n"
+"\n"
+"ठीक है: विवरण (चैनल: चलायें) हरा: चलायें\n"
+"पीला: इस श्रेणी में खोजें पाठ: हर जगह खोजें\n"
+"नीला: पसंदीदा में जोड़ें/हटाएँ\n"
+"मेनू: सूची को क्रमबद्ध करें, किसी श्रेणी को पिन से सुरक्षित करें, किसी चैनल का कैचअप, डाउनलोड में मूवी जोड़ें, देखना जारी रखें से हटाएं\n"
+"सीएच+/सीएच-: पेज ऊपर/नीचे\n"
+"7/8/9: ईपीजी समय एक घंटा पीछे/स्वचालित/एक घंटा आगे (चैनल)\n"
+"\n"
+"♥ पसंदीदा और ▶ देखना जारी रखें श्रेणियों में शीर्ष पर हैं। ▶ किसी शीर्षक पर 43% का मतलब है कि आप वहीं रुक गए।"
 
 msgid "License server unreachable"
-msgstr ""
+msgstr "लाइसेंस सर्वर पहुंच योग्य नहीं है"
 
 msgid "Lists: live, movies, series"
-msgstr ""
+msgstr "सूचियाँ: लाइव, फिल्में, श्रृंखला"
 
 msgid ""
 "Live  •  Movies  •  TV series\n"
 "TMDB details  •  v%s"
 msgstr ""
+"लाइव • फ़िल्में • टीवी श्रृंखला\n"
+"टीएमडीबी विवरण • v%s"
 
 msgid "Live channel format"
-msgstr ""
+msgstr "लाइव चैनल प्रारूप"
 
 msgid "Live channel order"
-msgstr ""
+msgstr "लाइव चैनल ऑर्डर"
 
 msgid "Live channels"
-msgstr ""
+msgstr "लाइव चैनल"
 
 msgid "Live channels, movies and series from Xtream servers, with TMDB details"
-msgstr ""
+msgstr "टीएमडीबी विवरण के साथ एक्सट्रीम सर्वर से लाइव चैनल, फिल्में और श्रृंखला"
 
 msgid "Loading categories..."
-msgstr ""
+msgstr "श्रेणियां लोड हो रही हैं..."
 
 msgid "Loading details..."
-msgstr ""
+msgstr "विवरण लोड हो रहा है..."
 
 msgid "Loading the archive..."
-msgstr ""
+msgstr "संग्रह लोड हो रहा है..."
 
 msgid "Loading the channels with archive..."
-msgstr ""
+msgstr "संग्रह वाले चैनल लोड हो रहे हैं..."
 
 msgid "Loading the guide..."
-msgstr ""
+msgstr "गाइड लोड हो रहा है..."
 
 msgid "Loading..."
-msgstr ""
+msgstr "लोड हो रहा है..."
 
 msgid "Looking up the details..."
-msgstr ""
+msgstr "विवरण देख रहे हैं..."
 
 msgid "MENU: position and automatic update"
-msgstr ""
+msgstr "मेनू: स्थिति और स्वचालित अद्यतन"
 
 msgid "MOVIES"
+msgstr "फिल्में"
+
+msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr ""
 
 msgid ""
@@ -684,15 +811,23 @@ msgid ""
 "\n"
 "From there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown."
 msgstr ""
+"रिमोट के बिना, उसी नेटवर्क पर ब्राउज़र से अपने खाते प्रबंधित करें।\n"
+"\n"
+"होम > सर्वर खोलें: दाईं ओर का पैनल क्यूआर के साथ पता और 8-वर्ण का कोड दिखाता है।\n"
+"\n"
+"फ़ोन पर: कैमरे से QR स्कैन करें.\n"
+"हाथ से: ब्राउज़र में IP:8765/?t=CODE टाइप करें (उदाहरण के लिए 192.168.1.50:8765/?t=a1b2c3d4)।\n"
+"\n"
+"वहां से आप खाते जोड़ सकते हैं, संपादित कर सकते हैं, हटा सकते हैं और सक्रिय कर सकते हैं। कोड आवश्यक है: इसके बिना नेटवर्क पर कोई भी कुछ भी पढ़ या बदल नहीं सकता है, और पासवर्ड कभी नहीं दिखाए जाते हैं।"
 
 msgid "Manually only (YELLOW)"
-msgstr ""
+msgstr "केवल मैन्युअल रूप से (पीला)"
 
 msgid "Message"
-msgstr ""
+msgstr "संदेश"
 
 msgid "Mon"
-msgstr ""
+msgstr "सोम"
 
 msgid ""
 "Movie and series details: TMDB (themoviedb.org).\n"
@@ -701,36 +836,51 @@ msgid ""
 "No lists included: servers and accounts\n"
 "are entered by the user."
 msgstr ""
+"मूवी और श्रृंखला विवरण: टीएमडीबी (themoviedb.org)।\n"
+"यह उत्पाद टीएमडीबी एपीआई का उपयोग करता है लेकिन ऐसा नहीं है\n"
+"टीएमडीबी द्वारा समर्थित या प्रमाणित।\n"
+"कोई सूची शामिल नहीं: सर्वर और खाते\n"
+"उपयोगकर्ता द्वारा दर्ज किए जाते हैं."
 
 msgid "Movie and series pages"
-msgstr ""
+msgstr "मूवी और श्रृंखला पृष्ठ"
 
 msgid "Movie order"
-msgstr ""
+msgstr "मूवी ऑर्डर"
 
 msgid "Movies"
+msgstr "चलचित्र"
+
+msgid "Name: line breaks are not allowed"
+msgstr ""
+
+msgid "Network speed"
 msgstr ""
 
 msgid "New search..."
-msgstr ""
+msgstr "नई खोज..."
 
 msgid "New version: %s"
-msgstr ""
+msgstr "नया संस्करण: %s"
 
 msgid "Next"
-msgstr ""
+msgstr "अगला"
 
 msgid "Next state"
-msgstr ""
+msgstr "अगला राज्य"
 
 msgid "Next update: %s"
-msgstr ""
+msgstr "अगला अद्यतन: %s"
 
 msgid "Next:"
-msgstr ""
+msgstr "अगला:"
 
 msgid "No bouquet created."
-msgstr ""
+msgstr "कोई गुलदस्ता नहीं बनाया गया."
+
+#, fuzzy
+msgid "No categories"
+msgstr "%d श्रेणियां"
 
 msgid ""
 "No channel with catchup (archive) on this server.\n"
@@ -738,14 +888,20 @@ msgid ""
 "Checked: %d live channels of %s\n"
 "Only the server in use is checked: choose another one in Servers."
 msgstr ""
+"इस सर्वर पर कैचअप (संग्रह) वाला कोई चैनल नहीं।\n"
+"\n"
+"जाँच की गई: %s के %d लाइव चैनल\n"
+"केवल उपयोग में आने वाले सर्वर की जाँच की जाती है: सर्वर में दूसरा चुनें।"
 
 msgid ""
 "No check done yet.\n"
 "GREEN: check now."
 msgstr ""
+"अभी तक कोई जांच नहीं हुई.\n"
+"हरा: अभी जांचें."
 
 msgid "No content"
-msgstr ""
+msgstr "कोई सामग्री नहीं"
 
 msgid ""
 "No downloads.\n"
@@ -753,18 +909,22 @@ msgid ""
 "In a movie or series page press MENU\n"
 "and choose “Add to downloads”."
 msgstr ""
+"कोई डाउनलोड नहीं.\n"
+"\n"
+"किसी मूवी या श्रृंखला पृष्ठ में मेनू दबाएँ\n"
+"और \"डाउनलोड में जोड़ें\" चुनें।"
 
 msgid "No episodes"
-msgstr ""
+msgstr "कोई एपिसोड नहीं"
 
 msgid "No guide for this channel."
-msgstr ""
+msgstr "इस चैनल के लिए कोई गाइड नहीं."
 
 msgid "No results"
-msgstr ""
+msgstr "कोई परिणाम नहीं"
 
 msgid "No results for “%s”"
-msgstr ""
+msgstr "\"%s\" के लिए कोई परिणाम नहीं"
 
 msgid ""
 "No server configured.\n"
@@ -773,6 +933,11 @@ msgid ""
 "or write it in the file\n"
 "%s"
 msgstr ""
+"कोई सर्वर कॉन्फ़िगर नहीं किया गया.\n"
+"\n"
+"मेनू में सर्वर चुनें,\n"
+"या इसे फ़ाइल में लिखें\n"
+"%s"
 
 msgid ""
 "No servers in %s\n"
@@ -781,141 +946,155 @@ msgid ""
 "or write one per line in %s\n"
 "and press BLUE to reload."
 msgstr ""
+"%s में कोई सर्वर नहीं\n"
+"\n"
+"मेनू: रिमोट के साथ एक सर्वर जोड़ें,\n"
+"या %s में प्रति पंक्ति एक लिखें\n"
+"और पुनः लोड करने के लिए नीला दबाएँ।"
 
 msgid ""
 "No version published on GitHub yet.\n"
 "\n"
 "You have %s."
 msgstr ""
+"GitHub पर अभी तक कोई संस्करण प्रकाशित नहीं हुआ है।\n"
+"\n"
+"आपके पास है।"
 
 msgid "Not in the archive."
-msgstr ""
+msgstr "पुरालेख में नहीं."
 
 msgid "Now (after the current one)"
-msgstr ""
+msgstr "अब (वर्तमान के बाद)"
 
 msgid "OK: choose the categories"
-msgstr ""
+msgstr "ठीक है: श्रेणियां चुनें"
 
 msgid "OK: continue   MENU: remove from the list"
-msgstr ""
+msgstr "ठीक है: जारी रखें मेनू: सूची से हटाएँ"
 
 msgid "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a server from %s"
+msgstr "ठीक है: टेक्स्ट फ़ील्ड के लिए कीबोर्ड. बाएँ/दाएँ: मान बदलें। नीला: %s से एक सर्वर चुनें"
+
+msgid "OK: tick / untick   YELLOW: all / none   GREEN: save   RED: cancel"
 msgstr ""
 
 msgid "Off"
-msgstr ""
+msgstr "बंद"
 
 msgid "Offer to resume movies and episodes"
-msgstr ""
+msgstr "फ़िल्में और एपिसोड फिर से शुरू करने की पेशकश करें"
 
 msgid "On air:"
-msgstr ""
+msgstr "हवा में:"
 
 msgid "Once a day"
-msgstr ""
+msgstr "दिन में एक बार"
 
 msgid "Once a day it checks GitHub (OwnerPlugins/XCDiamond) for a new version. Install it from Home > Info."
-msgstr ""
+msgstr "दिन में एक बार यह नए संस्करण के लिए GitHub (OwnerPlugins/XCDiamond) की जाँच करता है। इसे होम > जानकारी से इंस्टॉल करें।"
 
 msgid "Open"
-msgstr ""
+msgstr "खुला"
 
 msgid "Order the lists open with. It can also be changed from the list with the MENU key (and is remembered)."
-msgstr ""
+msgstr "के साथ खुली हुई सूचियाँ क्रमबद्ध करें। इसे मेनू कुंजी के साथ सूची से भी बदला जा सकता है (और याद रखा जाता है)।"
 
 msgid "Original title:"
-msgstr ""
+msgstr "मूल शीर्षक:"
 
 msgid "Other channels"
-msgstr ""
+msgstr "अन्य चैनल"
 
 msgid "PIN for the settings"
-msgstr ""
+msgstr "सेटिंग्स के लिए पिन"
 
 msgid "PIN too easy (0000, 1234...): choose another one."
-msgstr ""
+msgstr "पिन बहुत आसान है (0000, 1234...): दूसरा चुनें।"
 
 msgid "Page down"
-msgstr ""
+msgstr "पेज नीचे"
 
 msgid "Page up"
-msgstr ""
+msgstr "पेज अप"
 
 msgid "Parental PIN (4 digits)"
-msgstr ""
+msgstr "पैतृक पिन (4 अंक)"
 
 msgid "Parental control"
-msgstr ""
+msgstr "माता पिता का नियंत्रण"
 
 msgid "Password"
-msgstr ""
+msgstr "पासवर्ड"
 
 msgid "Password: at least 6 characters"
-msgstr ""
+msgstr "पासवर्ड: कम से कम 6 अक्षर"
 
 msgid "Play"
-msgstr ""
+msgstr "खेल"
 
 msgid "Play next episode automatically"
-msgstr ""
+msgstr "अगला एपिसोड स्वचालित रूप से चलाएं"
 
 msgid "Player"
-msgstr ""
+msgstr "खिलाड़ी"
 
 msgid "Playlist folder"
-msgstr ""
+msgstr "प्लेलिस्ट फ़ोल्डर"
 
 msgid "Playlist folder (playlist.txt)"
-msgstr ""
+msgstr "प्लेलिस्ट फ़ोल्डर (playlist.txt)"
 
 msgid "Please wait..."
-msgstr ""
+msgstr "कृपया प्रतीक्षा करें..."
 
 msgid "Plot not available."
-msgstr ""
+msgstr "प्लॉट उपलब्ध नहीं है."
 
 msgid "Position in the TV list"
-msgstr ""
+msgstr "टीवी सूची में स्थान"
 
 msgid "Position in the list: %s"
-msgstr ""
+msgstr "सूची में स्थिति: %s"
 
 msgid "Position of the XC Diamond bouquet"
-msgstr ""
+msgstr "XC डायमंड गुलदस्ता की स्थिति"
 
 msgid "Preparing the bouquets..."
-msgstr ""
+msgstr "गुलदस्ते तैयार कर रहे हैं..."
 
 msgid "Preparing the update..."
-msgstr ""
+msgstr "अद्यतन तैयार किया जा रहा है..."
 
 msgid "Protect this category with the PIN"
-msgstr ""
+msgstr "इस श्रेणी को पिन से सुरक्षित रखें"
 
 msgid "Protected category: press OK and enter the PIN"
-msgstr ""
+msgstr "संरक्षित श्रेणी: ओके दबाएं और पिन दर्ज करें"
 
 msgid "Provider header"
-msgstr ""
+msgstr "प्रदाता शीर्षलेख"
 
 msgid "Receiver model"
-msgstr ""
+msgstr "रिसीवर मॉडल"
 
 msgid "Recently added"
-msgstr ""
+msgstr "हाल ही में जोड़ा"
+
+msgid "Recover this box"
+msgstr "यह बक्सा पुनः प्राप्त करें"
 
 msgid "Refresh"
-msgstr ""
+msgstr "ताज़ा करना"
 
 msgid "Register"
-msgstr ""
+msgstr "पंजीकरण करवाना"
 
 msgid "Registered"
-msgstr ""
+msgstr "दर्ज कराई"
 
 msgid "Registration"
-msgstr ""
+msgstr "पंजीकरण"
 
 msgid ""
 "Registration received.\n"
@@ -926,126 +1105,139 @@ msgid ""
 "\n"
 "%s"
 msgstr ""
+"पंजीकरण प्राप्त हुआ.\n"
+"\n"
+"बॉक्स डेवलपर%s द्वारा सक्रिय किया जाएगा।\n"
+"\n"
+"यह स्क्रीन हर 30 सेकंड में अपने आप दोबारा जांच करती है; हरा अब जाँच करता है।\n"
+"\n"
+"%एस"
 
 msgid "Relevance"
-msgstr ""
+msgstr "प्रासंगिकता"
 
 msgid "Reload files"
-msgstr ""
+msgstr "फ़ाइलें पुनः लोड करें"
 
 msgid "Remove"
-msgstr ""
+msgstr "निकालना"
 
 msgid "Remove all XC Diamond bouquets and the EPGImporter guide?"
-msgstr ""
+msgstr "सभी XC डायमंड बुके और EPGImporter गाइड हटाएं?"
 
 msgid "Remove bouquets"
-msgstr ""
+msgstr "गुलदस्ते हटाओ"
 
 msgid "Remove completed from the list"
-msgstr ""
+msgstr "पूर्ण को सूची से हटा दें"
 
 msgid "Remove from Continue watching"
-msgstr ""
+msgstr "देखना जारी रखें से हटाएँ"
 
 msgid "Remove from the list"
-msgstr ""
+msgstr "सूची से हटाएँ"
 
 msgid "Remove from the list and delete the file"
-msgstr ""
+msgstr "सूची से हटाएँ और फ़ाइल हटाएँ"
 
 msgid "Remove the PIN protection"
-msgstr ""
+msgstr "पिन सुरक्षा हटाएँ"
+
+msgid "Remove the registration of this box (MAC %s) from the server?"
+msgstr "सर्वर से इस बॉक्स (MAC %s) का पंजीकरण हटाएं?"
 
 msgid "Remove the server %s from %s?"
-msgstr ""
+msgstr "सर्वर %s को %s से हटाएं?"
 
 msgid "Removed from favorites"
-msgstr ""
+msgstr "पसंदीदा से हटाया गया"
 
 msgid "Rename"
-msgstr ""
+msgstr "नाम बदलें"
 
 msgid "Required field: %s"
-msgstr ""
+msgstr "आवश्यक फील्ड्स"
 
 msgid "Resume from %s?"
+msgstr "%s से फिर से शुरू करें?"
+
+msgid "Safe (recommended)"
 msgstr ""
 
 msgid "Sat"
-msgstr ""
+msgstr "बैठा"
 
 msgid "Save"
-msgstr ""
+msgstr "बचाना"
 
 msgid "Saving to: %s"
-msgstr ""
+msgstr "इसमें सहेजा जा रहा है: %s"
 
 msgid "Scan the QR, or type this address in the browser, to add, edit or activate accounts."
-msgstr ""
+msgstr "खाते जोड़ने, संपादित करने या सक्रिय करने के लिए QR स्कैन करें, या ब्राउज़र में यह पता टाइप करें।"
 
 msgid "Schedule"
-msgstr ""
+msgstr "अनुसूची"
 
 msgid "Scheduled"
-msgstr ""
+msgstr "अनुसूचित"
 
 msgid "Search"
-msgstr ""
+msgstr "खोज"
 
 msgid "Search channels, movies and series"
-msgstr ""
+msgstr "चैनल, फिल्में और श्रृंखला खोजें"
 
 msgid "Search everywhere, favorites, resume, parental control with PIN"
-msgstr ""
+msgstr "हर जगह खोजें, पसंदीदा, बायोडाटा, पिन के साथ माता-पिता का नियंत्रण"
 
 msgid "Search in the title"
-msgstr ""
+msgstr "शीर्षक में खोजें"
 
 msgid "Searching"
-msgstr ""
+msgstr "खोज रहे हैं"
 
 msgid "Season %d"
-msgstr ""
+msgstr "सीज़न %d"
 
 msgid "Series hidden inside movie lists are grouped by season"
-msgstr ""
+msgstr "मूवी सूचियों के अंदर छिपी श्रृंखला को सीज़न के अनुसार समूहीकृत किया जाता है"
 
 msgid "Series order"
-msgstr ""
+msgstr "शृंखला क्रम"
 
 msgid "Server"
-msgstr ""
+msgstr "सर्वर"
 
 msgid "Server address (e.g. http://myserver.com:8080) or full get.php link"
-msgstr ""
+msgstr "सर्वर पता (जैसे http://myserver.com:8080) या पूरा get.php लिंक"
 
 msgid "Server address, e.g. http://myserver.com:8080  (for testing: http://PC-IP:8080)"
-msgstr ""
+msgstr "सर्वर पता, उदा. http://myserver.com:8080 (परीक्षण के लिए: http://PC-IP:8080)"
 
 msgid "Server from file"
-msgstr ""
+msgstr "फ़ाइल से सर्वर"
 
 msgid "Server list with background checks; updates from GitHub"
-msgstr ""
+msgstr "पृष्ठभूमि जांच के साथ सर्वर सूची; GitHub से अपडेट"
 
 msgid "Server name"
-msgstr ""
+msgstr "सर्वर का नाम"
 
 msgid "Server name (optional)"
-msgstr ""
+msgstr "सर्वर नाम (वैकल्पिक)"
 
 msgid "Server not configured"
-msgstr ""
+msgstr "सर्वर कॉन्फ़िगर नहीं है"
 
 msgid "Server unreachable"
-msgstr ""
+msgstr "सर्वर पहुँच योग्य नहीं"
 
 msgid "Server unreachable: %s"
-msgstr ""
+msgstr "सर्वर पहुंच योग्य नहीं: %s"
 
 msgid "Servers"
-msgstr ""
+msgstr "सर्वर"
 
 msgid ""
 "Servers block accounts that make too many requests or use more connections than allowed.\n"
@@ -1054,92 +1246,112 @@ msgid ""
 "\n"
 "With a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
 msgstr ""
+"सर्वर उन खातों को ब्लॉक कर देते हैं जो बहुत अधिक अनुरोध करते हैं या अनुमति से अधिक कनेक्शन का उपयोग करते हैं।\n"
+"\n"
+"XC डायमंड प्रति सर्वर से एक समय में एक चीज़ पूछता है, कुछ समय के लिए उत्तर रखता है, और जब सर्वर कहता है \"बहुत अधिक अनुरोध\" तो दो मिनट के लिए रुक जाता है।\n"
+"\n"
+"एक-कनेक्शन वाले खाते के साथ: देखने से चल रहे डाउनलोड रुक जाते हैं (जब आप प्लेयर बंद करते हैं तो यह पुनः प्रारंभ हो जाता है), और शेड्यूल किए गए डाउनलोड प्रतीक्षा करते हैं जबकि टीवी उसी सर्वर का एक चैनल दिखाता है।"
 
 msgid "Settings"
-msgstr ""
+msgstr "सेटिंग्स"
 
 msgid ""
 "Settings > Parental control and a 4-digit PIN.\n"
 "\n"
 "Adult categories are locked by themselves; others with MENU on the category. The PIN is asked once, until you close the plugin. With parental control on, the settings ask for the PIN too."
 msgstr ""
+"सेटिंग्स > माता-पिता का नियंत्रण और एक 4-अंकीय पिन।\n"
+"\n"
+"वयस्क श्रेणियाँ अपने आप लॉक हो जाती हैं; श्रेणी में मेनू वाले अन्य। जब तक आप प्लगइन बंद नहीं कर देते, तब तक पिन एक बार पूछा जाता है। माता-पिता का नियंत्रण चालू होने पर, सेटिंग्स पिन भी मांगती हैं।"
 
 msgid "Signal lost: reconnecting..."
+msgstr "सिग्नल खो गया: पुनः कनेक्ट हो रहा है..."
+
+msgid "Simple (6-digit code)"
+msgstr ""
+
+msgid "Simple = a short 6-digit code, easy to type in the browser (fine on your home network). Strong = a long token, harder to type but safer. Changing this makes a new code/QR."
 msgstr ""
 
 msgid "Sort by"
-msgstr ""
+msgstr "इसके अनुसार क्रमबद्ध करें"
 
 msgid "Sort the list..."
-msgstr ""
+msgstr "सूची क्रमबद्ध करें..."
 
 msgid "Specials"
-msgstr ""
+msgstr "स्पेशल"
 
 msgid "Starts %s"
-msgstr ""
+msgstr "%s प्रारंभ होता है"
 
 msgid "Status"
-msgstr ""
+msgstr "स्थिति"
 
 msgid "Stop"
-msgstr ""
+msgstr "रुकना"
 
 msgid "Stop all"
-msgstr ""
+msgstr "सभी को रोकें"
 
 msgid "Stopped"
-msgstr ""
+msgstr "रुक गया"
 
 msgid "Stopped at %d min"
+msgstr "%d मिनट पर रुका"
+
+msgid "Strong (long token)"
 msgstr ""
 
 msgid "Sun"
-msgstr ""
+msgstr "सूरज"
 
 msgid "TMDB details language"
-msgstr ""
+msgstr "टीएमडीबी विवरण भाषा"
 
 msgid "TMDB has no trailer for this title."
-msgstr ""
+msgstr "टीएमडीबी के पास इस शीर्षक का कोई ट्रेलर नहीं है।"
 
 msgid "TMDB key"
-msgstr ""
+msgstr "टीएमडीबी कुंजी"
 
 msgid "TMDB rating"
-msgstr ""
+msgstr "टीएमडीबी रेटिंग"
 
 msgid "TV series"
-msgstr ""
+msgstr "टीवी श्रृंखला"
 
 msgid "Tell me about new versions"
-msgstr ""
+msgstr "मुझे नए संस्करणों के बारे में बताएं"
 
 msgid "Test connection"
-msgstr ""
+msgstr "कनेक्शन का परीक्षण करें"
 
 msgid "Testing the connection..."
-msgstr ""
+msgstr "कनेक्शन का परीक्षण किया जा रहा है..."
 
 msgid "The PIN must have 4 digits."
-msgstr ""
+msgstr "पिन में 4 अंक होने चाहिए."
 
 msgid "The categories for the bouquets are chosen in Home > Bouquets. The automatic update works while the receiver is on."
-msgstr ""
+msgstr "गुलदस्ते की श्रेणियां होम > गुलदस्ते में चुनी गई हैं। रिसीवर चालू होने पर स्वचालित अपडेट काम करता है।"
 
 msgid "The channel keeps stopping: try another channel or the m3u8 format in Settings."
-msgstr ""
+msgstr "चैनल रुकता रहता है: सेटिंग्स में कोई अन्य चैनल या m3u8 प्रारूप आज़माएं।"
 
 msgid "The download in progress is paused: your account allows only one connection. It restarts when you close the player."
-msgstr ""
+msgstr "चल रहा डाउनलोड रोक दिया गया है: आपका खाता केवल एक कनेक्शन की अनुमति देता है। जब आप प्लेयर बंद करते हैं तो यह पुनः प्रारंभ हो जाता है।"
 
 msgid "The download in progress keeps its folder; the next ones use the new one."
-msgstr ""
+msgstr "डाउनलोड प्रगति पर होने पर उसका फ़ोल्डर बना रहता है; अगले वाले नये का उपयोग करते हैं।"
 
 msgid "The first time it downloads the full server lists:"
-msgstr ""
+msgstr "पहली बार यह पूर्ण सर्वर सूचियाँ डाउनलोड करता है:"
 
 msgid "The key built into XC Diamond is already set. You can replace it with your own free key from themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
+msgstr "XC डायमंड में बनी कुंजी पहले से ही सेट है। आप इसे themoviedb.org से अपनी स्वयं की निःशुल्क कुंजी से बदल सकते हैं, या इसे खाली कर सकते हैं और /etc/enigma2/xc/tmdb.txt में अपनी कुंजी लिख सकते हैं।"
+
+msgid "The licence check failed: %s"
 msgstr ""
 
 msgid ""
@@ -1148,30 +1360,48 @@ msgid ""
 "\n"
 "GREEN: try again"
 msgstr ""
+"लाइसेंस सर्वर तक नहीं पहुंचा जा सकता.\n"
+"इंटरनेट कनेक्शन की जाँच करें.\n"
+"\n"
+"हरा: पुनः प्रयास करें"
 
 msgid ""
 "The license server sent an unexpected reply.\n"
 "\n"
 "GREEN: try again"
 msgstr ""
+"लाइसेंस सर्वर ने एक अप्रत्याशित उत्तर भेजा.\n"
+"\n"
+"हरा: पुनः प्रयास करें"
+
+msgid "The portal refused the handshake (check URL and MAC)"
+msgstr "पोर्टल ने हैंडशेक से इनकार कर दिया (यूआरएल और मैक की जांच करें)"
+
+msgid "The portal refused the session (check URL and MAC)"
+msgstr ""
 
 msgid "The server asked to slow down: try again in %d seconds."
+msgstr "सर्वर ने धीमा करने के लिए कहा: %d सेकंड में पुनः प्रयास करें।"
+
+msgid "The server gave no address for this channel."
 msgstr ""
 
 msgid "The server has no archive for this channel."
-msgstr ""
+msgstr "सर्वर के पास इस चैनल के लिए कोई संग्रह नहीं है."
 
 msgid "The server is no longer in the file %s"
-msgstr ""
+msgstr "सर्वर अब फ़ाइल %s में नहीं है"
 
 msgid ""
 "This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n"
 "\n"
-"Ask the developer to reset the registration of the MAC:\n"
-"%s\n"
-"\n"
+"GREEN: recover this box (MAC %s) - a new key is issued and you keep your registration. If it stays blocked, contact:\n"
 "%s"
 msgstr ""
+"यह मैक पंजीकृत है, लेकिन इस बॉक्स पर सहेजी गई कुंजी गायब है या अलग है (उदाहरण के लिए छवि को पुनः स्थापित करने के बाद)।\n"
+"\n"
+"हरा: इस बॉक्स को पुनर्प्राप्त करें (MAC %s) - एक नई कुंजी जारी की जाती है और आप अपना पंजीकरण बनाए रखते हैं। यदि यह अवरुद्ध रहता है, तो संपर्क करें:\n"
+"%s"
 
 msgid ""
 "This box has been blocked.\n"
@@ -1179,24 +1409,31 @@ msgid ""
 "For information:\n"
 "%s"
 msgstr ""
+"यह बॉक्स ब्लॉक कर दिया गया है.\n"
+"\n"
+"जानकारी के लिए:\n"
+"%s"
 
 msgid ""
 "This box is authorized.\n"
 "\n"
 "OK: open XC Diamond"
 msgstr ""
+"यह बॉक्स अधिकृत है.\n"
+"\n"
+"ठीक है: XC डायमंड खोलें"
 
 msgid "This does not look like an Xtream server"
-msgstr ""
+msgstr "यह Xtream सर्वर जैसा नहीं दिखता"
 
 msgid "This programme is not in the archive."
-msgstr ""
+msgstr "यह प्रोग्राम संग्रह में नहीं है."
 
 msgid "Thu"
-msgstr ""
+msgstr "गुरु"
 
 msgid "Time zone"
-msgstr ""
+msgstr "समय क्षेत्र"
 
 msgid ""
 "To use XC Diamond this box must be registered once.\n"
@@ -1204,26 +1441,26 @@ msgid ""
 "Up/Down: choose a field   OK: write it\n"
 "GREEN: send the registration\n"
 "\n"
-"* = optional. The password is sent encrypted."
+"* = optional. The password is not sent in clear: only its fingerprint (SHA-256)."
 msgstr ""
 
 msgid "Today"
-msgstr ""
+msgstr "आज"
 
 msgid "Tomorrow"
-msgstr ""
+msgstr "कल"
 
 msgid "Too many requests: the server asked to wait"
-msgstr ""
+msgstr "बहुत सारे अनुरोध: सर्वर ने प्रतीक्षा करने के लिए कहा"
 
 msgid "Trailer"
-msgstr ""
+msgstr "ट्रेलर"
 
 msgid "Trailer not available."
-msgstr ""
+msgstr "ट्रेलर उपलब्ध नहीं है."
 
 msgid "Trailer: please wait..."
-msgstr ""
+msgstr "ट्रेलर: कृपया प्रतीक्षा करें..."
 
 msgid ""
 "Trailers need yt-dlp.\n"
@@ -1231,24 +1468,31 @@ msgid ""
 "From Telnet:\n"
 "opkg update && opkg install python3-yt-dlp"
 msgstr ""
+"ट्रेलरों को yt-dlp की आवश्यकता है।\n"
+"\n"
+"टेलनेट से:\n"
+"ओपीकेजी अद्यतन && ओपीकेजी पायथन3-वाईटी-डीएलपी स्थापित करें"
 
 msgid "Try again"
-msgstr ""
+msgstr "पुनः प्रयास करें"
 
 msgid "Tue"
+msgstr "मंगल"
+
+msgid "Turbo (risk of ban)"
 msgstr ""
 
 msgid "Unexpected reply"
-msgstr ""
+msgstr "अप्रत्याशित उत्तर"
 
 msgid "Unknown"
-msgstr ""
+msgstr "अज्ञात"
 
 msgid "Unlimited"
-msgstr ""
+msgstr "असीमित"
 
 msgid "Unreachable"
-msgstr ""
+msgstr "नहीं पहुंचा जा सकता"
 
 msgid ""
 "Up/Down: choose   OK or GREEN: open\n"
@@ -1257,6 +1501,11 @@ msgid ""
 "\n"
 "On the right: account state, expiry, connections in use, server time and EPG guide."
 msgstr ""
+"ऊपर/नीचे: ठीक या हरा चुनें: खुला\n"
+"पीला: खाता और ईपीजी गाइड ताज़ा करें\n"
+"नीला: सेटिंग्स लाल: बाहर निकलें\n"
+"\n"
+"दाईं ओर: खाता स्थिति, समाप्ति, उपयोग में कनेक्शन, सर्वर समय और ईपीजी गाइड।"
 
 msgid ""
 "Update failed:\n"
@@ -1264,208 +1513,288 @@ msgid ""
 "\n"
 "The installed plugin was not touched."
 msgstr ""
+"अद्यतन विफल:\n"
+"%s\n"
+"\n"
+"स्थापित प्लगइन को छुआ नहीं गया था।"
 
 msgid "Updates"
-msgstr ""
+msgstr "अपडेट"
 
 msgid "Use this one"
-msgstr ""
+msgstr "इसका प्रयोग करें"
 
 msgid "User %s"
-msgstr ""
+msgstr "उपयोगकर्ता %s"
 
 msgid "Username"
-msgstr ""
+msgstr "उपयोगकर्ता नाम"
 
 msgid "Username: at least 3 characters"
-msgstr ""
+msgstr "उपयोक्तानाम: कम से कम 3 अक्षर"
 
 msgid "Version %s"
-msgstr ""
+msgstr "संस्करण %s"
 
 msgid "Version %s installed."
-msgstr ""
+msgstr "संस्करण %s स्थापित किया गया."
 
 msgid "Video player"
-msgstr ""
+msgstr "वीडियो प्लेयर"
 
 msgid "Waiting for approval"
-msgstr ""
+msgstr "अनुमोदन के लिए प्रतीक्षा"
 
 msgid "Waiting for the current download"
-msgstr ""
+msgstr "वर्तमान डाउनलोड की प्रतीक्षा है"
 
 msgid "Waiting: the only connection of the account is in use (TV)"
-msgstr ""
+msgstr "प्रतीक्षा: खाते का एकमात्र कनेक्शन उपयोग में है (टीवी)"
 
 msgid "Web interface (phone/PC)"
+msgstr "वेब इंटरफ़ेस (फोन/पीसी)"
+
+msgid "Web interface for the accounts (port 8765)"
 msgstr ""
 
 msgid "Web interface not available."
+msgstr "वेब इंटरफ़ेस उपलब्ध नहीं है."
+
+#, fuzzy
+msgid "Web interface security"
+msgstr "वेब इंटरफ़ेस (फोन/पीसी)"
+
+msgid "Web interface switched off (Settings)."
 msgstr ""
 
 msgid "Wed"
-msgstr ""
+msgstr "बुध"
 
 msgid "What's new"
-msgstr ""
+msgstr "नया क्या है"
 
 msgid "When to download"
-msgstr ""
+msgstr "कब डाउनलोड करें"
 
 msgid "Where the download panel saves movies and episodes. Empty = /media/hdd/movie. OK: choose the folder."
-msgstr ""
+msgstr "जहां डाउनलोड पैनल फिल्में और एपिसोड सहेजता है। खाली = /मीडिया/एचडीडी/मूवी. ठीक है: फ़ोल्डर चुनें."
 
 msgid "Wrong PIN."
-msgstr ""
+msgstr "ग़लत पिन."
 
 msgid "Wrong credentials"
-msgstr ""
+msgstr "गलत प्रमाण पत्र"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "उपयोगकर्ता का गलत नाम और पासवर्ड"
 
 msgid "XC Diamond"
-msgstr ""
+msgstr "एक्ससी डायमंड"
 
 msgid ""
 "XC Diamond %s installed.\n"
 "Restart the GUI now?"
 msgstr ""
+"एक्ससी डायमंड %s स्थापित।\n"
+"अब GUI पुनः प्रारंभ करें?"
 
 msgid ""
 "XC Diamond %s is available.\n"
 "Open XC Diamond → Info to install it."
 msgstr ""
+"XC डायमंड %s उपलब्ध है.\n"
+"इसे स्थापित करने के लिए XC डायमंड → जानकारी खोलें।"
 
 msgid "XC Diamond bouquet created: %d lists, %d items."
-msgstr ""
+msgstr "XC डायमंड गुलदस्ता बनाया गया: %d सूचियाँ, %d आइटम।"
 
 msgid "XC Diamond bouquets removed (%d files). The other bouquets were not touched."
-msgstr ""
+msgstr "XC डायमंड गुलदस्ते हटा दिए गए (%d फ़ाइलें)। अन्य गुलदस्तों को छुआ तक नहीं गया।"
 
 msgid "Xtream IPTV with TMDB details"
-msgstr ""
+msgstr "टीएमडीबी विवरण के साथ एक्सट्रीम आईपीटीवी"
 
 msgid "YELLOW: install"
-msgstr ""
+msgstr "पीला: स्थापित करें"
 
 msgid "Year (newest)"
-msgstr ""
+msgstr "वर्ष (नवीनतम)"
 
 msgid "Yesterday"
-msgstr ""
+msgstr "कल"
 
 msgid "You have the latest version (%s)."
-msgstr ""
+msgstr "आपके पास नवीनतम संस्करण (%s) है।"
 
 msgid "active"
+msgstr "सक्रिय"
+
+msgid "all %d shown"
 msgstr ""
 
 msgid "built-in key"
-msgstr ""
+msgstr "अंतर्निर्मित कुंजी"
 
 msgid "by %s"
-msgstr ""
+msgstr "%s द्वारा"
 
 msgid "checked %s"
-msgstr ""
+msgstr "%s की जाँच की"
 
 msgid "download interrupted at %d%%"
-msgstr ""
+msgstr "डाउनलोड %d%% पर बाधित हुआ"
 
 msgid "downloading..."
-msgstr ""
+msgstr "डाउनलोड हो रहा है..."
 
 msgid "empty download"
-msgstr ""
+msgstr "खाली डाउनलोड"
 
 msgid "empty reply from GitHub"
-msgstr ""
+msgstr "GitHub से खाली उत्तर"
 
 msgid "error: %s"
-msgstr ""
+msgstr "त्रुटि: %s"
 
 msgid "every %s hours"
-msgstr ""
+msgstr "हर %s घंटे"
 
 msgid "every day at %s"
-msgstr ""
+msgstr "हर दिन %s पर"
 
 msgid "in use"
+msgstr "उपयोग में"
+
+msgid "invalid file name"
 msgstr ""
 
 msgid "invalid package address"
-msgstr ""
+msgstr "अमान्य पैकेज पता"
 
 msgid "invalid version.json"
-msgstr ""
+msgstr "अमान्य संस्करण.json"
 
 msgid "key not set"
-msgstr ""
+msgstr "कुंजी सेट नहीं है"
 
 msgid "new %s"
-msgstr ""
+msgstr "समाचार"
 
 msgid "no"
-msgstr ""
+msgstr "नहीं"
 
 msgid "not downloaded yet"
-msgstr ""
+msgstr "अभी तक डाउनलोड नहीं हुआ"
 
 msgid "not enough free space (%d MB free)"
-msgstr ""
+msgstr "पर्याप्त खाली स्थान नहीं (%d एमबी खाली)"
 
 msgid "off"
-msgstr ""
+msgstr "बंद"
 
 msgid "on air"
-msgstr ""
+msgstr "हवा में"
+
+msgid "per-channel guide (from the portal)"
+msgstr "प्रति-चैनल गाइड (पोर्टल से)"
 
 msgid "server time %s"
-msgstr ""
+msgstr "सर्वर समय %s"
 
 msgid "sha256 check failed: damaged or different package"
+msgstr "sha256 जाँच विफल: क्षतिग्रस्त या भिन्न पैकेज"
+
+msgid "the GitHub certificate cannot be checked on this receiver (install the package ca-certificates): %s"
 msgstr ""
 
 msgid "the package contains a misplaced file: %s"
+msgstr "पैकेज में एक ग़लत फ़ाइल है: %s"
+
+msgid "the server gave no address for this video"
 msgstr ""
 
 msgid "the server has no full guide (using the per-channel one)"
+msgstr "सर्वर के पास कोई पूर्ण मार्गदर्शिका नहीं है (प्रति-चैनल एक का उपयोग करके)"
+
+msgid "the update is not signed by the developer: not installed"
 msgstr ""
 
 msgid "today %s"
-msgstr ""
+msgstr "आज का"
 
 msgid "tomorrow %s"
-msgstr ""
+msgstr "कल %s"
 
 msgid "trial"
-msgstr ""
+msgstr "परीक्षण"
 
 msgid "unexpected package size"
-msgstr ""
+msgstr "अप्रत्याशित पैकेज का आकार"
 
 msgid "unreadable package: %s"
-msgstr ""
+msgstr "अपठनीय पैकेज: %s"
 
 msgid "updates are reserved for authorized boxes"
-msgstr ""
+msgstr "अपडेट अधिकृत बक्सों के लिए आरक्षित हैं"
 
 msgid "version.json without a version"
-msgstr ""
+msgstr "संस्करण.जेसन बिना किसी संस्करण के"
 
 msgid "with many titles it takes a few seconds."
-msgstr ""
+msgstr "कई शीर्षकों के साथ इसमें कुछ सेकंड लगते हैं।"
 
 msgid "yes"
-msgstr ""
+msgstr "हाँ"
 
 msgid "yesterday %s"
-msgstr ""
+msgstr "कल %s"
 
 msgid "your key"
-msgstr ""
+msgstr "तुम्हारी कुंजी"
 
 msgid "“XC Diamond” and start the import."
-msgstr ""
+msgstr "\"एक्ससी डायमंड\" और आयात शुरू करें।"
+
+#, fuzzy
+#~ msgid "The license server cannot be reached."
+#~ msgstr "लाइसेंस सर्वर पहुंच योग्य नहीं है"
+
+#~ msgid ""
+#~ "To use XC Diamond this box must be registered once.\n"
+#~ "\n"
+#~ "Up/Down: choose a field   OK: write it\n"
+#~ "GREEN: send the registration\n"
+#~ "\n"
+#~ "* = optional. The password is sent encrypted."
+#~ msgstr ""
+#~ "XC डायमंड का उपयोग करने के लिए इस बॉक्स को एक बार पंजीकृत होना होगा।\n"
+#~ "\n"
+#~ "ऊपर/नीचे: एक फ़ील्ड चुनें ठीक: इसे लिखें\n"
+#~ "हरा: पंजीकरण भेजें\n"
+#~ "\n"
+#~ "* = वैकल्पिक. पासवर्ड एन्क्रिप्टेड भेजा जाता है."
+
+#~ msgid "Register again"
+#~ msgstr "पुनः पंजीकरण करें"
+
+#~ msgid ""
+#~ "Remove this box's registration?\n"
+#~ "You will have to register again to use XC Diamond."
+#~ msgstr ""
+#~ "इस बॉक्स का पंजीकरण हटाएं?\n"
+#~ "XC डायमंड का उपयोग करने के लिए आपको फिर से पंजीकरण करना होगा।"
+
+#~ msgid ""
+#~ "This box was reinstalled, so the key saved on it is gone.\n"
+#~ "\n"
+#~ "GREEN: register this box again (it keeps its current state).\n"
+#~ "\n"
+#~ "If it does not work, contact:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "इस बॉक्स को पुनः स्थापित किया गया था, इसलिए इस पर सहेजी गई कुंजी चली गई है।\n"
+#~ "\n"
+#~ "हरा: इस बॉक्स को फिर से पंजीकृत करें (यह अपनी वर्तमान स्थिति बनाए रखता है)।\n"
+#~ "\n"
+#~ "यदि यह काम नहीं करता है, तो संपर्क करें:\n"
+#~ "%s"

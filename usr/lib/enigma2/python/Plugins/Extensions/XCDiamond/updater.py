@@ -10,8 +10,17 @@ The repository holds a version.json file (made by tools/make_release.py):
 The package is a .tar.gz holding only usr/lib/enigma2/python/Plugins/Extensions/XCDiamond/...
 Before installing, size, sha256 and the location of every file are checked.
 When the box license is enabled in the plugin, updates install only on an authorized box.
+
+Security (the package is installed as root):
+- version.json and the package are downloaded with the HTTPS certificate CHECKED, only from
+  GitHub hosts (ALLOWED_HOSTS). A receiver without CA certificates cannot update:
+  opkg install ca-certificates
+- when PUBLIC_KEY is set, version.json must also carry "sig": the Ed25519 signature (hex) of
+  "XCDiamond|<version>|<sha256>" made with the developer's private key (tools/sign_release.py).
+  Then even a hijacked GitHub account cannot push a package the boxes would install.
 """
 
+import binascii
 import hashlib
 import json
 import os
@@ -20,6 +29,7 @@ import time
 
 from . import _
 from .net import http_get
+from .store import save_json
 
 REPO = "OwnerPlugins/XCDiamond"
 BRANCH = "main"
@@ -31,6 +41,11 @@ TMP_FILE = "/tmp/xcdiamond_update.tar.gz"
 # last check (redone after a reboot)
 STATE_FILE = "/tmp/xcdiamond/update.json"
 MAX_SIZE = 20 * 1024 * 1024
+ALLOWED_HOSTS = ("raw.githubusercontent.com", "github.com", "objects.githubusercontent.com",
+                 "release-assets.githubusercontent.com", "codeload.github.com")
+# Ed25519 public key (64 hex characters) of the release signer. Empty = signature not required
+# (TLS + sha256 only). Make the key pair with tools/sign_release.py genkey.
+PUBLIC_KEY = ""
 
 
 class UpdateError(Exception):
@@ -51,9 +66,47 @@ def is_newer(remote, local):
     return version_tuple(remote) > version_tuple(local)
 
 
+def _host(url):
+    return (url.split("://", 1)[-1].split("/", 1)[0].split("@")[-1].split(":")[0]).lower()
+
+
+def _secure_get(url, timeout, max_bytes=0):
+    """HTTPS with a checked certificate, from GitHub only."""
+    if not url.startswith("https://") or _host(url) not in ALLOWED_HOSTS:
+        raise UpdateError(_("invalid package address"))
+    try:
+        return http_get(url, timeout=timeout, verify=True, max_bytes=max_bytes)
+    except UpdateError:
+        raise
+    except Exception as e:
+        text = u"%s" % e
+        if "CERTIFICATE" in text.upper() or "SSL" in text.upper():
+            raise UpdateError(_("the GitHub certificate cannot be checked on this receiver "
+                                "(install the package ca-certificates): %s") % text[:80])
+        raise
+
+
+def signed_message(version, sha256):
+    return (u"XCDiamond|%s|%s" % (version, (sha256 or u"").lower())).encode("utf-8")
+
+
+def signature_ok(info, public_key=None):
+    """True when no signature is required, or when info["sig"] is valid."""
+    key = PUBLIC_KEY if public_key is None else public_key
+    if not key:
+        return True
+    from .ed25519 import verify
+    try:
+        sig = binascii.unhexlify(info.get("sig") or "")
+        pub = binascii.unhexlify(key)
+    except (TypeError, ValueError, binascii.Error):
+        return False
+    return verify(pub, signed_message(info.get("version"), info.get("sha256")), sig)
+
+
 def check(local_version):
     """Read version.json from GitHub (in a thread). Returns the dictionary with "newer" True/False."""
-    raw = http_get(VERSION_URL + "?t=%d" % int(time.time() // 600), timeout=15)
+    raw = _secure_get(VERSION_URL + "?t=%d" % int(time.time() // 600), timeout=15, max_bytes=256 * 1024)
     if not raw:
         raise UpdateError(_("empty reply from GitHub"))
     try:
@@ -77,6 +130,7 @@ def check(local_version):
         "sha256": u"%s" % (info.get("sha256") or u"").lower(),
         "size": int(info.get("size") or 0),
         "changes": [u"%s" % c for c in changes][:30],
+        "sig": u"%s" % (info.get("sig") or u""),
         "checked": int(time.time()),
     }
     result["newer"] = is_newer(result["version"], local_version)
@@ -93,14 +147,7 @@ def last_check():
 
 
 def _save_state(info):
-    try:
-        folder = os.path.dirname(STATE_FILE)
-        if not os.path.isdir(folder):
-            os.makedirs(folder)
-        with open(STATE_FILE, "w") as f:
-            json.dump(info, f)
-    except (IOError, OSError):
-        pass
+    save_json(STATE_FILE, info)
 
 
 def license_ok():
@@ -138,13 +185,15 @@ def _check_members(tar):
 def install(info, progress=None, root="/"):
     """Download, check and install (in a thread). Raises UpdateError when something is wrong."""
     url = info.get("file") or u""
-    if not url.startswith(u"https://"):
+    if not url.startswith(u"https://") or _host(url) not in ALLOWED_HOSTS:
         raise UpdateError(_("invalid package address"))
+    if not signature_ok(info):
+        raise UpdateError(_("the update is not signed by the developer: not installed"))
     if not license_ok():
         raise UpdateError(_("updates are reserved for authorized boxes"))
     if progress:
         progress(_("Downloading version %s...") % info.get("version"))
-    data = http_get(url, timeout=60)
+    data = _secure_get(url, timeout=60, max_bytes=MAX_SIZE)
     if not data:
         raise UpdateError(_("empty download"))
     if len(data) > MAX_SIZE or (
@@ -152,7 +201,7 @@ def install(info, progress=None, root="/"):
             info["size"])):
         raise UpdateError(_("unexpected package size"))
     digest = hashlib.sha256(data).hexdigest()
-    if not info.get("sha256") or digest != info["sha256"]:
+    if not info.get("sha256") or digest != info["sha256"].lower():
         raise UpdateError(
             _("sha256 check failed: damaged or different package"))
     with open(TMP_FILE, "wb") as f:

@@ -12,22 +12,32 @@ def _open_home(session):
     session.open(HomeScreen)
 
 
+def _license_required():
+    """True when the box licence is switched on (license_settings.py), read without importing
+    the licence screen: if that import fails, the plugin must not open anyway."""
+    try:
+        from .license_settings import SERVER_URL, DEMO
+    except ImportError:
+        return True                          # same as license_box: no settings file = DEMO screen
+    return bool(DEMO) or (SERVER_URL or "").startswith("https://")
+
+
 def main(session, **kwargs):
     try:
         from .fonts import ensure_fonts
         ensure_fonts()                       # fallback font for Arabic etc. (once)
     except Exception as e:
         print("[XCDiamond] font: %s" % e)
-    # License: on with license_box.SERVER_URL (or DEMO = True to look at the
-    # screen)
-    try:
-        from . import license_box
-        if license_box.enabled():
-            license_box.request_license(
-                session, on_success=lambda: _open_home(session))
-            return
-    except Exception as e:
-        print("[XCDiamond] license: %s" % e)
+    if _license_required():
+        try:
+            from . import license_box
+            license_box.request_license(session, on_success=lambda: _open_home(session))
+        except Exception as e:
+            # an error in the licence check must not open the plugin (fail closed)
+            print("[XCDiamond] license: %s" % e)
+            from Screens.MessageBox import MessageBox
+            session.open(MessageBox, _("The licence check failed: %s") % e, MessageBox.TYPE_ERROR)
+        return
     _open_home(session)
 
 
@@ -39,6 +49,11 @@ def sessionstart(reason, session=None, **kwargs):
             ensure_fonts()                   # register the fallback font at boot too
         except Exception as e:
             print("[XCDiamond] font: %s" % e)
+        try:
+            from .net import run_async, prune_cache
+            run_async(prune_cache)           # /tmp is RAM: trim posters and TMDB answers
+        except Exception as e:
+            print("[XCDiamond] cache: %s" % e)
         try:
             core.start_auto_bouquet()
         except Exception as e:
@@ -54,7 +69,7 @@ def sessionstart(reason, session=None, **kwargs):
             print("[XCDiamond] update check: %s" % e)
         try:
             from . import webif
-            webif.start()                    # web interface to manage accounts (port 8765)
+            webif.start()                    # web interface to manage accounts (port 8765), if enabled
         except Exception as e:
             print("[XCDiamond] webif: %s" % e)
 

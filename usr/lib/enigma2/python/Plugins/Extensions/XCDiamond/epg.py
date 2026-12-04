@@ -21,10 +21,10 @@ except ImportError:
 
 from . import _
 from .net import open_stream, ensure_dir, CACHE_DIR, urlencode
+from .store import save_json
 
 KEEP_SECS = 24 * 3600
-# keep the last hours too: needed when the time is corrected with 7/8/9
-PAST_SECS = 4 * 3600
+PAST_SECS = 4 * 3600      # keep the last hours too: needed when the time is corrected with 7/8/9
 DESC_MAX = 300
 _TZ = re.compile(r"^(\d{14})\s*([+-]\d{4})?")
 
@@ -59,21 +59,26 @@ def parse_stream(stream, now=None, server_delta=0):
     now = now or time.time()
     limit = now + KEEP_SECS
     guide = {}
-    for _event, elem in iterparse(stream):
+    root = None
+    for event, elem in iterparse(stream, events=("start", "end")):
+        if root is None:
+            root = elem                      # <tv>: its finished children are dropped below
+        if event != "end":
+            continue
         tag = elem.tag
         if tag == "programme":
             channel = (elem.get("channel") or "").strip().lower()
             start = parse_xmltv_time(elem.get("start"), server_delta)
             stop = parse_xmltv_time(elem.get("stop"), server_delta)
-            if channel and start and stop > now - \
-                    PAST_SECS and start < limit and stop > start:
+            if channel and start and stop > now - PAST_SECS and start < limit and stop > start:
                 title = (elem.findtext("title") or "").strip()
                 desc = (elem.findtext("desc") or "").strip()[:DESC_MAX]
-                guide.setdefault(channel, []).append(
-                    [start, stop, title, desc])
+                guide.setdefault(channel, []).append([start, stop, title, desc])
             elem.clear()
+            root.clear()                     # without this the empty elements pile up in memory
         elif tag == "channel":
             elem.clear()
+            root.clear()
     for events in guide.values():
         events.sort(key=lambda e: e[0])
     return guide
@@ -85,8 +90,7 @@ class EpgStore(object):
     def __init__(self, client):
         self.client = client
         key = u"%s|%s" % (client.server, client.username)
-        self.path = os.path.join(epg_dir(), hashlib.md5(
-            key.encode("utf-8")).hexdigest() + ".json")
+        self.path = os.path.join(epg_dir(), hashlib.md5(key.encode("utf-8")).hexdigest() + ".json")
         self.guide = {}
         self.built = 0           # when it was downloaded
         self.state = "none"      # none | loading | ready | missing | error
@@ -109,21 +113,19 @@ class EpgStore(object):
                 self.client.account()
             except Exception:
                 pass
-        url = "%s/xmltv.php?%s" % (self.client.server,
-                                   urlencode({"username": self.client.username,
-                                              "password": self.client.password}))
+        make_url = getattr(self.client, "xmltv_url", None)
+        url = make_url() if make_url else "%s/xmltv.php?%s" % (self.client.server, urlencode(
+            {"username": self.client.username, "password": self.client.password}))
+        if not url:
+            return 0, {}
         stream = open_stream(url, timeout=60)
         try:
-            guide = parse_stream(
-                stream, server_delta=self.client.server_delta or 0)
+            guide = parse_stream(stream, server_delta=self.client.server_delta or 0)
         finally:
             stream.close()
         built = int(time.time())
         if guide:
-            tmp = self.path + ".tmp"
-            with open(tmp, "w") as f:
-                json.dump({"built": built, "guide": guide}, f)
-            os.rename(tmp, self.path)
+            save_json(self.path, {"built": built, "guide": guide})
         return built, guide
 
     # --------------------------------------------------------------- (GUI)
@@ -152,11 +154,12 @@ class EpgStore(object):
         return current, following
 
     def status_text(self):
+        if self.state == "portal":
+            return _("per-channel guide (from the portal)")
         if self.state == "loading":
             return _("downloading...")
         if self.state == "ready":
-            return _("%d channels, downloaded %s") % (len(self.guide),
-                                                      time.strftime("%d/%m %H:%M", time.localtime(self.built)))
+            return _("%d channels, downloaded %s") % (len(self.guide), time.strftime("%d/%m %H:%M", time.localtime(self.built)))
         if self.state == "missing":
             return _("the server has no full guide (using the per-channel one)")
         if self.state == "error":
@@ -165,13 +168,7 @@ class EpgStore(object):
 
 
 def _event(start, stop, title, desc, shift=0):
-    return {
-        "start": start +
-        shift,
-        "stop": stop +
-        shift,
-        "title": title,
-        "desc": desc}
+    return {"start": start + shift, "stop": stop + shift, "title": title, "desc": desc}
 
 
 def progress(event, now=None):

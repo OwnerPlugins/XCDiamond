@@ -13,9 +13,10 @@ Unicode data, not copied from any library or plugin. Latin text is returned unto
 at near-zero cost, because shape() returns immediately when no Arabic is present.
 """
 
+import re
 import sys
 
-PY3 = sys.version_info[0] >= 3
+PY3 =sys.version_info[0] >= 3
 try:
     _unichr = unichr  # noqa: F821  (Python 2)
 except NameError:
@@ -147,11 +148,13 @@ def _is_arabic(cp):
     )
 
 
+_ARABIC_RE = re.compile(u"[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]")
+
+
 def has_arabic(text):
-    for ch in text:
-        if _is_arabic(ord(ch)):
-            return True
-    return False
+    """Same ranges as _is_arabic, but scanned by the regex engine (C) instead of a Python loop:
+    this runs for every string shown on screen (ui.T), thousands of times per list."""
+    return _ARABIC_RE.search(text) is not None
 
 
 def _reshape(text):

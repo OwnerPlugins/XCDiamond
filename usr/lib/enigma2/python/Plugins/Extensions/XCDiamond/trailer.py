@@ -11,8 +11,10 @@ yt-dlp is not shipped with the plugin:  opkg update && opkg install python3-yt-d
 """
 
 import os
+import re
 import subprocess
 import sys
+import threading
 
 VERSION_TIMEOUT = 60
 RESOLVE_TIMEOUT = 150
@@ -33,21 +35,41 @@ def _which(name):
     return None
 
 
+class Timeout(Exception):
+    pass
+
+
 def _run(cmd, timeout):
-    """(returncode, stdout, stderr) as text; timeout on Python 3 only."""
+    """(returncode, stdout, stderr) as text. The command is killed after timeout seconds
+    (Python 2 too: a hung yt-dlp would otherwise hold a thread of the pool forever)."""
     proc = subprocess.Popen(
         cmd,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE)
-    try:
-        if sys.version_info[0] >= 3:
+    if sys.version_info[0] >= 3:
+        try:
             out, err = proc.communicate(timeout=timeout)
-        else:
+        except Exception:
+            proc.kill()
+            proc.communicate()
+            raise Timeout("timeout")
+    else:
+        killed = []
+
+        def kill():
+            killed.append(True)
+            try:
+                proc.kill()
+            except OSError:
+                pass
+        timer = threading.Timer(timeout, kill)
+        timer.start()
+        try:
             out, err = proc.communicate()
-    except Exception:
-        proc.kill()
-        proc.communicate()
-        raise
+        finally:
+            timer.cancel()
+        if killed:
+            raise Timeout("timeout")
     return proc.returncode, out.decode(
         "utf-8", "ignore"), err.decode("utf-8", "ignore")
 
@@ -118,10 +140,23 @@ def _short_error(stderr):
     return text.replace("ERROR: ", "")[:160]
 
 
+_YT_KEY = re.compile(r"^[A-Za-z0-9_-]{6,20}$")
+
+
+def trailer_url(key):
+    """YouTube page of a trailer key (or an http(s) URL as it is); '' when the key is not valid.
+    The key can come from the IPTV panel (youtube_trailer): it is never passed to yt-dlp as is."""
+    key = (key or u"").strip()
+    if key.startswith(("http://", "https://")):
+        return key if not re.search(r"\s", key) else u""
+    return u"https://www.youtube.com/watch?v=%s" % key if _YT_KEY.match(key) else u""
+
+
 def resolve(key):
     """Runs in a thread. YouTube key (or URL) -> (direct_url, error)."""
-    url = key if key.startswith(
-        ("http://", "https://")) else "https://www.youtube.com/watch?v=%s" % key
+    url = trailer_url(key)
+    if not url:
+        return "", "invalid trailer key"
     ytdlp = find_ytdlp()
     if not ytdlp:
         return "", "yt-dlp is not installed"
@@ -137,7 +172,7 @@ def resolve(key):
     error = ""
     for extra in CLIENT_ATTEMPTS:
         try:
-            code, out, err = _run(base + list(extra) + [url], RESOLVE_TIMEOUT)
+            code, out, err = _run(base + list(extra) + ["--", url], RESOLVE_TIMEOUT)
         except Exception as e:
             error = "yt-dlp timeout" if "imeout" in type(
                 e).__name__ else str(e)

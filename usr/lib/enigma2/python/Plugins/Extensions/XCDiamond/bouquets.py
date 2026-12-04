@@ -16,6 +16,7 @@ import hashlib
 import os
 import re
 import time
+import zlib
 
 from . import _
 
@@ -67,7 +68,9 @@ def service_ids(kind, stream_id):
     try:
         n = int(stream_id)
     except (TypeError, ValueError):
-        n = abs(hash(stream_id)) & 0x7FFFFFFF
+        # Stable across restarts (hash() of a string changes at every start on Python 3,
+        # and the guide would no longer match the bouquet)
+        n = zlib.crc32(_u(stream_id).encode("utf-8")) & 0x7FFFFFFF
     sid = (n & 0xFFFF) or 1
     tsid = ((n >> 16) & 0xFFFF) + 1
     return sid, tsid, ONIDS.get(kind, ONIDS["live"]), 0
@@ -137,13 +140,16 @@ class Exporter(object):
         return os.path.join(self.enigma_dir, name)
 
     # ------------------------------------------------------------------
-    def export(self, selection, favorites=None, epgimport=True, progress=None):
+    def export(self, selection, favorites=None, epgimport=True, progress=None, reload_lists=True):
         """selection: {"live": [categories], "vod": [categories]} (dicts with id and name).
         favorites: items for the "Favorites" sub-bouquet.
-        Runs in a thread. Returns a summary."""
+        Runs in a thread. Returns a summary.
+        reload_lists=False: the caller reloads the Enigma2 lists itself, in the GUI thread
+        (eDVBDB must not be used from a worker thread)."""
         self._remove_legacy()
         self.remove(reload_lists=False, keep_main_line=True)
-        subs, channels, epg_map = [], 0, []
+        subs, channels, epg_map, skipped = [], 0, [], 0
+        link = getattr(self.client, "bouquet_url", None) or self.client.stream_url
         jobs = [("live", c) for c in selection.get("live", [])] + \
             [("vod", c) for c in selection.get("vod", [])]
         if favorites:
@@ -167,7 +173,10 @@ class Exporter(object):
                     continue                       # series and headers do not go into bouquets
                 ext = self.live_ext if item_kind == "live" else (
                     it.get("ext") or "mp4")
-                url = self.client.stream_url(dict(it, ext=ext), self.live_ext)
+                url = link(dict(it, ext=ext), self.live_ext)
+                if not url:                        # portal links that expire: not for a bouquet
+                    skipped += 1
+                    continue
                 ns_kind = item_kind                 # Favorites use the same reference as the channel
                 lines.append(
                     service_line(
@@ -193,11 +202,13 @@ class Exporter(object):
         self._add_to_bouquets_tv()
         if epgimport:
             self._write_epgimport(epg_map)
-        self.reload()
+        if reload_lists:
+            self.reload()
         return {
             "bouquets": len(subs),
             "channels": channels,
             "epg": len(epg_map),
+            "skipped": skipped,
             "time": int(
                 time.time())}
 
@@ -259,8 +270,11 @@ class Exporter(object):
                 os.makedirs(self.epg_dir)
             except OSError:
                 return
-        url = "%s/xmltv.php?username=%s&password=%s" % (
+        make_url = getattr(self.client, "xmltv_url", None)
+        url = make_url() if make_url else "%s/xmltv.php?username=%s&password=%s" % (
             self.client.server, self.client.username, self.client.password)
+        if not url or not epg_map:               # portals have no full guide
+            return
         channels_file = os.path.join(
             self.epg_dir,
             "%s.channels.xml" %

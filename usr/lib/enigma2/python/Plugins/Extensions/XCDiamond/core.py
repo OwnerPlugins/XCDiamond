@@ -1,27 +1,21 @@
 # -*- coding: utf-8 -*-
 """Settings, shared objects (Xtream client, TMDB), favorites, resume points and background jobs."""
 
-import json
 import os
+import threading
 import time
 
-from Components.config import (
-    config,
-    ConfigSubsection,
-    ConfigText,
-    ConfigPassword,
-    ConfigSelection,
-    ConfigYesNo,
-    ConfigClock)
+from Components.config import (config, ConfigSubsection, ConfigText, ConfigPassword,
+                               ConfigSelection, ConfigYesNo, ConfigClock)
 
 from . import _
 from . import __version__ as _VERSION
 from . import PLUGIN_NAME as _PLUGIN_NAME
 from .api import XtreamClient
 from .tmdb import TMDB
+from .store import load_json, save_json
 
-# version and name come from __init__.py (single source, same workflow as
-# the other repos)
+# version and name come from __init__.py (single source, same workflow as the other repos)
 VERSION = _VERSION
 PLUGIN_NAME = _PLUGIN_NAME
 
@@ -37,100 +31,48 @@ cfg.tmdb_key = ConfigText(default=TMDB_KEY_FALLBACK, fixed_size=False)
 cfg.tmdb_lang = ConfigSelection(default="it-IT", choices=[
     ("it-IT", "Italiano"), ("en-US", "English"), ("de-DE", "Deutsch"),
     ("fr-FR", "Français"), ("es-ES", "Español")])
-cfg.live_format = ConfigSelection(
-    default="ts", choices=[
-        ("ts", "MPEG-TS (.ts)"), ("m3u8", "HLS (.m3u8)")])
-cfg.player = ConfigSelection(
-    default="4097",
-    choices=[
-        ("4097",
-         "GStreamer (4097)"),
-        ("5001",
-         "GstPlayer (5001)"),
-        ("5002",
-         "ExtEplayer3 (5002)")])
+cfg.live_format = ConfigSelection(default="ts", choices=[("ts", "MPEG-TS (.ts)"), ("m3u8", "HLS (.m3u8)")])
+cfg.player = ConfigSelection(default="4097", choices=[
+    ("4097", "GStreamer (4097)"), ("5001", "GstPlayer (5001)"), ("5002", "ExtEplayer3 (5002)")])
 cfg.autonext = ConfigYesNo(default=True)
 cfg.resume = ConfigYesNo(default=True)
-cfg.epg_offset = ConfigSelection(
-    default="0", choices=[
-        ("0", _("Automatic"))] + [
-            ("%+d" %
-             h, (_("%+d hour") if abs(h) == 1 else _("%+d hours")) %
-             h) for h in range(
-                -12, 13) if h])
-SORT_MODES = [
-    ("server",
-     _("Default (server)")),
-    ("az",
-     u"A \u2192 Z"),
-    ("za",
-     u"Z \u2192 A"),
-    ("new",
-     _("Recently added")),
-    ("year",
-     _("Year (newest)")),
-    ("rating",
-     _("TMDB rating"))]
+cfg.epg_offset = ConfigSelection(default="0", choices=[("0", _("Automatic"))] + [
+    ("%+d" % h, (_("%+d hour") if abs(h) == 1 else _("%+d hours")) % h) for h in range(-12, 13) if h])
+SORT_MODES = [("server", _("Default (server)")), ("az", u"A \u2192 Z"), ("za", u"Z \u2192 A"),
+              ("new", _("Recently added")), ("year", _("Year (newest)")), ("rating", _("TMDB rating"))]
 cfg.sort_live = ConfigSelection(default="server", choices=SORT_MODES[:4])
 cfg.sort_vod = ConfigSelection(default="server", choices=SORT_MODES)
 cfg.sort_series = ConfigSelection(default="server", choices=SORT_MODES)
-# chosen live category ids, comma separated
-cfg.bq_live = ConfigText(default="", fixed_size=False)
+cfg.bq_live = ConfigText(default="", fixed_size=False)     # chosen live category ids, comma separated
 cfg.bq_vod = ConfigText(default="", fixed_size=False)
 cfg.bq_fav = ConfigYesNo(default=True)
-cfg.bq_top = ConfigSelection(
-    default="bottom",
-    choices=[
-        ("top",
-         _("At the top")),
-        ("bottom",
-         _("At the bottom")),
-        ("keep",
-         _("Leave where it is"))])
+cfg.bq_top = ConfigSelection(default="bottom", choices=[("top", _("At the top")), ("bottom", _("At the bottom")), ("keep", _("Leave where it is"))])
 cfg.bq_epg = ConfigYesNo(default=True)
 cfg.update_check = ConfigYesNo(default=True)
-# folder of playlist.txt (and XC xclink.txt)
-cfg.playlist_dir = ConfigText(default="/etc/enigma2/xc", fixed_size=False)
-# empty = /media/hdd/movie (or the first disk found)
-cfg.download_dir = ConfigText(default="", fixed_size=False)
-cfg.bq_auto = ConfigSelection(
-    default="off",
-    choices=[
-        ("off",
-         _("Off")),
-        ("time",
-         _("Every day at a fixed time")),
-        ("interval",
-         _("Every few hours"))])
-# 05:00 (seconds since midnight)
-cfg.bq_time = ConfigClock(default=5 * 3600)
-cfg.bq_interval = ConfigSelection(
-    default="12", choices=[
-        (h, _("Every %s hours") %
-         h) for h in (
-            "3", "6", "12", "24", "48")])
-# summary of the last export (json)
-cfg.bq_last = ConfigText(default="", fixed_size=False)
+cfg.playlist_dir = ConfigText(default="/etc/enigma2/xc", fixed_size=False)   # folder of playlist.txt (and XC xclink.txt)
+cfg.download_dir = ConfigText(default="", fixed_size=False)   # empty = /media/hdd/movie (or the first disk found)
+cfg.bq_auto = ConfigSelection(default="off", choices=[("off", _("Off")), ("time", _("Every day at a fixed time")),
+                                                      ("interval", _("Every few hours"))])
+cfg.bq_time = ConfigClock(default=5 * 3600)               # 05:00 (seconds since midnight)
+cfg.bq_interval = ConfigSelection(default="12", choices=[(h, _("Every %s hours") % h) for h in ("3", "6", "12", "24", "48")])
+cfg.bq_last = ConfigText(default="", fixed_size=False)     # summary of the last export (json)
 cfg.parental = ConfigYesNo(default=False)
 cfg.parental_pin = ConfigPassword(default="", fixed_size=False)
-cfg.server_check = ConfigSelection(
-    default="24",
-    choices=[
-        ("1",
-         _("Every hour")),
-        ("6",
-         _("Every 6 hours")),
-        ("24",
-         _("Once a day")),
-        ("0",
-         _("Manually only (YELLOW)"))])
+cfg.webif = ConfigYesNo(default=True)       # account manager on port 8765 (needs the token)
+cfg.server_check = ConfigSelection(default="24", choices=[
+    ("1", _("Every hour")), ("6", _("Every 6 hours")), ("24", _("Once a day")), ("0", _("Manually only (YELLOW)"))])
+# Network speed: pause between two requests to the same server (anti-ban). Lower = faster lists,
+# higher risk the server answers "too many requests". Applied to api.MIN_GAP by apply_speed().
+cfg.net_speed = ConfigSelection(default="safe", choices=[
+    ("safe", _("Safe (recommended)")), ("fast", _("Fast")), ("turbo", _("Turbo (risk of ban)"))])
+# Web interface security: a short 6-digit code (easy to type) or a long 128-bit token.
+cfg.webif_security = ConfigSelection(default="simple", choices=[
+    ("simple", _("Simple (6-digit code)")), ("strong", _("Strong (long token)"))])
 
 # Text files on the receiver (easier to edit over FTP than with the remote)
-# data files live next to the playlist, like XC
-DATA_DIR = "/etc/enigma2/xc"
+DATA_DIR = "/etc/enigma2/xc"                  # data files live next to the playlist, like XC
 SERVER_DIR_DEFAULT = "/etc/enigma2/xc"        # same folder as the old XC
-# servers added from the plugin are written here
-SERVER_FILE_NAME = "playlist.txt"
+SERVER_FILE_NAME = "playlist.txt"             # servers added from the plugin are written here
 TMDB_FILE = DATA_DIR + "/tmdb.txt"
 FAV_FILE = DATA_DIR + "/favorites.json"
 RESUME_FILE = DATA_DIR + "/resume.json"
@@ -146,11 +88,11 @@ SERVER_FILE_EXAMPLE = """# One server per line. Lines starting with # are commen
 
 _client = None
 _tmdb = None
+_client_lock = threading.Lock()     # client() is called from the GUI and from worker threads
 
 
 def server_dir():
-    return (cfg.playlist_dir.value or SERVER_DIR_DEFAULT).rstrip(
-        "/") or SERVER_DIR_DEFAULT
+    return (cfg.playlist_dir.value or SERVER_DIR_DEFAULT).rstrip("/") or SERVER_DIR_DEFAULT
 
 
 def server_file():
@@ -162,8 +104,8 @@ def server_files():
     """playlist.txt first, then every other .txt of the folder (e.g. xclink.txt of XC)."""
     folder = server_dir()
     try:
-        others = sorted(n for n in os.listdir(folder) if n.lower().endswith(
-            ".txt") and n not in (SERVER_FILE_NAME, os.path.basename(TMDB_FILE)))
+        others = sorted(n for n in os.listdir(folder)
+                        if n.lower().endswith(".txt") and n not in (SERVER_FILE_NAME, os.path.basename(TMDB_FILE)))
     except OSError:
         others = []
     return [server_file()] + [os.path.join(folder, n) for n in others]
@@ -181,6 +123,45 @@ def _ensure_data_dir():
         pass
 
 
+import re as _re
+_MAC_RE = _re.compile(r"^([0-9A-Fa-f]{2}:){5}[0-9A-Fa-f]{2}$")
+
+
+def _is_mac(text):
+    return bool(_MAC_RE.match((text or "").strip()))
+
+
+_PORTAL_HINTS = ("/c/", "/stalker_portal", "/portal.php", "/server/load.php")
+
+
+def _grouped_mac(line):
+    """A MAC line of the grouped Stalker format: '00:1A:79:.. - date' or '00:1A:79:.. #label'.
+    Returns (MAC, label) or (None, None)."""
+    parts = line.split()
+    if not parts or not _is_mac(parts[0]):
+        return None, None
+    label = line.split("#", 1)[1].strip() if "#" in line else u""
+    return parts[0].upper(), label
+
+
+def _bare_portal(line):
+    """A portal URL alone on its line (header of a group). Returns the URL or None."""
+    s = line.strip()
+    if " " in s or "\t" in s or "|" in s:
+        return None
+    low = s.lower()
+    if "username=" in low:                     # that is an Xtream get.php link, not a portal
+        return None
+    if low.startswith("http") or any(h in low for h in _PORTAL_HINTS):
+        return s
+    return None
+
+
+def _portal_label(url, mac):
+    host = url.split("://")[-1].split("/")[0]
+    return u"%s · %s" % (host, mac[-5:])   # host + last two octets, so MACs are distinct
+
+
 def parse_server_line(line):
     """Return {name, server, username, password} or None."""
     try:
@@ -194,6 +175,11 @@ def parse_server_line(line):
     if "|" in line:
         name, line = [x.strip() for x in line.split("|", 1)]
     parts = line.split()
+    # Stalker portal: "http://portal[/c/] 00:1A:79:AA:BB:CC" (MAC in place of the username,
+    # no password). Keep the full URL so the portal path is preserved.
+    if len(parts) == 2 and _is_mac(parts[1]):
+        return {"name": name or parts[0], "server": parts[0],
+                "username": parts[1].upper(), "password": ""}
     if len(parts) >= 3:                       # http://server:port user password
         server, user, pwd = parts[0], parts[1], parts[2]
     else:                                     # get.php / player_api.php link
@@ -204,8 +190,7 @@ def parse_server_line(line):
         server = "%s://%s" % (u.scheme, u.netloc)
     if not user:
         return None
-    return {"name": name or server.split(
-        "://")[-1], "server": server, "username": user, "password": pwd}
+    return {"name": name or server.split("://")[-1], "server": server, "username": user, "password": pwd}
 
 
 def read_servers():
@@ -219,30 +204,56 @@ def read_servers():
                 lines = f.read().decode("utf-8", "replace").lstrip(u"\ufeff").splitlines()
         except (IOError, OSError):
             continue
+        current_portal = None
         for number, line in enumerate(lines):
-            srv = parse_server_line(line)
+            raw = line.strip()
+            if not raw or raw.startswith("#"):
+                continue
+            # Grouped Stalker format: a portal URL on its own line, then one MAC per line.
+            mac, label = _grouped_mac(raw)
+            if mac:
+                if not current_portal:
+                    continue                    # a MAC with no portal above it: ignore
+                srv = {"name": label or _portal_label(current_portal, mac),
+                       "server": current_portal, "username": mac, "password": ""}
+            else:
+                portal = _bare_portal(raw)
+                if portal:
+                    current_portal = portal
+                    continue
+                srv = parse_server_line(raw)
             if not srv:
                 continue
             key = (srv["server"].lower(), srv["username"], srv["password"])
             if key in seen:
                 continue
             seen.add(key)
-            srv["file"], srv["line"], srv["raw"] = path, number, line.strip()
+            srv["file"], srv["line"], srv["raw"] = path, number, raw
             out.append(srv)
     return out
 
 
+def check_account_fields(name, server, username, password):
+    """Error text when a field cannot be written on one playlist.txt line, else None.
+    Line breaks would add or hide lines; spaces would split the fields (the password would be cut)."""
+    for label, value in ((_("Server"), server), (_("Username"), username), (_("Password"), password)):
+        value = value or u""
+        if any(c in value for c in u"\r\n\t\x00") or u" " in value.strip():
+            return _("%s: spaces and line breaks are not allowed") % label
+    if any(c in (name or u"") for c in u"\r\n\x00"):
+        return _("Name: line breaks are not allowed")
+    return None
+
+
 def server_line(name, server, username, password):
+    problem = check_account_fields(name, server, username, password)
+    if problem:
+        raise ValueError(problem)
     server = server.strip().rstrip("/")
     if "://" not in server:
         server = "http://" + server
     line = u"%s %s %s" % (server, username.strip(), password.strip())
-    return (
-        u"%s | %s" %
-        (name.strip().replace(
-            "|",
-            "/"),
-            line)) if name.strip() else line
+    return (u"%s | %s" % (name.strip().replace("|", "/"), line)) if name.strip() else line
 
 
 def _rewrite_line(srv, new_line):
@@ -252,20 +263,26 @@ def _rewrite_line(srv, new_line):
     lines = text.splitlines()
     index = srv["line"]
     if not (0 <= index < len(lines)) or lines[index].strip() != srv["raw"]:
-        index = next((i for i, l in enumerate(lines) if l.strip()
-                     == srv["raw"]), -1)   # file changed meanwhile
+        index = next((i for i, l in enumerate(lines) if l.strip() == srv["raw"]), -1)   # file changed meanwhile
         if index < 0:
-            raise IOError(
-                _("The server is no longer in the file %s") %
-                srv["file"])
+            raise IOError(_("The server is no longer in the file %s") % srv["file"])
     if new_line is None:
         del lines[index]
     else:
         lines[index] = new_line
-    tmp = srv["file"] + ".tmp"
+    _write_text(srv["file"], u"\n".join(lines) + u"\n")
+
+
+def _write_text(path, text):
+    """Atomic write of a server list; readable by root only (it holds passwords)."""
+    tmp = path + ".tmp"
     with open(tmp, "wb") as f:
-        f.write((u"\n".join(lines) + u"\n").encode("utf-8"))
-    os.rename(tmp, srv["file"])
+        f.write(text.encode("utf-8"))
+    try:
+        os.chmod(tmp, 0o600)
+    except OSError:
+        pass
+    os.rename(tmp, path)
 
 
 def add_server(name, server, username, password):
@@ -276,9 +293,7 @@ def add_server(name, server, username, password):
     if text and not text.endswith("\n"):
         text += u"\n"
     text += server_line(name, server, username, password) + u"\n"
-    with open(path + ".tmp", "wb") as f:
-        f.write(text.encode("utf-8"))
-    os.rename(path + ".tmp", path)
+    _write_text(path, text)
 
 
 def xc_link(server, username, password):
@@ -286,8 +301,7 @@ def xc_link(server, username, password):
     server = server.strip().rstrip("/")
     if "://" not in server:
         server = "http://" + server
-    return u"%s/get.php?username=%s&password=%s&type=m3u_plus" % (
-        server, username.strip(), password.strip())
+    return u"%s/get.php?username=%s&password=%s&type=m3u_plus" % (server, username.strip(), password.strip())
 
 
 def _is_own_file(srv):
@@ -364,18 +378,12 @@ def autoconfigure():
 
 def sort_config(kind):
     """Sort setting for Live, Movies (vod) or Series."""
-    return {
-        "live": cfg.sort_live,
-        "vod": cfg.sort_vod}.get(
-        kind,
-        cfg.sort_series)
+    return {"live": cfg.sort_live, "vod": cfg.sort_vod}.get(kind, cfg.sort_series)
 
 
 def sort_label(mode):
     label = dict(SORT_MODES).get(mode, mode)
-    if not isinstance(
-            label,
-            type(u"")):       # Python 2: utf-8 text -> unicode
+    if not isinstance(label, type(u"")):       # Python 2: utf-8 text -> unicode
         label = label.decode("utf-8")
     return label
 
@@ -388,19 +396,41 @@ def save_sort(kind, mode):
 
 
 def configured():
-    return len(cfg.server.value.strip()) > len(
-        "http://") and bool(cfg.username.value.strip())
+    return len(cfg.server.value.strip()) > len("http://") and bool(cfg.username.value.strip())
+
+
+def make_client(server, username, password, timeout=20):
+    """Build the right client for an account: Stalker portal (MAC) or Xtream Codes."""
+    from .stalker import looks_like_portal, StalkerClient
+    if looks_like_portal(server, username):
+        return StalkerClient(server, username, timeout=timeout)
+    return XtreamClient(server, username, password, timeout=timeout)
+
+
+NET_GAP = {"safe": 0.35, "fast": 0.15, "turbo": 0.05}
+
+
+def apply_speed():
+    """Map the 'net_speed' setting onto the anti-ban gap used by api.throttled()."""
+    try:
+        from . import api
+        api.set_min_gap(NET_GAP.get(cfg.net_speed.value, 0.35))
+    except Exception as e:
+        print("[XCDiamond] speed: %s" % e)
 
 
 def client():
     global _client
-    if _client is None:
-        _client = XtreamClient(
-            cfg.server.value,
-            cfg.username.value,
-            cfg.password.value)
-        _client.epg_shift = epg_offset_hours() * 3600
-    return _client
+    c = _client
+    if c is None:
+        with _client_lock:
+            if _client is None:
+                apply_speed()
+                c = make_client(cfg.server.value, cfg.username.value, cfg.password.value)
+                c.epg_shift = epg_offset_hours() * 3600
+                _client = c
+            c = _client
+    return c
 
 
 def epg_offset_hours():
@@ -437,9 +467,11 @@ def tmdb():
 def reset():
     """Call after changing the settings."""
     global _client, _tmdb, _epg
-    _client = None
+    with _client_lock:
+        _client = None
     _tmdb = None
     _epg = None
+    apply_speed()
     search_lists.clear()
 
 
@@ -505,6 +537,39 @@ def filter_locked(kind, items):
     return [i for i in items if i.get("cat") not in ids] if ids else items
 
 
+# ------------------------------------------------------------------
+# Visible categories (per server): with many countries, show only the chosen ones
+# ------------------------------------------------------------------
+VISIBLE_FILE = os.path.join(DATA_DIR, "visible_cats.json")
+
+
+def visible_categories(kind):
+    """Category ids the user chose to show for the current server+kind.
+    Empty set = show them all (no filter)."""
+    data = _load(VISIBLE_FILE, {})
+    entry = (data.get(server_key()) or {}).get(kind) if isinstance(data, dict) else None
+    return set(entry) if entry else set()
+
+
+def save_visible_categories(kind, ids):
+    data = _load(VISIBLE_FILE, {})
+    if not isinstance(data, dict):
+        data = {}
+    skey = server_key()
+    section = data.setdefault(skey, {})
+    if ids:
+        section[kind] = sorted(ids)
+    else:
+        section.pop(kind, None)            # empty selection = show all again
+    _save(VISIBLE_FILE, data)
+
+
+def filter_visible(kind, cats):
+    """Keep only the categories chosen for this server+kind (all of them when none chosen)."""
+    sel = visible_categories(kind)
+    return [c for c in cats if c.get("id") in sel] if sel else cats
+
+
 def ask_pin(session, callback, title=None):
     """Ask for the PIN when needed; callback(True) when it is fine to go on."""
     if not locked():
@@ -519,21 +584,11 @@ def ask_pin(session, callback, title=None):
         if text.strip() == cfg.parental_pin.value.strip():
             protection().unlocked = True          # unlocked until the plugin is closed
             return callback(True)
-        session.open(
-            MessageBox,
-            _("Wrong PIN."),
-            MessageBox.TYPE_ERROR,
-            timeout=3)
+        session.open(MessageBox, _("Wrong PIN."), MessageBox.TYPE_ERROR, timeout=3)
         callback(False)
-    session.openWithCallback(
-        done,
-        InputBox,
-        title=title or _("Enter the parental PIN"),
-        windowTitle=_("Parental control"),
-        text="",
-        maxSize=False,
-        type=Input.PIN,
-        useableChars="1234567890")
+    session.openWithCallback(done, InputBox, title=title or _("Enter the parental PIN"),
+                             windowTitle=_("Parental control"), text="", maxSize=False,
+                             type=Input.PIN, useableChars="1234567890")
 
 
 # ------------------------------------------------------------------
@@ -553,17 +608,12 @@ def active_account_name():
 
 def exporter():
     from .bouquets import Exporter
-    return Exporter(
-        client(),
-        player=cfg.player.value,
-        live_ext=cfg.live_format.value,
-        position=cfg.bq_top.value,
-        account=active_account_name() or None)
+    return Exporter(client(), player=cfg.player.value, live_ext=cfg.live_format.value,
+                    position=cfg.bq_top.value, account=active_account_name() or None)
 
 
 def bouquet_selection_ids():
-    return dict((kind, set(x for x in getattr(cfg, "bq_" +
-                                              kind).value.split(",") if x)) for kind in ("live", "vod"))
+    return dict((kind, set(x for x in getattr(cfg, "bq_" + kind).value.split(",") if x)) for kind in ("live", "vod"))
 
 
 def save_bouquet_selection(ids):
@@ -582,27 +632,43 @@ def save_configfile():
         pass
 
 
-def run_bouquet_export(progress=None):
-    """Runs in a thread: fetch the chosen categories and write the bouquets. Returns the summary."""
-    import json as _json
+def run_bouquet_export(progress=None, _exporter=None):
+    """Runs in a thread: fetch the chosen categories and write the bouquet files. Returns the
+    summary. Enigma2 itself (list reload, settings) is touched afterwards, in the GUI thread,
+    by finish_bouquet_export(): use export_bouquets() to get both."""
     ids = bouquet_selection_ids()
     c = client()
     selection = {}
     for kind in ("live", "vod"):
         if ids[kind]:
-            selection[kind] = [cat for cat in c.categories(
-                kind) if cat["id"] in ids[kind]]
-    favs = (favorites.items("live") + [i for i in favorites.items(
-        "vod") if i.get("kind") == "vod"]) if cfg.bq_fav.value else []
-    result = exporter().export(
-        selection,
-        favorites=favs,
-        epgimport=cfg.bq_epg.value,
-        progress=progress)
+            selection[kind] = [cat for cat in c.categories(kind) if cat["id"] in ids[kind]]
+    favs = (favorites.items("live") + [i for i in favorites.items("vod") if i.get("kind") == "vod"]) if cfg.bq_fav.value else []
+    exp = _exporter or exporter()
+    return exp.export(selection, favorites=favs, epgimport=cfg.bq_epg.value, progress=progress,
+                      reload_lists=False)
+
+
+def finish_bouquet_export(result):
+    """GUI thread: reload the Enigma2 lists and remember the summary of the export."""
+    import json as _json
+    from .bouquets import Exporter
+    Exporter.reload()
     cfg.bq_last.value = _json.dumps(result)
     cfg.bq_last.save()
     save_configfile()
     return result
+
+
+def export_bouquets(progress=None, callback=None, errback=None):
+    """Export in a thread, finish in the GUI thread, then callback(result) / errback(error)."""
+    from .net import run_async
+    exp = exporter()            # built here: it reads the server files and the settings
+
+    def done(result):
+        finish_bouquet_export(result)
+        if callback:
+            callback(result)
+    return run_async(run_bouquet_export, (progress, exp), callback=done, errback=errback)
 
 
 def last_bouquet_export():
@@ -620,11 +686,8 @@ def next_bouquet_run():
     """Epoch of the next automatic export (None when switched off)."""
     from .scheduler import next_run
     clock = cfg.bq_time.value
-    return next_run(
-        cfg.bq_auto.value, (clock[0], clock[1]), int(
-            cfg.bq_interval.value), int(
-            last_bouquet_export().get(
-                "time", 0)), started=_auto["started"])
+    return next_run(cfg.bq_auto.value, (clock[0], clock[1]), int(cfg.bq_interval.value),
+                    int(last_bouquet_export().get("time", 0)), started=_auto["started"])
 
 
 def start_auto_bouquet():
@@ -649,10 +712,12 @@ def _auto_check():
         return
     if not is_due(next_bouquet_run(), failed_at=_auto["failed_at"]):
         return
-    from .net import run_async
     _auto["running"] = True
     print("[XCDiamond] automatic bouquet export")
-    run_async(run_bouquet_export, callback=_auto_done, errback=_auto_failed)
+    try:
+        export_bouquets(callback=_auto_done, errback=_auto_failed)
+    except Exception as e:
+        _auto_failed(e)
 
 
 def _auto_done(result):
@@ -684,44 +749,54 @@ def downloads():
     if _downloads is None:
         from .downloads import DownloadManager
         _ensure_data_dir()
-        _downloads = DownloadManager(
-            os.path.join(
-                DATA_DIR,
-                "downloads.json"),
-            download_folder,
-            _connection_free)
+        _downloads = DownloadManager(os.path.join(DATA_DIR, "downloads.json"), download_folder, _connection_free,
+                                     resolver=_resolve_download)
     return _downloads
+
+
+_LINK_KEYS = ("kind", "id", "ext", "cmd", "series", "episode", "season")
+
+
+def _resolve_download(src):
+    """Download thread: make the link of a portal (Stalker) item just before downloading it."""
+    return client().stream_url(dict(src))
+
+
+def queue_download(item):
+    """Put a movie or episode in the download list. No network request: for portals that make
+    links on demand (Stalker) the link is made when the download starts.
+    Returns (entry, added)."""
+    c = client()
+    src = None
+    if getattr(c, "remote_links", False):
+        url = u""
+        src = dict((k, item[k]) for k in _LINK_KEYS if item.get(k) not in (None, u""))
+        uid = u"portal:%s|%s|%s:%s:%s" % (c.server, c.username, item.get("kind"), item.get("id"),
+                                         item.get("series") or u"")
+    else:
+        url = c.stream_url(item)
+        uid = None
+    if item.get("kind") == "episode" or "season" in item:
+        series = item.get("series_name") or u""
+        title = u"%s S%02dE%02d" % (series, item.get("season", 0), item.get("episode", 0))
+        if item.get("title"):
+            title += u" - " + item["title"]
+        return downloads().add(url, title.strip(), item.get("ext") or "mp4", subfolder=series, src=src, uid=uid)
+    from .tmdb import clean_title
+    name = item.get("name") or u"video"
+    title, year = clean_title(name)
+    title = (u"%s (%s)" % (title, year) if year else title) if title else name
+    return downloads().add(url, title, item.get("ext") or "mp4", src=src, uid=uid)
 
 
 def add_download(session, item, quiet=False):
     """Put a movie or episode in the download panel (the user decides there when to download it)."""
     from Screens.MessageBox import MessageBox
-    url = client().stream_url(item)
-    if item.get("kind") == "episode" or "season" in item:
-        series = item.get("series_name") or u""
-        title = u"%s S%02dE%02d" % (series, item.get(
-            "season", 0), item.get("episode", 0))
-        if item.get("title"):
-            title += u" - " + item["title"]
-        entry, added = downloads().add(
-            url, title.strip(), item.get("ext") or "mp4", subfolder=series)
-    else:
-        from .tmdb import clean_title
-        name = item.get("name") or u"video"
-        title, year = clean_title(name)
-        title = (
-            u"%s (%s)" %
-            (title, year) if year else title) if title else name
-        entry, added = downloads().add(url, title, item.get("ext") or "mp4")
+    entry, added = queue_download(item)
     if not quiet:
         text = _("Added to the downloads:\n%s\n\nOpen Home > Downloads to choose when.") if added else \
             _("Already in the downloads:\n%s")
-        session.open(
-            MessageBox,
-            text %
-            entry["title"],
-            MessageBox.TYPE_INFO,
-            timeout=4)
+        session.open(MessageBox, text % entry["title"], MessageBox.TYPE_INFO, timeout=4)
     return added
 
 
@@ -767,9 +842,19 @@ def remember_catchup(has):
 
 
 def check_catchup():
-    """Runs in a thread: one look at the live list (cached by the client, shared with search)."""
+    """Runs in a thread: detect whether the account offers catch-up/archive.
+
+    Xtream returns the whole live list in one call, so scanning it is cheap.
+    Stalker pages the list (14 at a time): scanning every page floods the
+    portal and trips its rate limit, so it exposes a one-page probe instead.
+    """
     from .api import LIVE
-    has = any(ch.get("archive") for ch in client().items(LIVE))
+    cl = client()
+    probe = getattr(cl, "has_catchup", None)
+    if callable(probe):
+        has = bool(probe())
+    else:
+        has = any(ch.get("archive") for ch in cl.items(LIVE))
     remember_catchup(has)
     return has
 
@@ -785,9 +870,7 @@ def pause_download_for_playback():
     if max_cons > 1:
         return None
     _downloads.pause(running["uid"])
-    print(
-        "[XCDiamond] download paused while watching (max connections %s)" %
-        (max_cons or "?"))
+    print("[XCDiamond] download paused while watching (max connections %s)" % (max_cons or "?"))
     return running["uid"]
 
 
@@ -823,15 +906,11 @@ def search_all(query):
     out = {}
     for kind in ("live", "vod", "series"):
         try:
-            items = search_lists.get(
-                c, kind, organize if kind == "vod" else None)
+            items = search_lists.get(c, kind, organize if kind == "vod" else None)
         except Exception as e:
             print("[XCDiamond] search %s: %s" % (kind, e))
             items = []
-        out[kind] = filter_locked(
-            kind, [
-                i for i in _search(
-                    items, query) if i.get("kind") != SEP])
+        out[kind] = filter_locked(kind, [i for i in _search(items, query) if i.get("kind") != SEP])
     return out
 
 
@@ -851,11 +930,8 @@ def open_search(session, text=None):
     if text is not None:
         return go(text)
     last = history().items[0] if history().items else u""
-    session.openWithCallback(go,
-                             VirtualKeyBoard,
-                             title=_("Search channels, movies and series"),
-                             text=last.encode("utf-8") if not isinstance(last,
-                                                                         str) else last)
+    session.openWithCallback(go, VirtualKeyBoard, title=_("Search channels, movies and series"),
+                             text=last.encode("utf-8") if not isinstance(last, str) else last)
 
 
 # ------------------------------------------------------------------
@@ -881,6 +957,11 @@ def ensure_epg(callback=None, force=False):
     store = epg()
     if callback and callback not in _epg_waiting:
         _epg_waiting.append(callback)
+    if not getattr(store.client, "has_xmltv", True):
+        # Stalker/MAG: no full xmltv.php, only the per-channel short EPG.
+        store.state = "portal"
+        _notify()
+        return
     if store.state == "loading":
         return
     if store.state == "ready" and store.fresh(EPG_MAX_AGE) and not force:
@@ -919,10 +1000,7 @@ def ensure_epg(callback=None, force=False):
 
     if not store.guide:
         store.state = "loading"
-        run_async(
-            store.load_file,
-            callback=file_loaded,
-            errback=lambda e: start_download())
+        run_async(store.load_file, callback=file_loaded, errback=lambda e: start_download())
     else:
         start_download()
 
@@ -944,37 +1022,26 @@ def _notify():
 # Small JSON files (favorites, resume positions)
 # ------------------------------------------------------------------
 def _load(path, default):
-    try:
-        with open(path) as f:
-            return json.load(f)
-    except (IOError, OSError, ValueError):
-        return default
+    return load_json(path, default)
 
 
 def _save(path, data):
-    try:
-        tmp = path + ".tmp"
-        with open(tmp, "w") as f:
-            json.dump(data, f)
-        os.rename(tmp, path)
-    except (IOError, OSError):
-        pass
+    save_json(path, data)
 
 
 class Favorites(object):
-    KEYS = (
-        "kind",
-        "id",
-        "name",
-        "icon",
-        "ext",
-        "tmdb",
-        "year",
-        "rating",
-        "episodes")
+    KEYS = ("kind", "id", "name", "icon", "ext", "tmdb", "year", "rating", "episodes",
+            "cmd", "epg_id", "archive", "archive_days", "cat")   # cmd: Stalker portals need it to play
 
     def __init__(self):
-        self.data = _load(FAV_FILE, {})
+        self._data = None              # read on first use, not when the plugin is imported
+
+    @property
+    def data(self):
+        if self._data is None:
+            data = _load(FAV_FILE, {})
+            self._data = data if isinstance(data, dict) else {}
+        return self._data
 
     def _key(self, item):
         return "%s:%s" % (item.get("kind"), item.get("id"))
@@ -1012,28 +1079,24 @@ class Resume(object):
     Catchup points expire with the server archive. File: /etc/enigma2/xc/resume.json"""
 
     MAX_ITEMS = 300
-    ITEM_KEYS = (
-        "kind",
-        "id",
-        "ext",
-        "name",
-        "icon",
-        "image",
-        "year",
-        "tmdb",
-        "season",
-        "episode",
-        "subtitle",
-        "plot",
-        "series_name",
-        "direct_url",
-        "expires")
+    ITEM_KEYS = ("kind", "id", "ext", "name", "icon", "image", "year", "tmdb", "season", "episode",
+                 "subtitle", "plot", "series_name", "direct_url", "expires", "cmd", "series")
     KINDS = ("vod", "series", "catchup", "download")
 
     def __init__(self):
-        data = _load(RESUME_FILE, {})
-        self.data = dict((k, v)
-                         for k, v in data.items() if isinstance(v, dict))
+        self._data = None              # read on first use, not when the plugin is imported
+
+    @property
+    def data(self):
+        if self._data is None:
+            data = _load(RESUME_FILE, {})
+            self._data = dict((k, v) for k, v in data.items() if isinstance(v, dict)) \
+                if isinstance(data, dict) else {}
+        return self._data
+
+    @data.setter
+    def data(self, value):
+        self._data = value
 
     @staticmethod
     def key(item):
@@ -1064,17 +1127,11 @@ class Resume(object):
             return
         key = self.key(item)
         if seconds < 60 or (length and seconds > length - 120):
-            # just started or finished: no resume
-            self.data.pop(key, None)
+            self.data.pop(key, None)          # just started or finished: no resume
         else:
-            snapshot = dict(
-                (k, item[k]) for k in self.ITEM_KEYS if item.get(k) not in (
-                    None, ""))
-            self.data[key] = {
-                "pos": int(seconds), "len": int(
-                    length or 0), "t": int(
-                    time.time()), "expires": int(
-                    item.get("expires") or 0), "item": snapshot}
+            snapshot = dict((k, item[k]) for k in self.ITEM_KEYS if item.get(k) not in (None, ""))
+            self.data[key] = {"pos": int(seconds), "len": int(length or 0), "t": int(time.time()),
+                              "expires": int(item.get("expires") or 0), "item": snapshot}
         self._trim()
         _save(RESUME_FILE, self.data)
 
@@ -1084,21 +1141,17 @@ class Resume(object):
 
     def _trim(self):
         now = time.time()
-        for k in [k for k, v in self.data.items() if v.get("expires")
-                  and v["expires"] < now]:
+        for k in [k for k, v in self.data.items() if v.get("expires") and v["expires"] < now]:
             del self.data[k]
-        if len(
-                self.data) > self.MAX_ITEMS:   # keep the file small: forget the oldest ones
-            for k in sorted(self.data, key=lambda k: self.data[k].get("t", 0))[
-                    :len(self.data) - self.MAX_ITEMS]:
+        if len(self.data) > self.MAX_ITEMS:   # keep the file small: forget the oldest ones
+            for k in sorted(self.data, key=lambda k: self.data[k].get("t", 0))[:len(self.data) - self.MAX_ITEMS]:
                 del self.data[k]
 
     def recent(self, kinds=None, limit=40):
         """'Continue watching': items of the current server (and downloaded files), newest first.
         kinds: "vod" = movies, "episode" = series episodes, "catchup", "download"; None = all."""
         own, now, out = server_key() + u"|", time.time(), []
-        for key, entry in sorted(
-                self.data.items(), key=lambda kv: -kv[1].get("t", 0)):
+        for key, entry in sorted(self.data.items(), key=lambda kv: -kv[1].get("t", 0)):
             if not (key.startswith(own) or key.startswith(u"local|")):
                 continue
             if entry.get("expires") and entry["expires"] < now:
@@ -1129,11 +1182,7 @@ def load_keymap():
     if _keymap_state is None:
         try:
             import keymapparser
-            keymapparser.readKeymap(
-                os.path.join(
-                    os.path.dirname(
-                        os.path.abspath(__file__)),
-                    "keymap.xml"))
+            keymapparser.readKeymap(os.path.join(os.path.dirname(os.path.abspath(__file__)), "keymap.xml"))
             _keymap_state = True
         except Exception as e:
             print("[XCDiamond] keymap: %s" % e)

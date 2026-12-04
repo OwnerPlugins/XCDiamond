@@ -7,6 +7,8 @@ Created by: Lululla
 Google Translate auto-translation for missing strings.
 Includes request throttling, HTTP 429 handling, retries and persistent cache.
 ##############################################################################
+#command
+>set TRANSLATE_ONLINE=1 && py update_translations.py
 """
 
 from os import makedirs, walk, remove, listdir, environ
@@ -570,13 +572,15 @@ def extract_python_strings():
         return []
 
     temp_pot = join(PLUGIN_DIR, "temp_python.pot")
+    strings = []
     cmd = [
         "xgettext", "--no-wrap", "-L", "Python", "--from-code=UTF-8",
-        "-k_", "-kN_", "-kngettext:1,2", "-kpgettext:1c,2",
-        "--add-comments=TRANSLATORS:",
+        "--keyword=_", "--keyword=N_", "--keyword=ngettext:1,2",
+        "--keyword=pgettext:1c,2", "--add-comments=TRANSLATORS:",
         "-d", PLUGIN_NAME, "-s", "-o", temp_pot,
     ] + py_files
 
+    # Primary extraction with GNU gettext.
     try:
         process = subprocess.run(
             cmd,
@@ -585,9 +589,7 @@ def extract_python_strings():
             text=True)
         if process.returncode != 0:
             print("ERROR xgettext: {}".format(process.stderr.strip()))
-            return []
-        strings = []
-        if exists(temp_pot):
+        elif exists(temp_pot):
             with open(temp_pot, "r", encoding="utf-8") as f:
                 entries = _parse_po_entries(f.read())
             for entry in entries:
@@ -595,15 +597,43 @@ def extract_python_strings():
                 if msgid:
                     strings.append(msgid)
             remove(temp_pot)
-        result = clean_strings(strings)
-        print("Python: found {} strings".format(len(result)))
-        return result
     except OSError as exc:
-        print("ERROR running xgettext: {}".format(exc))
-        return []
+        print("WARNING: xgettext unavailable: {}".format(exc))
     except Exception as exc:
-        print("ERROR extracting Python strings: {}".format(exc))
-        return []
+        print("WARNING: xgettext extraction failed: {}".format(exc))
+
+    # Fallback specifically for N_() markers. This also protects help.py's
+    # adjacent/multiline string literals if xgettext skips a source file.
+    n_marker_count = 0
+    for py_file in py_files:
+        try:
+            with open(py_file, "r", encoding="utf-8") as f:
+                tree = ast.parse(f.read(), filename=py_file)
+            for node in ast.walk(tree):
+                if not isinstance(node, ast.Call):
+                    continue
+                func = node.func
+                if not (isinstance(func, ast.Name) and func.id == "N_"):
+                    continue
+                if not node.args:
+                    continue
+                try:
+                    value = ast.literal_eval(node.args[0])
+                except (ValueError, TypeError, SyntaxError):
+                    continue
+                if isinstance(value, str) and value:
+                    strings.append(value)
+                    n_marker_count += 1
+        except (OSError, SyntaxError, UnicodeError) as exc:
+            print("WARNING: AST extraction skipped {}: {}".format(
+                py_file, exc))
+
+    result = clean_strings(strings)
+    print("Python: found {} strings ({} N_ markers checked)".format(
+        len(result), n_marker_count))
+    if not any(basename(path) == "help.py" for path in py_files):
+        print("WARNING: help.py was not found in the scanned Python files")
+    return result
 
 
 # ============================================================

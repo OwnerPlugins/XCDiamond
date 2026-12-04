@@ -9,7 +9,8 @@ import threading
 import time
 
 from . import _
-from .net import get_json, urlencode
+from .net import get_json, urlencode, quote_part
+from .store import TTLCache
 
 # ---------------------------------------------------------------
 # Gentle with the servers: panels ban accounts that make too many requests.
@@ -23,6 +24,15 @@ COOLDOWN = 120            # seconds of silence after a "too many requests" answe
 LIMIT_CODES = (429, 509, 503, 458)
 _hosts = {}
 _hosts_lock = threading.Lock()
+
+
+def set_min_gap(seconds):
+    """Change the pause between two requests to the same server (core.apply_speed)."""
+    global MIN_GAP
+    try:
+        MIN_GAP = max(0.0, float(seconds))
+    except (TypeError, ValueError):
+        pass
 
 
 def _host_state(server):
@@ -45,7 +55,43 @@ def _http_code(error):
     return getattr(error, "code", None)
 
 
+def throttled(server, fetch):
+    """Run fetch() for a server with the shared politeness rules: one request at a time,
+    MIN_GAP between requests, and a COOLDOWN after a "too many requests" answer.
+    Used by both the Xtream and the Stalker client. Other errors become XtreamError."""
+    host = _host_state(server)
+    if host["cooldown"] > time.time():
+        raise LimitError(
+            _("The server asked to slow down: try again in %d seconds.") % cooldown_left(server))
+    with host["lock"]:
+        wait = host["last"] + MIN_GAP - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            return fetch()
+        except (XtreamError, ValueError):
+            raise
+        except Exception as e:
+            if _http_code(e) in LIMIT_CODES:
+                host["cooldown"] = time.time() + COOLDOWN
+                print("[XCDiamond] %s: too many requests (%s), pausing %d s" %
+                      (server, _http_code(e), COOLDOWN))
+                raise LimitError(
+                    _("The server asked to slow down: try again in %d seconds.") % COOLDOWN)
+            raise XtreamError(_("Server unreachable: %s") % e)
+        finally:
+            host["last"] = time.time()
+
+
 LIVE, VOD, SERIES = "live", "vod", "series"
+ITEMS_TTL = 300            # seconds a channel/movie list is kept
+CACHE_ENTRIES = 48         # answers kept per client (oldest dropped first)
+
+
+def safe_ext(ext, default="mp4"):
+    """File extension from the server (container_extension): letters and digits only."""
+    ext = re.sub(r"[^a-z0-9]", "", (u"%s" % (ext or u"")).lower())[:5]
+    return ext or default
 
 
 class XtreamError(Exception):
@@ -182,7 +228,7 @@ class XtreamClient(object):
         self.username = _s(username)
         self.password = _s(password)
         self.timeout = timeout
-        self._cache = {}
+        self._cache = TTLCache(CACHE_ENTRIES)
         # seconds between the server wall clock and the receiver clock
         self.server_delta = None
         # manual correction in seconds (EPG time setting)
@@ -202,35 +248,13 @@ class XtreamClient(object):
                 query[k] = v
         url = "%s/player_api.php?%s" % (self.server, urlencode(query))
         if cache_secs:
-            hit = self._cache.get(url)
-            if hit and time.time() - hit[0] < cache_secs:
-                return hit[1]
-        host = _host_state(self.server)
-        if host["cooldown"] > time.time():
-            raise LimitError(
-                _("The server asked to slow down: try again in %d seconds.") %
-                cooldown_left(
-                    self.server))
-        with host["lock"]:                              # one request at a time per server
-            wait = host["last"] + MIN_GAP - time.time()
-            if wait > 0:
-                time.sleep(wait)
-            try:
-                data = get_json(url, self.timeout)
-            except ValueError:
-                raise XtreamError(_("Invalid reply from the server"))
-            except Exception as e:
-                if _http_code(e) in LIMIT_CODES:
-                    host["cooldown"] = time.time() + COOLDOWN
-                    print(
-                        "[XCDiamond] %s: too many requests (%s), pausing %d s" %
-                        (self.server, _http_code(e), COOLDOWN))
-                    raise LimitError(
-                        _("The server asked to slow down: try again in %d seconds.") %
-                        COOLDOWN)
-                raise XtreamError(_("Server unreachable: %s") % e)
-            finally:
-                host["last"] = time.time()
+            hit = self._cache.get(url, cache_secs)
+            if hit is not None:
+                return hit
+        try:
+            data = throttled(self.server, lambda: get_json(url, self.timeout))
+        except ValueError:
+            raise XtreamError(_("Invalid reply from the server"))
         if isinstance(data, dict) and isinstance(data.get("user_info"), dict) \
                 and _s(data["user_info"].get("auth")) == "0":
             state = account_state(data["user_info"], {})
@@ -238,11 +262,11 @@ class XtreamClient(object):
                 raise AuthError(state_label(state), state)
             raise AuthError(_("Wrong username or password"))
         if cache_secs:
-            self._cache[url] = (time.time(), data)
+            self._cache.put(url, data)
         return data
 
     def clear_cache(self):
-        self._cache = {}
+        self._cache.clear()
 
     # ---------------------------------------------------------------
     def account(self, cache_secs=0):
@@ -258,7 +282,7 @@ class XtreamClient(object):
                 "%d/%m/%Y",
                 time.localtime(
                     int(exp))) if exp and exp != "null" else _("Unlimited")
-        except ValueError:
+        except (ValueError, OverflowError, OSError):     # 32-bit boxes: dates after 2038
             exp_text = exp
         self.max_connections = _int(u.get("max_connections"), 0)
         self.active_connections = _int(u.get("active_cons"), 0)
@@ -278,11 +302,17 @@ class XtreamClient(object):
     def categories(self, kind):
         action = {LIVE: "get_live_categories", VOD: "get_vod_categories",
                   SERIES: "get_series_categories"}[kind]
-        data = self._call(action, cache_secs=600) or []
+        key = ("categories", kind)
+        out = self._cache.get(key, 600)
+        if out is not None:
+            return out
+        data = self._call(action) or []
         out = []
         for c in data if isinstance(data, list) else []:
-            out.append({"id": _s(c.get("category_id")),
-                       "name": _s(c.get("category_name"), "?")})
+            if isinstance(c, dict):
+                out.append({"id": _s(c.get("category_id")),
+                            "name": _s(c.get("category_name"), "?")})
+        self._cache.put(key, out)
         return out
 
     def items(self, kind, category_id=None):
@@ -290,14 +320,19 @@ class XtreamClient(object):
             LIVE: "get_live_streams",
             VOD: "get_vod_streams",
             SERIES: "get_series"}[kind]
-        data = self._call(
-            action,
-            cache_secs=300,
-            category_id=category_id) or []
+        # The normalized list is cached (not the raw JSON): smaller, and not normalized again
+        # at every visit. The search reuses the same objects (search.Lists).
+        key = ("items", kind, category_id or "")
+        out = self._cache.get(key, ITEMS_TTL)
+        if out is not None:
+            return out
+        data = self._call(action, category_id=category_id) or []
         if not isinstance(data, list):
             return []
         out = []
         for it in data:
+            if not isinstance(it, dict):
+                continue
             if kind == SERIES:
                 out.append({
                     "kind": SERIES, "id": _s(it.get("series_id")), "name": _s(it.get("name"), "?"),
@@ -324,6 +359,7 @@ class XtreamClient(object):
                                                     it.get("tv_archive_duration")) if _flag(
                                                         it.get("tv_archive")) else 0, "cat": _s(
                                                             it.get("category_id")), })
+        self._cache.put(key, out)
         return out
 
     # ---------------------------------------------------------------
@@ -408,7 +444,8 @@ class XtreamClient(object):
         start = "%s:%s" % (wall[:10], wall[11:16].replace(
             ":", "-"))       # 2026-11-27:14-05
         return "%s/timeshift/%s/%s/%d/%s/%s.%s" % (
-            self.server, self.username, self.password, minutes, start, stream_id, ext)
+            self.server, quote_part(self.username), quote_part(self.password), minutes, start, stream_id,
+            safe_ext(ext, "ts"))
 
     def vod_info(self, vod_id):
         data = self._call("get_vod_info", cache_secs=3600, vod_id=vod_id) or {}
@@ -496,7 +533,19 @@ class XtreamClient(object):
             path, ext = "series", item.get("ext") or "mp4"
         return "%s/%s/%s/%s/%s.%s" % (self.server,
                                       path,
-                                      self.username,
-                                      self.password,
+                                      quote_part(self.username),
+                                      quote_part(self.password),
                                       item["id"],
-                                      ext)
+                                      safe_ext(ext))
+
+    # Links are built locally: no network request (Stalker portals need one, see stalker.py)
+    remote_links = False
+    has_xmltv = True
+
+    def xmltv_url(self):
+        return "%s/xmltv.php?%s" % (self.server, urlencode(
+            {"username": self.username, "password": self.password}))
+
+    def bouquet_url(self, item, live_ext="ts"):
+        """Address written in an Enigma2 bouquet (permanent)."""
+        return self.stream_url(item, live_ext)

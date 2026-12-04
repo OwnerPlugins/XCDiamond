@@ -38,7 +38,7 @@ MENU = [   # (key, label, icon in icons/menu_*.png); labels are translated when 
     (LIVE, "Live channels", "live"),
     (VOD, "Movies", "movies"),
     (SERIES, "TV series", "series"),
-    ("catchup", "Catchup", "catchup"),
+    ("catchup", "Catch-up", "catchup"),
     ("search", "Search", "search"),
     ("fav", "Favorites", "favorites"),
     ("bouquets", "Bouquets", "bouquet"),
@@ -53,7 +53,7 @@ _MENU_STRINGS = (
     _("Live channels"),
     _("Movies"),
     _("TV series"),
-    _("Catchup"),
+    _("Catch-up"),
     _("Search"),
     _("Favorites"),
     _("Bouquets"),
@@ -337,6 +337,9 @@ class SettingsScreen(ConfigListScreen, Screen):
             "playlist": _("Folder with playlist.txt (servers added from the plugin) and the other .txt lists, e.g. xclink.txt of XC. OK: choose the folder."),
             "download": _("Where the download panel saves movies and episodes. Empty = /media/hdd/movie. OK: choose the folder."),
             "upd": _("Once a day it checks GitHub (OwnerPlugins/XCDiamond) for a new version. Install it from Home > Info."),
+            "webif": _("Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."),
+            "speed": _("How fast the lists are fetched. Safe keeps the servers happy; Fast and Turbo are quicker but a strict server may answer 'too many requests' and pause for a while."),
+            "webifsec": _("Simple = a short 6-digit code, easy to type in the browser (fine on your home network). Strong = a long token, harder to type but safer. Changing this makes a new code/QR."),
             "bq": _("The categories for the bouquets are chosen in Home > Bouquets. The automatic update works while the receiver is on."),
             "parental": _("Adult categories lock by themselves; others are protected from the list with MENU. The PIN is asked once per session."),
             "epg": _("Automatic is right almost always. If programmes are a few hours ahead or behind, correct it here (or with 7/8/9 in the channel list)."),
@@ -386,6 +389,7 @@ class SettingsScreen(ConfigListScreen, Screen):
             getConfigListEntry(T(_("EPG time correction")), c.epg_offset, "epg"),
             getConfigListEntry(T(_("Playlist folder (playlist.txt)")), c.playlist_dir, "playlist"),
             getConfigListEntry(T(_("Automatic server check")), c.server_check, ""),
+            getConfigListEntry(T(_("Network speed")), c.net_speed, "speed"),
             getConfigListEntry(T(_("Bouquet: position in the TV list")), c.bq_top, "bq"),
             getConfigListEntry(T(_("Bouquet: add Favorites")), c.bq_fav, "bq"),
             getConfigListEntry(T(_("Bouquet: create the EPGImporter guide")), c.bq_epg, "bq"),
@@ -400,6 +404,8 @@ class SettingsScreen(ConfigListScreen, Screen):
         entries += [
             getConfigListEntry(T(_("Download folder")), c.download_dir, "download"),
             getConfigListEntry(T(_("Tell me about new versions")), c.update_check, "upd"),
+            getConfigListEntry(T(_("Web interface for the accounts (port 8765)")), c.webif, "webif"),
+            getConfigListEntry(T(_("Web interface security")), c.webif_security, "webifsec"),
             getConfigListEntry(T(_("Parental control")), c.parental, "parental"),
             getConfigListEntry(T(_("Parental PIN (4 digits)")), c.parental_pin, "parental"),
         ]
@@ -474,6 +480,11 @@ class SettingsScreen(ConfigListScreen, Screen):
         core.cfg.save()
         core.save_configfile()
         core.reset()
+        try:
+            from . import webif
+            webif.start() if core.cfg.webif.value else webif.stop()
+        except Exception as e:
+            print("[XCDiamond] webif: %s" % e)
         if moved:                                   # the new position applies now, without exporting again
             try:
                 core.exporter().move(core.cfg.bq_top.value)

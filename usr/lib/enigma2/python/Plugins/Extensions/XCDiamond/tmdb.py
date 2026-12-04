@@ -12,7 +12,7 @@ import os
 import re
 import time
 
-from .net import get_json, urlencode, ensure_dir, CACHE_DIR
+from .net import get_json, urlencode, ensure_dir, note_cached, CACHE_DIR
 
 API = "https://api.themoviedb.org/3"
 IMG = "https://image.tmdb.org/t/p/"
@@ -173,9 +173,13 @@ class TMDB(object):
             pass
         data = get_json("%s%s?%s" % (API, path, query), self.timeout, headers)
         try:
-            with open(cache_file, "w") as f:
-                json.dump(data, f)
-        except (OSError, IOError):
+            text = json.dumps(data)
+            tmp = cache_file + ".part"
+            with open(tmp, "w") as f:
+                f.write(text)
+            os.rename(tmp, cache_file)
+            note_cached(len(text))          # the cache in /tmp is trimmed now and then
+        except (OSError, IOError, TypeError, ValueError):
             pass
         return data
 

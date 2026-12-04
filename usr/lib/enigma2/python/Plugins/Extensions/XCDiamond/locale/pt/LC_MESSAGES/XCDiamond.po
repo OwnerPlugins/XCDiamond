@@ -64,6 +64,9 @@ msgstr "%d listas, %d itens, %d canais com guia"
 msgid "%d min left"
 msgstr "%d minutos restantes"
 
+msgid "%d of %d shown"
+msgstr "%d de %d mostrado"
+
 msgid "%d results"
 msgstr "%d resultados"
 
@@ -99,6 +102,9 @@ msgstr ""
 "\n"
 "Escolha outro servidor no menu Servidores."
 
+msgid "%s: spaces and line breaks are not allowed"
+msgstr "%s: espaços e quebras de linha não são permitidos"
+
 msgid "(empty)"
 msgstr "(vazio)"
 
@@ -120,6 +126,16 @@ msgid ""
 "/etc/enigma2/userbouquet.xcd_*.tv  bouquets (one per account)\n"
 "/media/hdd/movie  downloads (can be changed)"
 msgstr ""
+"/etc/enigma2/xc/\n"
+" playlist.txt servidores (e o outro .txt da pasta)\n"
+" tmdb.txt sua chave TMDB (opcional)\n"
+" favorites.json resume.json downloads.json\n"
+" searchs.json protected.json server_cache.json\n"
+" webif.token web interface code\n"
+"\n"
+"/etc/epgimport/xcd_*.xml EPGImporter guide (um por conta)\n"
+"/etc/enigma2/userbouquet.xcd_*.tv bouquets (um por conta)\n"
+"/media/hdd/movie downloads (pode ser alterado)"
 
 msgid ""
 "1. Add your server: Home > Servers > MENU > Add a server, or write it in the file /etc/enigma2/xc/playlist.txt (one per line).\n"
@@ -129,12 +145,34 @@ msgid ""
 "  http://server.com:8080 USER PASS\n"
 "  Name | http://server.com:8080 USER PASS\n"
 "\n"
+"Stalker / MAG portal (URL + MAC address):\n"
+"  http://portal.com:8080 00:1A:79:AA:BB:CC\n"
+"  Name | http://portal.com/c/ 00:1A:79:AA:BB:CC\n"
+"A line whose “user” is a MAC is read as a portal (see “Stalker / MAG portals”).\n"
+"\n"
 "The other .txt files of the folder are read too, e.g. xclink.txt of the old XC. The folder can be changed in Settings.\n"
 "\n"
 "2. In Servers choose the server with OK.\n"
 "\n"
 "3. Movie and series details come from TMDB: a key is already included. You can use your own free key in Settings or in /etc/enigma2/xc/tmdb.txt."
 msgstr ""
+"1. Adicione seu servidor: Home > Servidores > MENU > Adicione um servidor, ou escreva-o no arquivo /etc/enigma2/xc/playlist.txt (um por linha).\n"
+"\n"
+"Linhas aceitas:\n"
+" http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n"
+" http://server.com:8080 USER PASS\n"
+" Nome | http://server.com:8080 USER PASS\n"
+"\n"
+"Stalker / MAG portal (URL + endereço MAC):\n"
+" http://portal.com:8080 00:1A:79:AA:BB:CC\n"
+" Nome | http://portal.com/c/ 00:1A:79:AA:BB:CC\n"
+"Uma linha cujo “usuário” é um MAC é lida como um portal (ver “Portais Stalker / MAG”).\n"
+"0\n"
+"1Os outros arquivos .txt da pasta também são lidos, por exemplo. xclink.txt do antigo XC. A pasta pode ser alterada em Configurações.\n"
+"2\n"
+"32. Em Servidores escolha o servidor com OK.\n"
+"4\n"
+"53. Os detalhes dos filmes e séries vêm do TMDB: uma chave já está incluída. Você pode usar sua própria chave gratuita em Configurações ou em /etc/enigma2/xc/tmdb.txt."
 
 msgid "Access denied"
 msgstr "Acesso negado"
@@ -190,6 +228,14 @@ msgid ""
 "\n"
 "Lines of xclink.txt (old XC) stay in the XC format, so XC can still read them."
 msgstr ""
+"Todos os servidores da pasta de playlist, verificados em segundo plano: Ativo, Banido, Desativado, Expirado, Credenciais erradas, Inacessível.\n"
+"\n"
+"OK/VERDE: use este servidor AMARELO: verifique tudo novamente AZUL: recarregue os arquivos\n"
+"MENU: adicione, edite, renomeie, remova um servidor, pasta de playlist.\n"
+"\n"
+"À direita: endereço, código e QR para gerenciar as contas de um telefone ou computador (veja “Web interface”).\n"
+"\n"
+"As linhas de xclink.txt (antigo XC) permanecem no formato XC, então o XC ainda pode lê-las."
 
 msgid ""
 "Already in the downloads:\n"
@@ -271,7 +317,6 @@ msgstr "Buquê: hora de atualização"
 msgid "Bouquets"
 msgstr "Buquês"
 
-#, fuzzy
 msgid "Bouquets and EPG guide"
 msgstr "Bouquet: crie o guia EPGImporter"
 
@@ -284,11 +329,17 @@ msgstr "Caixa não reconhecida"
 msgid "Cancel"
 msgstr "Cancelar"
 
+msgid "Cancel registration"
+msgstr "Cancelar registro"
+
 msgid "Cannot load the details: %s"
 msgstr "Não foi possível carregar os detalhes: %s"
 
 msgid "Cannot load the series: %s"
 msgstr "Não foi possível carregar a série: %s"
+
+msgid "Cannot play: %s"
+msgstr "Não é possível jogar: %s"
 
 msgid "Cannot read the MAC address"
 msgstr "Não é possível ler o endereço MAC"
@@ -310,6 +361,9 @@ msgstr "Catchup (arquivo de %d dias)"
 
 msgid "Catchup: %d days of archive (MENU)"
 msgstr "Catchup: %d dias de arquivo (MENU)"
+
+msgid "Categories to show"
+msgstr "Categorias para mostrar"
 
 msgid "Channels"
 msgstr "Canais"
@@ -346,6 +400,9 @@ msgstr "Verificando..."
 msgid "Choose at least one category (OK)."
 msgstr "Escolha pelo menos uma categoria (OK)."
 
+msgid "Choose categories to show..."
+msgstr "Escolha categorias para mostrar..."
+
 msgid "Completed"
 msgstr "Concluído"
 
@@ -367,7 +424,6 @@ msgstr "Conexões"
 msgid "Connections %s"
 msgstr "Conexões %s"
 
-#, fuzzy
 msgid "Connections and bans"
 msgstr "Conexões %s"
 
@@ -492,7 +548,10 @@ msgid "Expires %s"
 msgstr "Expira em %s"
 
 msgid "FROM YOUR PHONE OR COMPUTER"
-msgstr ""
+msgstr "DO SEU TELEFONE OU COMPUTADOR"
+
+msgid "Fast"
+msgstr "Rápido"
 
 msgid "Favorite"
 msgstr "Favorito"
@@ -504,7 +563,7 @@ msgid "Favorites in the bouquet: %s"
 msgstr "Favoritos no buquê: %s"
 
 msgid "Files"
-msgstr ""
+msgstr "Arquivos"
 
 msgid "First enable parental control and choose a PIN in Settings."
 msgstr "Primeiro ative o controle dos pais e escolha um PIN em Configurações."
@@ -533,11 +592,14 @@ msgid ""
 "\n"
 "Series: Left/Right switches between seasons and episodes. ▶ 12 min on an episode = you stopped there."
 msgstr ""
+"VERDE ou OK: reproduzir AMARELO: favorito AZUL: trailer (precisa de yt-dlp)\n"
+"MENU: adicionar o filme, o episódio ou a temporada inteira aos downloads\n"
+"\n"
+"Série: Esquerda/Direita alterna entre temporadas e episódios. ▶ 12 min em um episódio = você parou aí."
 
 msgid "GREEN: create/update the XC Diamond bouquet"
 msgstr "VERDE: criar/atualizar o buquê XC Diamond"
 
-#, fuzzy
 msgid "Getting started"
 msgstr "Próximo estado"
 
@@ -559,7 +621,7 @@ msgid "Help"
 msgstr "Ajuda"
 
 msgid "Home"
-msgstr ""
+msgstr "Lar"
 
 msgid ""
 "Home > Bouquets: OK ticks the categories, GREEN creates the bouquet of the active account (named after it, one sub-bouquet per category) in the TV list. BLUE removes it. Each account keeps its own bouquet, so several servers do not overwrite each other.\n"
@@ -568,6 +630,11 @@ msgid ""
 "\n"
 "Guide: in EPGImporter enable the source “XC Diamond” and start the import."
 msgstr ""
+"Home > Buquês: OK marca as categorias, GREEN cria o buquê da conta ativa (com seu nome, um sub-buquê por categoria) na lista de TV. AZUL remove-o. Cada conta mantém seu próprio buquê, para que vários servidores não se sobrescrevam.\n"
+"\n"
+"MENU: posição na lista de TV (em cima, em baixo, deixe onde está) e atualização automática (todos os dias de cada vez ou a cada poucas horas).\n"
+"\n"
+"Guia: no EPGImporter habilite a fonte “XC Diamond” e inicie a importação."
 
 msgid ""
 "Home > Catchup shows only the categories and channels the server keeps in the archive (the number of days is on the right).\n"
@@ -576,6 +643,14 @@ msgid ""
 "\n"
 "From the channel list: MENU on a channel with archive."
 msgstr ""
+"Home > Catchup mostra apenas as categorias e canais que o servidor mantém no arquivo (o número de dias está à direita).\n"
+"\n"
+"OK num canal: dias e programas. Os programas brilhantes estão no arquivo e são reproduzidos com OK; os escuros não são gravados.\n"
+"\n"
+"Da lista de canais: MENU num canal com arquivo."
+
+msgid "How fast the lists are fetched. Safe keeps the servers happy; Fast and Turbo are quicker but a strict server may answer 'too many requests' and pause for a while."
+msgstr "A rapidez com que as listas são obtidas. Safe mantém os servidores satisfeitos; Fast e Turbo são mais rápidos, mas um servidor rigoroso pode responder a 'muitas solicitações' e fazer uma pausa por um tempo."
 
 #, fuzzy
 msgid "INFO: details   1/3: ±1 min   4/6: ±5 min   7/9: ±10 min   EXIT: exit"
@@ -586,6 +661,9 @@ msgid ""
 "Channels: CH+/CH- or Up/Down change channel. If the stream stops, the player reconnects by itself.\n"
 "Movies and episodes: 1/3 = 1 minute back/forward, 4/6 = 5 minutes, 7/9 = 10 minutes. When you close, the position is saved: next time you can resume from there."
 msgstr ""
+"INFO: painel de detalhes (canais: guia) EXIT: close\n"
+"Canais: CH+/CH- ou Up/Down mudam de canal. Se a transmissão parar, o player se reconectará sozinho.\n"
+"Filmes e episódios: 1/3 = 1 minuto para frente/para trás, 4/6 = 5 minutos, 7/9 = 10 minutos. Ao fechar, a posição é salva: da próxima vez você poderá retomar a partir daí."
 
 #, fuzzy
 msgid "INFO: guide   CH+/CH- or ▲▼: channel   EXIT: exit"
@@ -607,6 +685,14 @@ msgid ""
 "\n"
 "One download at a time, also with the plugin closed. A stopped download restarts where it stopped."
 msgstr ""
+"Na página de um filme ou série pressione MENU > Adicionar aos downloads: o título vai para o painel (Home > Downloads) e você decide lá.\n"
+"\n"
+"GREEN: baixar agora / parar / reproduzir quando concluído\n"
+"YELLOW: agendar (à noite ou em algumas horas)\n"
+"BLUE: remover da lista (também o arquivo, se quiser)\n"
+"MENU: baixar tudo, parar tudo, limpar concluído, pasta\n"
+"\n"
+"Um download em uma vez, também com o plugin fechado. Um download interrompido é reiniciado onde parou."
 
 msgid "In the list"
 msgstr "Na lista"
@@ -657,12 +743,22 @@ msgid ""
 "\n"
 "♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
 msgstr ""
+"Esquerda: categorias. À direita: títulos. Parar meio segundo em uma categoria a abre.\n"
+"\n"
+"OK: detalhes (canais: play) VERDE: play\n"
+"YELLOW: pesquise nesta categoria TEXTO: pesquise em qualquer lugar\n"
+"BLUE: adicione / remova dos favoritos\n"
+"MENU: classifique a lista, proteja uma categoria com o PIN, atualize um canal, adicione um filme aos downloads, remova de Continuar assistindo\n"
+"CH+ / CH-: page up / down\n"
+"7 / 8 / 9: Tempo EPG uma hora atrasado / automático / adiantado uma hora (canais)\n"
+"\n"
+" ♥ Favoritos e ▶ Continuar assistindo estão no topo das categorias. ▶ 43% em um título significa que você parou por aí."
 
 msgid "License server unreachable"
 msgstr "Servidor de licença inacessível"
 
 msgid "Lists: live, movies, series"
-msgstr ""
+msgstr "Listas: ao vivo, filmes, séries"
 
 #, fuzzy
 msgid ""
@@ -711,6 +807,9 @@ msgstr "MENU: posição e atualização automática"
 msgid "MOVIES"
 msgstr "FILMES"
 
+msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
+msgstr "Gerencie as contas de um telefone ou computador na mesma rede (Home > Servidores mostra o QR). Desligue-o se não o usar."
+
 msgid ""
 "Manage your accounts from a browser on the same network, without the remote.\n"
 "\n"
@@ -721,6 +820,14 @@ msgid ""
 "\n"
 "From there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown."
 msgstr ""
+"Gerencie suas contas a partir de um navegador na mesma rede, sem controle remoto.\n"
+"\n"
+"Abra Home > Servidores: o painel à direita mostra o endereço e um código de 8 caracteres, com um QR.\n"
+"\n"
+"No telefone: escaneie o QR com a câmera.\n"
+"Manualmente: no navegador digite IP:8765/?t=CODE (por exemplo 192.168.1.50:8765/?t=a1b2c3d4).\n"
+"\n"
+"A partir daí você pode adicionar, editar, excluir e ativar contas. O código é obrigatório: sem ele ninguém na rede pode ler ou alterar nada, e as senhas nunca são mostradas."
 
 msgid "Manually only (YELLOW)"
 msgstr "Somente manualmente (AMARELO)"
@@ -745,13 +852,19 @@ msgstr ""
 "são inseridos pelo usuário."
 
 msgid "Movie and series pages"
-msgstr ""
+msgstr "Páginas de filmes e séries"
 
 msgid "Movie order"
 msgstr "Ordem do filme"
 
 msgid "Movies"
 msgstr "Filmes"
+
+msgid "Name: line breaks are not allowed"
+msgstr "Nome: quebras de linha não são permitidas"
+
+msgid "Network speed"
+msgstr "Velocidade da rede"
 
 msgid "New search..."
 msgstr "Nova pesquisa..."
@@ -773,6 +886,9 @@ msgstr "Próximo:"
 
 msgid "No bouquet created."
 msgstr "Nenhum buquê criado."
+
+msgid "No categories"
+msgstr "Nenhuma categoria"
 
 msgid ""
 "No channel with catchup (archive) on this server.\n"
@@ -869,6 +985,9 @@ msgstr "OK: continuar MENU: remover da lista"
 msgid "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a server from %s"
 msgstr "OK: teclado para campos de texto. Esquerda/Direita: altera o valor. AZUL: escolha um servidor de %s"
 
+msgid "OK: tick / untick   YELLOW: all / none   GREEN: save   RED: cancel"
+msgstr "OK: marque/desmarque AMARELO: todos/nenhum VERDE: salve VERMELHO: cancele"
+
 msgid "Off"
 msgstr "Desligado"
 
@@ -926,7 +1045,6 @@ msgstr "Jogar"
 msgid "Play next episode automatically"
 msgstr "Reproduzir o próximo episódio automaticamente"
 
-#, fuzzy
 msgid "Player"
 msgstr "Jogar"
 
@@ -971,6 +1089,9 @@ msgstr "Modelo receptor"
 
 msgid "Recently added"
 msgstr "Adicionado recentemente"
+
+msgid "Recover this box"
+msgstr "Recuperar esta caixa"
 
 msgid "Refresh"
 msgstr "Atualizar"
@@ -1031,6 +1152,9 @@ msgstr "Remova da lista e exclua o arquivo"
 msgid "Remove the PIN protection"
 msgstr "Remova a proteção do PIN"
 
+msgid "Remove the registration of this box (MAC %s) from the server?"
+msgstr "Remover o registro desta caixa (MAC %s) do servidor?"
+
 msgid "Remove the server %s from %s?"
 msgstr "Remover o servidor %s de %s?"
 
@@ -1046,6 +1170,9 @@ msgstr "Campo obrigatório: %s"
 msgid "Resume from %s?"
 msgstr "Continuar de %s?"
 
+msgid "Safe (recommended)"
+msgstr "Seguro (recomendado)"
+
 #, fuzzy
 msgid "Sat"
 msgstr "Status"
@@ -1057,7 +1184,7 @@ msgid "Saving to: %s"
 msgstr "Salvando em: %s"
 
 msgid "Scan the QR, or type this address in the browser, to add, edit or activate accounts."
-msgstr ""
+msgstr "Digitalize o QR ou digite este endereço no navegador para adicionar, editar ou ativar contas."
 
 msgid "Schedule"
 msgstr "Agendar"
@@ -1129,6 +1256,11 @@ msgid ""
 "\n"
 "With a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
 msgstr ""
+"Os servidores bloqueiam contas que fazem muitas solicitações ou usam mais conexões do que o permitido.\n"
+"\n"
+"XC Diamond pergunta uma coisa de cada vez por servidor, mantém as respostas por um tempo e para por dois minutos quando o servidor diz “muitas solicitações”.\n"
+"\n"
+"Com uma conta de conexão única: assistir pausa o download em execução (reinicia quando você fecha o player), e os downloads programados aguardam enquanto a TV mostra um canal do mesmo servidor."
 
 msgid "Settings"
 msgstr "Configurações"
@@ -1138,9 +1270,18 @@ msgid ""
 "\n"
 "Adult categories are locked by themselves; others with MENU on the category. The PIN is asked once, until you close the plugin. With parental control on, the settings ask for the PIN too."
 msgstr ""
+"Configurações > Controle dos pais e um PIN de 4 dígitos.\n"
+"\n"
+"As categorias adultas são bloqueadas sozinhas; outros com MENU na categoria. O PIN é solicitado uma vez, até você fechar o plugin. Com o controle dos pais ativado, as configurações também solicitam o PIN."
 
 msgid "Signal lost: reconnecting..."
 msgstr "Sinal perdido: reconectando..."
+
+msgid "Simple (6-digit code)"
+msgstr "Simples (código de 6 dígitos)"
+
+msgid "Simple = a short 6-digit code, easy to type in the browser (fine on your home network). Strong = a long token, harder to type but safer. Changing this makes a new code/QR."
+msgstr "Simples = um código curto de 6 dígitos, fácil de digitar no navegador (ótimo na sua rede doméstica). Forte = um token longo, mais difícil de digitar, mas mais seguro. Alterar isso cria um novo código/QR."
 
 msgid "Sort by"
 msgstr "Ordenar por"
@@ -1168,6 +1309,9 @@ msgstr "Parou"
 
 msgid "Stopped at %d min"
 msgstr "Parou em %d min"
+
+msgid "Strong (long token)"
+msgstr "Forte (token longo)"
 
 msgid "Sun"
 msgstr ""
@@ -1217,6 +1361,9 @@ msgstr "Na primeira vez, ele baixa as listas completas de servidores:"
 msgid "The key built into XC Diamond is already set. You can replace it with your own free key from themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
 msgstr "A chave incorporada no XC Diamond já está definida. Você pode substituí-la por sua própria chave gratuita em themoviedb.org ou esvaziá-la e escrever a sua em /etc/enigma2/xc/tmdb.txt"
 
+msgid "The licence check failed: %s"
+msgstr "A verificação da licença falhou: %s"
+
 msgid ""
 "The license server cannot be reached.\n"
 "Check the internet connection.\n"
@@ -1237,8 +1384,17 @@ msgstr ""
 "\n"
 "GREEN: tente novamente"
 
+msgid "The portal refused the handshake (check URL and MAC)"
+msgstr "O portal recusou o handshake (verifique URL e MAC)"
+
+msgid "The portal refused the session (check URL and MAC)"
+msgstr "O portal recusou a sessão (verifique URL e MAC)"
+
 msgid "The server asked to slow down: try again in %d seconds."
 msgstr "O servidor pediu para diminuir a velocidade: tente novamente em %d segundos."
+
+msgid "The server gave no address for this channel."
+msgstr "O servidor não forneceu endereço para este canal."
 
 msgid "The server has no archive for this channel."
 msgstr "O servidor não possui arquivo para este canal."
@@ -1249,16 +1405,12 @@ msgstr "O servidor não está mais no arquivo %s"
 msgid ""
 "This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n"
 "\n"
-"Ask the developer to reset the registration of the MAC:\n"
-"%s\n"
-"\n"
+"GREEN: recover this box (MAC %s) - a new key is issued and you keep your registration. If it stays blocked, contact:\n"
 "%s"
 msgstr ""
-"Este MAC está registrado, mas a chave salva nesta caixa está faltando ou é diferente (por exemplo, após reinstalar a imagem).\n"
+"Este MAC está registrado, mas a chave salva nesta caixa está faltando ou é diferente (por exemplo após reinstalar a imagem).\n"
 "\n"
-"Peça ao desenvolvedor para redefinir o registro do MAC:\n"
-"%s\n"
-"\n"
+"GREEN: recupere esta caixa (MAC %s) - uma nova chave é emitida e você mantém seu registro. Se permanecer bloqueado, entre em contato com:\n"
 "%s"
 
 msgid ""
@@ -1299,14 +1451,14 @@ msgid ""
 "Up/Down: choose a field   OK: write it\n"
 "GREEN: send the registration\n"
 "\n"
-"* = optional. The password is sent encrypted."
+"* = optional. The password is not sent in clear: only its fingerprint (SHA-256)."
 msgstr ""
-"Para utilizar o XC Diamond esta caixa deve ser cadastrada uma vez.\n"
+"Para usar o XC Diamond esta caixa deve ser registrada uma vez.\n"
 "\n"
 "Up/Down: escolha um campo OK: escreva\n"
-"GREEN: envie o cadastro\n"
+"GREEN: envie o registro\n"
 "\n"
-"* = opcional. A senha é enviada criptografada."
+"* = opcional. A senha não é enviada de forma clara: apenas a impressão digital (SHA-256)."
 
 msgid "Today"
 msgstr "Hoje"
@@ -1343,6 +1495,9 @@ msgstr "Tente novamente"
 msgid "Tue"
 msgstr ""
 
+msgid "Turbo (risk of ban)"
+msgstr "Turbo (risco de banimento)"
+
 msgid "Unexpected reply"
 msgstr "Resposta inesperada"
 
@@ -1362,6 +1517,11 @@ msgid ""
 "\n"
 "On the right: account state, expiry, connections in use, server time and EPG guide."
 msgstr ""
+"Para cima/para baixo: escolha OK ou VERDE: open\n"
+"YELLOW: atualizar conta e guia EPG\n"
+"AZUL: configurações VERMELHO: exit\n"
+"\n"
+"À direita: estado da conta, expiração, conexões em uso, horário do servidor e guia EPG."
 
 msgid ""
 "Update failed:\n"
@@ -1408,11 +1568,19 @@ msgid "Waiting: the only connection of the account is in use (TV)"
 msgstr "Aguardando: a única conexão da conta está em uso (TV)"
 
 msgid "Web interface (phone/PC)"
-msgstr ""
+msgstr "Interface web (telefone/PC)"
 
-#, fuzzy
+msgid "Web interface for the accounts (port 8765)"
+msgstr "Interface web para as contas (porta 8765)"
+
 msgid "Web interface not available."
 msgstr "Trailer não disponível."
+
+msgid "Web interface security"
+msgstr "Segurança da interface web"
+
+msgid "Web interface switched off (Settings)."
+msgstr "Interface web desligada (Configurações)."
 
 msgid "Wed"
 msgstr ""
@@ -1436,7 +1604,7 @@ msgid "Wrong username or password"
 msgstr "Nome de usuário ou senha errados"
 
 msgid "XC Diamond"
-msgstr ""
+msgstr "Diamante XC"
 
 msgid ""
 "XC Diamond %s installed.\n"
@@ -1477,6 +1645,9 @@ msgstr "Você tem a versão mais recente (%s)."
 msgid "active"
 msgstr "ativo"
 
+msgid "all %d shown"
+msgstr "todos os %d mostrados"
+
 msgid "built-in key"
 msgstr "chave embutida"
 
@@ -1510,6 +1681,9 @@ msgstr "todos os dias às %s"
 msgid "in use"
 msgstr "em uso"
 
+msgid "invalid file name"
+msgstr "nome de arquivo inválido"
+
 msgid "invalid package address"
 msgstr "endereço de pacote inválido"
 
@@ -1537,17 +1711,29 @@ msgstr "desligado"
 msgid "on air"
 msgstr "no ar"
 
+msgid "per-channel guide (from the portal)"
+msgstr "guia por canal (do portal)"
+
 msgid "server time %s"
 msgstr "horário do servidor %s"
 
 msgid "sha256 check failed: damaged or different package"
 msgstr "Falha na verificação sha256: pacote danificado ou diferente"
 
+msgid "the GitHub certificate cannot be checked on this receiver (install the package ca-certificates): %s"
+msgstr "o certificado GitHub não pode ser verificado neste receptor (instale o pacote ca-certificates): %s"
+
 msgid "the package contains a misplaced file: %s"
 msgstr "o pacote contém um arquivo perdido: %s"
 
+msgid "the server gave no address for this video"
+msgstr "o servidor não forneceu endereço para este vídeo"
+
 msgid "the server has no full guide (using the per-channel one)"
 msgstr "o servidor não tem guia completo (usando o por canal)"
+
+msgid "the update is not signed by the developer: not installed"
+msgstr "a atualização não foi assinada pelo desenvolvedor: não instalada"
 
 msgid "today %s"
 msgstr "hoje %s"
@@ -1585,9 +1771,3 @@ msgstr "sua chave"
 #, fuzzy
 msgid "“XC Diamond” and start the import."
 msgstr "u201cXC Diamondu201d e inicie a importação."
-
-#~ msgid " or automatically within %d hours"
-#~ msgstr " ou automaticamente dentro de %d horas"
-
-#~ msgid "Auto activation"
-#~ msgstr "Ativação automática"
