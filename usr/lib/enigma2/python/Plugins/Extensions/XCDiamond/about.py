@@ -40,6 +40,13 @@ def N_(text):
 # Changes of the last versions (newest first). tools/make_release.py copies the
 # first entry into version.json.
 CHANGES = [
+    ("1.1", [N_("Stalker / MAG portal support: live, movies and series"),
+             N_("Catch-up and EPG now work on portals too"),
+             N_("Choose which categories to show: select all / none, then save"),
+             N_("Network speed option (safe / fast / turbo) to tune list loading"),
+             N_("Web interface: server count and status, plus a security choice (6-digit code or long token)"),
+             N_("Recover or cancel a box registration without the author"),
+             N_("Fixes: posters, QR code and portal playback; debug off by default")]),
     ("1.0", [N_("Live channels, movies and series from Xtream servers, with TMDB details"),
              N_("Full EPG guide in the lists and in the player"),
              N_("Series hidden inside movie lists are grouped by season"),
