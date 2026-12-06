@@ -26,10 +26,19 @@ except ImportError:                       # Python 2
     from urlparse import urlparse
 
 from . import _
-from .net import http_get, urlencode       # net.urlencode: safe with accented text on Python 2
+# net.urlencode: safe with accented text on Python 2
+from .net import http_get, urlencode
 from .store import TTLCache
-from .api import (LIVE, VOD, SERIES, XtreamError, AuthError, throttled, _http_code,
-                  ITEMS_TTL, CACHE_ENTRIES)
+from .api import (
+    LIVE,
+    VOD,
+    SERIES,
+    XtreamError,
+    AuthError,
+    throttled,
+    _http_code,
+    ITEMS_TTL,
+    CACHE_ENTRIES)
 
 MODELS = {
     "MAG250": "Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) "
@@ -57,6 +66,8 @@ def _auth_failed(reply):
         return False
     text = (u"%s" % (reply.get("text") or reply.get("error") or u"")).lower()
     return "authorization failed" in text or "unauthorized" in text
+
+
 PORTAL_HINTS = ("/c/", "/stalker_portal", "/portal.php", "/server/load.php")
 
 # Diagnostics for real-portal tuning: raw requests/replies go to this file.
@@ -65,7 +76,8 @@ PORTAL_HINTS = ("/c/", "/stalker_portal", "/portal.php", "/server/load.php")
 # beyond reopening the plugin).
 DEBUG = os.path.exists("/etc/enigma2/xc/stalker_debug")
 LOG = "/tmp/xcd_stalker.log"
-LOG_MAX = 512 * 1024      # the log lives in RAM (/tmp): start again beyond this size
+# the log lives in RAM (/tmp): start again beyond this size
+LOG_MAX = 512 * 1024
 # Phase 1 pulls whole categories at once (the browser is not paged yet). Stalker serves
 # ~14 items per page, so cap how much we fetch to keep it responsive.
 MAX_PAGES = 15
@@ -116,22 +128,26 @@ class StalkerClient(object):
     def __init__(self, server, mac, model=DEFAULT_MODEL, timeout=20):
         self.raw_server = server or u""
         self.mac = (mac or u"").strip().upper()
-        self.username = self.mac          # compatibility aliases (rest of the plugin reads these)
+        # compatibility aliases (rest of the plugin reads these)
+        self.username = self.mac
         self.password = u""
         self.model = model if model in MODELS else DEFAULT_MODEL
         self.timeout = timeout
         self._cache = TTLCache(CACHE_ENTRIES)
-        self._session_lock = threading.RLock()   # one handshake at a time (several threads ask)
+        # one handshake at a time (several threads ask)
+        self._session_lock = threading.RLock()
         self.token = u""
         self.token_random = u""
         self.profile = {}
         self.epg_shift = 0
         self.server_delta = None
         self.max_connections = 0
-        self.has_xmltv = False            # MAG portals have no xmltv.php, only per-channel EPG
+        # MAG portals have no xmltv.php, only per-channel EPG
+        self.has_xmltv = False
         self.active_connections = 0
 
-        p = urlparse(server if "://" in (server or "") else "http://" + (server or ""))
+        p = urlparse(server if "://" in (server or "")
+                     else "http://" + (server or ""))
         self.scheme = p.scheme or "http"
         self.host = p.netloc
         self.server = "%s://%s" % (self.scheme, self.host)
@@ -150,14 +166,18 @@ class StalkerClient(object):
         m = self.mac.encode("utf-8")
         self.sn = hashlib.md5(m).hexdigest().upper()[:13]
         self.device_id = hashlib.sha256(m).hexdigest().upper()
-        self.signature = hashlib.sha256((self.device_id + self.device_id).encode("utf-8")).hexdigest().upper()
+        self.signature = hashlib.sha256(
+            (self.device_id + self.device_id).encode("utf-8")).hexdigest().upper()
         self.hw_version_2 = hashlib.sha1(m).hexdigest()
-        self.prehash = hashlib.sha1((self.sn + self.mac).encode("utf-8")).hexdigest()
-        self.adid = hashlib.md5((self.sn + self.mac).encode("utf-8")).hexdigest()
+        self.prehash = hashlib.sha1(
+            (self.sn + self.mac).encode("utf-8")).hexdigest()
+        self.adid = hashlib.md5(
+            (self.sn + self.mac).encode("utf-8")).hexdigest()
 
     # ---------------------------------------------------------------
     def _cookie(self):
-        c = "mac=%s; stb_lang=en; timezone=Europe/London" % quote(self.mac, safe="")
+        c = "mac=%s; stb_lang=en; timezone=Europe/London" % quote(
+            self.mac, safe="")
         if self.is_stalker_path:
             c += "; adid=%s" % self.adid
         if self.token:
@@ -178,7 +198,9 @@ class StalkerClient(object):
         return h
 
     def _raw(self, endpoint, params):
-        query = list(params) if isinstance(params, list) else list(params.items())
+        query = list(params) if isinstance(
+            params, list) else list(
+            params.items())
         query.append(("JsHttpRequest", "1-xml"))
         url = "%s?%s" % (endpoint, urlencode(query))
 
@@ -243,15 +265,17 @@ class StalkerClient(object):
             try:
                 reply = self._request(params)
             except _SessionExpired:
-                raise AuthError(_("The portal refused the session (check URL and MAC)"), "auth")
+                raise AuthError(
+                    _("The portal refused the session (check URL and MAC)"), "auth")
         js = reply.get("js") if isinstance(reply, dict) else None
         if cache_secs and js is not None:
             self._cache.put(key, js)
         return js
 
     def _handshake(self):
-        reply = self._raw(self.endpoint, [("type", "stb"), ("action", "handshake"),
-                                          ("token", ""), ("prehash", "0")])
+        reply = self._raw(
+            self.endpoint, [
+                ("type", "stb"), ("action", "handshake"), ("token", ""), ("prehash", "0")])
         if reply is None:                              # try the other endpoint spellings
             for ep in self._endpoints:
                 if ep == self.endpoint:
@@ -265,15 +289,22 @@ class StalkerClient(object):
         js = js if isinstance(js, dict) else {}
         token = _s(js.get("token"))
         if not token:
-            raise AuthError(_("The portal refused the handshake (check URL and MAC)"), "error")
+            raise AuthError(
+                _("The portal refused the handshake (check URL and MAC)"),
+                "error")
         self.token = token
         self.token_random = _s(js.get("random"))
         self._get_profile()
 
     def _get_profile(self):
-        metrics = json.dumps({"mac": self.mac, "sn": self.sn, "model": self.model,
-                              "type": "STB", "uid": "", "random": self.token_random},
-                             separators=(",", ":"))
+        metrics = json.dumps({"mac": self.mac,
+                              "sn": self.sn,
+                              "model": self.model,
+                              "type": "STB",
+                              "uid": "",
+                              "random": self.token_random},
+                             separators=(",",
+                                         ":"))
         params = [
             ("type", "stb"), ("action", "get_profile"),
             ("hd", "1"),
@@ -291,10 +322,13 @@ class StalkerClient(object):
         ]
         try:
             self.profile = self._raw(self.endpoint, params) or {}
-            self.profile = self.profile.get("js", {}) if isinstance(self.profile, dict) else {}
+            self.profile = self.profile.get(
+                "js", {}) if isinstance(
+                self.profile, dict) else {}
             if not isinstance(self.profile, dict):
                 self.profile = {}
-            _log("profile id=%s status=%s" % (self.profile.get("id"), self.profile.get("status")))
+            _log("profile id=%s status=%s" %
+                 (self.profile.get("id"), self.profile.get("status")))
         except Exception as e:
             _log("profile error: %s" % e)
             self.profile = {}
@@ -314,7 +348,8 @@ class StalkerClient(object):
                               cache_secs=cache_secs) or {}
         except Exception:
             info = {}
-        end = _s(info.get("end_date") or info.get("phone") or (self.profile or {}).get("end_date"))
+        end = _s(info.get("end_date") or info.get("phone")
+                 or (self.profile or {}).get("end_date"))
         state = "active"
         expires = end or _("Unlimited")
         for fmt in ("%B %d, %Y", "%Y-%m-%d", "%d.%m.%Y", "%d/%m/%Y"):
@@ -341,15 +376,25 @@ class StalkerClient(object):
     # ---------------------------------------------------------------
     def categories(self, kind):
         if kind == LIVE:
-            js = self._call([("type", "itv"), ("action", "get_genres"), ("sortby", "number")], cache_secs=600) or []
+            js = self._call([("type", "itv"), ("action", "get_genres"),
+                            ("sortby", "number")], cache_secs=600) or []
         elif kind == VOD:
-            js = self._call([("type", "vod"), ("action", "get_categories"), ("sortby", "number")], cache_secs=600) or []
+            js = self._call([("type", "vod"), ("action", "get_categories"),
+                            ("sortby", "number")], cache_secs=600) or []
         else:
-            js = self._call([("type", "series"), ("action", "get_categories"), ("sortby", "number")], cache_secs=600) or []
+            js = self._call([("type", "series"), ("action", "get_categories"),
+                            ("sortby", "number")], cache_secs=600) or []
         out = []
         for c in js if isinstance(js, list) else []:
             cid = _s(c.get("id"))
-            if cid in ("", "*", "0") and _s(c.get("title")).lower() in ("all", "tutti", ""):
+            if cid in (
+                "",
+                "*",
+                "0") and _s(
+                c.get("title")).lower() in (
+                "all",
+                "tutti",
+                    ""):
                 continue
             out.append({"id": cid, "name": _s(c.get("title"), "?")})
         return out
@@ -360,16 +405,27 @@ class StalkerClient(object):
         while page <= MAX_PAGES:
             params = list(base_params) + [("p", str(page))]
             js = self._call(params, cache_secs=cache_secs)
-            data = js.get("data") if isinstance(js, dict) else (js if isinstance(js, list) else [])
+            data = js.get("data") if isinstance(
+                js, dict) else (
+                js if isinstance(
+                    js, list) else [])
             rows.extend(data or [])
             try:
-                total = int(js.get("total_items")) if isinstance(js, dict) else len(rows)
-                per = int(js.get("max_page_items")) if isinstance(js, dict) else len(data or [])
+                total = int(
+                    js.get("total_items")) if isinstance(
+                    js, dict) else len(rows)
+                per = int(
+                    js.get("max_page_items")) if isinstance(
+                    js,
+                    dict) else len(
+                    data or [])
             except (TypeError, ValueError):
                 total, per = len(rows), 0
             if page == 1:
-                _log("ORDERED %s: page1=%d total=%s per=%s" % (type_, len(data or []), total, per))
-            if not data or per <= 0 or len(rows) >= total or len(rows) >= MAX_ITEMS:
+                _log("ORDERED %s: page1=%d total=%s per=%s" %
+                     (type_, len(data or []), total, per))
+            if not data or per <= 0 or len(
+                    rows) >= total or len(rows) >= MAX_ITEMS:
                 break
             page += 1
         return rows
@@ -391,7 +447,9 @@ class StalkerClient(object):
                                          ("force_ch_link_check", "0"), ("fav", "0")], 0)
             out = []
             for it in rows:
-                archive = _int(it.get("tv_archive_duration")) or _int(it.get("enable_tv_archive"))
+                archive = _int(
+                    it.get("tv_archive_duration")) or _int(
+                    it.get("enable_tv_archive"))
                 out.append({
                     "kind": LIVE, "id": _s(it.get("id")), "name": _s(it.get("name"), "?"),
                     "icon": self._logo(it), "rating": u"", "year": u"", "ext": "ts",
@@ -405,33 +463,44 @@ class StalkerClient(object):
                                          ("category", cat), ("sortby", "added")], 0)
             out = []
             for it in rows:
-                out.append({
-                    "kind": VOD, "id": _s(it.get("id")), "name": _s(it.get("name"), "?"),
-                    "icon": self._logo(it), "rating": _s(it.get("rating_imdb") or it.get("rating")),
-                    "year": _s(it.get("year")), "ext": "mp4", "tmdb": _s(it.get("tmdb_id")),
-                    "epg_id": u"", "added": _s(it.get("added")), "archive": False, "archive_days": 0,
-                    "cat": _s(it.get("category_id")), "cmd": _s(it.get("cmd")),
-                    "plot": _s(it.get("description")),
-                })
+                out.append(
+                    {
+                        "kind": VOD, "id": _s(
+                            it.get("id")), "name": _s(
+                            it.get("name"), "?"), "icon": self._logo(it), "rating": _s(
+                            it.get("rating_imdb") or it.get("rating")), "year": _s(
+                            it.get("year")), "ext": "mp4", "tmdb": _s(
+                            it.get("tmdb_id")), "epg_id": u"", "added": _s(
+                                it.get("added")), "archive": False, "archive_days": 0, "cat": _s(
+                                    it.get("category_id")), "cmd": _s(
+                                        it.get("cmd")), "plot": _s(
+                                            it.get("description")), })
             return out
         rows = self._ordered("series", [("type", "series"), ("action", "get_ordered_list"),
                                         ("category", cat), ("sortby", "added")], 0)
         out = []
         for it in rows:
-            out.append({
-                "kind": SERIES, "id": _s(it.get("id")), "name": _s(it.get("name"), "?"),
-                "icon": self._logo(it), "rating": _s(it.get("rating_imdb") or it.get("rating")),
-                "year": _s(it.get("year")), "tmdb": _s(it.get("tmdb_id")),
-                "plot": _s(it.get("description")), "genre": _s(it.get("genre")),
-                "added": _s(it.get("added")), "cat": _s(it.get("category_id")),
-                "cmd": _s(it.get("cmd")),
-            })
+            out.append(
+                {
+                    "kind": SERIES, "id": _s(
+                        it.get("id")), "name": _s(
+                        it.get("name"), "?"), "icon": self._logo(it), "rating": _s(
+                        it.get("rating_imdb") or it.get("rating")), "year": _s(
+                        it.get("year")), "tmdb": _s(
+                            it.get("tmdb_id")), "plot": _s(
+                                it.get("description")), "genre": _s(
+                                    it.get("genre")), "added": _s(
+                                        it.get("added")), "cat": _s(
+                                            it.get("category_id")), "cmd": _s(
+                                                it.get("cmd")), })
         return out
 
     def _logo(self, it):
-        logo = _s(it.get("logo") or it.get("screenshot_uri") or it.get("cover") or it.get("pic"))
+        logo = _s(it.get("logo") or it.get("screenshot_uri")
+                  or it.get("cover") or it.get("pic"))
         if logo and not logo.startswith("http"):
-            logo = "%s/stalker_portal/misc/logos/320/%s" % (self.server, logo.lstrip("/"))
+            logo = "%s/stalker_portal/misc/logos/320/%s" % (
+                self.server, logo.lstrip("/"))
         return logo
 
     def has_catchup(self):
@@ -445,9 +514,14 @@ class StalkerClient(object):
                       ("genre", "*"), ("sortby", "number"),
                       ("force_ch_link_check", "0"), ("fav", "0"), ("p", "1")]
             js = self._call(params, cache_secs=300)
-            rows = js.get("data") if isinstance(js, dict) else (js if isinstance(js, list) else [])
+            rows = js.get("data") if isinstance(
+                js, dict) else (
+                js if isinstance(
+                    js, list) else [])
             for it in rows or []:
-                if _int(it.get("tv_archive_duration")) or _int(it.get("enable_tv_archive")):
+                if _int(
+                        it.get("tv_archive_duration")) or _int(
+                        it.get("enable_tv_archive")):
                     return True
         except Exception as e:
             _log("has_catchup err %s" % e)
@@ -455,9 +529,12 @@ class StalkerClient(object):
 
     # ---------------------------------------------------------------
     def short_epg(self, stream_id, limit=4):
-        js = self._call([("type", "itv"), ("action", "get_short_epg"),
-                         ("ch_id", str(stream_id)), ("size", str(limit))], cache_secs=120) or []
-        listings = js if isinstance(js, list) else (js.get("data") if isinstance(js, dict) else [])
+        js = self._call([("type", "itv"), ("action", "get_short_epg"), ("ch_id", str(
+            stream_id)), ("size", str(limit))], cache_secs=120) or []
+        listings = js if isinstance(
+            js, list) else (
+            js.get("data") if isinstance(
+                js, dict) else [])
         out = []
         for e in listings or []:
             try:
@@ -465,8 +542,8 @@ class StalkerClient(object):
                 stop = int(e.get("stop_timestamp") or 0) + self.epg_shift
             except (TypeError, ValueError):
                 start = stop = 0
-            out.append({"title": _s(e.get("name")), "desc": _s(e.get("descr") or e.get("description")),
-                        "start": start, "stop": stop})
+            out.append({"title": _s(e.get("name")), "desc": _s(
+                e.get("descr") or e.get("description")), "start": start, "stop": stop})
             if len(out) >= limit:
                 break
         return out
@@ -474,7 +551,8 @@ class StalkerClient(object):
     def catchup_table(self, stream_id):
         return []
 
-    # create_link is a network request: callers resolve links in a thread (player, downloads)
+    # create_link is a network request: callers resolve links in a thread
+    # (player, downloads)
     remote_links = True
 
     def xmltv_url(self):
@@ -493,19 +571,35 @@ class StalkerClient(object):
 
     # ---------------------------------------------------------------
     def vod_info(self, vod_id):
-        js = self._call([("type", "vod"), ("action", "get_short_info"), ("vod_id", str(vod_id))],
-                        cache_secs=3600)
+        js = self._call([("type", "vod"), ("action", "get_short_info"),
+                        ("vod_id", str(vod_id))], cache_secs=3600)
         info = js if isinstance(js, dict) else {}
         info = info.get("info") if isinstance(info.get("info"), dict) else info
         return {
-            "tmdb": _s(info.get("tmdb_id")), "name": _s(info.get("name")),
-            "o_name": _s(info.get("o_name")), "plot": _s(info.get("description") or info.get("plot")),
-            "cast": _s(info.get("actors")), "director": _s(info.get("director")),
-            "genre": _s(info.get("genre") or info.get("genres_str")), "year": _s(info.get("year")),
-            "duration": _s(info.get("time") or info.get("duration")),
-            "rating": _s(info.get("rating_imdb") or info.get("rating")),
-            "poster": self._logo(info), "backdrop": u"",
-            "trailer": u"", "ext": "mp4",
+            "tmdb": _s(
+                info.get("tmdb_id")),
+            "name": _s(
+                info.get("name")),
+            "o_name": _s(
+                info.get("o_name")),
+            "plot": _s(
+                info.get("description") or info.get("plot")),
+            "cast": _s(
+                info.get("actors")),
+            "director": _s(
+                info.get("director")),
+            "genre": _s(
+                info.get("genre") or info.get("genres_str")),
+            "year": _s(
+                info.get("year")),
+            "duration": _s(
+                info.get("time") or info.get("duration")),
+            "rating": _s(
+                info.get("rating_imdb") or info.get("rating")),
+            "poster": self._logo(info),
+            "backdrop": u"",
+            "trailer": u"",
+            "ext": "mp4",
         }
 
     def series_info(self, series_id):
@@ -516,7 +610,10 @@ class StalkerClient(object):
                          ("movie_id", str(series_id)), ("category", "*"),
                          ("season_id", "0"), ("episode_id", "0"), ("sortby", "added")],
                         cache_secs=600)
-        data = js.get("data") if isinstance(js, dict) else (js if isinstance(js, list) else [])
+        data = js.get("data") if isinstance(
+            js, dict) else (
+            js if isinstance(
+                js, list) else [])
         _log("series_info id=%s rows=%d" % (series_id, len(data or [])))
 
         seasons = {}
@@ -528,13 +625,15 @@ class StalkerClient(object):
                 meta = it                                   # first row carries the series metadata
             cmd = _s(it.get("cmd"))
             sid = _s(it.get("id"))
-            snum = _int(sid.split(":")[-1]) if ":" in sid else _int(it.get("season_number"))
+            snum = _int(sid.split(
+                ":")[-1]) if ":" in sid else _int(it.get("season_number"))
             snum = snum or 1
             still = self._logo(it)
             dur = _s(it.get("time"))
             dur = u"" if dur.lower() in ("", "n/a") else dur
             eps = it.get("series")
-            episodes = [_int(x) for x in eps] if isinstance(eps, list) and eps else [_int(it.get("episode_num"))]
+            episodes = [_int(x) for x in eps] if isinstance(
+                eps, list) and eps else [_int(it.get("episode_num"))]
             for e in episodes:
                 seasons.setdefault(snum, []).append({
                     "kind": SERIES, "id": u"%s:e%d" % (sid, e), "season": snum, "episode": e,
@@ -550,11 +649,22 @@ class StalkerClient(object):
         rating = _s(meta.get("rating_imdb"))
         rating = u"" if rating.upper() in ("N/A", "") else rating
         return {
-            "tmdb": _s(meta.get("tmdb_id") or meta.get("tmdb")),
-            "name": _s(meta.get("name")), "plot": _s(meta.get("description")),
-            "cast": _s(meta.get("actors")), "director": _s(meta.get("director")),
-            "genre": _s(meta.get("genres_str") or meta.get("genre")),
-            "rating": rating, "year": year, "poster": self._logo(meta), "backdrop": u"",
+            "tmdb": _s(
+                meta.get("tmdb_id") or meta.get("tmdb")),
+            "name": _s(
+                meta.get("name")),
+            "plot": _s(
+                meta.get("description")),
+            "cast": _s(
+                meta.get("actors")),
+            "director": _s(
+                meta.get("director")),
+            "genre": _s(
+                meta.get("genres_str") or meta.get("genre")),
+            "rating": rating,
+            "year": year,
+            "poster": self._logo(meta),
+            "backdrop": u"",
             "seasons": seasons,
         }
 
@@ -595,7 +705,8 @@ class StalkerClient(object):
             if direct:
                 return direct
         type_ = "itv" if is_live else "vod"
-        # Series episode: the season shares one cmd; the episode is picked with series=<number>.
+        # Series episode: the season shares one cmd; the episode is picked with
+        # series=<number>.
         series = str(item.get("series") or item.get("episode") or "0")
         js = self._call([("type", type_), ("action", "create_link"), ("cmd", cmd),
                          ("series", series), ("forced_storage", "0"), ("disable_ad", "0"),
@@ -606,7 +717,8 @@ class StalkerClient(object):
         elif isinstance(js, list) and js:
             link = _s(js[0].get("cmd")) if isinstance(js[0], dict) else u""
         if link:
-            link = self._plain_url(link) or re.sub(r"%mac%", self.mac, link, flags=re.IGNORECASE)
+            link = self._plain_url(link) or re.sub(
+                r"%mac%", self.mac, link, flags=re.IGNORECASE)
         # Live that resolved to an empty stream: fall back to the raw cmd URL.
         if is_live and (not link or re.search(r"[?&]stream=(&|$)", link)):
             return self._plain_url(cmd) or link or u""
