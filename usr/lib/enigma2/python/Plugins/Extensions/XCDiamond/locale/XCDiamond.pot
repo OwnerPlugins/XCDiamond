@@ -322,9 +322,6 @@ msgstr ""
 msgid "Connections %s"
 msgstr ""
 
-msgid "Connections and bans"
-msgstr ""
-
 msgid "Continue watching"
 msgstr ""
 
@@ -571,10 +568,13 @@ msgstr ""
 msgid "Leave where it is (if you move it by hand)"
 msgstr ""
 
-msgid "Left: categories. Right: titles. Stopping half a second on a category opens it.\n\nOK: details (channels: play)   GREEN: play\nYELLOW: search in this category   TEXT: search everywhere\nBLUE: add to / remove from favorites\nMENU: choose which categories to show (tick them, with all / none), sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\nCH+ / CH-: page up / down\n7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n\n♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
+msgid "Left: categories. Right: titles. Stopping half a second on a category opens it.\n\nOK: details (channels: play)   GREEN: play\nYELLOW: search in this category   TEXT: search everywhere\nBLUE: add to / remove from favorites\nMENU: sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\nCH+ / CH-: page up / down\n7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n\n♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
 msgstr ""
 
 msgid "License server unreachable"
+msgstr ""
+
+msgid "Limits and bans"
 msgstr ""
 
 msgid "Lists: live, movies, series"
@@ -625,7 +625,7 @@ msgstr ""
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr ""
 
-msgid "Manage your accounts from a browser on the same network, without the remote.\n\nOpen Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n\nOn the phone: scan the QR with the camera.\nBy hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n\nFrom there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown.\n\nSettings > Web interface security chooses the code type: Simple is a short 6-digit code, easy to type by hand (the panel then shows the full address to type); Strong is a long token, safer but too long to type, so use the QR. The page also shows how many accounts there are and the state of each (from the last check on the Servers screen)."
+msgid "Manage your accounts from a browser on the same network, without the remote.\n\nOpen Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n\nOn the phone: scan the QR with the camera.\nBy hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n\nFrom there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown."
 msgstr ""
 
 msgid "Manually only (YELLOW)"
@@ -985,7 +985,7 @@ msgstr ""
 msgid "Servers"
 msgstr ""
 
-msgid "Servers block accounts that make too many requests or use more connections than allowed.\n\nXC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n\nSettings > Network speed sets the pause between requests: Safe is gentle (recommended), Fast and Turbo load the lists quicker but a strict server may answer “too many requests” more often.\n\nWith a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
+msgid "Servers block accounts that make too many requests or use more connections than allowed.\n\nXC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n\nWith a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
 msgstr ""
 
 msgid "Settings"

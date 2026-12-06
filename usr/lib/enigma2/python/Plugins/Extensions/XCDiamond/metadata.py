@@ -25,24 +25,19 @@ def movie_info(client, tm, item):
     except Exception as e:
         print("[XCDiamond] vod_info %s: %s" % (item.get("id"), e))
     xt.setdefault("icon", item.get("icon"))
-    tm_info = tmdb_lookup(tm, "movie", xt.get("name") or item["name"], xt.get(
-        "year") or item.get("year"), xt.get("tmdb") or item.get("tmdb"))
+    tm_info = tmdb_lookup(tm, "movie", xt.get("name") or item["name"],
+                          xt.get("year") or item.get("year"), xt.get("tmdb") or item.get("tmdb"))
     return xt, merge_info(xt, tm_info, item["name"])
 
 
 def series_info(tm, item, xt=None):
     """Runs in a thread. Merged info of a series; xt: server data when already known."""
     if xt is None:
-        xt = {
-            "name": item["name"],
-            "plot": item.get("plot"),
-            "genre": item.get("genre"),
-            "rating": item.get("rating"),
-            "year": item.get("year"),
-            "icon": item.get("icon")}
+        xt = {"name": item["name"], "plot": item.get("plot"), "genre": item.get("genre"),
+              "rating": item.get("rating"), "year": item.get("year"), "icon": item.get("icon")}
     xt.setdefault("icon", item.get("icon"))
-    tm_info = tmdb_lookup(tm, "tv", xt.get("name") or item["name"], xt.get(
-        "year") or item.get("year"), xt.get("tmdb") or item.get("tmdb"))
+    tm_info = tmdb_lookup(tm, "tv", xt.get("name") or item["name"],
+                          xt.get("year") or item.get("year"), xt.get("tmdb") or item.get("tmdb"))
     return merge_info(xt, tm_info, item["name"])
 
 
@@ -63,8 +58,7 @@ def merge_info(xtream, tm, fallback_name=""):
         "year": pick(tm.get("year"), xtream.get("year")),
         "runtime": pick(tm.get("runtime"), _minutes(xtream.get("duration"))),
         "genres": pick(tm.get("genres"), xtream.get("genre")),
-        # TMDB only (server ratings are unreliable)
-        "rating": tm.get("rating", ""),
+        "rating": tm.get("rating", ""),              # TMDB only (server ratings are unreliable)
         "votes": tm.get("votes", 0),
         "director": pick(tm.get("director"), xtream.get("director")),
         "cast": pick(tm.get("cast"), xtream.get("cast")),

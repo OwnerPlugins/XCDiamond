@@ -92,10 +92,7 @@ class DownloadManager(object):
     # ---------- list ----------
     def _load(self):
         data = load_json(self.list_file, [])
-        items = [
-            it for it in data if isinstance(
-                it, dict) and it.get("uid")] if isinstance(
-            data, list) else []
+        items = [it for it in data if isinstance(it, dict) and it.get("uid")] if isinstance(data, list) else []
         for it in items:                             # lists written by older versions
             it["file"] = self._clean_file(it.get("file") or u"video.mp4")
             if it.get("subfolder"):
@@ -169,13 +166,10 @@ class DownloadManager(object):
 
     def path(self, it):
         base = self.folder_getter()
-        folder = os.path.join(
-            base, safe_name(
-                it["subfolder"])) if it.get("subfolder") else base
+        folder = os.path.join(base, safe_name(it["subfolder"])) if it.get("subfolder") else base
         path = os.path.join(folder, self._clean_file(it["file"]))
         # never outside the download folder, whatever the list file says
-        if not os.path.abspath(path).startswith(
-                os.path.abspath(base).rstrip(os.sep) + os.sep):
+        if not os.path.abspath(path).startswith(os.path.abspath(base).rstrip(os.sep) + os.sep):
             raise IOError(_("invalid file name"))
         return path
 
@@ -311,8 +305,8 @@ class DownloadManager(object):
 def progress_text(it):
     mb = 1024 * 1024
     if it["size"]:
-        return u"%d%%  (%d / %d MB)" % (100 *
-                                        it["done"] // it["size"], it["done"] // mb, it["size"] // mb)
+        return u"%d%%  (%d / %d MB)" % (100 * \
+                        it["done"] // it["size"], it["done"] // mb, it["size"] // mb)
     if it["done"]:
         return u"%d MB" % (it["done"] // mb)
     return u""

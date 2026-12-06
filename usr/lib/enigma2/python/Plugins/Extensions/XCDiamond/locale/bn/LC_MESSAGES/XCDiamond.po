@@ -63,7 +63,7 @@ msgid "%d min left"
 msgstr "%d মিনিট বাকি"
 
 msgid "%d of %d shown"
-msgstr ""
+msgstr "%d এর মধ্যে %d দেখানো হয়েছে"
 
 msgid "%d results"
 msgstr "%d ফলাফল"
@@ -97,7 +97,7 @@ msgstr ""
 "সার্ভার মেনু থেকে অন্য সার্ভার নির্বাচন করুন।"
 
 msgid "%s: spaces and line breaks are not allowed"
-msgstr ""
+msgstr "%s: স্পেস এবং লাইন বিরতি অনুমোদিত নয়"
 
 msgid "(empty)"
 msgstr "(খালি)"
@@ -332,7 +332,7 @@ msgid "Cannot load the series: %s"
 msgstr "সিরিজ লোড করা যাবে না: %s"
 
 msgid "Cannot play: %s"
-msgstr ""
+msgstr "খেলা যাবে না: %s"
 
 msgid "Cannot read the MAC address"
 msgstr "MAC ঠিকানা পড়া যাবে না"
@@ -351,7 +351,7 @@ msgid "Catch-up"
 msgstr "কেচাপ"
 
 msgid "Catch-up and EPG now work on portals too"
-msgstr ""
+msgstr "ক্যাচ-আপ এবং ইপিজি এখন পোর্টালেও কাজ করে"
 
 msgid "Catchup"
 msgstr "কেচাপ"
@@ -406,7 +406,7 @@ msgid "Choose categories to show..."
 msgstr "বিভাগগুলি লোড হচ্ছে..."
 
 msgid "Choose which categories to show: select all / none, then save"
-msgstr ""
+msgstr "কোন বিভাগগুলি দেখাতে হবে তা চয়ন করুন: সমস্ত / কোনটি নির্বাচন করুন, তারপর সংরক্ষণ করুন৷"
 
 msgid "Completed"
 msgstr "সম্পন্ন"
@@ -428,9 +428,6 @@ msgstr "সংযোগ"
 
 msgid "Connections %s"
 msgstr "সংযোগ %s"
-
-msgid "Connections and bans"
-msgstr "সংযোগ এবং নিষেধাজ্ঞা"
 
 msgid "Continue watching"
 msgstr "দেখা চালিয়ে যান"
@@ -556,7 +553,7 @@ msgid "FROM YOUR PHONE OR COMPUTER"
 msgstr "আপনার ফোন বা কম্পিউটার থেকে"
 
 msgid "Fast"
-msgstr ""
+msgstr "দ্রুত"
 
 msgid "Favorite"
 msgstr "প্রিয়"
@@ -574,7 +571,7 @@ msgid "First enable parental control and choose a PIN in Settings."
 msgstr "প্রথমে অভিভাবকীয় নিয়ন্ত্রণ সক্ষম করুন এবং সেটিংসে একটি পিন চয়ন করুন৷"
 
 msgid "Fixes: posters, QR code and portal playback; debug off by default"
-msgstr ""
+msgstr "সংশোধন: পোস্টার, QR কোড এবং পোর্টাল প্লেব্যাক; ডিফল্টরূপে ডিবাগ বন্ধ"
 
 msgid "Folder of playlist.txt"
 msgstr "playlist.txt এর ফোল্ডার"
@@ -657,7 +654,7 @@ msgstr ""
 "চ্যানেল তালিকা থেকে: সংরক্ষণাগার সহ একটি চ্যানেলে মেনু।"
 
 msgid "How fast the lists are fetched. Safe keeps the servers happy; Fast and Turbo are quicker but a strict server may answer 'too many requests' and pause for a while."
-msgstr ""
+msgstr "কত দ্রুত তালিকা আনা হয়. নিরাপদ সার্ভার খুশি রাখে; দ্রুত এবং টার্বো দ্রুত কিন্তু একটি কঠোর সার্ভার 'অনেক অনুরোধের' উত্তর দিতে পারে এবং কিছুক্ষণের জন্য বিরতি দিতে পারে।"
 
 msgid "INFO: details   1/3: ±1 min   4/6: ±5 min   7/9: ±10 min   EXIT: exit"
 msgstr "তথ্য: বিশদ বিবরণ 1/3: ±1 মিনিট 4/6: ±5 মিনিট 7/9: ±10 মিনিট প্রস্থান: প্রস্থান করুন"
@@ -743,7 +740,7 @@ msgid ""
 "OK: details (channels: play)   GREEN: play\n"
 "YELLOW: search in this category   TEXT: search everywhere\n"
 "BLUE: add to / remove from favorites\n"
-"MENU: choose which categories to show (tick them, with all / none), sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\n"
+"MENU: sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\n"
 "CH+ / CH-: page up / down\n"
 "7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n"
 "\n"
@@ -762,6 +759,10 @@ msgstr ""
 
 msgid "License server unreachable"
 msgstr "লাইসেন্স সার্ভারে পৌঁছানো যাচ্ছে না"
+
+#, fuzzy
+msgid "Limits and bans"
+msgstr "সংযোগ এবং নিষেধাজ্ঞা"
 
 msgid "Lists: live, movies, series"
 msgstr "তালিকা: লাইভ, সিনেমা, সিরিজ"
@@ -813,7 +814,7 @@ msgid "MOVIES"
 msgstr "সিনেমা"
 
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
-msgstr ""
+msgstr "একই নেটওয়ার্কে একটি ফোন বা কম্পিউটার থেকে অ্যাকাউন্টগুলি পরিচালনা করুন (হোম > সার্ভারগুলি QR দেখায়)। আপনি এটি ব্যবহার না করলে এটি বন্ধ করুন।"
 
 #, fuzzy
 msgid ""
@@ -824,9 +825,7 @@ msgid ""
 "On the phone: scan the QR with the camera.\n"
 "By hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n"
 "\n"
-"From there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown.\n"
-"\n"
-"Settings > Web interface security chooses the code type: Simple is a short 6-digit code, easy to type by hand (the panel then shows the full address to type); Strong is a long token, safer but too long to type, so use the QR. The page also shows how many accounts there are and the state of each (from the last check on the Servers screen)."
+"From there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown."
 msgstr ""
 "রিমোট ছাড়া একই নেটওয়ার্কে একটি ব্রাউজার থেকে আপনার অ্যাকাউন্ট পরিচালনা করুন।\n"
 "\n"
@@ -869,13 +868,13 @@ msgid "Movies"
 msgstr "সিনেমা"
 
 msgid "Name: line breaks are not allowed"
-msgstr ""
+msgstr "নাম: লাইন বিরতি অনুমোদিত নয়"
 
 msgid "Network speed"
-msgstr ""
+msgstr "নেটওয়ার্ক গতি"
 
 msgid "Network speed option (safe / fast / turbo) to tune list loading"
-msgstr ""
+msgstr "তালিকা লোডিং টিউন করতে নেটওয়ার্ক গতি বিকল্প (নিরাপদ / দ্রুত / টার্বো)"
 
 msgid "New search..."
 msgstr "নতুন অনুসন্ধান..."
@@ -997,7 +996,7 @@ msgid "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a 
 msgstr "ঠিক আছে: পাঠ্য ক্ষেত্রের জন্য কীবোর্ড। বাম/ডান: মান পরিবর্তন করুন। নীল: %s থেকে একটি সার্ভার বেছে নিন"
 
 msgid "OK: tick / untick   YELLOW: all / none   GREEN: save   RED: cancel"
-msgstr ""
+msgstr "ঠিক আছে: টিক/আনটিক হলুদ: সব/কোনটি নয় সবুজ: লাল সংরক্ষণ করুন: বাতিল করুন"
 
 msgid "Off"
 msgstr "বন্ধ"
@@ -1102,7 +1101,7 @@ msgid "Recently added"
 msgstr "সম্প্রতি যোগ করা হয়েছে"
 
 msgid "Recover or cancel a box registration without the author"
-msgstr ""
+msgstr "লেখক ছাড়া একটি বক্স নিবন্ধন পুনরুদ্ধার বা বাতিল করুন"
 
 msgid "Recover this box"
 msgstr "এই বক্স পুনরুদ্ধার করুন"
@@ -1185,7 +1184,7 @@ msgid "Resume from %s?"
 msgstr "%s থেকে আবার শুরু করবেন?"
 
 msgid "Safe (recommended)"
-msgstr ""
+msgstr "নিরাপদ (প্রস্তাবিত)"
 
 msgid "Sat"
 msgstr "শনি"
@@ -1197,7 +1196,7 @@ msgid "Saving to: %s"
 msgstr "এতে সংরক্ষণ করা হচ্ছে: %s"
 
 msgid "Scan the QR with your phone to open the page. The code is too long to type by hand; for a short 6-digit code, set the web interface security to Simple."
-msgstr ""
+msgstr "পৃষ্ঠাটি খুলতে আপনার ফোন দিয়ে QR স্ক্যান করুন। কোডটি হাতে টাইপ করার জন্য খুব দীর্ঘ; একটি সংক্ষিপ্ত 6-সংখ্যার কোডের জন্য, ওয়েব ইন্টারফেস নিরাপত্তা সহজে সেট করুন।"
 
 msgid "Schedule"
 msgstr "সময়সূচী"
@@ -1224,7 +1223,7 @@ msgid "Season %d"
 msgstr "সিজন %d"
 
 msgid "Security code too long to type."
-msgstr ""
+msgstr "নিরাপত্তা কোড টাইপ করার জন্য খুব দীর্ঘ."
 
 msgid "Series hidden inside movie lists are grouped by season"
 msgstr "মুভি তালিকার ভিতরে লুকানো সিরিজ ঋতু অনুসারে গোষ্ঠীবদ্ধ করা হয়"
@@ -1271,8 +1270,6 @@ msgid ""
 "\n"
 "XC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n"
 "\n"
-"Settings > Network speed sets the pause between requests: Safe is gentle (recommended), Fast and Turbo load the lists quicker but a strict server may answer “too many requests” more often.\n"
-"\n"
 "With a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
 msgstr ""
 "সার্ভারগুলি অ্যাকাউন্টগুলিকে ব্লক করে যা অনেক বেশি অনুরোধ করে বা অনুমতির চেয়ে বেশি সংযোগ ব্যবহার করে।\n"
@@ -1297,10 +1294,10 @@ msgid "Signal lost: reconnecting..."
 msgstr "সংকেত হারিয়েছে: পুনরায় সংযোগ করা হচ্ছে..."
 
 msgid "Simple (6-digit code)"
-msgstr ""
+msgstr "সহজ (6-সংখ্যার কোড)"
 
 msgid "Simple = a short 6-digit code, easy to type in the browser (fine on your home network). Strong = a long token, harder to type but safer. Changing this makes a new code/QR."
-msgstr ""
+msgstr "সহজ = একটি ছোট 6-সংখ্যার কোড, ব্রাউজারে টাইপ করা সহজ (আপনার হোম নেটওয়ার্কে ভাল)। শক্তিশালী = একটি দীর্ঘ টোকেন, টাইপ করা কঠিন কিন্তু নিরাপদ। এটি পরিবর্তন করলে একটি নতুন কোড/কিউআর তৈরি হয়।"
 
 msgid "Sort by"
 msgstr "অনুসারে সাজান"
@@ -1312,7 +1309,7 @@ msgid "Specials"
 msgstr "বিশেষ"
 
 msgid "Stalker / MAG portal support: live, movies and series"
-msgstr ""
+msgstr "স্টকার / এমএজি পোর্টাল সমর্থন: লাইভ, সিনেমা এবং সিরিজ"
 
 msgid "Starts %s"
 msgstr "%s শুরু হয়"
@@ -1333,7 +1330,7 @@ msgid "Stopped at %d min"
 msgstr "%d মিনিটে থামে"
 
 msgid "Strong (long token)"
-msgstr ""
+msgstr "শক্তিশালী (দীর্ঘ টোকেন)"
 
 msgid "Sun"
 msgstr "সূর্য"
@@ -1384,7 +1381,7 @@ msgid "The key built into XC Diamond is already set. You can replace it with you
 msgstr "XC ডায়মন্ডে নির্মিত কীটি ইতিমধ্যেই সেট করা আছে৷ আপনি themoviedb.org থেকে এটিকে আপনার নিজস্ব ফ্রি কী দিয়ে প্রতিস্থাপন করতে পারেন, অথবা এটি খালি করে /etc/enigma2/xc/tmdb.txt-এ লিখতে পারেন"
 
 msgid "The licence check failed: %s"
-msgstr ""
+msgstr "লাইসেন্স চেক ব্যর্থ হয়েছে: %s"
 
 msgid ""
 "The license server cannot be reached.\n"
@@ -1410,13 +1407,13 @@ msgid "The portal refused the handshake (check URL and MAC)"
 msgstr "পোর্টাল হ্যান্ডশেক প্রত্যাখ্যান করেছে (URL এবং MAC চেক করুন)"
 
 msgid "The portal refused the session (check URL and MAC)"
-msgstr ""
+msgstr "পোর্টাল সেশন প্রত্যাখ্যান করেছে (URL এবং MAC চেক করুন)"
 
 msgid "The server asked to slow down: try again in %d seconds."
 msgstr "সার্ভার ধীরগতির করতে বলেছে: %d সেকেন্ডের মধ্যে আবার চেষ্টা করুন৷"
 
 msgid "The server gave no address for this channel."
-msgstr ""
+msgstr "সার্ভার এই চ্যানেলের জন্য কোনো ঠিকানা দেয়নি৷"
 
 msgid "The server has no archive for this channel."
 msgstr "এই চ্যানেলের জন্য সার্ভারের কোনো সংরক্ষণাগার নেই৷"
@@ -1474,7 +1471,7 @@ msgid ""
 "GREEN: send the registration\n"
 "\n"
 "* = optional. The password is not sent in clear: only its fingerprint (SHA-256)."
-msgstr ""
+msgstr "XC ডায়মন্ড ব্যবহার করার জন্য এই বাক্সটি অবশ্যই একবার নিবন্ধিত হতে হবে।\n\nউপরে/নিচে: একটি ক্ষেত্র বেছে নিন ঠিক আছে: এটি লিখুন\nসবুজ: নিবন্ধন পাঠান\n\n* = ঐচ্ছিক। পাসওয়ার্ডটি পরিষ্কারভাবে পাঠানো হয়নি: শুধুমাত্র এটির আঙ্গুলের ছাপ (SHA-256)।"
 
 msgid "Today"
 msgstr "আজ"
@@ -1512,7 +1509,7 @@ msgid "Tue"
 msgstr "মঙ্গল"
 
 msgid "Turbo (risk of ban)"
-msgstr ""
+msgstr "টার্বো (নিষেধাজ্ঞার ঝুঁকি)"
 
 #, fuzzy
 msgid "Type the full address above in the browser, or scan the QR, to add, edit or activate accounts."
@@ -1591,7 +1588,7 @@ msgid "Web interface (phone/PC)"
 msgstr "ওয়েব ইন্টারফেস (ফোন/পিসি)"
 
 msgid "Web interface for the accounts (port 8765)"
-msgstr ""
+msgstr "অ্যাকাউন্টের জন্য ওয়েব ইন্টারফেস (পোর্ট 8765)"
 
 msgid "Web interface not available."
 msgstr "ওয়েব ইন্টারফেস উপলব্ধ নেই."
@@ -1601,10 +1598,10 @@ msgid "Web interface security"
 msgstr "ওয়েব ইন্টারফেস (ফোন/পিসি)"
 
 msgid "Web interface switched off (Settings)."
-msgstr ""
+msgstr "ওয়েব ইন্টারফেস বন্ধ (সেটিংস)।"
 
 msgid "Web interface: server count and status, plus a security choice (6-digit code or long token)"
-msgstr ""
+msgstr "ওয়েব ইন্টারফেস: সার্ভার গণনা এবং স্থিতি, প্লাস একটি নিরাপত্তা পছন্দ (6-সংখ্যার কোড বা দীর্ঘ টোকেন)"
 
 msgid "Wed"
 msgstr "বুধ"
@@ -1669,7 +1666,7 @@ msgid "active"
 msgstr "সক্রিয়"
 
 msgid "all %d shown"
-msgstr ""
+msgstr "সব %d দেখানো হয়েছে"
 
 msgid "built-in key"
 msgstr "অন্তর্নির্মিত কী"
@@ -1705,7 +1702,7 @@ msgid "in use"
 msgstr "ব্যবহারে"
 
 msgid "invalid file name"
-msgstr ""
+msgstr "অবৈধ ফাইলের নাম"
 
 msgid "invalid package address"
 msgstr "অবৈধ প্যাকেজ ঠিকানা"
@@ -1744,19 +1741,19 @@ msgid "sha256 check failed: damaged or different package"
 msgstr "sha256 চেক ব্যর্থ হয়েছে: ক্ষতিগ্রস্ত বা ভিন্ন প্যাকেজ"
 
 msgid "the GitHub certificate cannot be checked on this receiver (install the package ca-certificates): %s"
-msgstr ""
+msgstr "গিটহাব সার্টিফিকেট এই রিসিভারে চেক করা যাবে না (প্যাকেজ ca-সার্টিফিকেট ইনস্টল করুন): %s"
 
 msgid "the package contains a misplaced file: %s"
 msgstr "প্যাকেজটিতে একটি ভুল ফাইল রয়েছে: %s"
 
 msgid "the server gave no address for this video"
-msgstr ""
+msgstr "সার্ভার এই ভিডিওর জন্য কোন ঠিকানা দেয়নি"
 
 msgid "the server has no full guide (using the per-channel one)"
 msgstr "সার্ভারের কোন পূর্ণ নির্দেশিকা নেই (প্রতি-চ্যানেল এক ব্যবহার করে)"
 
 msgid "the update is not signed by the developer: not installed"
-msgstr ""
+msgstr "আপডেটটি বিকাশকারী দ্বারা স্বাক্ষরিত নয়: ইনস্টল করা হয়নি"
 
 msgid "today %s"
 msgstr "আজ %s"

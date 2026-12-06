@@ -20,12 +20,7 @@ _SQRT_M1 = pow(2, (_P - 1) // 4, _P)
 
 
 def _from_le(data):
-    return int(
-        binascii.hexlify(
-            bytearray(
-                reversed(
-                    bytearray(data)))),
-        16) if data else 0
+    return int(binascii.hexlify(bytearray(reversed(bytearray(data)))), 16) if data else 0
 
 
 def _to_le(n, length):
@@ -53,8 +48,7 @@ def _mul(s, P):
 
 
 def _equal(P, Q):
-    return (P[0] * Q[2] - Q[0] * P[2]) % _P == 0 and (P[1]
-                                                      * Q[2] - Q[1] * P[2]) % _P == 0
+    return (P[0] * Q[2] - Q[0] * P[2]) % _P == 0 and (P[1] * Q[2] - Q[1] * P[2]) % _P == 0
 
 
 def _recover_x(y, sign):

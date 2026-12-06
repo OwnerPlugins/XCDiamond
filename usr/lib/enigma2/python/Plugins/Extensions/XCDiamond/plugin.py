@@ -18,8 +18,7 @@ def _license_required():
     try:
         from .license_settings import SERVER_URL, DEMO
     except ImportError:
-        # same as license_box: no settings file = DEMO screen
-        return True
+        return True                          # same as license_box: no settings file = DEMO screen
     return bool(DEMO) or (SERVER_URL or "").startswith("https://")
 
 
@@ -32,16 +31,12 @@ def main(session, **kwargs):
     if _license_required():
         try:
             from . import license_box
-            license_box.request_license(
-                session, on_success=lambda: _open_home(session))
+            license_box.request_license(session, on_success=lambda: _open_home(session))
         except Exception as e:
-            # an error in the licence check must not open the plugin (fail
-            # closed)
+            # an error in the licence check must not open the plugin (fail closed)
             print("[XCDiamond] license: %s" % e)
             from Screens.MessageBox import MessageBox
-            session.open(
-                MessageBox, _("The licence check failed: %s") %
-                e, MessageBox.TYPE_ERROR)
+            session.open(MessageBox, _("The licence check failed: %s") % e, MessageBox.TYPE_ERROR)
         return
     _open_home(session)
 
@@ -56,8 +51,7 @@ def sessionstart(reason, session=None, **kwargs):
             print("[XCDiamond] font: %s" % e)
         try:
             from .net import run_async, prune_cache
-            # /tmp is RAM: trim posters and TMDB answers
-            run_async(prune_cache)
+            run_async(prune_cache)           # /tmp is RAM: trim posters and TMDB answers
         except Exception as e:
             print("[XCDiamond] cache: %s" % e)
         try:
@@ -75,8 +69,7 @@ def sessionstart(reason, session=None, **kwargs):
             print("[XCDiamond] update check: %s" % e)
         try:
             from . import webif
-            # web interface to manage accounts (port 8765), if enabled
-            webif.start()
+            webif.start()                    # web interface to manage accounts (port 8765), if enabled
         except Exception as e:
             print("[XCDiamond] webif: %s" % e)
 

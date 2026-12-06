@@ -22,9 +22,6 @@ msgstr "(één subboeket per categorie)"
 msgid "(set the TMDB key)"
 msgstr "(stel de TMDB-sleutel in)"
 
-msgid "/etc/enigma2/xc/\n  playlist.txt  servers (and the other .txt of the folder)\n  tmdb.txt  your TMDB key (optional)\n  favorites.json  resume.json  downloads.json\n  searches.json  protected.json  server_cache.json\n  webif.token  web interface code\n\n/etc/epgimport/xcd_*.xml  EPGImporter guide (one per account)\n/etc/enigma2/userbouquet.xcd_*.tv  bouquets (one per account)\n/media/hdd/movie  downloads (can be changed)"
-msgstr "/etc/enigma2/xc/\n playlist.txt-servers (en de andere .txt van de map)\n tmdb.txt uw TMDB-sleutel (optioneel)\n favorieten.json CV.json downloads.json\n zoekopdrachten.json protected.json server_cache.json\n webif.token webinterface code\n\n/etc/epgimport/xcd_*.xml EPGImporter-gids (één per account)\n/etc/enigma2/userbouquet.xcd_*.tv boeketten (één per account)\n/media/hdd/filmdownloads (kan worden gewijzigd)"
-
 msgid "u201cXC Diamondu201d and start the import."
 msgstr "u201cXC Diamondu201d en start het importeren."
 
@@ -88,9 +85,6 @@ msgstr "%s: spaties en regeleinden zijn niet toegestaan"
 msgid "%s\n\n%s\n\nChoose another server from the Servers menu."
 msgstr "%s\n\n%s\n\nKies een andere server in het menu Servers."
 
-msgid "1. Add your server: Home > Servers > MENU > Add a server, or write it in the file /etc/enigma2/xc/playlist.txt (one per line).\n\nAccepted lines:\n  http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n  http://server.com:8080 USER PASS\n  Name | http://server.com:8080 USER PASS\n\nStalker / MAG portal (URL + MAC address):\n  http://portal.com:8080 00:1A:79:AA:BB:CC\n  Name | http://portal.com/c/ 00:1A:79:AA:BB:CC\nA line whose “user” is a MAC is read as a portal (see “Stalker / MAG portals”).\n\nThe other .txt files of the folder are read too, e.g. xclink.txt of the old XC. The folder can be changed in Settings.\n\n2. In Servers choose the server with OK.\n\n3. Movie and series details come from TMDB: a key is already included. You can use your own free key in Settings or in /etc/enigma2/xc/tmdb.txt."
-msgstr "1. Voeg uw server toe: Home > Servers > MENU > Voeg een server toe, of schrijf deze in het bestand /etc/enigma2/xc/playlist.txt (één per regel).\n\nGeaccepteerde regels:\n http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n http://server.com:8080 USER PASS\n Naam | http://server.com:8080 USER PASS\n\nStalker / MAG portal (URL + MAC-adres):\n http://portal.com:8080 00:1A:79:AA:BB:CC\n Naam | http://portal.com/c/ 00:1A:79:AA:BB:CC\nEen regel waarvan de “user” een MAC is, wordt gelezen als een portal (zie “Stalker / MAG portals”).\n0\n1De andere .txt-bestanden van de map worden ook gelezen, b.v. xclink.txt van de oude XC. De map kan worden gewijzigd in Instellingen.\n2\n32. Kies in Servers de server met OK.\n4\n53. Film- en seriedetails komen uit TMDB: een sleutel is al inbegrepen. U kunt uw eigen gratis sleutel gebruiken in Instellingen of in /etc/enigma2/xc/tmdb.txt."
-
 msgid "Access denied"
 msgstr "Toegang geweigerd"
 
@@ -132,9 +126,6 @@ msgstr "Alles / geen"
 
 msgid "all %d shown"
 msgstr "alle %d getoond"
-
-msgid "All the servers of the playlist folder, checked in the background: Active, Banned, Disabled, Expired, Wrong credentials, Unreachable.\n\nOK/GREEN: use this server   YELLOW: check all again   BLUE: reload the files\nMENU: add, edit, rename, remove a server, playlist folder.\n\nOn the right: address, code and QR to manage the accounts from a phone or computer (see “Web interface”).\n\nLines of xclink.txt (old XC) stay in the XC format, so XC can still read them."
-msgstr "Alle servers van de afspeellijstmap, gecontroleerd op de achtergrond: Actief, Verbannen, Uitgeschakeld, Verlopen, Verkeerde inloggegevens, Onbereikbaar.\n\nOK/GROEN: gebruik deze server GEEL: controleer alles opnieuw BLAUW: laad de bestanden opnieuw.\nMENU: een server toevoegen, bewerken, hernoemen, verwijderen, een server, afspeellijstmap.\n\nAan de rechterkant: adres, code en QR om de accounts vanaf een telefoon of computer te beheren (zie “Web interface”).\n\nRegels van xclink.txt (oude XC) blijven in het XC-formaat, zodat XC ze nog steeds kan lezen."
 
 msgid "Already in the downloads:\n%s"
 msgstr "Al in de downloads:\n%s"
@@ -207,9 +198,6 @@ msgstr "Boeket: updatetijd"
 
 msgid "Bouquets"
 msgstr "Boeketten"
-
-msgid "Bouquets and EPG guide"
-msgstr "Boeketten en EPG-gids"
 
 msgid "Box authorization"
 msgstr "Vakautorisatie"
@@ -318,9 +306,6 @@ msgstr "Verbindingen"
 
 msgid "Connections %s"
 msgstr "Verbindingen %s"
-
-msgid "Connections and bans"
-msgstr "Verbindingen en verboden"
 
 msgid "Continue watching"
 msgstr "Blijf kijken"
@@ -475,9 +460,6 @@ msgstr "Favorieten"
 msgid "Favorites in the bouquet: %s"
 msgstr "Favorieten in het boeket: %s"
 
-msgid "Files"
-msgstr "Bestanden"
-
 msgid "First enable parental control and choose a PIN in Settings."
 msgstr "Schakel eerst ouderlijk toezicht in en kies een pincode in Instellingen."
 
@@ -496,12 +478,6 @@ msgstr "Formaat:"
 msgid "FROM YOUR PHONE OR COMPUTER"
 msgstr "VANAF UW TELEFOON OF COMPUTER"
 
-msgid "Getting started"
-msgstr "Aan de slag"
-
-msgid "GREEN or OK: play   YELLOW: favorite   BLUE: trailer (needs yt-dlp)\nMENU: add the movie, the episode or the whole season to the downloads\n\nSeries: Left/Right switches between seasons and episodes. ▶ 12 min on an episode = you stopped there."
-msgstr "GROEN of OK: speel GEEL: favoriet BLAUW: trailer (yt-dlp nodig)\nMENU: voeg de film, de aflevering of het hele seizoen toe aan de downloads\n\nSeries: Links/Rechts schakelt tussen seizoenen en afleveringen. ▶ 12 minuten per aflevering = je bent daar gestopt."
-
 msgid "GREEN: create/update the XC Diamond bouquet"
 msgstr "GROEN: maak/update het XC Diamond-boeket"
 
@@ -517,23 +493,11 @@ msgstr "Gids: schakel in EPGImporter de bron in"
 msgid "Help"
 msgstr "Hulp"
 
-msgid "Home"
-msgstr "Thuis"
-
-msgid "Home > Bouquets: OK ticks the categories, GREEN creates the bouquet of the active account (named after it, one sub-bouquet per category) in the TV list. BLUE removes it. Each account keeps its own bouquet, so several servers do not overwrite each other.\n\nMENU: position in the TV list (top, bottom, leave where it is) and automatic update (every day at a time or every few hours).\n\nGuide: in EPGImporter enable the source “XC Diamond” and start the import."
-msgstr "Home > Boeketten: OK vinkt de categorieën aan, GROEN maakt het boeket van het actieve account (hierna genoemd, één subboeket per categorie) aan in de tv-lijst. BLAUW verwijdert het. Elk account behoudt zijn eigen boeket, zodat verschillende servers elkaar niet overschrijven.\n\nMENU: positie in de tv-lijst (boven, onder, laten staan ​​waar deze is) en automatische update (elke dag op een tijdstip of om de paar uur).\n\nHandleiding: schakel in EPGImporter de bron “XC Diamond” in en start de import."
-
-msgid "Home > Catchup shows only the categories and channels the server keeps in the archive (the number of days is on the right).\n\nOK on a channel: days and programmes. Bright programmes are in the archive and play with OK; dim ones are not recorded.\n\nFrom the channel list: MENU on a channel with archive."
-msgstr "Home > Catchup toont alleen de categorieën en kanalen die de server in het archief bewaart (het aantal dagen staat rechts).\n\nOK op een kanaal: dagen en programma's. Heldere programma's staan ​​in het archief en spelen met OK; zwakke worden niet opgenomen.\n\nUit de zenderlijst: MENU op een zender met archief."
-
 msgid "How fast the lists are fetched. Safe keeps the servers happy; Fast and Turbo are quicker but a strict server may answer 'too many requests' and pause for a while."
 msgstr "Hoe snel de lijsten worden opgehaald. Veilig houdt de servers tevreden; Snel en Turbo zijn sneller, maar een strikte server kan 'te veel verzoeken' beantwoorden en een tijdje pauzeren."
 
 msgid "In %d hours"
 msgstr "Over %d uur"
-
-msgid "In a movie or series page press MENU > Add to downloads: the title goes into the panel (Home > Downloads) and you decide there.\n\nGREEN: download now / stop / play when completed\nYELLOW: schedule (at night or in a few hours)\nBLUE: remove from the list (also the file, if you want)\nMENU: download all, stop all, clear completed, folder\n\nOne download at a time, also with the plugin closed. A stopped download restarts where it stopped."
-msgstr "Druk op een film- of seriepagina op MENU > Toevoegen aan downloads: de titel komt in het paneel (Home > Downloads) en jij beslist daar.\n\nGREEN: nu downloaden / stoppen / afspelen wanneer voltooid\nGEEL: schema ('s nachts of over een paar uur)\nBLAUW: verwijderen uit de lijst (ook het bestand, als je wilt)\nMENU: alles downloaden, alles stoppen, wissen voltooid, map\n\nEén download per keer tijd, ook met de plug-in gesloten. Een gestopte download wordt opnieuw gestart waar deze is gestopt."
 
 msgid "In the list"
 msgstr "In de lijst"
@@ -546,9 +510,6 @@ msgstr "Info"
 
 msgid "INFO: details   1/3: u00b11 min   4/6: u00b15 min   7/9: u00b110 min   EXIT: exit"
 msgstr "INFO: details 1/3: u00b11 min 4/6: u00b15 min 7/9: u00b110 min EXIT: uitgang"
-
-msgid "INFO: details panel (channels: guide)   EXIT: close\nChannels: CH+/CH- or Up/Down change channel. If the stream stops, the player reconnects by itself.\nMovies and episodes: 1/3 = 1 minute back/forward, 4/6 = 5 minutes, 7/9 = 10 minutes. When you close, the position is saved: next time you can resume from there."
-msgstr "INFO: detailpaneel (kanalen: gids) EXIT: close\nKanalen: CH+/CH- of omhoog/omlaag kanaal wijzigen. Als de stream stopt, maakt de speler vanzelf opnieuw verbinding.\nFilms en afleveringen: 1/3 = 1 minuut terug/vooruit, 4/6 = 5 minuten, 7/9 = 10 minuten. Wanneer u sluit, wordt de positie opgeslagen: de volgende keer kunt u vanaf daar verdergaan."
 
 msgid "INFO: guide   CH+/CH- or u25b2u25bc: channel   EXIT: exit"
 msgstr "INFO: gids CH+/CH- of u25b2u25bc: kanaal EXIT: verlaten"
@@ -592,14 +553,8 @@ msgstr "Laat waar het is"
 msgid "Leave where it is (if you move it by hand)"
 msgstr "Laat het staan ​​waar het is (als u het met de hand verplaatst)"
 
-msgid "Left: categories. Right: titles. Stopping half a second on a category opens it.\n\nOK: details (channels: play)   GREEN: play\nYELLOW: search in this category   TEXT: search everywhere\nBLUE: add to / remove from favorites\nMENU: choose which categories to show (tick them, with all / none), sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\nCH+ / CH-: page up / down\n7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n\n♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
-msgstr "Links: categorieën. Rechts: titels. Als u een halve seconde stopt bij een categorie, wordt deze geopend.\n\nOK: details (kanalen: afspelen) GROEN: afspelen\nYELLOW: zoeken in deze categorie TEXT: overal zoeken\nBLUE: toevoegen aan/verwijderen uit favorieten\nMENU: kiezen welke categorieën u wilt weergeven (vink ze aan, met alles/geen), sorteer de lijst, bescherm een categorie met de pincode, bekijk een kanaal, voeg een film toe aan de downloads, verwijder uit Doorgaan kijken\nCH+ / CH-: pagina omhoog / omlaag\n7 / 8 / 9: EPG-tijd een uur terug / automatisch / een uur vooruit (kanalen)\n\n♥ Favorieten en ▶ Doorgaan met kijken staan bovenaan de categorieën. ▶ 43% op een titel betekent dat je daar bent gestopt."
-
 msgid "License server unreachable"
 msgstr "Licentieserver onbereikbaar"
-
-msgid "Lists: live, movies, series"
-msgstr "Lijsten: live, films, series"
 
 msgid "Live  u2022  Movies  u2022  TV series\nTMDB details  u2022  v%s"
 msgstr "Live u2022 films u2022 tv-serie\nTMDB details u2022 v%s"
@@ -640,9 +595,6 @@ msgstr "De details opzoeken..."
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr "Beheer de accounts vanaf een telefoon of computer op hetzelfde netwerk (Thuis > Servers toont de QR). Schakel hem uit als u hem niet gebruikt."
 
-msgid "Manage your accounts from a browser on the same network, without the remote.\n\nOpen Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n\nOn the phone: scan the QR with the camera.\nBy hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n\nFrom there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown.\n\nSettings > Web interface security chooses the code type: Simple is a short 6-digit code, easy to type by hand (the panel then shows the full address to type); Strong is a long token, safer but too long to type, so use the QR. The page also shows how many accounts there are and the state of each (from the last check on the Servers screen)."
-msgstr "Beheer uw accounts vanuit een browser op hetzelfde netwerk, zonder de afstandsbediening.\n\nOpen Home > Servers: het paneel aan de rechterkant toont het adres en een code van 8 tekens, met een QR.\n\nOp de telefoon: scan de QR met de camera.\nMet de hand: typ in de browser IP:8765/?t=CODE (bijvoorbeeld 192.168.1.50:8765/?t=a1b2c3d4).\n\n Van daaruit kunt u accounts toevoegen, bewerken, verwijderen en activeren. De code is vereist: zonder deze code kan niemand op het netwerk iets lezen of wijzigen, en wachtwoorden worden nooit getoond. \n\nInstellingen > Webinterfacebeveiliging kiest het codetype: Eenvoudig is een korte code van 6 cijfers, gemakkelijk met de hand in te typen (het paneel toont dan het volledige adres dat moet worden getypt); Sterk is een lang token, veiliger maar te lang om te typen, dus gebruik de QR. De pagina laat ook zien hoeveel accounts er zijn en de status van elk (vanaf de laatste controle op het scherm Servers)."
-
 msgid "Manually only (YELLOW)"
 msgstr "Alleen handmatig (GEEL)"
 
@@ -654,9 +606,6 @@ msgstr "Bericht"
 
 msgid "Movie and series details: TMDB (themoviedb.org).\nThis product uses the TMDB API but is not\nendorsed or certified by TMDB.\nNo lists included: servers and accounts\nare entered by the user."
 msgstr "Film- en seriedetails: TMDB (themoviedb.org).\nDit product gebruikt de TMDB API maar is niet\ngoedgekeurd of gecertificeerd door TMDB.\nGeen lijsten opgenomen: servers en accounts\nworden ingevoerd door de gebruiker."
-
-msgid "Movie and series pages"
-msgstr "Film- en seriepagina's"
 
 msgid "Movie order"
 msgstr "Film bestellen"
@@ -825,9 +774,6 @@ msgstr "Toneelstuk"
 
 msgid "Play next episode automatically"
 msgstr "Speel de volgende aflevering automatisch af"
-
-msgid "Player"
-msgstr "Speler"
 
 msgid "Playlist folder"
 msgstr "Map met afspeellijsten"
@@ -1009,14 +955,8 @@ msgstr "Server onbereikbaar: %s"
 msgid "Servers"
 msgstr "Servers"
 
-msgid "Servers block accounts that make too many requests or use more connections than allowed.\n\nXC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n\nSettings > Network speed sets the pause between requests: Safe is gentle (recommended), Fast and Turbo load the lists quicker but a strict server may answer “too many requests” more often.\n\nWith a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
-msgstr "Servers blokkeren accounts die te veel verzoeken indienen of meer verbindingen gebruiken dan toegestaan.\n\nXC Diamond vraagt één ding tegelijk per server, bewaart de antwoorden een tijdje en stopt twee minuten wanneer de server “te veel verzoeken” zegt. \n\nInstellingen > Netwerksnelheid stelt de pauze tussen verzoeken in: Veilig is zacht (aanbevolen), Snel en Turbo laden de lijsten sneller, maar een strikte server kan “te veel verzoeken” beantwoorden meer vaak.\n\nMet een account met één verbinding: tijdens het kijken wordt de lopende download gepauzeerd (deze wordt opnieuw gestart wanneer u de speler sluit) en geplande downloads wachten terwijl de tv een kanaal van dezelfde server weergeeft."
-
 msgid "Settings"
 msgstr "Instellingen"
-
-msgid "Settings > Parental control and a 4-digit PIN.\n\nAdult categories are locked by themselves; others with MENU on the category. The PIN is asked once, until you close the plugin. With parental control on, the settings ask for the PIN too."
-msgstr "Instellingen > Ouderlijk toezicht en een pincode van vier cijfers.\n\n Categorieën voor volwassenen worden op zichzelf vergrendeld; anderen met MENU op de categorie. Er wordt één keer om de pincode gevraagd, totdat u de plug-in sluit. Als ouderlijk toezicht is ingeschakeld, vragen de instellingen ook om de pincode."
 
 msgid "sha256 check failed: damaged or different package"
 msgstr "sha256-controle mislukt: beschadigd of ander pakket"
@@ -1225,9 +1165,6 @@ msgstr "Onbereikbaar"
 msgid "unreadable package: %s"
 msgstr "onleesbaar pakket: %s"
 
-msgid "Up/Down: choose   OK or GREEN: open\nYELLOW: refresh account and EPG guide\nBLUE: settings   RED: exit\n\nOn the right: account state, expiry, connections in use, server time and EPG guide."
-msgstr "Omhoog/omlaag: kies OK of GROEN: open\nGEEL: account en EPG-gids vernieuwen\nBLAUW: instellingen ROOD: afsluiten\n\nAan de rechterkant: accountstatus, vervaldatum, gebruikte verbindingen, servertijd en EPG-gids."
-
 msgid "Update failed:\n%s\n\nThe installed plugin was not touched."
 msgstr "Update mislukt:\n%s\n\nDe geïnstalleerde plug-in is niet gewijzigd."
 
@@ -1269,9 +1206,6 @@ msgstr "Wachten op de huidige download"
 
 msgid "Waiting: the only connection of the account is in use (TV)"
 msgstr "Wachten: de enige verbinding van het account is in gebruik (TV)"
-
-msgid "Web interface (phone/PC)"
-msgstr "Webinterface (telefoon/pc)"
 
 msgid "Web interface for the accounts (port 8765)"
 msgstr "Webinterface voor de accounts (poort 8765)"

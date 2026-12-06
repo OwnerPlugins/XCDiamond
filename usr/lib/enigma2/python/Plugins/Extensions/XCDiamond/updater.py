@@ -41,12 +41,8 @@ TMP_FILE = "/tmp/xcdiamond_update.tar.gz"
 # last check (redone after a reboot)
 STATE_FILE = "/tmp/xcdiamond/update.json"
 MAX_SIZE = 20 * 1024 * 1024
-ALLOWED_HOSTS = (
-    "raw.githubusercontent.com",
-    "github.com",
-    "objects.githubusercontent.com",
-    "release-assets.githubusercontent.com",
-    "codeload.github.com")
+ALLOWED_HOSTS = ("raw.githubusercontent.com", "github.com", "objects.githubusercontent.com",
+                 "release-assets.githubusercontent.com", "codeload.github.com")
 # Ed25519 public key (64 hex characters) of the release signer. Empty = signature not required
 # (TLS + sha256 only). Make the key pair with tools/sign_release.py genkey.
 PUBLIC_KEY = ""
@@ -71,8 +67,7 @@ def is_newer(remote, local):
 
 
 def _host(url):
-    return (url.split("://", 1)[-1].split("/", 1)
-            [0].split("@")[-1].split(":")[0]).lower()
+    return (url.split("://", 1)[-1].split("/", 1)[0].split("@")[-1].split(":")[0]).lower()
 
 
 def _secure_get(url, timeout, max_bytes=0):
@@ -92,9 +87,7 @@ def _secure_get(url, timeout, max_bytes=0):
 
 
 def signed_message(version, sha256):
-    return (
-        u"XCDiamond|%s|%s" %
-        (version, (sha256 or u"").lower())).encode("utf-8")
+    return (u"XCDiamond|%s|%s" % (version, (sha256 or u"").lower())).encode("utf-8")
 
 
 def signature_ok(info, public_key=None):
@@ -108,18 +101,12 @@ def signature_ok(info, public_key=None):
         pub = binascii.unhexlify(key)
     except (TypeError, ValueError, binascii.Error):
         return False
-    return verify(
-        pub,
-        signed_message(
-            info.get("version"),
-            info.get("sha256")),
-        sig)
+    return verify(pub, signed_message(info.get("version"), info.get("sha256")), sig)
 
 
 def check(local_version):
     """Read version.json from GitHub (in a thread). Returns the dictionary with "newer" True/False."""
-    raw = _secure_get(VERSION_URL + "?t=%d" %
-                      int(time.time() // 600), timeout=15, max_bytes=256 * 1024)
+    raw = _secure_get(VERSION_URL + "?t=%d" % int(time.time() // 600), timeout=15, max_bytes=256 * 1024)
     if not raw:
         raise UpdateError(_("empty reply from GitHub"))
     try:
@@ -201,8 +188,7 @@ def install(info, progress=None, root="/"):
     if not url.startswith(u"https://") or _host(url) not in ALLOWED_HOSTS:
         raise UpdateError(_("invalid package address"))
     if not signature_ok(info):
-        raise UpdateError(
-            _("the update is not signed by the developer: not installed"))
+        raise UpdateError(_("the update is not signed by the developer: not installed"))
     if not license_ok():
         raise UpdateError(_("updates are reserved for authorized boxes"))
     if progress:

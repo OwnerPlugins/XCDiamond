@@ -22,9 +22,6 @@ msgstr "(jedna dílčí kytice pro každou kategorii)"
 msgid "(set the TMDB key)"
 msgstr "(nastavte klíč TMDB)"
 
-msgid "/etc/enigma2/xc/\n  playlist.txt  servers (and the other .txt of the folder)\n  tmdb.txt  your TMDB key (optional)\n  favorites.json  resume.json  downloads.json\n  searches.json  protected.json  server_cache.json\n  webif.token  web interface code\n\n/etc/epgimport/xcd_*.xml  EPGImporter guide (one per account)\n/etc/enigma2/userbouquet.xcd_*.tv  bouquets (one per account)\n/media/hdd/movie  downloads (can be changed)"
-msgstr "/etc/enigma2/xc/\n playlist.txt servery (a další .txt složky)\n tmdb.txt váš klíč TMDB (volitelné)\n oblíbené.json restore.json downloads.json\n searches.json protected.json server_cache.json\n webif.token webové rozhraní code\n\n/etc/epgimport/xcd_*.xml Průvodce EPGImporter (jeden na účet)\n/etc/enigma2/userbouquet.xcd_*.tv kytice (jeden na účet)\n/media/hdd/stahování filmů (lze změnit)"
-
 msgid "u201cXC Diamondu201d and start the import."
 msgstr "u201cXC Diamondu201d a spusťte import."
 
@@ -88,9 +85,6 @@ msgstr "%s: mezery a zalomení řádků nejsou povoleny"
 msgid "%s\n\n%s\n\nChoose another server from the Servers menu."
 msgstr "%s\n\n%s\n\nVyberte jiný server z nabídky Servery."
 
-msgid "1. Add your server: Home > Servers > MENU > Add a server, or write it in the file /etc/enigma2/xc/playlist.txt (one per line).\n\nAccepted lines:\n  http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n  http://server.com:8080 USER PASS\n  Name | http://server.com:8080 USER PASS\n\nStalker / MAG portal (URL + MAC address):\n  http://portal.com:8080 00:1A:79:AA:BB:CC\n  Name | http://portal.com/c/ 00:1A:79:AA:BB:CC\nA line whose “user” is a MAC is read as a portal (see “Stalker / MAG portals”).\n\nThe other .txt files of the folder are read too, e.g. xclink.txt of the old XC. The folder can be changed in Settings.\n\n2. In Servers choose the server with OK.\n\n3. Movie and series details come from TMDB: a key is already included. You can use your own free key in Settings or in /etc/enigma2/xc/tmdb.txt."
-msgstr "1. Přidejte svůj server: Domů > Servery > MENU > Přidat server nebo jej zapište do souboru /etc/enigma2/xc/playlist.txt (jeden na řádek).\n\nPovolené řádky:\n http://server.com:8080/get.php?username=USER&password=PASS&type80server.com3u_USER PASS\n Název | http://server.com:8080 USER PASS\n\nStalker / MAG portál (URL + MAC adresa):\n http://portal.com:8080 00:1A:79:AA:BB:CC\n Název | http://portal.com/c/ 00:1A:79:AA:BB:CC\n Řádek, jehož „uživatel“ je MAC, je načten jako portál (viz „Portály Stalker / MAG“). \n0\n1Čtou se i ostatní soubory .txt složky, např. xclink.txt starého XC. Složku lze změnit v Nastavení.\n2\n32. V Servers vyberte server pomocí OK.\n4\n53. Podrobnosti o filmu a seriálu pocházejí z TMDB: klíč je již zahrnut. Můžete použít svůj vlastní bezplatný klíč v Nastavení nebo v /etc/enigma2/xc/tmdb.txt."
-
 msgid "Access denied"
 msgstr "Přístup odepřen"
 
@@ -132,9 +126,6 @@ msgstr "Všechny / žádné"
 
 msgid "all %d shown"
 msgstr "zobrazeno všech %d"
-
-msgid "All the servers of the playlist folder, checked in the background: Active, Banned, Disabled, Expired, Wrong credentials, Unreachable.\n\nOK/GREEN: use this server   YELLOW: check all again   BLUE: reload the files\nMENU: add, edit, rename, remove a server, playlist folder.\n\nOn the right: address, code and QR to manage the accounts from a phone or computer (see “Web interface”).\n\nLines of xclink.txt (old XC) stay in the XC format, so XC can still read them."
-msgstr "Všechny servery složky playlistu, kontrolované na pozadí: Aktivní, Zakázaný, Zakázán, Platnost vypršela, Nesprávná pověření, Nedosažitelný.\n\nOK/ZELENÁ: použít tento server ŽLUTÁ: zaškrtnout vše znovu MODRÁ: znovu načíst soubory\nMENU: přidat, upravit, přejmenovat, odebrat server a složku seznamu skladeb správně C4, Q_ESC: spravovat adresu C_3 a QESCRES. účty z telefonu nebo počítače (viz „Webové rozhraní“).\n\nŘádky souboru xclink.txt (staré XC) zůstávají ve formátu XC, takže je XC může stále číst."
 
 msgid "Already in the downloads:\n%s"
 msgstr "Již ve stahování: \n%s"
@@ -207,9 +198,6 @@ msgstr "Kytice: čas aktualizace"
 
 msgid "Bouquets"
 msgstr "Kytice"
-
-msgid "Bouquets and EPG guide"
-msgstr "Kytice a průvodce EPG"
 
 msgid "Box authorization"
 msgstr "Schválení schránky"
@@ -318,9 +306,6 @@ msgstr "Spojení"
 
 msgid "Connections %s"
 msgstr "Spojení %s"
-
-msgid "Connections and bans"
-msgstr "Spojení a zákazy"
 
 msgid "Continue watching"
 msgstr "Pokračujte ve sledování"
@@ -475,9 +460,6 @@ msgstr "Oblíbené"
 msgid "Favorites in the bouquet: %s"
 msgstr "Oblíbené v kytici: %s"
 
-msgid "Files"
-msgstr "Soubory"
-
 msgid "First enable parental control and choose a PIN in Settings."
 msgstr "Nejprve povolte rodičovskou kontrolu a v Nastavení vyberte PIN."
 
@@ -496,12 +478,6 @@ msgstr "Formát:"
 msgid "FROM YOUR PHONE OR COMPUTER"
 msgstr "Z VAŠEHO TELEFONU NEBO POČÍTAČE"
 
-msgid "Getting started"
-msgstr "Začínáme"
-
-msgid "GREEN or OK: play   YELLOW: favorite   BLUE: trailer (needs yt-dlp)\nMENU: add the movie, the episode or the whole season to the downloads\n\nSeries: Left/Right switches between seasons and episodes. ▶ 12 min on an episode = you stopped there."
-msgstr "ZELENÁ nebo OK: přehrát ŽLUTÁ: oblíbená MODRÁ: upoutávka (potřebuje yt-dlp)\nMENU: přidat film, epizodu nebo celou řadu ke stažení\n\nSeries: Přepíná mezi sezónami a epizodami. ▶ 12 minut na epizodu = zastavili jste se tam."
-
 msgid "GREEN: create/update the XC Diamond bouquet"
 msgstr "ZELENÁ: vytvořte/aktualizujte kytici XC Diamond"
 
@@ -517,23 +493,11 @@ msgstr "Průvodce: v EPGIimporteru povolte zdroj"
 msgid "Help"
 msgstr "Pomoc"
 
-msgid "Home"
-msgstr "Domov"
-
-msgid "Home > Bouquets: OK ticks the categories, GREEN creates the bouquet of the active account (named after it, one sub-bouquet per category) in the TV list. BLUE removes it. Each account keeps its own bouquet, so several servers do not overwrite each other.\n\nMENU: position in the TV list (top, bottom, leave where it is) and automatic update (every day at a time or every few hours).\n\nGuide: in EPGImporter enable the source “XC Diamond” and start the import."
-msgstr "Domů > Kytice: OK zaškrtne kategorie, ZELENÁ vytvoří kytici aktivního účtu (po něm pojmenovaná, jedna podskupina na kategorii) v TV seznamu. MODRÁ ho odstraní. Každý účet si uchovává vlastní buket, takže se několik serverů navzájem nepřepisuje.\n\nMENU: pozice v TV seznamu (nahoře, dole, nechte tam, kde je) a automatická aktualizace (každý den nebo každých několik hodin).\n\nPrůvodce: v EPGImporteru povolte zdroj „XC Diamond“ a spusťte import."
-
-msgid "Home > Catchup shows only the categories and channels the server keeps in the archive (the number of days is on the right).\n\nOK on a channel: days and programmes. Bright programmes are in the archive and play with OK; dim ones are not recorded.\n\nFrom the channel list: MENU on a channel with archive."
-msgstr "Home > Catchup zobrazuje pouze kategorie a kanály, které server uchovává v archivu (počet dní je vpravo).\n\nOK na kanálu: dny a programy. Jasné programy jsou v archivu a hrají s OK; tlumené se nenahrávají.\n\nZe seznamu kanálů: MENU na kanálu s archivem."
-
 msgid "How fast the lists are fetched. Safe keeps the servers happy; Fast and Turbo are quicker but a strict server may answer 'too many requests' and pause for a while."
 msgstr "Jak rychle se seznamy načítají. Safe udržuje servery spokojené; Fast a Turbo jsou rychlejší, ale přísný server může odpovědět na „příliš mnoho požadavků“ a na chvíli se pozastavit."
 
 msgid "In %d hours"
 msgstr "Za %d hodin"
-
-msgid "In a movie or series page press MENU > Add to downloads: the title goes into the panel (Home > Downloads) and you decide there.\n\nGREEN: download now / stop / play when completed\nYELLOW: schedule (at night or in a few hours)\nBLUE: remove from the list (also the file, if you want)\nMENU: download all, stop all, clear completed, folder\n\nOne download at a time, also with the plugin closed. A stopped download restarts where it stopped."
-msgstr "Na stránce filmu nebo seriálu stiskněte MENU > Přidat do stahovaných souborů: titul se přesune na panel (Domů > Stahování) a tam se rozhodnete.\n\nZELENÁ: stáhnout nyní / zastavit / přehrát po dokončení\nYELLOW: naplánovat (v noci nebo za několik hodin)\nBLUE: odebrat ze seznamu (také soubor, chcete-li, stáhnout vše, zastavit vše, zastavit vše, \n MEN folder\n\nStahování po jednom, také se zavřeným pluginem. Zastavené stahování se restartuje tam, kde bylo zastaveno."
 
 msgid "In the list"
 msgstr "V seznamu"
@@ -546,9 +510,6 @@ msgstr "Info"
 
 msgid "INFO: details   1/3: u00b11 min   4/6: u00b15 min   7/9: u00b110 min   EXIT: exit"
 msgstr "INFO: podrobnosti 1/3: u00b11 min 4/6: u00b15 min 7/9: u00b110 min EXIT: exit"
-
-msgid "INFO: details panel (channels: guide)   EXIT: close\nChannels: CH+/CH- or Up/Down change channel. If the stream stops, the player reconnects by itself.\nMovies and episodes: 1/3 = 1 minute back/forward, 4/6 = 5 minutes, 7/9 = 10 minutes. When you close, the position is saved: next time you can resume from there."
-msgstr "INFO: panel podrobností (kanály: průvodce) EXIT: zavřít\nKanály: CH+/CH- nebo nahoru/dolů změna kanálu. Pokud se stream zastaví, přehrávač se sám znovu připojí.\nFilmy a epizody: 1/3 = 1 minuta zpět/vpřed, 4/6 = 5 minut, 7/9 = 10 minut. Po zavření se pozice uloží: příště můžete pokračovat odtud."
 
 msgid "INFO: guide   CH+/CH- or u25b2u25bc: channel   EXIT: exit"
 msgstr "INFO: průvodce CH+/CH- nebo u25b2u25bc: kanál EXIT: ukončení"
@@ -592,14 +553,8 @@ msgstr "Nechte, kde to je"
 msgid "Leave where it is (if you move it by hand)"
 msgstr "Nechte tam, kde to je (pokud to přesunete ručně)"
 
-msgid "Left: categories. Right: titles. Stopping half a second on a category opens it.\n\nOK: details (channels: play)   GREEN: play\nYELLOW: search in this category   TEXT: search everywhere\nBLUE: add to / remove from favorites\nMENU: choose which categories to show (tick them, with all / none), sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\nCH+ / CH-: page up / down\n7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n\n♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
-msgstr "Vlevo: kategorie. Vpravo: tituly. Zastavením půl sekundy na kategorii se otevře.\n\nOK: podrobnosti (kanály: přehrát) ZELENÁ: přehrát\nŽLUTÁ: hledat v této kategorii TEXT: hledat všude\nBLUE: přidat do/odebrat z oblíbených\nMENU: vybrat, které kategorie se mají zobrazit (zaškrtnout je, se všemi/nepřidat), seřadit seznam, chránit film před kódem PIN sledování\nCH+ / CH-: stránka nahoru / dolů\n7 / 8 / 9: Čas EPG o hodinu zpět / automaticky / o hodinu vpřed (kanály)\n\n♥ Oblíbené a ▶ Pokračovat ve sledování jsou v horní části kategorií. ▶ 43 % u titulu znamená, že jste se tam zastavili."
-
 msgid "License server unreachable"
 msgstr "Licenční server je nedostupný"
-
-msgid "Lists: live, movies, series"
-msgstr "Seznamy: živě, filmy, seriály"
 
 msgid "Live  u2022  Movies  u2022  TV series\nTMDB details  u2022  v%s"
 msgstr "Živě u2022 Filmy u2022 TV seriál\nPodrobnosti TMDB u2022 v%s"
@@ -640,9 +595,6 @@ msgstr "Vyhledat podrobnosti..."
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr "Spravujte účty z telefonu nebo počítače ve stejné síti (Domů > Servery zobrazuje QR). Pokud jej nepoužíváte, vypněte jej."
 
-msgid "Manage your accounts from a browser on the same network, without the remote.\n\nOpen Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n\nOn the phone: scan the QR with the camera.\nBy hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n\nFrom there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown.\n\nSettings > Web interface security chooses the code type: Simple is a short 6-digit code, easy to type by hand (the panel then shows the full address to type); Strong is a long token, safer but too long to type, so use the QR. The page also shows how many accounts there are and the state of each (from the last check on the Servers screen)."
-msgstr "Spravujte své účty z prohlížeče ve stejné síti bez dálkového ovládání.\n\nOtevřít Domů > Servery: panel vpravo zobrazuje adresu a 8místný kód s QR.\n\nNa telefonu: naskenujte QR fotoaparátem.\nRučně: v prohlížeči zadejte IP:8765/?t=CO 192.168.1.50:8765/?t=a1b2c3d4).\n\nOdtud můžete přidávat, upravovat, mazat a aktivovat účty. Kód je vyžadován: bez něj nemůže nikdo v síti nic číst ani měnit a hesla se nikdy nezobrazují.\n\nNastavení > Zabezpečení webového rozhraní volí typ kódu: Jednoduchý je krátký 6místný kód, který se snadno zadává rukou (na panelu se pak zobrazí úplná adresa k zadání); Strong je dlouhý token, bezpečnější, ale příliš dlouhý na psaní, takže použijte QR. Stránka také zobrazuje počet účtů a stav každého z nich (od poslední kontroly na obrazovce Servery)."
-
 msgid "Manually only (YELLOW)"
 msgstr "Pouze ručně (ŽLUTÁ)"
 
@@ -654,9 +606,6 @@ msgstr "Zpráva"
 
 msgid "Movie and series details: TMDB (themoviedb.org).\nThis product uses the TMDB API but is not\nendorsed or certified by TMDB.\nNo lists included: servers and accounts\nare entered by the user."
 msgstr "Podrobnosti o filmu a seriálu: TMDB (themoviedb.org).\nTento produkt používá TMDB API, ale není \npodporován nebo certifikován TMDB.\nNeobsahuje žádné seznamy: servery a účty\nzadává uživatel."
-
-msgid "Movie and series pages"
-msgstr "Stránky filmů a seriálů"
 
 msgid "Movie order"
 msgstr "Objednávka filmu"
@@ -825,9 +774,6 @@ msgstr "Hrát"
 
 msgid "Play next episode automatically"
 msgstr "Přehrát další epizodu automaticky"
-
-msgid "Player"
-msgstr "Hráč"
 
 msgid "Playlist folder"
 msgstr "Složka seznamu skladeb"
@@ -1009,14 +955,8 @@ msgstr "Server nedostupný: %s"
 msgid "Servers"
 msgstr "Servery"
 
-msgid "Servers block accounts that make too many requests or use more connections than allowed.\n\nXC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n\nSettings > Network speed sets the pause between requests: Safe is gentle (recommended), Fast and Turbo load the lists quicker but a strict server may answer “too many requests” more often.\n\nWith a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
-msgstr "Servery blokují účty, které odesílají příliš mnoho požadavků nebo používají více připojení, než je povoleno. \n\nXC Diamond se na server ptá po jedné věci, odpovědi na chvíli uchovává a na dvě minuty se zastaví, když server řekne „příliš mnoho požadavků“. často.\n\nS účtem s jedním připojením: sledování pozastaví probíhající stahování (restartuje se, když zavřete přehrávač) a plánovaná stahování čekají, dokud televizor neukáže kanál stejného serveru."
-
 msgid "Settings"
 msgstr "Nastavení"
-
-msgid "Settings > Parental control and a 4-digit PIN.\n\nAdult categories are locked by themselves; others with MENU on the category. The PIN is asked once, until you close the plugin. With parental control on, the settings ask for the PIN too."
-msgstr "Nastavení > Rodičovská kontrola a 4místný PIN.\n\nKategorie dospělých se samy uzamknou; ostatní s MENU v kategorii. PIN je dotázán jednou, dokud plugin nezavřete. Když je rodičovská kontrola zapnutá, nastavení také vyžaduje PIN."
 
 msgid "sha256 check failed: damaged or different package"
 msgstr "Kontrola sha256 se nezdařila: poškozený nebo jiný balíček"
@@ -1225,9 +1165,6 @@ msgstr "Nedosažitelný"
 msgid "unreadable package: %s"
 msgstr "nečitelný balíček: %s"
 
-msgid "Up/Down: choose   OK or GREEN: open\nYELLOW: refresh account and EPG guide\nBLUE: settings   RED: exit\n\nOn the right: account state, expiry, connections in use, server time and EPG guide."
-msgstr "Nahoru/dolů: zvolte OK nebo ZELENÁ: otevřít\nŽLUTÁ: obnovit účet a průvodce EPG\nMODRÁ: nastavení ČERVENÁ: exit\n\nVpravo: stav účtu, vypršení platnosti, používaná připojení, čas serveru a průvodce EPG."
-
 msgid "Update failed:\n%s\n\nThe installed plugin was not touched."
 msgstr "Aktualizace se nezdařila: \n%s\n\nNainstalovaný plugin se nedotkl."
 
@@ -1269,9 +1206,6 @@ msgstr "Čekání na aktuální stahování"
 
 msgid "Waiting: the only connection of the account is in use (TV)"
 msgstr "Čekání: používá se jediné připojení účtu (TV)"
-
-msgid "Web interface (phone/PC)"
-msgstr "webové rozhraní (telefon/PC)"
 
 msgid "Web interface for the accounts (port 8765)"
 msgstr "Webové rozhraní pro účty (port 8765)"

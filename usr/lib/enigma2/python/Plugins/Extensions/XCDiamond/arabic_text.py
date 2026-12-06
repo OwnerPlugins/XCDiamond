@@ -16,7 +16,7 @@ at near-zero cost, because shape() returns immediately when no Arabic is present
 import re
 import sys
 
-PY3 = sys.version_info[0] >= 3
+PY3 =sys.version_info[0] >= 3
 try:
     _unichr = unichr  # noqa: F821  (Python 2)
 except NameError:

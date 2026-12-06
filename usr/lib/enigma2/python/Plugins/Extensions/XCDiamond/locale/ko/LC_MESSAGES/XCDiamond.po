@@ -15,72 +15,72 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "%+d hour"
-msgstr ""
+msgstr "%+d시간"
 
 msgid "%+d hours"
-msgstr ""
+msgstr "%+d시간"
 
 msgid "%d GB free"
-msgstr ""
+msgstr "%dGB의 여유 공간"
 
 msgid "%d categories"
-msgstr ""
+msgstr "%d개의 카테고리"
 
 msgid "%d categories chosen"
-msgstr ""
+msgstr "%d개의 카테고리가 선택되었습니다."
 
 msgid "%d channel with archive"
-msgstr ""
+msgstr "아카이브가 있는 %d 채널"
 
 msgid "%d channels, downloaded %s"
-msgstr ""
+msgstr "%d개 채널, %s 다운로드됨"
 
 msgid "%d chosen"
-msgstr ""
+msgstr "%d명이 선택됨"
 
 msgid "%d day"
-msgstr ""
+msgstr "%d일"
 
 msgid "%d ep."
-msgstr ""
+msgstr "%d회"
 
 msgid "%d episode"
-msgstr ""
+msgstr "%d개의 에피소드"
 
 msgid ""
 "%d episodes added to the downloads.\n"
 "Open Home > Downloads to choose when."
-msgstr ""
+msgstr "다운로드 항목에 %d개의 에피소드가 추가되었습니다.\n홈 > 다운로드를 열고 시기를 선택하세요."
 
 msgid "%d in the list"
-msgstr ""
+msgstr "목록에 %d개 있음"
 
 msgid "%d lists, %d items, %d channels with guide"
-msgstr ""
+msgstr "%d개의 목록, %d개의 항목, 가이드가 있는 %d개의 채널"
 
 msgid "%d min left"
-msgstr ""
+msgstr "%d분 남음"
 
 msgid "%d of %d shown"
-msgstr ""
+msgstr "%d개 중 %d개 표시됨"
 
 msgid "%d results"
-msgstr ""
+msgstr "%d개의 결과"
 
 msgid "%d seas. • %d ep."
-msgstr ""
+msgstr "%d개의 바다. • %d회."
 
 msgid "%d season"
-msgstr ""
+msgstr "%d시즌"
 
 msgid "%d servers   •   %d online"
-msgstr ""
+msgstr "%d개의 서버 • %d개의 온라인"
 
 msgid "%d servers   •   checking %d/%d"
-msgstr ""
+msgstr "%d개의 서버 • %d/%d 확인 중"
 
 msgid "%d titles   •   %s  (MENU)"
-msgstr ""
+msgstr "%d개 타이틀 • %s(메뉴)"
 
 msgid ""
 "%s\n"
@@ -88,19 +88,19 @@ msgid ""
 "%s\n"
 "\n"
 "Choose another server from the Servers menu."
-msgstr ""
+msgstr "%s\n\n%s\n\n서버 메뉴에서 다른 서버를 선택하십시오."
 
 msgid "%s: spaces and line breaks are not allowed"
-msgstr ""
+msgstr "%s: 공백과 줄바꿈은 허용되지 않습니다."
 
 msgid "(empty)"
-msgstr ""
+msgstr "(비어 있는)"
 
 msgid "(one sub-bouquet for each category)"
-msgstr ""
+msgstr "(각 카테고리마다 하나의 하위 꽃다발)"
 
 msgid "(set the TMDB key)"
-msgstr ""
+msgstr "(TMDB 키 설정)"
 
 msgid ""
 "/etc/enigma2/xc/\n"
@@ -113,7 +113,7 @@ msgid ""
 "/etc/epgimport/xcd_*.xml  EPGImporter guide (one per account)\n"
 "/etc/enigma2/userbouquet.xcd_*.tv  bouquets (one per account)\n"
 "/media/hdd/movie  downloads (can be changed)"
-msgstr ""
+msgstr "/etc/enigma2/xc/\n 재생목록.txt 서버(및 폴더의 다른 .txt)\n tmdb.txt TMDB 키(선택 사항)\n favorites.json 이력서.json downloads.json\n search.json protected.json server_cache.json\n webif.token 웹 인터페이스 코드\n\n/etc/epgimport/xcd_*.xml EPGImporter 가이드(계정당 하나)\n/etc/enigma2/userbouquet.xcd_*.tv 꽃다발(계정당 하나)\n/media/hdd/movie 다운로드 (변경 가능)"
 
 msgid ""
 "1. Add your server: Home > Servers > MENU > Add a server, or write it in the file /etc/enigma2/xc/playlist.txt (one per line).\n"
@@ -133,47 +133,47 @@ msgid ""
 "2. In Servers choose the server with OK.\n"
 "\n"
 "3. Movie and series details come from TMDB: a key is already included. You can use your own free key in Settings or in /etc/enigma2/xc/tmdb.txt."
-msgstr ""
+msgstr "1. 서버 추가: 홈 > 서버 > 메뉴 > 서버 추가 또는 /etc/enigma2/xc/playlist.txt 파일(한 줄에 하나씩)에 작성합니다.\n\n허용되는 라인:\n http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n http://server.com:8080 사용자 패스\n 이름 | http://server.com:8080 사용자 패스\n\n스토커/MAG 포털(URL + MAC 주소):\n http://portal.com:8080 00:1A:79:AA:BB:CC\n 이름 | http://portal.com/c/ 00:1A:79:AA:BB:CC\n\"사용자\"가 MAC인 회선은 포털로 읽혀집니다(\"스토커/MAG 포털\" 참조).\n\n폴더의 다른 .txt 파일도 읽습니다. 이전 XC의 xclink.txt. 폴더는 설정에서 변경할 수 있습니다.\n\n2. 서버에서 확인을 눌러 서버를 선택합니다.\n\n3. 영화 및 시리즈 세부정보는 TMDB에서 가져옵니다. 키가 이미 포함되어 있습니다. 설정이나 /etc/enigma2/xc/tmdb.txt에서 자신만의 무료 키를 사용할 수 있습니다."
 
 msgid "Access denied"
-msgstr ""
+msgstr "접근 불가"
 
 msgid "Account"
-msgstr ""
+msgstr "계정"
 
 msgid "Active"
-msgstr ""
+msgstr "활동적인"
 
 msgid "Add a server"
-msgstr ""
+msgstr "서버 추가"
 
 msgid "Add the whole season %d to the downloads"
-msgstr ""
+msgstr "전체 시즌 %d을(를) 다운로드에 추가하세요"
 
 msgid "Add this episode to the downloads"
-msgstr ""
+msgstr "이 에피소드를 다운로드에 추가하세요"
 
 msgid "Add to downloads"
-msgstr ""
+msgstr "다운로드에 추가"
 
 msgid "Added to favorites"
-msgstr ""
+msgstr "즐겨찾기에 추가됨"
 
 msgid ""
 "Added to the downloads:\n"
 "%s\n"
 "\n"
 "Open Home > Downloads to choose when."
-msgstr ""
+msgstr "다운로드에 추가됨:\n%s\n\n홈 > 다운로드를 열고 시기를 선택하세요."
 
 msgid "Adult categories lock by themselves; others are protected from the list with MENU. The PIN is asked once per session."
-msgstr ""
+msgstr "성인 카테고리는 자동으로 잠깁니다. 다른 것들은 MENU를 사용하여 목록에서 보호됩니다. PIN은 세션당 한 번 요청됩니다."
 
 msgid "All"
-msgstr ""
+msgstr "모두"
 
 msgid "All / none"
-msgstr ""
+msgstr "모두 / 없음"
 
 msgid ""
 "All the servers of the playlist folder, checked in the background: Active, Banned, Disabled, Expired, Wrong credentials, Unreachable.\n"
@@ -184,391 +184,388 @@ msgid ""
 "On the right: address, code and QR to manage the accounts from a phone or computer (see “Web interface”).\n"
 "\n"
 "Lines of xclink.txt (old XC) stay in the XC format, so XC can still read them."
-msgstr ""
+msgstr "백그라운드에서 확인된 재생 목록 폴더의 모든 서버: 활성, 금지, 비활성화, 만료, 잘못된 자격 증명, 연결할 수 없음.\n\n확인/녹색: 이 서버를 사용합니다. 노란색: 모두 다시 확인합니다. 파란색: 파일을 다시 로드합니다.\n메뉴: 서버, 재생 목록 폴더 추가, 편집, 이름 바꾸기, 제거.\n\n오른쪽: 전화나 컴퓨터에서 계정을 관리하기 위한 주소, 코드 및 QR(“웹 인터페이스” 참조)\n\nxclink.txt(이전 XC) 줄은 XC 형식으로 유지되므로 XC에서 계속 읽을 수 있습니다."
 
 msgid ""
 "Already in the downloads:\n"
 "%s"
-msgstr ""
+msgstr "이미 다운로드 중:\n%s"
 
 msgid "At %s"
-msgstr ""
+msgstr "%s에"
 
 msgid "At the bottom"
-msgstr ""
+msgstr "하단에"
 
 msgid "At the bottom of the list"
-msgstr ""
+msgstr "목록 하단에"
 
 msgid "At the top"
-msgstr ""
+msgstr "상단에"
 
 msgid "At the top of the list"
-msgstr ""
+msgstr "목록 상단에"
 
 msgid "Authorized"
-msgstr ""
+msgstr "인정 받은"
 
 msgid "Automatic"
-msgstr ""
+msgstr "오토매틱"
 
 msgid "Automatic is right almost always. If programmes are a few hours ahead or behind, correct it here (or with 7/8/9 in the channel list)."
-msgstr ""
+msgstr "자동은 거의 항상 옳습니다. 프로그램이 몇 시간 앞서거나 뒤처진 경우 여기에서 수정하세요(또는 채널 목록에서 7/8/9로)."
 
 msgid "Automatic server check"
-msgstr ""
+msgstr "자동 서버 확인"
 
 msgid "Automatic update"
-msgstr ""
+msgstr "자동 업데이트"
 
 msgid "Automatic update of the bouquets"
-msgstr ""
+msgstr "부케 자동 업데이트"
 
 msgid "Automatic update: %s"
-msgstr ""
+msgstr "자동 업데이트: %s"
 
 msgid "Back"
-msgstr ""
+msgstr "뒤쪽에"
 
 msgid "Banned"
-msgstr ""
+msgstr "금지됨"
 
 msgid "Bouquet export with EPGImporter guide and scheduled update"
-msgstr ""
+msgstr "EPGImporter 가이드 및 예약 업데이트를 통한 꽃다발 내보내기"
 
 msgid "Bouquet moved: %s."
-msgstr ""
+msgstr "꽃다발 이동됨: %s."
 
 msgid "Bouquet options"
-msgstr ""
+msgstr "꽃다발 옵션"
 
 msgid "Bouquet: add Favorites"
-msgstr ""
+msgstr "꽃다발: 즐겨찾기 추가"
 
 msgid "Bouquet: automatic update"
-msgstr ""
+msgstr "꽃다발: 자동 업데이트"
 
 msgid "Bouquet: create the EPGImporter guide"
-msgstr ""
+msgstr "부케: EPGImporter 가이드 생성"
 
 msgid "Bouquet: position in the TV list"
-msgstr ""
+msgstr "꽃다발: TV 목록에서의 위치"
 
 msgid "Bouquet: update every"
-msgstr ""
+msgstr "꽃다발: 업데이트 간격"
 
 msgid "Bouquet: update time"
-msgstr ""
+msgstr "꽃다발: 업데이트 시간"
 
 msgid "Bouquets"
-msgstr ""
+msgstr "부케"
 
 msgid "Bouquets and EPG guide"
-msgstr ""
+msgstr "꽃다발 및 EPG 가이드"
 
 msgid "Box authorization"
-msgstr ""
+msgstr "박스 인증"
 
 msgid "Box not recognized"
-msgstr ""
+msgstr "상자가 인식되지 않음"
 
 msgid "Cancel"
-msgstr ""
+msgstr "취소"
 
 msgid "Cancel registration"
-msgstr ""
+msgstr "등록 취소"
 
 msgid "Cannot load the details: %s"
-msgstr ""
+msgstr "세부 정보를 로드할 수 없습니다: %s"
 
 msgid "Cannot load the series: %s"
-msgstr ""
+msgstr "시리즈를 로드할 수 없습니다: %s"
 
 msgid "Cannot play: %s"
-msgstr ""
+msgstr "재생할 수 없습니다: %s"
 
 msgid "Cannot read the MAC address"
-msgstr ""
+msgstr "MAC 주소를 읽을 수 없습니다"
 
 msgid "Cannot write the file: %s"
-msgstr ""
+msgstr "파일을 쓸 수 없습니다: %s"
 
 msgid "Cast"
-msgstr ""
+msgstr "깁스"
 
 msgid "Cast:"
-msgstr ""
+msgstr "깁스:"
 
 msgid "Catch-up"
-msgstr ""
+msgstr "케첩"
 
 msgid "Catch-up and EPG now work on portals too"
-msgstr ""
+msgstr "따라잡기 및 EPG는 이제 포털에서도 작동합니다."
 
 msgid "Catchup"
-msgstr ""
+msgstr "케첩"
 
 msgid "Catchup (archive of %d days)"
-msgstr ""
+msgstr "따라잡기(%d일간의 아카이브)"
 
 msgid "Catchup: %d days of archive (MENU)"
-msgstr ""
+msgstr "따라잡기: %d일 보관(메뉴)"
 
 msgid "Categories to show"
-msgstr ""
+msgstr "표시할 카테고리"
 
 msgid "Channels"
-msgstr ""
+msgstr "채널"
 
 msgid "Check"
-msgstr ""
+msgstr "확인하다"
 
 msgid "Check all again"
-msgstr ""
+msgstr "모두 다시 확인하세요"
 
 msgid ""
 "Check failed:\n"
 "%s\n"
 "\n"
 "Try again later (GREEN)."
-msgstr ""
+msgstr "확인 실패:\n%s\n\n나중에 다시 시도하세요(녹색)."
 
 msgid "Check now"
-msgstr ""
+msgstr "지금 확인하세요"
 
 msgid "Checked on %s."
-msgstr ""
+msgstr "%s에서 확인했습니다."
 
 msgid "Checking GitHub..."
-msgstr ""
+msgstr "GitHub 확인 중..."
 
 msgid "Checking..."
-msgstr ""
+msgstr "확인 중..."
 
 msgid "Choose at least one category (OK)."
-msgstr ""
+msgstr "카테고리를 하나 이상 선택하세요(확인)."
 
 msgid "Choose categories to show..."
-msgstr ""
+msgstr "표시할 카테고리를 선택하세요..."
 
 msgid "Choose which categories to show: select all / none, then save"
-msgstr ""
+msgstr "표시할 카테고리 선택: 모두/없음을 선택한 후 저장"
 
 msgid "Completed"
-msgstr ""
+msgstr "완전한"
 
 msgid "Configure the server first (BLUE key)."
-msgstr ""
+msgstr "먼저 서버를 구성하십시오(파란색 키)."
 
 msgid "Connected: account %s, expires %s, connections %s"
-msgstr ""
+msgstr "연결됨: %s 계정, %s 만료, 연결 %s"
 
 msgid "Connecting..."
-msgstr ""
+msgstr "연결 중..."
 
 msgid "Connection failed: %s"
-msgstr ""
+msgstr "연결 실패: %s"
 
 msgid "Connections"
-msgstr ""
+msgstr "사이"
 
 msgid "Connections %s"
-msgstr ""
-
-msgid "Connections and bans"
-msgstr ""
+msgstr "연결 %s"
 
 msgid "Continue watching"
-msgstr ""
+msgstr "계속 시청"
 
 msgid "Country"
-msgstr ""
+msgstr "국가"
 
 msgid "Create bouquets"
-msgstr ""
+msgstr "부케 만들기"
 
 msgid "Created by:"
-msgstr ""
+msgstr "작성자:"
 
 msgid "Creating the bouquets: %d of %d"
-msgstr ""
+msgstr "부케 생성 중: %d/%d"
 
 msgid "DEMO   OK: enter the plugin   YELLOW: next state"
-msgstr ""
+msgstr "DEMO OK: 플러그인 입력 노란색: 다음 상태"
 
 msgid "DEMO: made-up data, no server"
-msgstr ""
+msgstr "데모: 구성된 데이터, 서버 없음"
 
 msgid "Data: %s"
-msgstr ""
+msgstr "데이터: %s"
 
 msgid "Default (server)"
-msgstr ""
+msgstr "기본값(서버)"
 
 msgid "Director"
-msgstr ""
+msgstr "감독"
 
 msgid "Director:"
-msgstr ""
+msgstr "감독:"
 
 msgid "Disabled"
-msgstr ""
+msgstr "장애가 있는"
 
 msgid "Do you like XC Diamond? Buy me a coffee"
-msgstr ""
+msgstr "XC 다이아몬드 앱이 마음에 드시나요? 나에게 커피를 사다"
 
 msgid "Download"
-msgstr ""
+msgstr "다운로드"
 
 msgid "Download all now (one after the other)"
-msgstr ""
+msgstr "지금 모두 다운로드하세요(하나씩)"
 
 msgid "Download folder"
-msgstr ""
+msgstr "폴더 다운로드"
 
 msgid "Downloading"
-msgstr ""
+msgstr "다운로드 중"
 
 msgid "Downloading version %s..."
-msgstr ""
+msgstr "버전 %s 다운로드 중..."
 
 msgid "Downloads"
-msgstr ""
+msgstr "다운로드"
 
 msgid "EPG guide"
-msgstr ""
+msgstr "EPG 가이드"
 
 msgid "EPG time correction"
-msgstr ""
+msgstr "EPG 시간 수정"
 
 msgid "EPG time: %+d h"
-msgstr ""
+msgstr "EPG 시간: %+d시간"
 
 msgid "EPG time: automatic"
-msgstr ""
+msgstr "EPG 시간: 자동"
 
 msgid "Edit address, username and password"
-msgstr ""
+msgstr "주소, 사용자 이름, 비밀번호 편집"
 
 msgid "Email"
-msgstr ""
+msgstr "이메일"
 
 msgid "Enter the parental PIN"
-msgstr ""
+msgstr "부모 PIN을 입력하세요."
 
 msgid "Episode %d"
-msgstr ""
+msgstr "에피소드 %d"
 
 msgid "Error"
-msgstr ""
+msgstr "오류"
 
 msgid "Error while creating: %s"
-msgstr ""
+msgstr "작성 중 오류 발생: %s"
 
 msgid "Error: %s"
-msgstr ""
+msgstr "오류: %s"
 
 msgid "Every %s hours"
-msgstr ""
+msgstr "%s시간마다"
 
 msgid "Every 6 hours"
-msgstr ""
+msgstr "6시간마다"
 
 msgid "Every day at %s"
-msgstr ""
+msgstr "매일 %s에"
 
 msgid "Every day at a fixed time"
-msgstr ""
+msgstr "매일 정해진 시간에"
 
 msgid "Every few hours"
-msgstr ""
+msgstr "몇 시간마다"
 
 msgid "Every hour"
-msgstr ""
+msgstr "매시간"
 
 msgid "Exit"
-msgstr ""
+msgstr "출구"
 
 msgid "Expired"
-msgstr ""
+msgstr "만료됨"
 
 msgid "Expires"
-msgstr ""
+msgstr "만료"
 
 msgid "Expires %s"
-msgstr ""
+msgstr "%s 만료"
 
 msgid "FROM YOUR PHONE OR COMPUTER"
-msgstr ""
+msgstr "휴대폰이나 컴퓨터에서"
 
 msgid "Fast"
-msgstr ""
+msgstr "빠른"
 
 msgid "Favorite"
-msgstr ""
+msgstr "가장 좋아하는"
 
 msgid "Favorites"
-msgstr ""
+msgstr "즐겨찾기"
 
 msgid "Favorites in the bouquet: %s"
-msgstr ""
+msgstr "꽃다발의 즐겨찾기: %s"
 
 msgid "Files"
-msgstr ""
+msgstr "파일"
 
 msgid "First enable parental control and choose a PIN in Settings."
-msgstr ""
+msgstr "먼저 자녀 보호 기능을 활성화하고 설정에서 PIN을 선택하세요."
 
 msgid "Fixes: posters, QR code and portal playback; debug off by default"
-msgstr ""
+msgstr "수정 사항: 포스터, QR 코드 및 포털 재생; 기본적으로 디버그 꺼짐"
 
 msgid "Folder of playlist.txt"
-msgstr ""
+msgstr "재생목록.txt 폴더"
 
 msgid "Folder with playlist.txt (servers added from the plugin) and the other .txt lists, e.g. xclink.txt of XC. OK: choose the folder."
-msgstr ""
+msgstr "Playlist.txt(플러그인에서 추가된 서버) 및 기타 .txt 목록이 포함된 폴더입니다. XC의 xclink.txt. 확인: 폴더를 선택하세요."
 
 msgid "Folder: %s"
-msgstr ""
+msgstr "폴더: %s"
 
 msgid "Format:"
-msgstr ""
+msgstr "체재:"
 
 msgid "Fri"
-msgstr ""
+msgstr "금"
 
 msgid "Full EPG guide in the lists and in the player"
-msgstr ""
+msgstr "목록과 플레이어의 전체 EPG 가이드"
 
 msgid ""
 "GREEN or OK: play   YELLOW: favorite   BLUE: trailer (needs yt-dlp)\n"
 "MENU: add the movie, the episode or the whole season to the downloads\n"
 "\n"
 "Series: Left/Right switches between seasons and episodes. ▶ 12 min on an episode = you stopped there."
-msgstr ""
+msgstr "녹색 또는 확인: 노란색: 좋아하는 파란색: 예고편 재생(yt-dlp 필요)\n메뉴: 영화, 에피소드 또는 전체 시즌을 다운로드에 추가하세요.\n\n시리즈: 왼쪽/오른쪽으로 시즌과 에피소드를 전환합니다. ▶ 에피소드 12분 = 거기에서 멈췄습니다."
 
 msgid "GREEN: create/update the XC Diamond bouquet"
-msgstr ""
+msgstr "녹색: XC 다이아몬드 부케 생성/업데이트"
 
 msgid "Getting started"
-msgstr ""
+msgstr "시작하기"
 
 msgid "Guide for EPGImporter: %s"
-msgstr ""
+msgstr "EPGImporter 가이드: %s"
 
 msgid ""
 "Guide: %d channels linked.\n"
 "In EPGImporter enable the source “XC Diamond”."
-msgstr ""
+msgstr "가이드: %d개의 채널이 연결되었습니다.\nEPGImporter에서 \"XC Diamond\" 소스를 활성화합니다."
 
 msgid "Guide: in EPGImporter enable the source"
-msgstr ""
+msgstr "가이드: EPGImporter에서 소스를 활성화하세요"
 
 msgid "Help"
-msgstr ""
+msgstr "돕다"
 
 msgid "Home"
-msgstr ""
+msgstr "집"
 
 msgid ""
 "Home > Bouquets: OK ticks the categories, GREEN creates the bouquet of the active account (named after it, one sub-bouquet per category) in the TV list. BLUE removes it. Each account keeps its own bouquet, so several servers do not overwrite each other.\n"
@@ -576,7 +573,7 @@ msgid ""
 "MENU: position in the TV list (top, bottom, leave where it is) and automatic update (every day at a time or every few hours).\n"
 "\n"
 "Guide: in EPGImporter enable the source “XC Diamond” and start the import."
-msgstr ""
+msgstr "홈 > 꽃다발: OK는 카테고리를 선택하고 GREEN은 TV 목록에 활성 계정(이름을 딴 카테고리당 하나의 하위 꽃다발)의 꽃다발을 생성합니다. BLUE는 그것을 제거합니다. 각 계정은 자체 부케를 유지하므로 여러 서버가 서로 덮어쓰지 않습니다.\n\n메뉴: TV 목록 위치(상단, 하단, 그대로 유지) 및 자동 업데이트(매일 또는 몇 시간마다).\n\n가이드: EPGImporter에서 소스 \"XC Diamond\"를 활성화하고 가져오기를 시작합니다."
 
 msgid ""
 "Home > Catchup shows only the categories and channels the server keeps in the archive (the number of days is on the right).\n"
@@ -584,28 +581,28 @@ msgid ""
 "OK on a channel: days and programmes. Bright programmes are in the archive and play with OK; dim ones are not recorded.\n"
 "\n"
 "From the channel list: MENU on a channel with archive."
-msgstr ""
+msgstr "홈 > 캐치업은 서버가 아카이브에 보관하고 있는 카테고리와 채널만 보여줍니다. (일수는 오른쪽에 표시됩니다.)\n\n채널에 대한 확인: 요일 및 프로그램. 밝은 프로그램은 아카이브에 있으며 OK로 재생됩니다. 희미한 것은 녹음되지 않습니다.\n\n채널 목록에서: 아카이브가 있는 채널의 메뉴."
 
 msgid "How fast the lists are fetched. Safe keeps the servers happy; Fast and Turbo are quicker but a strict server may answer 'too many requests' and pause for a while."
-msgstr ""
+msgstr "목록을 가져오는 속도입니다. 안전은 서버를 행복하게 유지합니다. Fast 및 Turbo는 더 빠르지만 엄격한 서버는 '너무 많은 요청'에 응답하여 잠시 동안 일시 중지될 수 있습니다."
 
 msgid "INFO: details   1/3: ±1 min   4/6: ±5 min   7/9: ±10 min   EXIT: exit"
-msgstr ""
+msgstr "INFO: 세부사항 1/3: ±1분 4/6: ±5분 7/9: ±10분 EXIT: 종료"
 
 msgid ""
 "INFO: details panel (channels: guide)   EXIT: close\n"
 "Channels: CH+/CH- or Up/Down change channel. If the stream stops, the player reconnects by itself.\n"
 "Movies and episodes: 1/3 = 1 minute back/forward, 4/6 = 5 minutes, 7/9 = 10 minutes. When you close, the position is saved: next time you can resume from there."
-msgstr ""
+msgstr "INFO: 세부정보 패널(채널: 가이드) EXIT: 닫기\n채널: CH+/CH- 또는 위/아래 변경 채널. 스트림이 중지되면 플레이어가 자동으로 다시 연결됩니다.\n영화 및 에피소드: 1/3 = 1분 뒤로/앞으로, 4/6 = 5분, 7/9 = 10분. 닫으면 위치가 저장됩니다. 다음에 해당 위치에서 다시 시작할 수 있습니다."
 
 msgid "INFO: guide   CH+/CH- or ▲▼: channel   EXIT: exit"
-msgstr ""
+msgstr "INFO: CH+/CH- 안내 또는 ▲▼: 채널 EXIT: 종료"
 
 msgid "IPTV server"
-msgstr ""
+msgstr "IPTV 서버"
 
 msgid "In %d hours"
-msgstr ""
+msgstr "%d시간 후"
 
 msgid ""
 "In a movie or series page press MENU > Add to downloads: the title goes into the panel (Home > Downloads) and you decide there.\n"
@@ -616,42 +613,42 @@ msgid ""
 "MENU: download all, stop all, clear completed, folder\n"
 "\n"
 "One download at a time, also with the plugin closed. A stopped download restarts where it stopped."
-msgstr ""
+msgstr "영화나 시리즈 페이지에서 메뉴 > 다운로드에 추가를 누르세요. 제목이 패널(홈 > 다운로드)에 들어가고 여기서 결정하세요.\n\n녹색: 지금 다운로드/중지/완료되면 재생\n노란색: 일정(밤 또는 몇 시간 후)\n파란색: 목록에서 제거(원하는 경우 파일도 제거)\n메뉴: 모두 다운로드, 모두 중지, 삭제 완료, 폴더\n\n플러그인을 닫은 상태에서도 한 번에 하나씩 다운로드합니다. 중지된 다운로드는 중지된 위치에서 다시 시작됩니다."
 
 msgid "In the list"
-msgstr ""
+msgstr "목록에서"
 
 msgid "Info"
-msgstr ""
+msgstr "정보"
 
 msgid "Install %s"
-msgstr ""
+msgstr "%s 설치"
 
 msgid ""
 "Install XC Diamond %s?\n"
 "The GUI restarts at the end."
-msgstr ""
+msgstr "XC 다이아몬드 %s을(를) 설치하시겠습니까?\nGUI가 마지막에 다시 시작됩니다."
 
 msgid "Installed: %s"
-msgstr ""
+msgstr "설치됨: %s"
 
 msgid "Installing..."
-msgstr ""
+msgstr "설치 중..."
 
 msgid "Invalid reply from the server"
-msgstr ""
+msgstr "서버의 잘못된 응답"
 
 msgid "LIVE CHANNELS"
-msgstr ""
+msgstr "라이브 채널"
 
 msgid "Last bouquet created:"
-msgstr ""
+msgstr "마지막으로 만든 꽃다발:"
 
 msgid "Leave where it is"
-msgstr ""
+msgstr "그 자리에 두고"
 
 msgid "Leave where it is (if you move it by hand)"
-msgstr ""
+msgstr "그 자리에 그대로 두세요 (손으로 옮기는 경우)"
 
 msgid ""
 "Left: categories. Right: titles. Stopping half a second on a category opens it.\n"
@@ -659,65 +656,68 @@ msgid ""
 "OK: details (channels: play)   GREEN: play\n"
 "YELLOW: search in this category   TEXT: search everywhere\n"
 "BLUE: add to / remove from favorites\n"
-"MENU: choose which categories to show (tick them, with all / none), sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\n"
+"MENU: sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\n"
 "CH+ / CH-: page up / down\n"
 "7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n"
 "\n"
 "♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
-msgstr ""
+msgstr "왼쪽: 카테고리. 오른쪽: 제목. 카테고리에서 0.5초 동안 멈추면 해당 카테고리가 열립니다.\n\nOK: 세부정보 (채널: 재생) GREEN: 재생\n노란색: 이 카테고리에서 검색 텍스트: 모든 곳에서 검색\n파란색: 즐겨찾기에 추가/제거\n메뉴: 목록 정렬, PIN으로 카테고리 보호, 채널 파악, 다운로드에 영화 추가, 계속 시청에서 제거\nCH+ / CH-: 페이지 위로/아래로\n7/8/9: EPG 시간 1시간 전/자동/1시간 전(채널)\n\n♥ 즐겨찾기와 ▶ 계속보기가 카테고리 상위에 위치합니다. ▶ 타이틀의 43%는 거기에서 멈췄다는 의미입니다."
 
 msgid "License server unreachable"
-msgstr ""
+msgstr "라이센스 서버에 연결할 수 없습니다"
+
+msgid "Limits and bans"
+msgstr "제한 및 금지"
 
 msgid "Lists: live, movies, series"
-msgstr ""
+msgstr "목록: 라이브, 영화, 시리즈"
 
 msgid ""
 "Live  •  Movies  •  TV series\n"
 "TMDB details  •  v%s"
-msgstr ""
+msgstr "라이브 • 영화 • TV 시리즈\nTMDB 세부정보 • v%s"
 
 msgid "Live channel format"
-msgstr ""
+msgstr "라이브 채널 형식"
 
 msgid "Live channel order"
-msgstr ""
+msgstr "라이브 채널 주문"
 
 msgid "Live channels"
-msgstr ""
+msgstr "라이브 채널"
 
 msgid "Live channels, movies and series from Xtream servers, with TMDB details"
-msgstr ""
+msgstr "TMDB 세부 정보가 포함된 Xtream 서버의 라이브 채널, 영화 및 시리즈"
 
 msgid "Loading categories..."
-msgstr ""
+msgstr "카테고리 로드 중..."
 
 msgid "Loading details..."
-msgstr ""
+msgstr "세부정보 로드 중..."
 
 msgid "Loading the archive..."
-msgstr ""
+msgstr "아카이브 로드 중..."
 
 msgid "Loading the channels with archive..."
-msgstr ""
+msgstr "아카이브가 포함된 채널 로드 중..."
 
 msgid "Loading the guide..."
-msgstr ""
+msgstr "가이드 로드 중..."
 
 msgid "Loading..."
-msgstr ""
+msgstr "로드 중..."
 
 msgid "Looking up the details..."
-msgstr ""
+msgstr "세부정보를 찾아보니..."
 
 msgid "MENU: position and automatic update"
-msgstr ""
+msgstr "메뉴: 위치 및 자동 업데이트"
 
 msgid "MOVIES"
-msgstr ""
+msgstr "영화 산업"
 
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
-msgstr ""
+msgstr "동일한 네트워크에 있는 전화나 컴퓨터에서 계정을 관리합니다(홈 > 서버에 QR이 표시됨). 사용하지 않을 경우에는 끄십시오."
 
 msgid ""
 "Manage your accounts from a browser on the same network, without the remote.\n"
@@ -727,19 +727,17 @@ msgid ""
 "On the phone: scan the QR with the camera.\n"
 "By hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n"
 "\n"
-"From there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown.\n"
-"\n"
-"Settings > Web interface security chooses the code type: Simple is a short 6-digit code, easy to type by hand (the panel then shows the full address to type); Strong is a long token, safer but too long to type, so use the QR. The page also shows how many accounts there are and the state of each (from the last check on the Servers screen)."
-msgstr ""
+"From there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown."
+msgstr "리모컨 없이 동일한 네트워크에 있는 브라우저에서 계정을 관리하세요.\n\n홈 > 서버 열기: 오른쪽 패널에 QR과 함께 주소와 8자리 코드가 표시됩니다.\n\n휴대폰에서: 카메라로 QR을 스캔하세요.\n직접: 브라우저에 IP:8765/?t=CODE(예: 192.168.1.50:8765/?t=a1b2c3d4)를 입력합니다.\n\n여기에서 계정을 추가, 편집, 삭제 및 활성화할 수 있습니다. 코드가 필요합니다. 코드가 없으면 네트워크의 누구도 읽거나 변경할 수 없으며 비밀번호는 표시되지 않습니다."
 
 msgid "Manually only (YELLOW)"
-msgstr ""
+msgstr "수동으로만(노란색)"
 
 msgid "Message"
-msgstr ""
+msgstr "메시지"
 
 msgid "Mon"
-msgstr ""
+msgstr "월"
 
 msgid ""
 "Movie and series details: TMDB (themoviedb.org).\n"
@@ -747,83 +745,83 @@ msgid ""
 "endorsed or certified by TMDB.\n"
 "No lists included: servers and accounts\n"
 "are entered by the user."
-msgstr ""
+msgstr "영화 및 시리즈 세부정보: TMDB(themoviedb.org).\n이 제품은 TMDB API를 사용하지만\nTMDB의 승인 또는 인증을 받았습니다.\n포함된 목록 없음: 서버 및 계정\n사용자가 입력합니다."
 
 msgid "Movie and series pages"
-msgstr ""
+msgstr "영화 및 시리즈 페이지"
 
 msgid "Movie order"
-msgstr ""
+msgstr "영화 주문"
 
 msgid "Movies"
-msgstr ""
+msgstr "영화 산업"
 
 msgid "Name: line breaks are not allowed"
-msgstr ""
+msgstr "이름: 줄 바꿈은 허용되지 않습니다."
 
 msgid "Network speed"
-msgstr ""
+msgstr "네트워크 속도"
 
 msgid "Network speed option (safe / fast / turbo) to tune list loading"
-msgstr ""
+msgstr "목록 로딩을 조정하기 위한 네트워크 속도 옵션(안전/빠름/터보)"
 
 msgid "New search..."
-msgstr ""
+msgstr "새로운 검색..."
 
 msgid "New version: %s"
-msgstr ""
+msgstr "새 버전: %s"
 
 msgid "Next"
-msgstr ""
+msgstr "다음"
 
 msgid "Next state"
-msgstr ""
+msgstr "다음 상태"
 
 msgid "Next update: %s"
-msgstr ""
+msgstr "다음 업데이트: %s"
 
 msgid "Next:"
-msgstr ""
+msgstr "다음:"
 
 msgid "No bouquet created."
-msgstr ""
+msgstr "부케가 생성되지 않았습니다."
 
 msgid "No categories"
-msgstr ""
+msgstr "카테고리 없음"
 
 msgid ""
 "No channel with catchup (archive) on this server.\n"
 "\n"
 "Checked: %d live channels of %s\n"
 "Only the server in use is checked: choose another one in Servers."
-msgstr ""
+msgstr "이 서버에는 캐치업(보관) 기능이 있는 채널이 없습니다.\n\n확인됨: %s의 %d개 라이브 채널\n사용 중인 서버만 선택되어 있습니다. 서버에서 다른 서버를 선택하세요."
 
 msgid ""
 "No check done yet.\n"
 "GREEN: check now."
-msgstr ""
+msgstr "아직 확인이 완료되지 않았습니다.\n녹색: 지금 확인해 보세요."
 
 msgid "No content"
-msgstr ""
+msgstr "콘텐츠 없음"
 
 msgid ""
 "No downloads.\n"
 "\n"
 "In a movie or series page press MENU\n"
 "and choose “Add to downloads”."
-msgstr ""
+msgstr "다운로드가 없습니다.\n\n영화나 시리즈 페이지에서 메뉴를 누르세요.\n그리고 \"다운로드에 추가\"를 선택하세요."
 
 msgid "No episodes"
-msgstr ""
+msgstr "에피소드 없음"
 
 msgid "No guide for this channel."
-msgstr ""
+msgstr "이 채널에 대한 가이드가 없습니다."
 
 msgid "No results"
-msgstr ""
+msgstr "결과 없음"
 
 msgid "No results for “%s”"
-msgstr ""
+msgstr "\"%s\"에 대한 결과가 없습니다."
 
 msgid ""
 "No server configured.\n"
@@ -831,7 +829,7 @@ msgid ""
 "Choose Servers in the menu,\n"
 "or write it in the file\n"
 "%s"
-msgstr ""
+msgstr "구성된 서버가 없습니다.\n\n메뉴에서 서버를 선택하고,\n아니면 파일에 쓰세요\n%s"
 
 msgid ""
 "No servers in %s\n"
@@ -839,151 +837,151 @@ msgid ""
 "MENU: add a server with the remote,\n"
 "or write one per line in %s\n"
 "and press BLUE to reload."
-msgstr ""
+msgstr "%s에 서버가 없습니다.\n\n메뉴: 리모컨으로 서버 추가,\n또는 %s에 한 줄에 하나씩 쓰세요.\n새로고침하려면 파란색을 누르세요."
 
 msgid ""
 "No version published on GitHub yet.\n"
 "\n"
 "You have %s."
-msgstr ""
+msgstr "아직 GitHub에 게시된 버전이 없습니다.\n\n%s이(가) 있습니다."
 
 msgid "Not in the archive."
-msgstr ""
+msgstr "아카이브에는 없습니다."
 
 msgid "Now (after the current one)"
-msgstr ""
+msgstr "지금(현재 이후)"
 
 msgid "OK: choose the categories"
-msgstr ""
+msgstr "확인: 카테고리를 선택하세요"
 
 msgid "OK: continue   MENU: remove from the list"
-msgstr ""
+msgstr "확인: 계속 메뉴: 목록에서 제거"
 
 msgid "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a server from %s"
-msgstr ""
+msgstr "확인: 텍스트 필드용 키보드입니다. 왼쪽/오른쪽: 값을 변경합니다. 파란색: %s에서 서버를 선택하세요."
 
 msgid "OK: tick / untick   YELLOW: all / none   GREEN: save   RED: cancel"
-msgstr ""
+msgstr "확인: 선택/선택 해제 노란색: 모두/없음 녹색: 저장 빨간색: 취소"
 
 msgid "Off"
-msgstr ""
+msgstr "끄다"
 
 msgid "Offer to resume movies and episodes"
-msgstr ""
+msgstr "영화 및 에피소드 재개 제안"
 
 msgid "On air:"
-msgstr ""
+msgstr "방송 중:"
 
 msgid "Once a day"
-msgstr ""
+msgstr "하루에 한 번"
 
 msgid "Once a day it checks GitHub (OwnerPlugins/XCDiamond) for a new version. Install it from Home > Info."
-msgstr ""
+msgstr "하루에 한 번씩 GitHub(OwnerPlugins/XCDiamond)에서 새 버전을 확인합니다. 홈 > 정보에서 설치하세요."
 
 msgid "Open"
-msgstr ""
+msgstr "열려 있는"
 
 msgid "Order the lists open with. It can also be changed from the list with the MENU key (and is remembered)."
-msgstr ""
+msgstr "열린 목록을 주문하세요. 메뉴 키를 사용하여 목록에서 변경할 수도 있습니다(기억됨)."
 
 msgid "Original title:"
-msgstr ""
+msgstr "원래 제목:"
 
 msgid "Other channels"
-msgstr ""
+msgstr "기타 채널"
 
 msgid "PIN for the settings"
-msgstr ""
+msgstr "설정 PIN"
 
 msgid "PIN too easy (0000, 1234...): choose another one."
-msgstr ""
+msgstr "PIN이 너무 쉬움(0000, 1234...): 다른 번호를 선택하세요."
 
 msgid "Page down"
-msgstr ""
+msgstr "페이지 아래로"
 
 msgid "Page up"
-msgstr ""
+msgstr "페이지 위로"
 
 msgid "Parental PIN (4 digits)"
-msgstr ""
+msgstr "부모 비밀번호(4자리)"
 
 msgid "Parental control"
-msgstr ""
+msgstr "자녀 보호"
 
 msgid "Password"
-msgstr ""
+msgstr "비밀번호"
 
 msgid "Password: at least 6 characters"
-msgstr ""
+msgstr "비밀번호: 최소 6자 이상"
 
 msgid "Play"
-msgstr ""
+msgstr "놀다"
 
 msgid "Play next episode automatically"
-msgstr ""
+msgstr "다음 에피소드 자동으로 재생"
 
 msgid "Player"
-msgstr ""
+msgstr "플레이어"
 
 msgid "Playlist folder"
-msgstr ""
+msgstr "재생목록 폴더"
 
 msgid "Playlist folder (playlist.txt)"
-msgstr ""
+msgstr "재생목록 폴더(playlist.txt)"
 
 msgid "Please wait..."
-msgstr ""
+msgstr "기다리세요..."
 
 msgid "Plot not available."
-msgstr ""
+msgstr "플롯을 사용할 수 없습니다."
 
 msgid "Position in the TV list"
-msgstr ""
+msgstr "TV 목록에서의 위치"
 
 msgid "Position in the list: %s"
-msgstr ""
+msgstr "목록에서의 위치: %s"
 
 msgid "Position of the XC Diamond bouquet"
-msgstr ""
+msgstr "XC 다이아몬드 부케의 위치"
 
 msgid "Preparing the bouquets..."
-msgstr ""
+msgstr "꽃다발을 준비하고..."
 
 msgid "Preparing the update..."
-msgstr ""
+msgstr "업데이트 준비 중..."
 
 msgid "Protect this category with the PIN"
-msgstr ""
+msgstr "PIN으로 이 카테고리를 보호하세요"
 
 msgid "Protected category: press OK and enter the PIN"
-msgstr ""
+msgstr "보호된 카테고리: 확인을 누르고 PIN을 입력하세요."
 
 msgid "Provider header"
-msgstr ""
+msgstr "공급자 헤더"
 
 msgid "Receiver model"
-msgstr ""
+msgstr "수신기 모델"
 
 msgid "Recently added"
-msgstr ""
+msgstr "최근 추가됨"
 
 msgid "Recover or cancel a box registration without the author"
-msgstr ""
+msgstr "작성자 없이 박스 등록을 복구하거나 취소하세요."
 
 msgid "Recover this box"
-msgstr ""
+msgstr "이 상자를 되찾으세요"
 
 msgid "Refresh"
-msgstr ""
+msgstr "새로 고치다"
 
 msgid "Register"
-msgstr ""
+msgstr "등록하다"
 
 msgid "Registered"
-msgstr ""
+msgstr "등기"
 
 msgid "Registration"
-msgstr ""
+msgstr "등록"
 
 msgid ""
 "Registration received.\n"
@@ -993,311 +991,309 @@ msgid ""
 "This screen checks again by itself every 30 seconds; GREEN checks now.\n"
 "\n"
 "%s"
-msgstr ""
+msgstr "등록이 접수되었습니다.\n\n상자는 개발자%s에 의해 활성화됩니다.\n\n이 화면은 30초마다 자동으로 다시 확인합니다. 이제 GREEN이 확인됩니다.\n\n%에스"
 
 msgid "Relevance"
-msgstr ""
+msgstr "관련성"
 
 msgid "Reload files"
-msgstr ""
+msgstr "파일 다시 로드"
 
 msgid "Remove"
-msgstr ""
+msgstr "제거하다"
 
 msgid "Remove all XC Diamond bouquets and the EPGImporter guide?"
-msgstr ""
+msgstr "모든 XC Diamond 부케와 EPGImporter 가이드를 제거하시겠습니까?"
 
 msgid "Remove bouquets"
-msgstr ""
+msgstr "꽃다발 제거"
 
 msgid "Remove completed from the list"
-msgstr ""
+msgstr "목록에서 완료 제거"
 
 msgid "Remove from Continue watching"
-msgstr ""
+msgstr "계속 시청에서 삭제"
 
 msgid "Remove from the list"
-msgstr ""
+msgstr "목록에서 제거"
 
 msgid "Remove from the list and delete the file"
-msgstr ""
+msgstr "목록에서 제거하고 파일을 삭제합니다."
 
 msgid "Remove the PIN protection"
-msgstr ""
+msgstr "PIN 보호 제거"
 
 msgid "Remove the registration of this box (MAC %s) from the server?"
-msgstr ""
+msgstr "서버에서 이 상자(MAC %s)의 등록을 제거하시겠습니까?"
 
 msgid "Remove the server %s from %s?"
-msgstr ""
+msgstr "%s 서버를 %s에서 제거하시겠습니까?"
 
 msgid "Removed from favorites"
-msgstr ""
+msgstr "즐겨찾기에서 삭제됨"
 
 msgid "Rename"
-msgstr ""
+msgstr "이름 바꾸기"
 
 msgid "Required field: %s"
-msgstr ""
+msgstr "필수 필드: %s"
 
 msgid "Resume from %s?"
-msgstr ""
+msgstr "%s에서 재개하시겠습니까?"
 
 msgid "Safe (recommended)"
-msgstr ""
+msgstr "안전함(권장)"
 
 msgid "Sat"
-msgstr ""
+msgstr "앉았다"
 
 msgid "Save"
-msgstr ""
+msgstr "구하다"
 
 msgid "Saving to: %s"
-msgstr ""
+msgstr "저장 위치: %s"
 
 msgid "Scan the QR with your phone to open the page. The code is too long to type by hand; for a short 6-digit code, set the web interface security to Simple."
-msgstr ""
+msgstr "휴대폰으로 QR을 스캔하여 페이지를 엽니다. 코드가 너무 길어서 직접 입력할 수 없습니다. 짧은 6자리 코드의 경우 웹 인터페이스 보안을 단순으로 설정하세요."
 
 msgid "Schedule"
-msgstr ""
+msgstr "일정"
 
 msgid "Scheduled"
-msgstr ""
+msgstr "예정됨"
 
 msgid "Search"
-msgstr ""
+msgstr "찾다"
 
 msgid "Search channels, movies and series"
-msgstr ""
+msgstr "채널, 영화, 시리즈 검색"
 
 msgid "Search everywhere, favorites, resume, parental control with PIN"
-msgstr ""
+msgstr "PIN으로 어디서나 검색, 즐겨찾기, 이력서, 자녀 보호 기능"
 
 msgid "Search in the title"
-msgstr ""
+msgstr "제목으로 검색해보세요"
 
 msgid "Searching"
-msgstr ""
+msgstr "수색"
 
 msgid "Season %d"
-msgstr ""
+msgstr "시즌 %d"
 
 msgid "Security code too long to type."
-msgstr ""
+msgstr "보안 코드가 너무 길어 입력할 수 없습니다."
 
 msgid "Series hidden inside movie lists are grouped by season"
-msgstr ""
+msgstr "영화 목록 안에 숨겨진 시리즈는 시즌별로 그룹화되어 있습니다."
 
 msgid "Series order"
-msgstr ""
+msgstr "시리즈 순서"
 
 msgid "Server"
-msgstr ""
+msgstr "섬기는 사람"
 
 msgid "Server address (e.g. http://myserver.com:8080) or full get.php link"
-msgstr ""
+msgstr "서버 주소(예: http://myserver.com:8080) 또는 전체 get.php 링크"
 
 msgid "Server address, e.g. http://myserver.com:8080  (for testing: http://PC-IP:8080)"
-msgstr ""
+msgstr "서버 주소(예: http://myserver.com:8080(테스트용: http://PC-IP:8080)"
 
 msgid "Server from file"
-msgstr ""
+msgstr "파일의 서버"
 
 msgid "Server list with background checks; updates from GitHub"
-msgstr ""
+msgstr "배경 조사가 포함된 서버 목록 GitHub의 업데이트"
 
 msgid "Server name"
-msgstr ""
+msgstr "서버 이름"
 
 msgid "Server name (optional)"
-msgstr ""
+msgstr "서버 이름(선택 사항)"
 
 msgid "Server not configured"
-msgstr ""
+msgstr "서버가 구성되지 않았습니다."
 
 msgid "Server unreachable"
-msgstr ""
+msgstr "서버에 연결할 수 없음"
 
 msgid "Server unreachable: %s"
-msgstr ""
+msgstr "서버에 연결할 수 없음: %s"
 
 msgid "Servers"
-msgstr ""
+msgstr "서버"
 
 msgid ""
 "Servers block accounts that make too many requests or use more connections than allowed.\n"
 "\n"
 "XC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n"
 "\n"
-"Settings > Network speed sets the pause between requests: Safe is gentle (recommended), Fast and Turbo load the lists quicker but a strict server may answer “too many requests” more often.\n"
-"\n"
 "With a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
-msgstr ""
+msgstr "서버는 너무 많은 요청을 하거나 허용된 것보다 더 많은 연결을 사용하는 계정을 차단합니다.\n\nXC Diamond는 서버당 한 번에 하나씩 질문하고 잠시 동안 답변을 유지하다가 서버가 \"요청이 너무 많습니다\"라고 말하면 2분 동안 중지합니다.\n\n단일 연결 계정 사용: 시청 시 실행 중인 다운로드가 일시 중지되고(플레이어를 닫으면 다시 시작됨) 예약된 다운로드는 TV에 동일한 서버의 채널이 표시되는 동안 기다립니다."
 
 msgid "Settings"
-msgstr ""
+msgstr "설정"
 
 msgid ""
 "Settings > Parental control and a 4-digit PIN.\n"
 "\n"
 "Adult categories are locked by themselves; others with MENU on the category. The PIN is asked once, until you close the plugin. With parental control on, the settings ask for the PIN too."
-msgstr ""
+msgstr "설정 > 자녀 보호 및 4자리 PIN.\n\n성인 카테고리는 자체적으로 잠겨 있습니다. 다른 카테고리에는 MENU가 있습니다. 플러그인을 닫을 때까지 PIN을 한 번 요청합니다. 자녀 보호 기능이 켜져 있으면 설정에서도 PIN을 요구합니다."
 
 msgid "Signal lost: reconnecting..."
-msgstr ""
+msgstr "신호 끊김: 다시 연결하는 중..."
 
 msgid "Simple (6-digit code)"
-msgstr ""
+msgstr "단순(6자리 코드)"
 
 msgid "Simple = a short 6-digit code, easy to type in the browser (fine on your home network). Strong = a long token, harder to type but safer. Changing this makes a new code/QR."
-msgstr ""
+msgstr "단순 = 짧은 6자리 코드로 브라우저에 쉽게 입력할 수 있습니다(홈 네트워크에서는 괜찮음). 강력함 = 긴 토큰으로, 입력하기 어렵지만 더 안전합니다. 이를 변경하면 새로운 코드/QR이 생성됩니다."
 
 msgid "Sort by"
-msgstr ""
+msgstr "정렬 기준"
 
 msgid "Sort the list..."
-msgstr ""
+msgstr "목록을 정렬해 보세요..."
 
 msgid "Specials"
-msgstr ""
+msgstr "스페셜"
 
 msgid "Stalker / MAG portal support: live, movies and series"
-msgstr ""
+msgstr "스토커/MAG 포털 지원: 라이브, 영화 및 시리즈"
 
 msgid "Starts %s"
-msgstr ""
+msgstr "%s 시작"
 
 msgid "Status"
-msgstr ""
+msgstr "상태"
 
 msgid "Stop"
-msgstr ""
+msgstr "멈추다"
 
 msgid "Stop all"
-msgstr ""
+msgstr "모두 중지"
 
 msgid "Stopped"
-msgstr ""
+msgstr "중지됨"
 
 msgid "Stopped at %d min"
-msgstr ""
+msgstr "%d분에 중지됨"
 
 msgid "Strong (long token)"
-msgstr ""
+msgstr "강함(긴 토큰)"
 
 msgid "Sun"
-msgstr ""
+msgstr "해"
 
 msgid "TMDB details language"
-msgstr ""
+msgstr "TMDB 세부정보 언어"
 
 msgid "TMDB has no trailer for this title."
-msgstr ""
+msgstr "TMDB에는 이 타이틀에 대한 예고편이 없습니다."
 
 msgid "TMDB key"
-msgstr ""
+msgstr "TMDB 키"
 
 msgid "TMDB rating"
-msgstr ""
+msgstr "TMDB 등급"
 
 msgid "TV series"
-msgstr ""
+msgstr "TV 시리즈"
 
 msgid "Tell me about new versions"
-msgstr ""
+msgstr "새 버전에 대해 알려주세요."
 
 msgid "Test connection"
-msgstr ""
+msgstr "테스트 연결"
 
 msgid "Testing the connection..."
-msgstr ""
+msgstr "연결 테스트 중..."
 
 msgid "The PIN must have 4 digits."
-msgstr ""
+msgstr "PIN은 4자리여야 합니다."
 
 msgid "The categories for the bouquets are chosen in Home > Bouquets. The automatic update works while the receiver is on."
-msgstr ""
+msgstr "부케 카테고리는 홈 > 부케에서 선택됩니다. 수신기가 켜져 있는 동안 자동 업데이트가 작동합니다."
 
 msgid "The channel keeps stopping: try another channel or the m3u8 format in Settings."
-msgstr ""
+msgstr "채널이 계속 중지됩니다. 설정에서 다른 채널이나 m3u8 형식을 사용해 보세요."
 
 msgid "The download in progress is paused: your account allows only one connection. It restarts when you close the player."
-msgstr ""
+msgstr "진행 중인 다운로드가 일시 중지되었습니다. 귀하의 계정은 한 번의 연결만 허용합니다. 플레이어를 닫으면 다시 시작됩니다."
 
 msgid "The download in progress keeps its folder; the next ones use the new one."
-msgstr ""
+msgstr "진행 중인 다운로드는 해당 폴더를 유지합니다. 다음 것은 새로운 것을 사용합니다."
 
 msgid "The first time it downloads the full server lists:"
-msgstr ""
+msgstr "처음으로 전체 서버 목록을 다운로드할 때:"
 
 msgid "The key built into XC Diamond is already set. You can replace it with your own free key from themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
-msgstr ""
+msgstr "XC Diamond에 내장된 키는 이미 설정되어 있습니다. themoviedb.org에서 자신만의 무료 키로 바꾸거나, 비우고 /etc/enigma2/xc/tmdb.txt에 쓸 수 있습니다."
 
 msgid "The licence check failed: %s"
-msgstr ""
+msgstr "라이센스 확인에 실패했습니다: %s"
 
 msgid ""
 "The license server cannot be reached.\n"
 "Check the internet connection.\n"
 "\n"
 "GREEN: try again"
-msgstr ""
+msgstr "라이센스 서버에 연결할 수 없습니다.\n인터넷 연결을 확인하세요.\n\n녹색: 다시 시도해 보세요"
 
 msgid ""
 "The license server sent an unexpected reply.\n"
 "\n"
 "GREEN: try again"
-msgstr ""
+msgstr "라이센스 서버가 예상치 못한 응답을 보냈습니다.\n\n녹색: 다시 시도해 보세요"
 
 msgid "The portal refused the handshake (check URL and MAC)"
-msgstr ""
+msgstr "포털에서 핸드셰이크를 거부했습니다(URL 및 MAC 확인)."
 
 msgid "The portal refused the session (check URL and MAC)"
-msgstr ""
+msgstr "포털에서 세션을 거부했습니다(URL 및 MAC 확인)."
 
 msgid "The server asked to slow down: try again in %d seconds."
-msgstr ""
+msgstr "서버에서 속도 저하를 요청했습니다. %d초 후에 다시 시도하세요."
 
 msgid "The server gave no address for this channel."
-msgstr ""
+msgstr "서버가 이 채널에 대한 주소를 제공하지 않았습니다."
 
 msgid "The server has no archive for this channel."
-msgstr ""
+msgstr "서버에 이 채널에 대한 아카이브가 없습니다."
 
 msgid "The server is no longer in the file %s"
-msgstr ""
+msgstr "서버가 더 이상 %s 파일에 없습니다."
 
 msgid ""
 "This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n"
 "\n"
 "GREEN: recover this box (MAC %s) - a new key is issued and you keep your registration. If it stays blocked, contact:\n"
 "%s"
-msgstr ""
+msgstr "이 MAC은 등록되어 있지만 이 상자에 저장된 키가 없거나 다릅니다(예: 이미지를 다시 설치한 후).\n\n녹색: 이 상자를 복구하세요(MAC %s) - 새 키가 발급되고 등록이 유지됩니다. 계속 차단된 경우 다음 연락처로 문의하세요.\n%s"
 
 msgid ""
 "This box has been blocked.\n"
 "\n"
 "For information:\n"
 "%s"
-msgstr ""
+msgstr "이 상자는 차단되었습니다.\n\n정보:\n%s"
 
 msgid ""
 "This box is authorized.\n"
 "\n"
 "OK: open XC Diamond"
-msgstr ""
+msgstr "이 상자는 승인되었습니다.\n\n확인: XC Diamond를 엽니다."
 
 msgid "This does not look like an Xtream server"
-msgstr ""
+msgstr "Xtream 서버처럼 보이지 않습니다"
 
 msgid "This programme is not in the archive."
-msgstr ""
+msgstr "이 프로그램은 아카이브에 없습니다."
 
 msgid "Thu"
-msgstr ""
+msgstr "목"
 
 msgid "Time zone"
-msgstr ""
+msgstr "시간대"
 
 msgid ""
 "To use XC Diamond this box must be registered once.\n"
@@ -1306,56 +1302,56 @@ msgid ""
 "GREEN: send the registration\n"
 "\n"
 "* = optional. The password is not sent in clear: only its fingerprint (SHA-256)."
-msgstr ""
+msgstr "XC Diamond를 사용하려면 이 박스를 한 번 등록해야 합니다.\n\n위/아래: 필드 선택 확인: 작성\n녹색: 등록 보내기\n\n* = 선택사항. 비밀번호는 일반 형식으로 전송되지 않고 지문(SHA-256)만 전송됩니다."
 
 msgid "Today"
-msgstr ""
+msgstr "오늘"
 
 msgid "Tomorrow"
-msgstr ""
+msgstr "내일"
 
 msgid "Too many requests: the server asked to wait"
-msgstr ""
+msgstr "요청이 너무 많습니다. 서버가 대기하도록 요청했습니다."
 
 msgid "Trailer"
-msgstr ""
+msgstr "트레일러"
 
 msgid "Trailer not available."
-msgstr ""
+msgstr "예고편을 사용할 수 없습니다."
 
 msgid "Trailer: please wait..."
-msgstr ""
+msgstr "예고편: 잠시만 기다려주세요..."
 
 msgid ""
 "Trailers need yt-dlp.\n"
 "\n"
 "From Telnet:\n"
 "opkg update && opkg install python3-yt-dlp"
-msgstr ""
+msgstr "예고편에는 yt-dlp가 필요합니다.\n\n텔넷에서:\nopkg 업데이트 && opkg 설치 python3-yt-dlp"
 
 msgid "Try again"
-msgstr ""
+msgstr "다시 시도하세요"
 
 msgid "Tue"
-msgstr ""
+msgstr "화요일"
 
 msgid "Turbo (risk of ban)"
-msgstr ""
+msgstr "터보(금지 위험)"
 
 msgid "Type the full address above in the browser, or scan the QR, to add, edit or activate accounts."
-msgstr ""
+msgstr "계정을 추가, 편집 또는 활성화하려면 위의 전체 주소를 브라우저에 입력하거나 QR을 스캔하세요."
 
 msgid "Unexpected reply"
-msgstr ""
+msgstr "예상치 못한 답변"
 
 msgid "Unknown"
-msgstr ""
+msgstr "알려지지 않은"
 
 msgid "Unlimited"
-msgstr ""
+msgstr "제한 없는"
 
 msgid "Unreachable"
-msgstr ""
+msgstr "연결할 수 없음"
 
 msgid ""
 "Up/Down: choose   OK or GREEN: open\n"
@@ -1363,246 +1359,246 @@ msgid ""
 "BLUE: settings   RED: exit\n"
 "\n"
 "On the right: account state, expiry, connections in use, server time and EPG guide."
-msgstr ""
+msgstr "위/아래: 확인 또는 녹색 선택: 열기\n노란색: 계정 및 EPG 가이드 새로 고침\n파란색: 설정 빨간색: 종료\n\n오른쪽: 계정 상태, 만료, 사용 중인 연결, 서버 시간 및 EPG 가이드."
 
 msgid ""
 "Update failed:\n"
 "%s\n"
 "\n"
 "The installed plugin was not touched."
-msgstr ""
+msgstr "업데이트 실패:\n%s\n\n설치된 플러그인은 건드리지 않았습니다."
 
 msgid "Updates"
-msgstr ""
+msgstr "업데이트"
 
 msgid "Use this one"
-msgstr ""
+msgstr "이것을 사용하세요"
 
 msgid "User %s"
-msgstr ""
+msgstr "사용자 %s"
 
 msgid "Username"
-msgstr ""
+msgstr "사용자 이름"
 
 msgid "Username: at least 3 characters"
-msgstr ""
+msgstr "사용자 이름: 최소 3자 이상"
 
 msgid "Version %s"
-msgstr ""
+msgstr "버전 %s"
 
 msgid "Version %s installed."
-msgstr ""
+msgstr "버전 %s이(가) 설치되었습니다."
 
 msgid "Video player"
-msgstr ""
+msgstr "비디오 플레이어"
 
 msgid "Waiting for approval"
-msgstr ""
+msgstr "승인을 기다리는 중"
 
 msgid "Waiting for the current download"
-msgstr ""
+msgstr "현재 다운로드를 기다리는 중"
 
 msgid "Waiting: the only connection of the account is in use (TV)"
-msgstr ""
+msgstr "대기 중: 계정의 유일한 연결이 사용 중입니다(TV)."
 
 msgid "Web interface (phone/PC)"
-msgstr ""
+msgstr "웹 인터페이스(전화/PC)"
 
 msgid "Web interface for the accounts (port 8765)"
-msgstr ""
+msgstr "계정용 웹 인터페이스(포트 8765)"
 
 msgid "Web interface not available."
-msgstr ""
+msgstr "웹 인터페이스를 사용할 수 없습니다."
 
 msgid "Web interface security"
-msgstr ""
+msgstr "웹 인터페이스 보안"
 
 msgid "Web interface switched off (Settings)."
-msgstr ""
+msgstr "웹 인터페이스가 꺼졌습니다(설정)."
 
 msgid "Web interface: server count and status, plus a security choice (6-digit code or long token)"
-msgstr ""
+msgstr "웹 인터페이스: 서버 수 및 상태, 보안 선택(6자리 코드 또는 긴 토큰)"
 
 msgid "Wed"
-msgstr ""
+msgstr "수요일"
 
 msgid "What's new"
-msgstr ""
+msgstr "새로운 소식"
 
 msgid "When to download"
-msgstr ""
+msgstr "다운로드 시기"
 
 msgid "Where the download panel saves movies and episodes. Empty = /media/hdd/movie. OK: choose the folder."
-msgstr ""
+msgstr "다운로드 패널이 영화와 에피소드를 저장하는 위치입니다. 비어 있음 = /media/hdd/movie. 확인: 폴더를 선택하세요."
 
 msgid "Wrong PIN."
-msgstr ""
+msgstr "PIN이 잘못되었습니다."
 
 msgid "Wrong credentials"
-msgstr ""
+msgstr "잘못된 자격 증명"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "잘못된 사용자 이름 또는 비밀번호"
 
 msgid "XC Diamond"
-msgstr ""
+msgstr "XC 다이아몬드"
 
 msgid ""
 "XC Diamond %s installed.\n"
 "Restart the GUI now?"
-msgstr ""
+msgstr "XC 다이아몬드 %s이(가) 설치되었습니다.\n지금 GUI를 다시 시작하시겠습니까?"
 
 msgid ""
 "XC Diamond %s is available.\n"
 "Open XC Diamond → Info to install it."
-msgstr ""
+msgstr "XC 다이아몬드 %s을(를) 사용할 수 있습니다.\nXC Diamond → Info를 열어 설치하세요."
 
 msgid "XC Diamond bouquet created: %d lists, %d items."
-msgstr ""
+msgstr "XC 다이아몬드 부케가 생성되었습니다: 목록 %d개, 항목 %d개."
 
 msgid "XC Diamond bouquets removed (%d files). The other bouquets were not touched."
-msgstr ""
+msgstr "XC 다이아몬드 부케가 제거되었습니다(파일 %d개). 다른 꽃다발은 손대지 않았습니다."
 
 msgid "Xtream IPTV with TMDB details"
-msgstr ""
+msgstr "TMDB 세부 정보가 포함된 Xtream IPTV"
 
 msgid "YELLOW: install"
-msgstr ""
+msgstr "노란색: 설치"
 
 msgid "Year (newest)"
-msgstr ""
+msgstr "연도(최신)"
 
 msgid "Yesterday"
-msgstr ""
+msgstr "어제"
 
 msgid "You have the latest version (%s)."
-msgstr ""
+msgstr "최신 버전(%s)이 있습니다."
 
 msgid "active"
-msgstr ""
+msgstr "활동적인"
 
 msgid "all %d shown"
-msgstr ""
+msgstr "모두 %d개 표시됨"
 
 msgid "built-in key"
-msgstr ""
+msgstr "내장 키"
 
 msgid "by %s"
-msgstr ""
+msgstr "%s 기준"
 
 msgid "checked %s"
-msgstr ""
+msgstr "%s 확인함"
 
 msgid "download interrupted at %d%%"
-msgstr ""
+msgstr "다운로드가 %d%%에서 중단되었습니다."
 
 msgid "downloading..."
-msgstr ""
+msgstr "다운로드 중..."
 
 msgid "empty download"
-msgstr ""
+msgstr "빈 다운로드"
 
 msgid "empty reply from GitHub"
-msgstr ""
+msgstr "GitHub의 빈 응답"
 
 msgid "error: %s"
-msgstr ""
+msgstr "오류: %s"
 
 msgid "every %s hours"
-msgstr ""
+msgstr "%s시간마다"
 
 msgid "every day at %s"
-msgstr ""
+msgstr "매일 %s에"
 
 msgid "in use"
-msgstr ""
+msgstr "사용 중"
 
 msgid "invalid file name"
-msgstr ""
+msgstr "잘못된 파일 이름"
 
 msgid "invalid package address"
-msgstr ""
+msgstr "잘못된 패키지 주소"
 
 msgid "invalid version.json"
-msgstr ""
+msgstr "잘못된 버전.json"
 
 msgid "key not set"
-msgstr ""
+msgstr "키가 설정되지 않았습니다"
 
 msgid "new %s"
-msgstr ""
+msgstr "소식"
 
 msgid "no"
-msgstr ""
+msgstr "아니요"
 
 msgid "not downloaded yet"
-msgstr ""
+msgstr "아직 다운로드되지 않았습니다"
 
 msgid "not enough free space (%d MB free)"
-msgstr ""
+msgstr "여유 공간이 부족합니다(%dMB 여유 공간)."
 
 msgid "off"
-msgstr ""
+msgstr "끄다"
 
 msgid "on air"
-msgstr ""
+msgstr "방송 중"
 
 msgid "per-channel guide (from the portal)"
-msgstr ""
+msgstr "채널별 가이드(포털에서)"
 
 msgid "server time %s"
-msgstr ""
+msgstr "서버 시간 %s"
 
 msgid "sha256 check failed: damaged or different package"
-msgstr ""
+msgstr "sha256 검사 실패: 손상되었거나 다른 패키지"
 
 msgid "the GitHub certificate cannot be checked on this receiver (install the package ca-certificates): %s"
-msgstr ""
+msgstr "이 수신기에서 GitHub 인증서를 확인할 수 없습니다(ca-certificates 패키지 설치): %s"
 
 msgid "the package contains a misplaced file: %s"
-msgstr ""
+msgstr "패키지에 위치가 잘못된 파일이 포함되어 있습니다: %s"
 
 msgid "the server gave no address for this video"
-msgstr ""
+msgstr "서버가 이 동영상에 대한 주소를 제공하지 않았습니다."
 
 msgid "the server has no full guide (using the per-channel one)"
-msgstr ""
+msgstr "서버에 전체 가이드가 없습니다(채널별 가이드 사용)."
 
 msgid "the update is not signed by the developer: not installed"
-msgstr ""
+msgstr "업데이트가 개발자에 의해 서명되지 않았습니다. 설치되지 않았습니다."
 
 msgid "today %s"
-msgstr ""
+msgstr "오늘 %s"
 
 msgid "tomorrow %s"
-msgstr ""
+msgstr "내일 %s"
 
 msgid "trial"
-msgstr ""
+msgstr "재판"
 
 msgid "unexpected package size"
-msgstr ""
+msgstr "예상치 못한 패키지 크기"
 
 msgid "unreadable package: %s"
-msgstr ""
+msgstr "읽을 수 없는 패키지: %s"
 
 msgid "updates are reserved for authorized boxes"
-msgstr ""
+msgstr "업데이트는 승인된 상자에 대해 예약되어 있습니다."
 
 msgid "version.json without a version"
-msgstr ""
+msgstr "버전이 없는 version.json"
 
 msgid "with many titles it takes a few seconds."
-msgstr ""
+msgstr "제목이 많으면 몇 초 정도 걸립니다."
 
 msgid "yes"
-msgstr ""
+msgstr "예"
 
 msgid "yesterday %s"
-msgstr ""
+msgstr "어제 %s"
 
 msgid "your key"
-msgstr ""
+msgstr "당신의 열쇠"
 
 msgid "“XC Diamond” and start the import."
-msgstr ""
+msgstr "\"XC Diamond\"를 선택하고 가져오기를 시작합니다."

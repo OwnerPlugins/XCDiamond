@@ -15,72 +15,72 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "%+d hour"
-msgstr ""
+msgstr "%+d時間"
 
 msgid "%+d hours"
-msgstr ""
+msgstr "%+d 時間"
 
 msgid "%d GB free"
-msgstr ""
+msgstr "%d GB の空き容量"
 
 msgid "%d categories"
-msgstr ""
+msgstr "%d カテゴリ"
 
 msgid "%d categories chosen"
-msgstr ""
+msgstr "%d カテゴリが選択されました"
 
 msgid "%d channel with archive"
-msgstr ""
+msgstr "アーカイブのある %d チャンネル"
 
 msgid "%d channels, downloaded %s"
-msgstr ""
+msgstr "%d チャンネル、ダウンロードされた %s"
 
 msgid "%d chosen"
-msgstr ""
+msgstr "%d 個が選択されました"
 
 msgid "%d day"
-msgstr ""
+msgstr "%d 日"
 
 msgid "%d ep."
-msgstr ""
+msgstr "%d 話"
 
 msgid "%d episode"
-msgstr ""
+msgstr "%d エピソード"
 
 msgid ""
 "%d episodes added to the downloads.\n"
 "Open Home > Downloads to choose when."
-msgstr ""
+msgstr "%d 個のエピソードがダウンロードに追加されました。\n[ホーム] > [ダウンロード] を開いて、いつ行うかを選択します。"
 
 msgid "%d in the list"
-msgstr ""
+msgstr "リスト内に %d 個あります"
 
 msgid "%d lists, %d items, %d channels with guide"
-msgstr ""
+msgstr "%d リスト、%d 項目、%d チャンネル (ガイド付き)"
 
 msgid "%d min left"
-msgstr ""
+msgstr "残り %d 分"
 
 msgid "%d of %d shown"
-msgstr ""
+msgstr "%d/%d を表示"
 
 msgid "%d results"
-msgstr ""
+msgstr "%d 件の結果"
 
 msgid "%d seas. • %d ep."
-msgstr ""
+msgstr "%d 個の海。 • %d 話"
 
 msgid "%d season"
-msgstr ""
+msgstr "%d シーズン"
 
 msgid "%d servers   •   %d online"
-msgstr ""
+msgstr "%d サーバー • %d オンライン"
 
 msgid "%d servers   •   checking %d/%d"
-msgstr ""
+msgstr "%d サーバー • %d/%d をチェックしています"
 
 msgid "%d titles   •   %s  (MENU)"
-msgstr ""
+msgstr "%d タイトル • %s (メニュー)"
 
 msgid ""
 "%s\n"
@@ -88,19 +88,19 @@ msgid ""
 "%s\n"
 "\n"
 "Choose another server from the Servers menu."
-msgstr ""
+msgstr "%s\n\n%s\n\n「サーバー」メニューから別のサーバーを選択します。"
 
 msgid "%s: spaces and line breaks are not allowed"
-msgstr ""
+msgstr "%s: スペースと改行は使用できません"
 
 msgid "(empty)"
-msgstr ""
+msgstr "（空の）"
 
 msgid "(one sub-bouquet for each category)"
-msgstr ""
+msgstr "(各カテゴリーにつき1つのサブブーケ)"
 
 msgid "(set the TMDB key)"
-msgstr ""
+msgstr "(TMDBキーを設定)"
 
 msgid ""
 "/etc/enigma2/xc/\n"
@@ -113,7 +113,7 @@ msgid ""
 "/etc/epgimport/xcd_*.xml  EPGImporter guide (one per account)\n"
 "/etc/enigma2/userbouquet.xcd_*.tv  bouquets (one per account)\n"
 "/media/hdd/movie  downloads (can be changed)"
-msgstr ""
+msgstr "/etc/enigma2/xc/\n playlist.txt サーバー (およびフォルダーの他の .txt)\n tmdb.txt TMDB キー (オプション)\n お気に入り.json 再開.json ダウンロード.json\n 検索.json protected.json サーバーキャッシュ.json\n webif.token Web インターフェイス コード\n\n/etc/epgimport/xcd_*.xml EPGImporter ガイド (アカウントごとに 1 つ)\n/etc/enigma2/userbouquet.xcd_*.tv ブーケ (アカウントごとに 1 つ)\n/media/hdd/movie ダウンロード (変更可能)"
 
 msgid ""
 "1. Add your server: Home > Servers > MENU > Add a server, or write it in the file /etc/enigma2/xc/playlist.txt (one per line).\n"
@@ -133,47 +133,47 @@ msgid ""
 "2. In Servers choose the server with OK.\n"
 "\n"
 "3. Movie and series details come from TMDB: a key is already included. You can use your own free key in Settings or in /etc/enigma2/xc/tmdb.txt."
-msgstr ""
+msgstr "1. サーバーを追加します: ホーム > サーバー > メニュー > サーバーを追加するか、ファイル /etc/enigma2/xc/playlist.txt (1 行に 1 つ) にサーバーを書き込みます。\n\n受け入れられる行:\n http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n http://server.com:8080 ユーザーパス\n 名前 | http://server.com:8080 ユーザーパス\n\nストーカー/MAG ポータル (URL + MAC アドレス):\n http://portal.com:8080 00:1A:79:AA:BB:CC\n 名前 | http://portal.com/c/ 00:1A:79:AA:BB:CC\n「ユーザー」が MAC である行はポータルとして読み取られます (「ストーカー / MAG ポータル」を参照)。\n\nフォルダー内の他の .txt ファイルも読み取られます。古い XC の xclink.txt。フォルダーは設定で変更できます。\n\n2. 「サーバー」でサーバーを選択し、「OK」をクリックします。\n\n3. 映画とシリーズの詳細は TMDB から取得されます。キーはすでに含まれています。設定または /etc/enigma2/xc/tmdb.txt で独自の無料キーを使用できます。"
 
 msgid "Access denied"
-msgstr ""
+msgstr "アクセスが拒否されました"
 
 msgid "Account"
-msgstr ""
+msgstr "アカウント"
 
 msgid "Active"
-msgstr ""
+msgstr "アクティブ"
 
 msgid "Add a server"
-msgstr ""
+msgstr "サーバーを追加する"
 
 msgid "Add the whole season %d to the downloads"
-msgstr ""
+msgstr "シーズン全体 %d をダウンロードに追加します"
 
 msgid "Add this episode to the downloads"
-msgstr ""
+msgstr "このエピソードをダウンロードに追加します"
 
 msgid "Add to downloads"
-msgstr ""
+msgstr "ダウンロードに追加"
 
 msgid "Added to favorites"
-msgstr ""
+msgstr "お気に入りに追加されました"
 
 msgid ""
 "Added to the downloads:\n"
 "%s\n"
 "\n"
 "Open Home > Downloads to choose when."
-msgstr ""
+msgstr "ダウンロードに追加されたもの:\n%s\n\n[ホーム] > [ダウンロード] を開いて、いつ行うかを選択します。"
 
 msgid "Adult categories lock by themselves; others are protected from the list with MENU. The PIN is asked once per session."
-msgstr ""
+msgstr "アダルト カテゴリは自動的にロックされます。その他は MENU を使用してリストから保護されます。 PIN はセッションごとに 1 回尋ねられます。"
 
 msgid "All"
-msgstr ""
+msgstr "全て"
 
 msgid "All / none"
-msgstr ""
+msgstr "すべて / なし"
 
 msgid ""
 "All the servers of the playlist folder, checked in the background: Active, Banned, Disabled, Expired, Wrong credentials, Unreachable.\n"
@@ -184,391 +184,388 @@ msgid ""
 "On the right: address, code and QR to manage the accounts from a phone or computer (see “Web interface”).\n"
 "\n"
 "Lines of xclink.txt (old XC) stay in the XC format, so XC can still read them."
-msgstr ""
+msgstr "プレイリスト フォルダーのすべてのサーバーがバックグラウンドでチェックされます: アクティブ、禁止、無効、期限切れ、間違った資格情報、到達不能。\n\nOK/緑: このサーバーを使用します 黄: すべてを再度確認します 青: ファイルをリロードします\nメニュー: サーバー、プレイリストフォルダーの追加、編集、名前変更、削除。\n\n右側: 電話またはコンピュータからアカウントを管理するためのアドレス、コード、QR (「Web インターフェース」を参照)。\n\nxclink.txt (古い XC) の行は XC 形式のままであるため、XC は引き続き読み取ることができます。"
 
 msgid ""
 "Already in the downloads:\n"
 "%s"
-msgstr ""
+msgstr "すでにダウンロードされています:\n%s"
 
 msgid "At %s"
-msgstr ""
+msgstr "%s で"
 
 msgid "At the bottom"
-msgstr ""
+msgstr "一番下に"
 
 msgid "At the bottom of the list"
-msgstr ""
+msgstr "リストの一番下にある"
 
 msgid "At the top"
-msgstr ""
+msgstr "頂上で"
 
 msgid "At the top of the list"
-msgstr ""
+msgstr "リストの一番上にある"
 
 msgid "Authorized"
-msgstr ""
+msgstr "認可された"
 
 msgid "Automatic"
-msgstr ""
+msgstr "自動"
 
 msgid "Automatic is right almost always. If programmes are a few hours ahead or behind, correct it here (or with 7/8/9 in the channel list)."
-msgstr ""
+msgstr "ほとんどの場合、自動が正しいです。番組が数時間進んでいる、または遅れている場合は、ここで (またはチャンネル リストの 7/8/9 で) 修正します。"
 
 msgid "Automatic server check"
-msgstr ""
+msgstr "自動サーバーチェック"
 
 msgid "Automatic update"
-msgstr ""
+msgstr "自動更新"
 
 msgid "Automatic update of the bouquets"
-msgstr ""
+msgstr "花束の自動更新"
 
 msgid "Automatic update: %s"
-msgstr ""
+msgstr "自動更新: %s"
 
 msgid "Back"
-msgstr ""
+msgstr "戻る"
 
 msgid "Banned"
-msgstr ""
+msgstr "禁止"
 
 msgid "Bouquet export with EPGImporter guide and scheduled update"
-msgstr ""
+msgstr "EPGImporter による花束のエクスポート ガイドとスケジュールされた更新"
 
 msgid "Bouquet moved: %s."
-msgstr ""
+msgstr "花束を移動しました: %s。"
 
 msgid "Bouquet options"
-msgstr ""
+msgstr "花束のオプション"
 
 msgid "Bouquet: add Favorites"
-msgstr ""
+msgstr "花束: お気に入りを追加"
 
 msgid "Bouquet: automatic update"
-msgstr ""
+msgstr "花束：自動更新"
 
 msgid "Bouquet: create the EPGImporter guide"
-msgstr ""
+msgstr "Bouquet: EPGImporter ガイドの作成"
 
 msgid "Bouquet: position in the TV list"
-msgstr ""
+msgstr "花束: TV リスト内の位置"
 
 msgid "Bouquet: update every"
-msgstr ""
+msgstr "花束: 毎回更新"
 
 msgid "Bouquet: update time"
-msgstr ""
+msgstr "花束：更新時間"
 
 msgid "Bouquets"
-msgstr ""
+msgstr "花束"
 
 msgid "Bouquets and EPG guide"
-msgstr ""
+msgstr "花束とEPGガイド"
 
 msgid "Box authorization"
-msgstr ""
+msgstr "ボックス認証"
 
 msgid "Box not recognized"
-msgstr ""
+msgstr "ボックスが認識されない"
 
 msgid "Cancel"
-msgstr ""
+msgstr "キャンセル"
 
 msgid "Cancel registration"
-msgstr ""
+msgstr "登録をキャンセルする"
 
 msgid "Cannot load the details: %s"
-msgstr ""
+msgstr "詳細をロードできません: %s"
 
 msgid "Cannot load the series: %s"
-msgstr ""
+msgstr "シリーズをロードできません: %s"
 
 msgid "Cannot play: %s"
-msgstr ""
+msgstr "再生できません: %s"
 
 msgid "Cannot read the MAC address"
-msgstr ""
+msgstr "MACアドレスを読み取れません"
 
 msgid "Cannot write the file: %s"
-msgstr ""
+msgstr "ファイルに書き込めません: %s"
 
 msgid "Cast"
-msgstr ""
+msgstr "キャスト"
 
 msgid "Cast:"
-msgstr ""
+msgstr "キャスト："
 
 msgid "Catch-up"
-msgstr ""
+msgstr "追いつく"
 
 msgid "Catch-up and EPG now work on portals too"
-msgstr ""
+msgstr "キャッチアップと EPG がポータルでも機能するようになりました"
 
 msgid "Catchup"
-msgstr ""
+msgstr "ケチャップ"
 
 msgid "Catchup (archive of %d days)"
-msgstr ""
+msgstr "キャッチアップ (%d 日のアーカイブ)"
 
 msgid "Catchup: %d days of archive (MENU)"
-msgstr ""
+msgstr "キャッチアップ: %d 日分のアーカイブ (メニュー)"
 
 msgid "Categories to show"
-msgstr ""
+msgstr "表示するカテゴリ"
 
 msgid "Channels"
-msgstr ""
+msgstr "チャンネル"
 
 msgid "Check"
-msgstr ""
+msgstr "チェック"
 
 msgid "Check all again"
-msgstr ""
+msgstr "もう一度すべてを確認してください"
 
 msgid ""
 "Check failed:\n"
 "%s\n"
 "\n"
 "Try again later (GREEN)."
-msgstr ""
+msgstr "チェックに失敗しました:\n%s\n\n後でもう一度お試しください (緑色)。"
 
 msgid "Check now"
-msgstr ""
+msgstr "今すぐチェック"
 
 msgid "Checked on %s."
-msgstr ""
+msgstr "%s でチェックされました。"
 
 msgid "Checking GitHub..."
-msgstr ""
+msgstr "GitHubをチェック中..."
 
 msgid "Checking..."
-msgstr ""
+msgstr "チェック中..."
 
 msgid "Choose at least one category (OK)."
-msgstr ""
+msgstr "カテゴリを少なくとも 1 つ選択します (OK)。"
 
 msgid "Choose categories to show..."
-msgstr ""
+msgstr "表示するカテゴリを選択してください..."
 
 msgid "Choose which categories to show: select all / none, then save"
-msgstr ""
+msgstr "表示するカテゴリを選択します: すべて選択するか何も選択せず、保存します"
 
 msgid "Completed"
-msgstr ""
+msgstr "完了"
 
 msgid "Configure the server first (BLUE key)."
-msgstr ""
+msgstr "最初にサーバーを構成します (青色のキー)。"
 
 msgid "Connected: account %s, expires %s, connections %s"
-msgstr ""
+msgstr "接続済み: アカウント %s、期限切れ %s、接続数 %s"
 
 msgid "Connecting..."
-msgstr ""
+msgstr "接続中..."
 
 msgid "Connection failed: %s"
-msgstr ""
+msgstr "接続に失敗しました: %s"
 
 msgid "Connections"
-msgstr ""
+msgstr "接続"
 
 msgid "Connections %s"
-msgstr ""
-
-msgid "Connections and bans"
-msgstr ""
+msgstr "接続 %s"
 
 msgid "Continue watching"
-msgstr ""
+msgstr "視聴を続ける"
 
 msgid "Country"
-msgstr ""
+msgstr "国"
 
 msgid "Create bouquets"
-msgstr ""
+msgstr "花束を作成する"
 
 msgid "Created by:"
-msgstr ""
+msgstr "作成者:"
 
 msgid "Creating the bouquets: %d of %d"
-msgstr ""
+msgstr "ブーケを作成しています: %d/%d"
 
 msgid "DEMO   OK: enter the plugin   YELLOW: next state"
-msgstr ""
+msgstr "デモ OK: プラグインに入ります 黄色: 次の状態"
 
 msgid "DEMO: made-up data, no server"
-msgstr ""
+msgstr "デモ: 作成されたデータ、サーバーなし"
 
 msgid "Data: %s"
-msgstr ""
+msgstr "データ: %s"
 
 msgid "Default (server)"
-msgstr ""
+msgstr "デフォルト（サーバー）"
 
 msgid "Director"
-msgstr ""
+msgstr "監督"
 
 msgid "Director:"
-msgstr ""
+msgstr "監督："
 
 msgid "Disabled"
-msgstr ""
+msgstr "無効"
 
 msgid "Do you like XC Diamond? Buy me a coffee"
-msgstr ""
+msgstr "XCダイヤモンドは好きですか？コーヒーを買ってきて"
 
 msgid "Download"
-msgstr ""
+msgstr "ダウンロード"
 
 msgid "Download all now (one after the other)"
-msgstr ""
+msgstr "今すぐすべてをダウンロードしてください（1 つずつ）"
 
 msgid "Download folder"
-msgstr ""
+msgstr "ダウンロードフォルダ"
 
 msgid "Downloading"
-msgstr ""
+msgstr "ダウンロード中"
 
 msgid "Downloading version %s..."
-msgstr ""
+msgstr "バージョン %s をダウンロード中..."
 
 msgid "Downloads"
-msgstr ""
+msgstr "ダウンロード"
 
 msgid "EPG guide"
-msgstr ""
+msgstr "EPGガイド"
 
 msgid "EPG time correction"
-msgstr ""
+msgstr "EPG時刻修正"
 
 msgid "EPG time: %+d h"
-msgstr ""
+msgstr "EPG 時間: %+d h"
 
 msgid "EPG time: automatic"
-msgstr ""
+msgstr "EPG時間：自動"
 
 msgid "Edit address, username and password"
-msgstr ""
+msgstr "アドレス、ユーザー名、パスワードを編集する"
 
 msgid "Email"
-msgstr ""
+msgstr "電子メール"
 
 msgid "Enter the parental PIN"
-msgstr ""
+msgstr "保護者用PINを入力してください"
 
 msgid "Episode %d"
-msgstr ""
+msgstr "エピソード %d"
 
 msgid "Error"
-msgstr ""
+msgstr "エラー"
 
 msgid "Error while creating: %s"
-msgstr ""
+msgstr "作成中にエラーが発生しました: %s"
 
 msgid "Error: %s"
-msgstr ""
+msgstr "エラー: %s"
 
 msgid "Every %s hours"
-msgstr ""
+msgstr "%s 時間ごと"
 
 msgid "Every 6 hours"
-msgstr ""
+msgstr "6時間ごと"
 
 msgid "Every day at %s"
-msgstr ""
+msgstr "毎日 %s"
 
 msgid "Every day at a fixed time"
-msgstr ""
+msgstr "毎日決まった時間に"
 
 msgid "Every few hours"
-msgstr ""
+msgstr "数時間ごと"
 
 msgid "Every hour"
-msgstr ""
+msgstr "1時間ごと"
 
 msgid "Exit"
-msgstr ""
+msgstr "出口"
 
 msgid "Expired"
-msgstr ""
+msgstr "期限切れ"
 
 msgid "Expires"
-msgstr ""
+msgstr "有効期限が切れます"
 
 msgid "Expires %s"
-msgstr ""
+msgstr "%s の期限が切れます"
 
 msgid "FROM YOUR PHONE OR COMPUTER"
-msgstr ""
+msgstr "携帯電話またはコンピュータから"
 
 msgid "Fast"
-msgstr ""
+msgstr "速い"
 
 msgid "Favorite"
-msgstr ""
+msgstr "お気に入り"
 
 msgid "Favorites"
-msgstr ""
+msgstr "お気に入り"
 
 msgid "Favorites in the bouquet: %s"
-msgstr ""
+msgstr "花束のお気に入り: %s"
 
 msgid "Files"
-msgstr ""
+msgstr "ファイル"
 
 msgid "First enable parental control and choose a PIN in Settings."
-msgstr ""
+msgstr "まず、ペアレンタルコントロールを有効にし、設定で PIN を選択します。"
 
 msgid "Fixes: posters, QR code and portal playback; debug off by default"
-msgstr ""
+msgstr "修正: ポスター、QR コード、ポータルの再生。デフォルトでデバッグがオフになる"
 
 msgid "Folder of playlist.txt"
-msgstr ""
+msgstr "playlist.txtのフォルダー"
 
 msgid "Folder with playlist.txt (servers added from the plugin) and the other .txt lists, e.g. xclink.txt of XC. OK: choose the folder."
-msgstr ""
+msgstr "playlist.txt (プラグインから追加されたサーバー) と他の .txt リストを含むフォルダー (例: XCのxclink.txt。 OK: フォルダーを選択します。"
 
 msgid "Folder: %s"
-msgstr ""
+msgstr "フォルダ: %s"
 
 msgid "Format:"
-msgstr ""
+msgstr "形式："
 
 msgid "Fri"
-msgstr ""
+msgstr "金"
 
 msgid "Full EPG guide in the lists and in the player"
-msgstr ""
+msgstr "リストとプレーヤー内の完全な EPG ガイド"
 
 msgid ""
 "GREEN or OK: play   YELLOW: favorite   BLUE: trailer (needs yt-dlp)\n"
 "MENU: add the movie, the episode or the whole season to the downloads\n"
 "\n"
 "Series: Left/Right switches between seasons and episodes. ▶ 12 min on an episode = you stopped there."
-msgstr ""
+msgstr "緑または OK: 再生します 黄: お気に入り 青: トレーラー (yt-dlp が必要)\nメニュー: 映画、エピソード、またはシーズン全体をダウンロードに追加します\n\nシリーズ: 左/右でシーズンとエピソードを切り替えます。 ▶ 1 エピソードが 12 分 = そこで停止しました。"
 
 msgid "GREEN: create/update the XC Diamond bouquet"
-msgstr ""
+msgstr "緑: XC ダイヤモンド ブーケを作成/更新します"
 
 msgid "Getting started"
-msgstr ""
+msgstr "はじめる"
 
 msgid "Guide for EPGImporter: %s"
-msgstr ""
+msgstr "EPGImporter のガイド: %s"
 
 msgid ""
 "Guide: %d channels linked.\n"
 "In EPGImporter enable the source “XC Diamond”."
-msgstr ""
+msgstr "ガイド: %d チャンネルがリンクされました。\nEPGImporter でソース「XC Diamond」を有効にします。"
 
 msgid "Guide: in EPGImporter enable the source"
-msgstr ""
+msgstr "ガイド: EPGImporter でソースを有効にする"
 
 msgid "Help"
-msgstr ""
+msgstr "ヘルプ"
 
 msgid "Home"
-msgstr ""
+msgstr "家"
 
 msgid ""
 "Home > Bouquets: OK ticks the categories, GREEN creates the bouquet of the active account (named after it, one sub-bouquet per category) in the TV list. BLUE removes it. Each account keeps its own bouquet, so several servers do not overwrite each other.\n"
@@ -576,7 +573,7 @@ msgid ""
 "MENU: position in the TV list (top, bottom, leave where it is) and automatic update (every day at a time or every few hours).\n"
 "\n"
 "Guide: in EPGImporter enable the source “XC Diamond” and start the import."
-msgstr ""
+msgstr "ホーム > ブーケ: [OK] をクリックするとカテゴリにチェックが入り、GREEN は TV リストにアクティブなアカウントのブーケ (その名前にちなんで名付けられ、カテゴリごとに 1 つのサブブーケ) を作成します。ブルーはそれを削除します。各アカウントは独自のブーケを保持するため、複数のサーバーが相互に上書きすることはありません。\n\nメニュー: TV リスト内の位置 (上、下、その位置のまま) と自動更新 (毎日、または数時間ごと)。\n\nガイド: EPGImporter でソース「XC Diamond」を有効にし、インポートを開始します。"
 
 msgid ""
 "Home > Catchup shows only the categories and channels the server keeps in the archive (the number of days is on the right).\n"
@@ -584,28 +581,28 @@ msgid ""
 "OK on a channel: days and programmes. Bright programmes are in the archive and play with OK; dim ones are not recorded.\n"
 "\n"
 "From the channel list: MENU on a channel with archive."
-msgstr ""
+msgstr "[ホーム] > [キャッチアップ] には、サーバーがアーカイブに保持しているカテゴリとチャンネルのみが表示されます (日数は右側にあります)。\n\nチャンネルで OK: 曜日とプログラム。明るいプログラムはアーカイブにあり、OK で再生されます。暗いものは記録されません。\n\nチャンネルリストから: アーカイブのあるチャンネルのメニュー。"
 
 msgid "How fast the lists are fetched. Safe keeps the servers happy; Fast and Turbo are quicker but a strict server may answer 'too many requests' and pause for a while."
-msgstr ""
+msgstr "リストがフェッチされる速度。 Safe はサーバーを快適に保ちます。 Fast と Turbo は高速ですが、厳密なサーバーは「多すぎるリクエスト」に応答し、しばらく停止する可能性があります。"
 
 msgid "INFO: details   1/3: ±1 min   4/6: ±5 min   7/9: ±10 min   EXIT: exit"
-msgstr ""
+msgstr "INFO：詳細 1/3：±1分 4/6：±5分 7/9：±10分 EXIT：終了"
 
 msgid ""
 "INFO: details panel (channels: guide)   EXIT: close\n"
 "Channels: CH+/CH- or Up/Down change channel. If the stream stops, the player reconnects by itself.\n"
 "Movies and episodes: 1/3 = 1 minute back/forward, 4/6 = 5 minutes, 7/9 = 10 minutes. When you close, the position is saved: next time you can resume from there."
-msgstr ""
+msgstr "INFO: 詳細パネル (チャンネル: ガイド) EXIT: 閉じる\nチャンネル: CH+/CH- または Up/Down 変更チャンネル。ストリームが停止した場合、プレーヤーは自動的に再接続します。\n映画とエピソード: 1/3 = 1 分間戻る/進む、4/6 = 5 分間、7/9 = 10 分間。閉じるとポジションが保存され、次回はそこから再開できます。"
 
 msgid "INFO: guide   CH+/CH- or ▲▼: channel   EXIT: exit"
-msgstr ""
+msgstr "INFO: ガイド CH+/CH- または ▲▼: チャンネル EXIT: 終了"
 
 msgid "IPTV server"
-msgstr ""
+msgstr "IPTVサーバー"
 
 msgid "In %d hours"
-msgstr ""
+msgstr "%d 時間以内"
 
 msgid ""
 "In a movie or series page press MENU > Add to downloads: the title goes into the panel (Home > Downloads) and you decide there.\n"
@@ -616,42 +613,42 @@ msgid ""
 "MENU: download all, stop all, clear completed, folder\n"
 "\n"
 "One download at a time, also with the plugin closed. A stopped download restarts where it stopped."
-msgstr ""
+msgstr "映画またはシリーズのページで、[メニュー] > [ダウンロードに追加] を押します。パネル ([ホーム] > [ダウンロード]) にタイトルが表示され、そこで決定します。\n\n緑: 今すぐダウンロード / 停止 / 完了したら再生\n黄色: スケジュール (夜間または数時間後)\n青: リストから削除します (必要に応じてファイルも削除します)\nMENU：全ダウンロード、全停止、クリア完了、フォルダ\n\nプラグインを閉じた状態で、一度に 1 つずつダウンロードします。停止したダウンロードは、停止した場所から再開されます。"
 
 msgid "In the list"
-msgstr ""
+msgstr "リストの中で"
 
 msgid "Info"
-msgstr ""
+msgstr "情報"
 
 msgid "Install %s"
-msgstr ""
+msgstr "%s をインストールする"
 
 msgid ""
 "Install XC Diamond %s?\n"
 "The GUI restarts at the end."
-msgstr ""
+msgstr "XC Diamond %s をインストールしますか?\n最後に GUI が再起動されます。"
 
 msgid "Installed: %s"
-msgstr ""
+msgstr "インストール済み: %s"
 
 msgid "Installing..."
-msgstr ""
+msgstr "インストール中..."
 
 msgid "Invalid reply from the server"
-msgstr ""
+msgstr "サーバーからの無効な応答"
 
 msgid "LIVE CHANNELS"
-msgstr ""
+msgstr "ライブチャンネル"
 
 msgid "Last bouquet created:"
-msgstr ""
+msgstr "最後に作成した花束:"
 
 msgid "Leave where it is"
-msgstr ""
+msgstr "そのままにしておきます"
 
 msgid "Leave where it is (if you move it by hand)"
-msgstr ""
+msgstr "そのままにしておきます（手で動かす場合）"
 
 msgid ""
 "Left: categories. Right: titles. Stopping half a second on a category opens it.\n"
@@ -659,65 +656,68 @@ msgid ""
 "OK: details (channels: play)   GREEN: play\n"
 "YELLOW: search in this category   TEXT: search everywhere\n"
 "BLUE: add to / remove from favorites\n"
-"MENU: choose which categories to show (tick them, with all / none), sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\n"
+"MENU: sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\n"
 "CH+ / CH-: page up / down\n"
 "7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n"
 "\n"
 "♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
-msgstr ""
+msgstr "左: カテゴリ。右：タイトル。カテゴリ上で 0.5 秒停止すると、そのカテゴリが開きます。\n\nOK: 詳細 (チャンネル: 再生) 緑: 再生\n黄色: このカテゴリで検索します。 テキスト: あらゆる場所を検索します。\nブルー: お気に入りに追加/お気に入りから削除\nメニュー: リストの並べ替え、PIN によるカテゴリの保護、チャンネルのキャッチアップ、ダウンロードへの映画の追加、継続視聴からの削除\nCH+ / CH-: ページアップ / ページダウン\n7 / 8 / 9：EPG時刻を1時間戻す/自動/1時間進める(チャンネル)\n\n♥ お気に入りと ▶ 続きを見るはカテゴリの上部にあります。 ▶ タイトルの 43% は、そこで停止したことを意味します。"
 
 msgid "License server unreachable"
-msgstr ""
+msgstr "ライセンスサーバーに到達できません"
+
+msgid "Limits and bans"
+msgstr "制限と禁止"
 
 msgid "Lists: live, movies, series"
-msgstr ""
+msgstr "リスト: ライブ、映画、シリーズ"
 
 msgid ""
 "Live  •  Movies  •  TV series\n"
 "TMDB details  •  v%s"
-msgstr ""
+msgstr "ライブ、映画、テレビシリーズ\nTMDB の詳細 • v%s"
 
 msgid "Live channel format"
-msgstr ""
+msgstr "ライブチャンネル形式"
 
 msgid "Live channel order"
-msgstr ""
+msgstr "ライブチャンネルの順序"
 
 msgid "Live channels"
-msgstr ""
+msgstr "ライブチャンネル"
 
 msgid "Live channels, movies and series from Xtream servers, with TMDB details"
-msgstr ""
+msgstr "Xtream サーバーからのライブ チャンネル、映画、シリーズと TMDB の詳細"
 
 msgid "Loading categories..."
-msgstr ""
+msgstr "カテゴリを読み込んでいます..."
 
 msgid "Loading details..."
-msgstr ""
+msgstr "詳細を読み込んでいます..."
 
 msgid "Loading the archive..."
-msgstr ""
+msgstr "アーカイブをロードしています..."
 
 msgid "Loading the channels with archive..."
-msgstr ""
+msgstr "アーカイブを含むチャンネルをロードしています..."
 
 msgid "Loading the guide..."
-msgstr ""
+msgstr "ガイドを読み込んでいます..."
 
 msgid "Loading..."
-msgstr ""
+msgstr "読み込み中..."
 
 msgid "Looking up the details..."
-msgstr ""
+msgstr "詳細を調べてみると…"
 
 msgid "MENU: position and automatic update"
-msgstr ""
+msgstr "MENU: 位置と自動更新"
 
 msgid "MOVIES"
-msgstr ""
+msgstr "映画"
 
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
-msgstr ""
+msgstr "同じネットワーク上の電話またはコンピュータからアカウントを管理します ([ホーム] > [サーバー] に QR が表示されます)。使用しない場合はスイッチをオフにしてください。"
 
 msgid ""
 "Manage your accounts from a browser on the same network, without the remote.\n"
@@ -727,19 +727,17 @@ msgid ""
 "On the phone: scan the QR with the camera.\n"
 "By hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n"
 "\n"
-"From there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown.\n"
-"\n"
-"Settings > Web interface security chooses the code type: Simple is a short 6-digit code, easy to type by hand (the panel then shows the full address to type); Strong is a long token, safer but too long to type, so use the QR. The page also shows how many accounts there are and the state of each (from the last check on the Servers screen)."
-msgstr ""
+"From there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown."
+msgstr "リモコンを使わずに、同じネットワーク上のブラウザからアカウントを管理します。\n\n[ホーム] > [サーバー] を開くと、右側のパネルにアドレスと 8 文字のコードと QR が表示されます。\n\n電話の場合: カメラで QR をスキャンします。\n手動: ブラウザに「IP:8765/?t=CODE」と入力します (例: 192.168.1.50:8765/?t=a1b2c3d4)。\n\nそこから、アカウントを追加、編集、削除、アクティブ化できます。コードは必須です。コードがないと、ネットワーク上の誰も何も読み取ったり変更したりすることができず、パスワードが表示されることもありません。"
 
 msgid "Manually only (YELLOW)"
-msgstr ""
+msgstr "手動のみ (黄色)"
 
 msgid "Message"
-msgstr ""
+msgstr "メッセージ"
 
 msgid "Mon"
-msgstr ""
+msgstr "月"
 
 msgid ""
 "Movie and series details: TMDB (themoviedb.org).\n"
@@ -747,83 +745,83 @@ msgid ""
 "endorsed or certified by TMDB.\n"
 "No lists included: servers and accounts\n"
 "are entered by the user."
-msgstr ""
+msgstr "映画とシリーズの詳細: TMDB (themoviedb.org)。\nこの製品は TMDB API を使用していますが、\nTMDB によって承認または認定されています。\nサーバーとアカウントのリストは含まれていません\nユーザーが入力します。"
 
 msgid "Movie and series pages"
-msgstr ""
+msgstr "映画とシリーズのページ"
 
 msgid "Movie order"
-msgstr ""
+msgstr "映画の順番"
 
 msgid "Movies"
-msgstr ""
+msgstr "映画"
 
 msgid "Name: line breaks are not allowed"
-msgstr ""
+msgstr "名前: 改行は許可されません"
 
 msgid "Network speed"
-msgstr ""
+msgstr "ネットワーク速度"
 
 msgid "Network speed option (safe / fast / turbo) to tune list loading"
-msgstr ""
+msgstr "リストの読み込みを調整するためのネットワーク速度オプション (安全/高速/ターボ)"
 
 msgid "New search..."
-msgstr ""
+msgstr "新しい検索..."
 
 msgid "New version: %s"
-msgstr ""
+msgstr "新しいバージョン: %s"
 
 msgid "Next"
-msgstr ""
+msgstr "次"
 
 msgid "Next state"
-msgstr ""
+msgstr "次の状態"
 
 msgid "Next update: %s"
-msgstr ""
+msgstr "次の更新: %s"
 
 msgid "Next:"
-msgstr ""
+msgstr "次："
 
 msgid "No bouquet created."
-msgstr ""
+msgstr "花束は作成されませんでした。"
 
 msgid "No categories"
-msgstr ""
+msgstr "カテゴリなし"
 
 msgid ""
 "No channel with catchup (archive) on this server.\n"
 "\n"
 "Checked: %d live channels of %s\n"
 "Only the server in use is checked: choose another one in Servers."
-msgstr ""
+msgstr "このサーバーにはキャッチアップ (アーカイブ) のあるチャンネルがありません。\n\nチェック済み: %s の %d ライブ チャンネル\n使用中のサーバーのみがチェックされます。サーバーで別のサーバーを選択します。"
 
 msgid ""
 "No check done yet.\n"
 "GREEN: check now."
-msgstr ""
+msgstr "まだチェックは行われていません。\n緑: 今すぐ確認してください。"
 
 msgid "No content"
-msgstr ""
+msgstr "コンテンツなし"
 
 msgid ""
 "No downloads.\n"
 "\n"
 "In a movie or series page press MENU\n"
 "and choose “Add to downloads”."
-msgstr ""
+msgstr "ダウンロードはありません。\n\n映画またはシリーズのページで MENU を押します\nをクリックして「ダウンロードに追加」を選択します。"
 
 msgid "No episodes"
-msgstr ""
+msgstr "エピソードはありません"
 
 msgid "No guide for this channel."
-msgstr ""
+msgstr "このチャンネルにはガイドがありません。"
 
 msgid "No results"
-msgstr ""
+msgstr "結果はありません"
 
 msgid "No results for “%s”"
-msgstr ""
+msgstr "「%s」の結果はありません"
 
 msgid ""
 "No server configured.\n"
@@ -831,7 +829,7 @@ msgid ""
 "Choose Servers in the menu,\n"
 "or write it in the file\n"
 "%s"
-msgstr ""
+msgstr "サーバーが構成されていません。\n\nメニューで「サーバー」を選択し、\nまたはファイルに書き込む\n%s"
 
 msgid ""
 "No servers in %s\n"
@@ -839,151 +837,151 @@ msgid ""
 "MENU: add a server with the remote,\n"
 "or write one per line in %s\n"
 "and press BLUE to reload."
-msgstr ""
+msgstr "%s にはサーバーがありません\n\nメニュー: リモートでサーバーを追加します。\nまたは %s に 1 行に 1 つずつ書き込みます\n青色を押してリロードします。"
 
 msgid ""
 "No version published on GitHub yet.\n"
 "\n"
 "You have %s."
-msgstr ""
+msgstr "GitHub にはまだバージョンが公開されていません。\n\n%s があります。"
 
 msgid "Not in the archive."
-msgstr ""
+msgstr "アーカイブにはありません。"
 
 msgid "Now (after the current one)"
-msgstr ""
+msgstr "今 (現在のものの後)"
 
 msgid "OK: choose the categories"
-msgstr ""
+msgstr "OK: カテゴリを選択します"
 
 msgid "OK: continue   MENU: remove from the list"
-msgstr ""
+msgstr "OK: 続行 MENU: リストから削除"
 
 msgid "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a server from %s"
-msgstr ""
+msgstr "OK: テキストフィールド用のキーボード。 左/右: 値を変更します。 青: %s からサーバーを選択してください"
 
 msgid "OK: tick / untick   YELLOW: all / none   GREEN: save   RED: cancel"
-msgstr ""
+msgstr "OK: チェックを入れる/チェックを外す 黄色: すべて/なし 緑: 保存 赤: キャンセル"
 
 msgid "Off"
-msgstr ""
+msgstr "オフ"
 
 msgid "Offer to resume movies and episodes"
-msgstr ""
+msgstr "映画とエピソードの再開を申し出る"
 
 msgid "On air:"
-msgstr ""
+msgstr "オンエア:"
 
 msgid "Once a day"
-msgstr ""
+msgstr "1日1回"
 
 msgid "Once a day it checks GitHub (OwnerPlugins/XCDiamond) for a new version. Install it from Home > Info."
-msgstr ""
+msgstr "1 日に 1 回、GitHub (OwnerPlugins/XCDiamond) に新しいバージョンがあるかどうかをチェックします。ホーム > 情報からインストールしてください。"
 
 msgid "Open"
-msgstr ""
+msgstr "開ける"
 
 msgid "Order the lists open with. It can also be changed from the list with the MENU key (and is remembered)."
-msgstr ""
+msgstr "で開いたリストを並べ替えます。 MENUキーでリストから変更することもできます（記憶されます）。"
 
 msgid "Original title:"
-msgstr ""
+msgstr "原題:"
 
 msgid "Other channels"
-msgstr ""
+msgstr "その他のチャンネル"
 
 msgid "PIN for the settings"
-msgstr ""
+msgstr "設定用のPIN"
 
 msgid "PIN too easy (0000, 1234...): choose another one."
-msgstr ""
+msgstr "PIN が簡単すぎます (0000、1234...): 別の PIN を選択してください。"
 
 msgid "Page down"
-msgstr ""
+msgstr "ページダウン"
 
 msgid "Page up"
-msgstr ""
+msgstr "ページアップ"
 
 msgid "Parental PIN (4 digits)"
-msgstr ""
+msgstr "ペアレンタルPIN（4桁）"
 
 msgid "Parental control"
-msgstr ""
+msgstr "ペアレンタルコントロール"
 
 msgid "Password"
-msgstr ""
+msgstr "パスワード"
 
 msgid "Password: at least 6 characters"
-msgstr ""
+msgstr "パスワード: 6文字以上"
 
 msgid "Play"
-msgstr ""
+msgstr "遊ぶ"
 
 msgid "Play next episode automatically"
-msgstr ""
+msgstr "次のエピソードを自動的に再生する"
 
 msgid "Player"
-msgstr ""
+msgstr "プレーヤー"
 
 msgid "Playlist folder"
-msgstr ""
+msgstr "プレイリストフォルダー"
 
 msgid "Playlist folder (playlist.txt)"
-msgstr ""
+msgstr "プレイリストフォルダー（playlist.txt）"
 
 msgid "Please wait..."
-msgstr ""
+msgstr "お待ちください..."
 
 msgid "Plot not available."
-msgstr ""
+msgstr "プロットは利用できません。"
 
 msgid "Position in the TV list"
-msgstr ""
+msgstr "TV リスト内の位置"
 
 msgid "Position in the list: %s"
-msgstr ""
+msgstr "リスト内の位置: %s"
 
 msgid "Position of the XC Diamond bouquet"
-msgstr ""
+msgstr "XCダイヤモンドブーケの位置"
 
 msgid "Preparing the bouquets..."
-msgstr ""
+msgstr "花束の準備中…"
 
 msgid "Preparing the update..."
-msgstr ""
+msgstr "アップデートを準備しています..."
 
 msgid "Protect this category with the PIN"
-msgstr ""
+msgstr "このカテゴリを PIN で保護します"
 
 msgid "Protected category: press OK and enter the PIN"
-msgstr ""
+msgstr "保護されたカテゴリ: [OK] を押して PIN を入力します。"
 
 msgid "Provider header"
-msgstr ""
+msgstr "プロバイダーヘッダー"
 
 msgid "Receiver model"
-msgstr ""
+msgstr "受信機のモデル"
 
 msgid "Recently added"
-msgstr ""
+msgstr "最近追加された"
 
 msgid "Recover or cancel a box registration without the author"
-msgstr ""
+msgstr "著者なしでボックス登録を回復またはキャンセルする"
 
 msgid "Recover this box"
-msgstr ""
+msgstr "この箱を回収してください"
 
 msgid "Refresh"
-msgstr ""
+msgstr "リフレッシュ"
 
 msgid "Register"
-msgstr ""
+msgstr "登録する"
 
 msgid "Registered"
-msgstr ""
+msgstr "登録済み"
 
 msgid "Registration"
-msgstr ""
+msgstr "登録"
 
 msgid ""
 "Registration received.\n"
@@ -993,311 +991,309 @@ msgid ""
 "This screen checks again by itself every 30 seconds; GREEN checks now.\n"
 "\n"
 "%s"
-msgstr ""
+msgstr "登録を受け付けました。\n\nボックスは開発者%s によってアクティブ化されます。\n\nこの画面は 30 秒ごとに再度チェックされます。現在は緑のチェックが入っています。\n\n%s"
 
 msgid "Relevance"
-msgstr ""
+msgstr "関連性"
 
 msgid "Reload files"
-msgstr ""
+msgstr "ファイルをリロードする"
 
 msgid "Remove"
-msgstr ""
+msgstr "取り除く"
 
 msgid "Remove all XC Diamond bouquets and the EPGImporter guide?"
-msgstr ""
+msgstr "すべての XC ダイヤモンド ブーケと EPGImporter ガイドを削除しますか?"
 
 msgid "Remove bouquets"
-msgstr ""
+msgstr "花束を削除する"
 
 msgid "Remove completed from the list"
-msgstr ""
+msgstr "完了したものをリストから削除する"
 
 msgid "Remove from Continue watching"
-msgstr ""
+msgstr "「継続視聴」から削除"
 
 msgid "Remove from the list"
-msgstr ""
+msgstr "リストから削除"
 
 msgid "Remove from the list and delete the file"
-msgstr ""
+msgstr "リストから削除し、ファイルを削除します"
 
 msgid "Remove the PIN protection"
-msgstr ""
+msgstr "PIN 保護を解除する"
 
 msgid "Remove the registration of this box (MAC %s) from the server?"
-msgstr ""
+msgstr "このボックス (MAC %s) の登録をサーバーから削除しますか?"
 
 msgid "Remove the server %s from %s?"
-msgstr ""
+msgstr "サーバー %s を %s から削除しますか?"
 
 msgid "Removed from favorites"
-msgstr ""
+msgstr "お気に入りから削除されました"
 
 msgid "Rename"
-msgstr ""
+msgstr "名前の変更"
 
 msgid "Required field: %s"
-msgstr ""
+msgstr "必須フィールド: %s"
 
 msgid "Resume from %s?"
-msgstr ""
+msgstr "%s から再開しますか?"
 
 msgid "Safe (recommended)"
-msgstr ""
+msgstr "安全（推奨）"
 
 msgid "Sat"
-msgstr ""
+msgstr "土"
 
 msgid "Save"
-msgstr ""
+msgstr "保存"
 
 msgid "Saving to: %s"
-msgstr ""
+msgstr "保存先: %s"
 
 msgid "Scan the QR with your phone to open the page. The code is too long to type by hand; for a short 6-digit code, set the web interface security to Simple."
-msgstr ""
+msgstr "携帯電話で QR をスキャンしてページを開きます。コードは手で入力するには長すぎます。 6 桁の短いコードの場合は、Web インターフェイスのセキュリティを [シンプル] に設定します。"
 
 msgid "Schedule"
-msgstr ""
+msgstr "スケジュール"
 
 msgid "Scheduled"
-msgstr ""
+msgstr "予定されている"
 
 msgid "Search"
-msgstr ""
+msgstr "検索"
 
 msgid "Search channels, movies and series"
-msgstr ""
+msgstr "チャンネル、映画、シリーズを検索"
 
 msgid "Search everywhere, favorites, resume, parental control with PIN"
-msgstr ""
+msgstr "どこでも検索、お気に入り、履歴書、PIN によるペアレンタルコントロール"
 
 msgid "Search in the title"
-msgstr ""
+msgstr "タイトルで検索"
 
 msgid "Searching"
-msgstr ""
+msgstr "検索中"
 
 msgid "Season %d"
-msgstr ""
+msgstr "シーズン %d"
 
 msgid "Security code too long to type."
-msgstr ""
+msgstr "セキュリティコードが長すぎて入力できません。"
 
 msgid "Series hidden inside movie lists are grouped by season"
-msgstr ""
+msgstr "映画リストに隠されているシリーズはシーズンごとにグループ化されています"
 
 msgid "Series order"
-msgstr ""
+msgstr "シリーズの順序"
 
 msgid "Server"
-msgstr ""
+msgstr "サーバ"
 
 msgid "Server address (e.g. http://myserver.com:8080) or full get.php link"
-msgstr ""
+msgstr "サーバーアドレス (例: http://myserver.com:8080) または完全な get.php リンク"
 
 msgid "Server address, e.g. http://myserver.com:8080  (for testing: http://PC-IP:8080)"
-msgstr ""
+msgstr "サーバーアドレス、例: http://myserver.com:8080 (テスト用: http://PC-IP:8080)"
 
 msgid "Server from file"
-msgstr ""
+msgstr "ファイルからのサーバー"
 
 msgid "Server list with background checks; updates from GitHub"
-msgstr ""
+msgstr "バックグラウンドチェック付きのサーバーリスト。 GitHub からの更新"
 
 msgid "Server name"
-msgstr ""
+msgstr "サーバー名"
 
 msgid "Server name (optional)"
-msgstr ""
+msgstr "サーバー名 (オプション)"
 
 msgid "Server not configured"
-msgstr ""
+msgstr "サーバーが構成されていません"
 
 msgid "Server unreachable"
-msgstr ""
+msgstr "サーバーに到達できません"
 
 msgid "Server unreachable: %s"
-msgstr ""
+msgstr "サーバーに到達できません: %s"
 
 msgid "Servers"
-msgstr ""
+msgstr "サーバー"
 
 msgid ""
 "Servers block accounts that make too many requests or use more connections than allowed.\n"
 "\n"
 "XC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n"
 "\n"
-"Settings > Network speed sets the pause between requests: Safe is gentle (recommended), Fast and Turbo load the lists quicker but a strict server may answer “too many requests” more often.\n"
-"\n"
 "With a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
-msgstr ""
+msgstr "サーバーは、リクエストが多すぎるアカウント、または許可されている接続を超える接続を使用するアカウントをブロックします。\n\nXC Diamond はサーバーごとに一度に 1 つずつ質問し、その回答をしばらく保持し、サーバーが「リクエストが多すぎる」と通知すると 2 分間停止します。\n\n1 接続アカウントの場合: 視聴すると実行中のダウンロードが一時停止され (プレーヤーを閉じると再開されます)、テレビに同じサーバーのチャンネルが表示されている間、スケジュールされたダウンロードが待機します。"
 
 msgid "Settings"
-msgstr ""
+msgstr "設定"
 
 msgid ""
 "Settings > Parental control and a 4-digit PIN.\n"
 "\n"
 "Adult categories are locked by themselves; others with MENU on the category. The PIN is asked once, until you close the plugin. With parental control on, the settings ask for the PIN too."
-msgstr ""
+msgstr "[設定] > [ペアレンタルコントロール] と 4 桁の PIN。\n\nアダルト カテゴリはそれ自体でロックされます。その他はカテゴリにMENUがあります。プラグインを閉じるまで、PIN が 1 回尋ねられます。ペアレンタルコントロールがオンの場合、設定では PIN も要求されます。"
 
 msgid "Signal lost: reconnecting..."
-msgstr ""
+msgstr "信号が失われました: 再接続中..."
 
 msgid "Simple (6-digit code)"
-msgstr ""
+msgstr "シンプル（6桁のコード）"
 
 msgid "Simple = a short 6-digit code, easy to type in the browser (fine on your home network). Strong = a long token, harder to type but safer. Changing this makes a new code/QR."
-msgstr ""
+msgstr "シンプル = 短い 6 桁のコードで、ブラウザに簡単に入力できます (ホーム ネットワークでは問題ありません)。強力 = 長いトークンで、入力するのは難しいですが、より安全です。これを変更すると、新しいコード/QR が作成されます。"
 
 msgid "Sort by"
-msgstr ""
+msgstr "並べ替え"
 
 msgid "Sort the list..."
-msgstr ""
+msgstr "リストを並べ替え..."
 
 msgid "Specials"
-msgstr ""
+msgstr "スペシャル"
 
 msgid "Stalker / MAG portal support: live, movies and series"
-msgstr ""
+msgstr "Stalker / MAG ポータルのサポート: ライブ、映画、シリーズ"
 
 msgid "Starts %s"
-msgstr ""
+msgstr "%s を開始します"
 
 msgid "Status"
-msgstr ""
+msgstr "状態"
 
 msgid "Stop"
-msgstr ""
+msgstr "停止"
 
 msgid "Stop all"
-msgstr ""
+msgstr "全部やめて"
 
 msgid "Stopped"
-msgstr ""
+msgstr "停止しました"
 
 msgid "Stopped at %d min"
-msgstr ""
+msgstr "%d 分に停止しました"
 
 msgid "Strong (long token)"
-msgstr ""
+msgstr "強い（ロングトークン）"
 
 msgid "Sun"
-msgstr ""
+msgstr "太陽"
 
 msgid "TMDB details language"
-msgstr ""
+msgstr "TMDB 詳細言語"
 
 msgid "TMDB has no trailer for this title."
-msgstr ""
+msgstr "TMDB にはこのタイトルのトレーラーがありません。"
 
 msgid "TMDB key"
-msgstr ""
+msgstr "TMDBキー"
 
 msgid "TMDB rating"
-msgstr ""
+msgstr "TMDBの評価"
 
 msgid "TV series"
-msgstr ""
+msgstr "連続テレビ番組"
 
 msgid "Tell me about new versions"
-msgstr ""
+msgstr "新しいバージョンについて教えてください"
 
 msgid "Test connection"
-msgstr ""
+msgstr "テスト接続"
 
 msgid "Testing the connection..."
-msgstr ""
+msgstr "接続をテストしています..."
 
 msgid "The PIN must have 4 digits."
-msgstr ""
+msgstr "PIN は 4 桁である必要があります。"
 
 msgid "The categories for the bouquets are chosen in Home > Bouquets. The automatic update works while the receiver is on."
-msgstr ""
+msgstr "花束のカテゴリは、[ホーム] > [花束] で選択します。自動アップデートは受信機の電源が入っている間機能します。"
 
 msgid "The channel keeps stopping: try another channel or the m3u8 format in Settings."
-msgstr ""
+msgstr "チャンネルが停止し続けます。別のチャンネルを試すか、設定で m3u8 形式を試してください。"
 
 msgid "The download in progress is paused: your account allows only one connection. It restarts when you close the player."
-msgstr ""
+msgstr "進行中のダウンロードは一時停止されています。アカウントでは 1 つの接続のみが許可されています。プレーヤーを閉じると再起動されます。"
 
 msgid "The download in progress keeps its folder; the next ones use the new one."
-msgstr ""
+msgstr "進行中のダウンロードでは、そのフォルダーが保持されます。次のものは新しいものを使用します。"
 
 msgid "The first time it downloads the full server lists:"
-msgstr ""
+msgstr "初めて完全なサーバー リストをダウンロードするときは、次のようになります。"
 
 msgid "The key built into XC Diamond is already set. You can replace it with your own free key from themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
-msgstr ""
+msgstr "XC Diamondに内蔵されているキーはすでに設定されています。これを、themoviedb.org から取得した独自の無料キーに置き換えることも、空にして /etc/enigma2/xc/tmdb.txt に書き込むこともできます。"
 
 msgid "The licence check failed: %s"
-msgstr ""
+msgstr "ライセンス チェックに失敗しました: %s"
 
 msgid ""
 "The license server cannot be reached.\n"
 "Check the internet connection.\n"
 "\n"
 "GREEN: try again"
-msgstr ""
+msgstr "ライセンスサーバーにアクセスできません。\nインターネット接続を確認してください。\n\n緑: もう一度試してください"
 
 msgid ""
 "The license server sent an unexpected reply.\n"
 "\n"
 "GREEN: try again"
-msgstr ""
+msgstr "ライセンス サーバーが予期しない応答を送信しました。\n\n緑: もう一度試してください"
 
 msgid "The portal refused the handshake (check URL and MAC)"
-msgstr ""
+msgstr "ポータルがハンドシェイクを拒否しました (URL と MAC を確認してください)"
 
 msgid "The portal refused the session (check URL and MAC)"
-msgstr ""
+msgstr "ポータルがセッションを拒否しました (URL と MAC を確認してください)"
 
 msgid "The server asked to slow down: try again in %d seconds."
-msgstr ""
+msgstr "サーバーは速度を下げるように要求しました: %d 秒後に再試行してください。"
 
 msgid "The server gave no address for this channel."
-msgstr ""
+msgstr "サーバーはこのチャネルのアドレスを提供しませんでした。"
 
 msgid "The server has no archive for this channel."
-msgstr ""
+msgstr "サーバーにはこのチャンネルのアーカイブがありません。"
 
 msgid "The server is no longer in the file %s"
-msgstr ""
+msgstr "サーバーはファイル %s に存在しません"
 
 msgid ""
 "This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n"
 "\n"
 "GREEN: recover this box (MAC %s) - a new key is issued and you keep your registration. If it stays blocked, contact:\n"
 "%s"
-msgstr ""
+msgstr "この MAC は登録されていますが、このボックスに保存されているキーが見つからないか、異なります (イメージの再インストール後など)。\n\n緑: このボックス (MAC %s) を回復します - 新しいキーが発行され、登録は維持されます。ブロックされたままの場合は、次の連絡先までご連絡ください。\n%s"
 
 msgid ""
 "This box has been blocked.\n"
 "\n"
 "For information:\n"
 "%s"
-msgstr ""
+msgstr "このボックスはブロックされています。\n\n情報:\n%s"
 
 msgid ""
 "This box is authorized.\n"
 "\n"
 "OK: open XC Diamond"
-msgstr ""
+msgstr "このボックスは認可されています。\n\nOK: XC ダイヤモンドを開きます"
 
 msgid "This does not look like an Xtream server"
-msgstr ""
+msgstr "これは Xtream サーバーのようには見えません"
 
 msgid "This programme is not in the archive."
-msgstr ""
+msgstr "この番組はアーカイブにありません。"
 
 msgid "Thu"
-msgstr ""
+msgstr "木"
 
 msgid "Time zone"
-msgstr ""
+msgstr "タイムゾーン"
 
 msgid ""
 "To use XC Diamond this box must be registered once.\n"
@@ -1306,56 +1302,56 @@ msgid ""
 "GREEN: send the registration\n"
 "\n"
 "* = optional. The password is not sent in clear: only its fingerprint (SHA-256)."
-msgstr ""
+msgstr "XC Diamond を使用するには、このボックスを一度登録する必要があります。\n\n上/下: フィールドを選択 OK: 書き込みます\n緑: 登録を送信します\n\n* = オプション。パスワードは平文で送信されず、指紋 (SHA-256) のみが送信されます。"
 
 msgid "Today"
-msgstr ""
+msgstr "今日"
 
 msgid "Tomorrow"
-msgstr ""
+msgstr "明日"
 
 msgid "Too many requests: the server asked to wait"
-msgstr ""
+msgstr "リクエストが多すぎます: サーバーは待機を要求しました"
 
 msgid "Trailer"
-msgstr ""
+msgstr "トレーラー"
 
 msgid "Trailer not available."
-msgstr ""
+msgstr "トレーラーは利用できません。"
 
 msgid "Trailer: please wait..."
-msgstr ""
+msgstr "トレーラー: お待ちください..."
 
 msgid ""
 "Trailers need yt-dlp.\n"
 "\n"
 "From Telnet:\n"
 "opkg update && opkg install python3-yt-dlp"
-msgstr ""
+msgstr "トレーラーには yt-dlp が必要です。\n\nTelnet から:\nopkg アップデート && opkg インストール python3-yt-dlp"
 
 msgid "Try again"
-msgstr ""
+msgstr "もう一度やり直してください"
 
 msgid "Tue"
-msgstr ""
+msgstr "火"
 
 msgid "Turbo (risk of ban)"
-msgstr ""
+msgstr "ターボ (禁止のリスク)"
 
 msgid "Type the full address above in the browser, or scan the QR, to add, edit or activate accounts."
-msgstr ""
+msgstr "ブラウザに上記の完全なアドレスを入力するか、QR をスキャンして、アカウントを追加、編集、またはアクティブ化します。"
 
 msgid "Unexpected reply"
-msgstr ""
+msgstr "予期せぬ返事"
 
 msgid "Unknown"
-msgstr ""
+msgstr "未知"
 
 msgid "Unlimited"
-msgstr ""
+msgstr "無制限"
 
 msgid "Unreachable"
-msgstr ""
+msgstr "到達不能"
 
 msgid ""
 "Up/Down: choose   OK or GREEN: open\n"
@@ -1363,246 +1359,246 @@ msgid ""
 "BLUE: settings   RED: exit\n"
 "\n"
 "On the right: account state, expiry, connections in use, server time and EPG guide."
-msgstr ""
+msgstr "上/下: [OK] を選択するか、緑色: 開く\n黄色: アカウントと EPG ガイドを更新します\n青: 設定 赤: 終了\n\n右側: アカウントの状態、有効期限、使用中の接続、サーバー時間、EPG ガイド。"
 
 msgid ""
 "Update failed:\n"
 "%s\n"
 "\n"
 "The installed plugin was not touched."
-msgstr ""
+msgstr "更新に失敗しました:\n%s\n\nインストールされているプラグインには触れていません。"
 
 msgid "Updates"
-msgstr ""
+msgstr "アップデート"
 
 msgid "Use this one"
-msgstr ""
+msgstr "これを使ってください"
 
 msgid "User %s"
-msgstr ""
+msgstr "ユーザー %s"
 
 msgid "Username"
-msgstr ""
+msgstr "ユーザー名"
 
 msgid "Username: at least 3 characters"
-msgstr ""
+msgstr "ユーザー名: 少なくとも 3 文字"
 
 msgid "Version %s"
-msgstr ""
+msgstr "バージョン %s"
 
 msgid "Version %s installed."
-msgstr ""
+msgstr "バージョン %s がインストールされています。"
 
 msgid "Video player"
-msgstr ""
+msgstr "ビデオプレーヤー"
 
 msgid "Waiting for approval"
-msgstr ""
+msgstr "承認待ち"
 
 msgid "Waiting for the current download"
-msgstr ""
+msgstr "現在のダウンロードを待機しています"
 
 msgid "Waiting: the only connection of the account is in use (TV)"
-msgstr ""
+msgstr "待機中: アカウントの唯一の接続が使用中です (TV)"
 
 msgid "Web interface (phone/PC)"
-msgstr ""
+msgstr "Webインターフェース（電話/PC）"
 
 msgid "Web interface for the accounts (port 8765)"
-msgstr ""
+msgstr "アカウントの Web インターフェイス (ポート 8765)"
 
 msgid "Web interface not available."
-msgstr ""
+msgstr "Web インターフェースは利用できません。"
 
 msgid "Web interface security"
-msgstr ""
+msgstr "Webインターフェースのセキュリティ"
 
 msgid "Web interface switched off (Settings)."
-msgstr ""
+msgstr "Web インターフェースがオフになりました (設定)。"
 
 msgid "Web interface: server count and status, plus a security choice (6-digit code or long token)"
-msgstr ""
+msgstr "Web インターフェイス: サーバー数とステータス、およびセキュリティの選択 (6 桁のコードまたは長いトークン)"
 
 msgid "Wed"
-msgstr ""
+msgstr "水"
 
 msgid "What's new"
-msgstr ""
+msgstr "新着情報"
 
 msgid "When to download"
-msgstr ""
+msgstr "ダウンロードする時期"
 
 msgid "Where the download panel saves movies and episodes. Empty = /media/hdd/movie. OK: choose the folder."
-msgstr ""
+msgstr "ダウンロード パネルで映画やエピソードが保存される場所。空 = /media/hdd/movie。 OK: フォルダーを選択します。"
 
 msgid "Wrong PIN."
-msgstr ""
+msgstr "PIN が間違っています。"
 
 msgid "Wrong credentials"
-msgstr ""
+msgstr "間違った認証情報"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "ユーザー名またはパスワードが間違っています"
 
 msgid "XC Diamond"
-msgstr ""
+msgstr "XCダイヤモンド"
 
 msgid ""
 "XC Diamond %s installed.\n"
 "Restart the GUI now?"
-msgstr ""
+msgstr "XC ダイヤモンド %s がインストールされました。\n今すぐ GUI を再起動しますか?"
 
 msgid ""
 "XC Diamond %s is available.\n"
 "Open XC Diamond → Info to install it."
-msgstr ""
+msgstr "XC ダイヤモンド %s が利用可能です。\nXC Diamond → Info を開いてインストールします。"
 
 msgid "XC Diamond bouquet created: %d lists, %d items."
-msgstr ""
+msgstr "XC ダイヤモンド ブーケが作成されました: %d 個のリスト、%d 個のアイテム。"
 
 msgid "XC Diamond bouquets removed (%d files). The other bouquets were not touched."
-msgstr ""
+msgstr "XC ダイヤモンド ブーケが削除されました (%d ファイル)。他の花束には触れていませんでした。"
 
 msgid "Xtream IPTV with TMDB details"
-msgstr ""
+msgstr "TMDB を使用した Xtream IPTV の詳細"
 
 msgid "YELLOW: install"
-msgstr ""
+msgstr "黄色: インストールします"
 
 msgid "Year (newest)"
-msgstr ""
+msgstr "年（最新）"
 
 msgid "Yesterday"
-msgstr ""
+msgstr "昨日"
 
 msgid "You have the latest version (%s)."
-msgstr ""
+msgstr "最新バージョン (%s) があります。"
 
 msgid "active"
-msgstr ""
+msgstr "アクティブ"
 
 msgid "all %d shown"
-msgstr ""
+msgstr "すべての %d を表示"
 
 msgid "built-in key"
-msgstr ""
+msgstr "内蔵キー"
 
 msgid "by %s"
-msgstr ""
+msgstr "%s によって"
 
 msgid "checked %s"
-msgstr ""
+msgstr "%sをチェックしました"
 
 msgid "download interrupted at %d%%"
-msgstr ""
+msgstr "ダウンロードは %d%% で中断されました"
 
 msgid "downloading..."
-msgstr ""
+msgstr "ダウンロード中..."
 
 msgid "empty download"
-msgstr ""
+msgstr "空のダウンロード"
 
 msgid "empty reply from GitHub"
-msgstr ""
+msgstr "GitHub からの空の返信"
 
 msgid "error: %s"
-msgstr ""
+msgstr "エラー: %s"
 
 msgid "every %s hours"
-msgstr ""
+msgstr "%s 時間ごと"
 
 msgid "every day at %s"
-msgstr ""
+msgstr "毎日 %s に"
 
 msgid "in use"
-msgstr ""
+msgstr "使用中"
 
 msgid "invalid file name"
-msgstr ""
+msgstr "無効なファイル名"
 
 msgid "invalid package address"
-msgstr ""
+msgstr "無効なパッケージアドレス"
 
 msgid "invalid version.json"
-msgstr ""
+msgstr "無効なバージョン.json"
 
 msgid "key not set"
-msgstr ""
+msgstr "キーが設定されていません"
 
 msgid "new %s"
-msgstr ""
+msgstr "ニュース"
 
 msgid "no"
-msgstr ""
+msgstr "いいえ"
 
 msgid "not downloaded yet"
-msgstr ""
+msgstr "まだダウンロードされていません"
 
 msgid "not enough free space (%d MB free)"
-msgstr ""
+msgstr "十分な空き領域がありません (%d MB の空き領域)"
 
 msgid "off"
-msgstr ""
+msgstr "オフ"
 
 msgid "on air"
-msgstr ""
+msgstr "オンエア"
 
 msgid "per-channel guide (from the portal)"
-msgstr ""
+msgstr "チャネルごとのガイド (ポータルから)"
 
 msgid "server time %s"
-msgstr ""
+msgstr "サーバー時間 %s"
 
 msgid "sha256 check failed: damaged or different package"
-msgstr ""
+msgstr "sha256 チェックに失敗しました: パッケージが破損しているか、異なるパッケージです"
 
 msgid "the GitHub certificate cannot be checked on this receiver (install the package ca-certificates): %s"
-msgstr ""
+msgstr "この受信機では GitHub 証明書を確認できません (ca-certificates パッケージをインストールしてください): %s"
 
 msgid "the package contains a misplaced file: %s"
-msgstr ""
+msgstr "パッケージに間違ったファイルが含まれています: %s"
 
 msgid "the server gave no address for this video"
-msgstr ""
+msgstr "サーバーはこのビデオのアドレスを提供しませんでした"
 
 msgid "the server has no full guide (using the per-channel one)"
-msgstr ""
+msgstr "サーバーには完全なガイドがありません (チャネルごとのガイドを使用)"
 
 msgid "the update is not signed by the developer: not installed"
-msgstr ""
+msgstr "アップデートは開発者によって署名されていません: インストールされていません"
 
 msgid "today %s"
-msgstr ""
+msgstr "今日 %s"
 
 msgid "tomorrow %s"
-msgstr ""
+msgstr "明日 %s"
 
 msgid "trial"
-msgstr ""
+msgstr "トライアル"
 
 msgid "unexpected package size"
-msgstr ""
+msgstr "予期しないパッケージサイズ"
 
 msgid "unreadable package: %s"
-msgstr ""
+msgstr "読み取れないパッケージ: %s"
 
 msgid "updates are reserved for authorized boxes"
-msgstr ""
+msgstr "更新は許可されたボックス用に予約されています"
 
 msgid "version.json without a version"
-msgstr ""
+msgstr "バージョンのない version.json"
 
 msgid "with many titles it takes a few seconds."
-msgstr ""
+msgstr "多くのタイトルでは数秒かかります。"
 
 msgid "yes"
-msgstr ""
+msgstr "はい"
 
 msgid "yesterday %s"
-msgstr ""
+msgstr "昨日 %s"
 
 msgid "your key"
-msgstr ""
+msgstr "あなたの鍵"
 
 msgid "“XC Diamond” and start the import."
-msgstr ""
+msgstr "「XC Diamond」を選択してインポートを開始します。"

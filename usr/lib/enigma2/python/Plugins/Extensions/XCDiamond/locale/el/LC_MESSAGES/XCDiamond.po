@@ -22,9 +22,6 @@ msgstr "(ένα υπο-μπουκέτο για κάθε κατηγορία)"
 msgid "(set the TMDB key)"
 msgstr "(ρυθμίστε το κλειδί TMDB)"
 
-msgid "/etc/enigma2/xc/\n  playlist.txt  servers (and the other .txt of the folder)\n  tmdb.txt  your TMDB key (optional)\n  favorites.json  resume.json  downloads.json\n  searches.json  protected.json  server_cache.json\n  webif.token  web interface code\n\n/etc/epgimport/xcd_*.xml  EPGImporter guide (one per account)\n/etc/enigma2/userbouquet.xcd_*.tv  bouquets (one per account)\n/media/hdd/movie  downloads (can be changed)"
-msgstr "Διακομιστές /etc/enigma2/xc/\n playlist.txt (και ο άλλος .txt του φακέλου)\n tmdb.txt το κλειδί TMDB (προαιρετικό)\n favorites.json resume.json downloads.json\n αναζητήσεις.json protected.json διακομιστής webESca_ken.json. code\n\n/etc/epgimport/xcd_*.xml EPGIimporter Οδηγός (ένας ανά λογαριασμό)\n/etc/enigma2/userbouquet.xcd_*.μπουκέτα tv (ένα ανά λογαριασμό)\n/media/hdd/λήψεις ταινίας (μπορεί να αλλάξει)"
-
 msgid "u201cXC Diamondu201d and start the import."
 msgstr "u201cXC Diamondu201d και ξεκινήστε την εισαγωγή."
 
@@ -88,9 +85,6 @@ msgstr "%s: δεν επιτρέπονται κενά και αλλαγές γρ�
 msgid "%s\n\n%s\n\nChoose another server from the Servers menu."
 msgstr "%s\n\n%s\n\nΕπιλέξτε άλλο διακομιστή από το μενού Διακομιστές."
 
-msgid "1. Add your server: Home > Servers > MENU > Add a server, or write it in the file /etc/enigma2/xc/playlist.txt (one per line).\n\nAccepted lines:\n  http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n  http://server.com:8080 USER PASS\n  Name | http://server.com:8080 USER PASS\n\nStalker / MAG portal (URL + MAC address):\n  http://portal.com:8080 00:1A:79:AA:BB:CC\n  Name | http://portal.com/c/ 00:1A:79:AA:BB:CC\nA line whose “user” is a MAC is read as a portal (see “Stalker / MAG portals”).\n\nThe other .txt files of the folder are read too, e.g. xclink.txt of the old XC. The folder can be changed in Settings.\n\n2. In Servers choose the server with OK.\n\n3. Movie and series details come from TMDB: a key is already included. You can use your own free key in Settings or in /etc/enigma2/xc/tmdb.txt."
-msgstr "1. Προσθέστε τον διακομιστή σας: Αρχική σελίδα > Διακομιστές > MENU > Προσθέστε έναν διακομιστή ή γράψτε τον στο αρχείο /etc/enigma2/xc/playlist.txt (ένα ανά γραμμή).\n\nΑποδεκτές γραμμές:\n http://server.com:8080/get.php?username=USER&typsword=PA http://server.com:8080 USER PASS\n Όνομα | http://server.com:8080 USER PASS\n\nStalker / Πύλη MAG (URL + διεύθυνση MAC):\n http://portal.com:8080 00:1A:79:AA:BB:CC\n Όνομα | http://portal.com/c/ 00:1A:79:AA:BB:CC\nΜια γραμμή της οποίας ο \"χρήστης\" είναι MAC διαβάζεται ως πύλη (δείτε \"Stalker / MAG portals\").\n0\n1Διαβάζονται επίσης και τα άλλα αρχεία .txt του φακέλου, π.χ. xclink.txt του παλιού XC. Ο φάκελος μπορεί να αλλάξει στις Ρυθμίσεις.\n2\n32. Στους Διακομιστές επιλέξτε τον διακομιστή με OK.\n4\n53. Οι λεπτομέρειες ταινιών και σειρών προέρχονται από το TMDB: ένα κλειδί περιλαμβάνεται ήδη. Μπορείτε να χρησιμοποιήσετε το δικό σας δωρεάν κλειδί στις Ρυθμίσεις ή στο /etc/enigma2/xc/tmdb.txt."
-
 msgid "Access denied"
 msgstr "Δεν επιτρέπεται η πρόσβαση"
 
@@ -132,9 +126,6 @@ msgstr "Όλα / κανένα"
 
 msgid "all %d shown"
 msgstr "εμφανίζονται όλα τα %d"
-
-msgid "All the servers of the playlist folder, checked in the background: Active, Banned, Disabled, Expired, Wrong credentials, Unreachable.\n\nOK/GREEN: use this server   YELLOW: check all again   BLUE: reload the files\nMENU: add, edit, rename, remove a server, playlist folder.\n\nOn the right: address, code and QR to manage the accounts from a phone or computer (see “Web interface”).\n\nLines of xclink.txt (old XC) stay in the XC format, so XC can still read them."
-msgstr "Όλοι οι διακομιστές του φακέλου της λίστας αναπαραγωγής, επιλεγμένοι στο παρασκήνιο: Ενεργοί, Απαγορευμένοι, Απενεργοποιημένοι, Ληγμένοι, Λανθασμένα διαπιστευτήρια, Μη προσβάσιμο.\n\nOK/ΠΡΑΣΙΝΟ: χρησιμοποιήστε αυτόν τον διακομιστή ΚΙΤΡΙΝΟ: ελέγξτε ξανά όλα ΜΠΛΕ: επαναφόρτωση των αρχείων\nMENU: προσθέστε, επεξεργαστείτε, μετονομάστε τη λίστα αναπαραγωγής3 τη σωστή διεύθυνση:ES_C, αφαιρέστε έναν φάκελο κωδικός και QR για τη διαχείριση των λογαριασμών από τηλέφωνο ή υπολογιστή (δείτε «Διασύνδεση Ιστού»).\n\nΟι γραμμές του xclink.txt (παλιό XC) παραμένουν στη μορφή XC, ώστε η XC να μπορεί να τις διαβάζει."
 
 msgid "Already in the downloads:\n%s"
 msgstr "Ήδη στις λήψεις:\n%s"
@@ -207,9 +198,6 @@ msgstr "Μπουκέτο: χρόνος ενημέρωσης"
 
 msgid "Bouquets"
 msgstr "Μπουκέτα"
-
-msgid "Bouquets and EPG guide"
-msgstr "Οδηγός για μπουκέτα και EPG"
 
 msgid "Box authorization"
 msgstr "Εξουσιοδότηση κουτιού"
@@ -318,9 +306,6 @@ msgstr "Συνδέσεις"
 
 msgid "Connections %s"
 msgstr "Συνδέσεις %s"
-
-msgid "Connections and bans"
-msgstr "Συνδέσεις και απαγορεύσεις"
 
 msgid "Continue watching"
 msgstr "Συνεχίστε να παρακολουθείτε"
@@ -475,9 +460,6 @@ msgstr "Αγαπημένα"
 msgid "Favorites in the bouquet: %s"
 msgstr "Αγαπημένα στο μπουκέτο: %s"
 
-msgid "Files"
-msgstr "Αρχεία"
-
 msgid "First enable parental control and choose a PIN in Settings."
 msgstr "Πρώτα ενεργοποιήστε τον γονικό έλεγχο και επιλέξτε ένα PIN στις Ρυθμίσεις."
 
@@ -496,12 +478,6 @@ msgstr "Σχήμα και διάταξις βιβλίου:"
 msgid "FROM YOUR PHONE OR COMPUTER"
 msgstr "ΑΠΟ ΤΟ ΤΗΛΕΦΩΝΟ Ή ΤΟΝ ΥΠΟΛΟΓΙΣΤΗ ΣΑΣ"
 
-msgid "Getting started"
-msgstr "Ξεκινώντας"
-
-msgid "GREEN or OK: play   YELLOW: favorite   BLUE: trailer (needs yt-dlp)\nMENU: add the movie, the episode or the whole season to the downloads\n\nSeries: Left/Right switches between seasons and episodes. ▶ 12 min on an episode = you stopped there."
-msgstr "ΠΡΑΣΙΝΟ ή ΟΚ: παίξτε ΚΙΤΡΙΝΟ: αγαπημένο ΜΠΛΕ: τρέιλερ (χρειάζεται yt-dlp)\nMENU: προσθέστε την ταινία, το επεισόδιο ή ολόκληρη τη σεζόν στις λήψεις\n\nΣειρά: Αριστερά/Δεξιά αλλάζει μεταξύ σεζόν και επεισοδίων. ▶ 12 λεπτά σε ένα επεισόδιο = σταματήσατε εκεί."
-
 msgid "GREEN: create/update the XC Diamond bouquet"
 msgstr "ΠΡΑΣΙΝΟ: δημιουργήστε/ενημερώστε το μπουκέτο XC Diamond"
 
@@ -517,23 +493,11 @@ msgstr "Οδηγός: στο EPGImporter ενεργοποιήστε την πη�
 msgid "Help"
 msgstr "Βοήθεια"
 
-msgid "Home"
-msgstr "Σπίτι"
-
-msgid "Home > Bouquets: OK ticks the categories, GREEN creates the bouquet of the active account (named after it, one sub-bouquet per category) in the TV list. BLUE removes it. Each account keeps its own bouquet, so several servers do not overwrite each other.\n\nMENU: position in the TV list (top, bottom, leave where it is) and automatic update (every day at a time or every few hours).\n\nGuide: in EPGImporter enable the source “XC Diamond” and start the import."
-msgstr "Αρχική > Ανθοδέσμες: Το OK σημειώνει τις κατηγορίες, το ΠΡΑΣΙΝΟ δημιουργεί το μπουκέτο του ενεργού λογαριασμού (με το όνομά του, ένα υπο-μπουκέτο ανά κατηγορία) στη λίστα τηλεοπτικών εκπομπών. Το ΜΠΛΕ το αφαιρεί. Κάθε λογαριασμός διατηρεί το δικό του μπουκέτο, επομένως πολλοί διακομιστές δεν αντικαθιστούν ο ένας τον άλλον.\n\nMENU: θέση στη λίστα τηλεοράσεων (πάνω, κάτω, αφήστε εκεί που είναι) και αυτόματη ενημέρωση (κάθε μέρα κάθε φορά ή κάθε λίγες ώρες).\n\nΟδηγός: στο EPGImporter ενεργοποιήστε την πηγή \"XC Diamond\"."
-
-msgid "Home > Catchup shows only the categories and channels the server keeps in the archive (the number of days is on the right).\n\nOK on a channel: days and programmes. Bright programmes are in the archive and play with OK; dim ones are not recorded.\n\nFrom the channel list: MENU on a channel with archive."
-msgstr "Αρχική > Catchup εμφανίζει μόνο τις κατηγορίες και τα κανάλια που διατηρεί ο διακομιστής στο αρχείο (ο αριθμός των ημερών βρίσκεται στα δεξιά).\n\nOK σε ένα κανάλι: ημέρες και προγράμματα. Τα φωτεινά προγράμματα βρίσκονται στο αρχείο και παίζουν με το OK. τα αμυδρά δεν καταγράφονται.\n\nΑπό τη λίστα καναλιών: MENU σε κανάλι με αρχειοθέτηση."
-
 msgid "How fast the lists are fetched. Safe keeps the servers happy; Fast and Turbo are quicker but a strict server may answer 'too many requests' and pause for a while."
 msgstr "Πόσο γρήγορα λαμβάνονται οι λίστες. Το Safe κρατά τους διακομιστές χαρούμενους. Τα Fast και Turbo είναι πιο γρήγορα, αλλά ένας αυστηρός διακομιστής μπορεί να απαντήσει σε «πάρα πολλά αιτήματα» και να σταματήσει για λίγο."
 
 msgid "In %d hours"
 msgstr "Σε %d ώρες"
-
-msgid "In a movie or series page press MENU > Add to downloads: the title goes into the panel (Home > Downloads) and you decide there.\n\nGREEN: download now / stop / play when completed\nYELLOW: schedule (at night or in a few hours)\nBLUE: remove from the list (also the file, if you want)\nMENU: download all, stop all, clear completed, folder\n\nOne download at a time, also with the plugin closed. A stopped download restarts where it stopped."
-msgstr "Σε μια σελίδα ταινίας ή σειράς, πατήστε MENU > Προσθήκη στις λήψεις: ο τίτλος πηγαίνει στον πίνακα (Αρχική > Λήψεις) και εσείς αποφασίζετε εκεί.\n\nΠΡΑΣΙΝΟ: λήψη τώρα / διακοπή / αναπαραγωγή όταν ολοκληρωθεί\nΚΙΤΡΙΝΟ: προγραμματίστε (τη νύχτα ή σε λίγες ώρες)\nΜΠΛΕ: αφαιρέστε από τη λίστα (επίσης το αρχείο, αν θέλετε, διακοπή όλων, λήψη, ολοκληρώθηκε4 φάκελο\n\nΜία λήψη κάθε φορά, επίσης με κλειστή την προσθήκη. Μια διακοπή λήψης ξεκινά ξανά από εκεί που σταμάτησε."
 
 msgid "In the list"
 msgstr "Στη λίστα"
@@ -546,9 +510,6 @@ msgstr "Πληροφορίες"
 
 msgid "INFO: details   1/3: u00b11 min   4/6: u00b15 min   7/9: u00b110 min   EXIT: exit"
 msgstr "ΠΛΗΡΟΦΟΡΙΕΣ: λεπτομέρειες 1/3: u00b11 λεπτά 4/6: u00b15 λεπτά 7/9: u00b110 λεπτά ΕΞΟΔΟΣ: έξοδος"
-
-msgid "INFO: details panel (channels: guide)   EXIT: close\nChannels: CH+/CH- or Up/Down change channel. If the stream stops, the player reconnects by itself.\nMovies and episodes: 1/3 = 1 minute back/forward, 4/6 = 5 minutes, 7/9 = 10 minutes. When you close, the position is saved: next time you can resume from there."
-msgstr "ΠΛΗΡΟΦΟΡΙΕΣ: πίνακας λεπτομερειών (κανάλια: οδηγός) ΕΞΟΔΟΣ: κλείσιμο\nΚανάλια: CH+/CH- ή Επάνω/Κάτω αλλαγή καναλιού. Εάν η ροή σταματήσει, το πρόγραμμα αναπαραγωγής επανασυνδέεται μόνο του.\nΤαινίες και επεισόδια: 1/3 = 1 λεπτό πίσω/εμπρός, 4/6 = 5 λεπτά, 7/9 = 10 λεπτά. Όταν κλείσετε, η θέση αποθηκεύεται: την επόμενη φορά μπορείτε να συνεχίσετε από εκεί."
 
 msgid "INFO: guide   CH+/CH- or u25b2u25bc: channel   EXIT: exit"
 msgstr "ΠΛΗΡΟΦΟΡΙΕΣ: οδηγός CH+/CH- ή u25b2u25bc: κανάλι EXIT: έξοδος"
@@ -592,14 +553,8 @@ msgstr "Αφήστε εκεί που είναι"
 msgid "Leave where it is (if you move it by hand)"
 msgstr "Αφήστε εκεί που είναι (αν το μετακινήσετε με το χέρι)"
 
-msgid "Left: categories. Right: titles. Stopping half a second on a category opens it.\n\nOK: details (channels: play)   GREEN: play\nYELLOW: search in this category   TEXT: search everywhere\nBLUE: add to / remove from favorites\nMENU: choose which categories to show (tick them, with all / none), sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\nCH+ / CH-: page up / down\n7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n\n♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
-msgstr "Αριστερά: κατηγορίες. Δεξιά: τίτλοι. Η διακοπή για μισό δευτερόλεπτο σε μια κατηγορία το ανοίγει.\n\nOK: λεπτομέρειες (κανάλια: αναπαραγωγή) ΠΡΑΣΙΝΟ: play\nYELLOW: αναζήτηση σε αυτήν την κατηγορία ΚΕΙΜΕΝΟ: αναζήτηση παντού\nΜΠΛΕ: προσθήκη στα / αφαιρέστε από τα αγαπημένα\nMENU: επιλέξτε ποιες κατηγορίες θα εμφανιστούν (επιλέξτε τις, με όλα / κανένα, προσθέστε μια κατηγορία, προστατέψτε μια ταινία με τη λίστα τις λήψεις, αφαιρέστε από Συνέχεια παρακολούθησης\nCH+ / CH-: σελίδα επάνω / κάτω\n7 / 8 / 9: χρόνος EPG μία ώρα πίσω / αυτόματη / μία ώρα μπροστά (κανάλια)\n\n♥ Τα αγαπημένα και ▶ Συνέχεια παρακολούθησης βρίσκονται στην κορυφή των κατηγοριών. ▶ 43% σε έναν τίτλο σημαίνει ότι σταματήσατε εκεί."
-
 msgid "License server unreachable"
 msgstr "Ο διακομιστής άδειας δεν είναι προσβάσιμος"
-
-msgid "Lists: live, movies, series"
-msgstr "Λίστες: ζωντανά, ταινίες, σειρές"
 
 msgid "Live  u2022  Movies  u2022  TV series\nTMDB details  u2022  v%s"
 msgstr "Ζωντανές u2022 ταινίες u2022 τηλεοπτικές σειρές\nTMDB λεπτομέρειες u2022 v%s"
@@ -640,9 +595,6 @@ msgstr "Ψάχνοντας τις λεπτομέρειες..."
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
 msgstr "Διαχειριστείτε τους λογαριασμούς από τηλέφωνο ή υπολογιστή στο ίδιο δίκτυο (Αρχική > Διακομιστές εμφανίζει το QR). Απενεργοποιήστε το εάν δεν το χρησιμοποιείτε."
 
-msgid "Manage your accounts from a browser on the same network, without the remote.\n\nOpen Home > Servers: the panel on the right shows the address and an 8-character code, with a QR.\n\nOn the phone: scan the QR with the camera.\nBy hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n\nFrom there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown.\n\nSettings > Web interface security chooses the code type: Simple is a short 6-digit code, easy to type by hand (the panel then shows the full address to type); Strong is a long token, safer but too long to type, so use the QR. The page also shows how many accounts there are and the state of each (from the last check on the Servers screen)."
-msgstr "Διαχειριστείτε τους λογαριασμούς σας από ένα πρόγραμμα περιήγησης στο ίδιο δίκτυο, χωρίς το τηλεχειριστήριο.\n\nΆνοιγμα αρχικής σελίδας > Διακομιστές: ο πίνακας στα δεξιά δείχνει τη διεύθυνση και έναν κωδικό 8 χαρακτήρων, με ένα QR.\n\nΣτο τηλέφωνο: σαρώστε το QR με την κάμερα.\nΜε το χέρι: στο πρόγραμμα περιήγησης πληκτρολογήστε IP:8765 (για παράδειγμα, για παράδειγμα? 192.168.1.50:8765/?t=a1b2c3d4).\n\nΑπό εκεί μπορείτε να προσθέσετε, να επεξεργαστείτε, να διαγράψετε και να ενεργοποιήσετε λογαριασμούς. Απαιτείται ο κωδικός: χωρίς αυτόν κανένας στο δίκτυο δεν μπορεί να διαβάσει ή να αλλάξει οτιδήποτε και οι κωδικοί πρόσβασης δεν εμφανίζονται ποτέ.\n\nΡυθμίσεις > Η ασφάλεια διεπαφής Ιστού επιλέγει τον τύπο κωδικού: Ο απλός είναι ένας σύντομος 6ψήφιος κωδικός, που πληκτρολογείται εύκολα με το χέρι (ο πίνακας εμφανίζει στη συνέχεια την πλήρη διεύθυνση προς πληκτρολόγηση). Το Strong είναι ένα μακρύ διακριτικό, πιο ασφαλές αλλά πολύ μεγάλο για να πληκτρολογήσετε, γι' αυτό χρησιμοποιήστε το QR. Η σελίδα δείχνει επίσης πόσοι λογαριασμοί υπάρχουν και την κατάσταση του καθενός (από τον τελευταίο έλεγχο στην οθόνη Διακομιστές)."
-
 msgid "Manually only (YELLOW)"
 msgstr "Μόνο χειροκίνητα (ΚΙΤΡΙΝΟ)"
 
@@ -654,9 +606,6 @@ msgstr "Μήνυμα"
 
 msgid "Movie and series details: TMDB (themoviedb.org).\nThis product uses the TMDB API but is not\nendorsed or certified by TMDB.\nNo lists included: servers and accounts\nare entered by the user."
 msgstr "Λεπτομέρειες ταινίας και σειράς: TMDB (themoviedb.org).\nΑυτό το προϊόν χρησιμοποιεί το TMDB API αλλά σημειώνεται \nεγκεκριμένο ή πιστοποιημένο από το TMDB.\nΔεν περιλαμβάνονται λίστες: οι διακομιστές και οι λογαριασμοί\n έχουν καταχωριστεί από τον χρήστη."
-
-msgid "Movie and series pages"
-msgstr "Σελίδες ταινιών και σειρών"
 
 msgid "Movie order"
 msgstr "Παραγγελία ταινίας"
@@ -825,9 +774,6 @@ msgstr "Παιχνίδι"
 
 msgid "Play next episode automatically"
 msgstr "Παίξτε αυτόματα το επόμενο επεισόδιο"
-
-msgid "Player"
-msgstr "Παίχτης"
 
 msgid "Playlist folder"
 msgstr "Φάκελος λίστας αναπαραγωγής"
@@ -1009,14 +955,8 @@ msgstr "Μη προσβάσιμος διακομιστής: %s"
 msgid "Servers"
 msgstr "Διακομιστές"
 
-msgid "Servers block accounts that make too many requests or use more connections than allowed.\n\nXC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n\nSettings > Network speed sets the pause between requests: Safe is gentle (recommended), Fast and Turbo load the lists quicker but a strict server may answer “too many requests” more often.\n\nWith a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
-msgstr "Οι διακομιστές μπλοκάρουν λογαριασμούς που κάνουν πάρα πολλά αιτήματα ή χρησιμοποιούν περισσότερες συνδέσεις από τις επιτρεπόμενες.\n\nXC Το Diamond ρωτά ένα πράγμα κάθε φορά ανά διακομιστή, κρατά τις απαντήσεις για λίγο και σταματά για δύο λεπτά όταν ο διακομιστής λέει \"πάρα πολλά αιτήματα\".\n\nΡυθμίσεις > Ταχύτητα δικτύου ορίζει την παύση μεταξύ αιτημάτων: Ασφαλής και γρήγορη φόρτωση λίστας: ένας αυστηρός διακομιστής μπορεί να απαντά σε \"πάρα πολλά αιτήματα\" πιο συχνά.\n\nΜε έναν λογαριασμό μίας σύνδεσης: η παρακολούθηση διακόπτει την τρέχουσα λήψη (ξεκινά ξανά όταν κλείσετε τη συσκευή αναπαραγωγής) και οι προγραμματισμένες λήψεις περιμένουν ενώ η τηλεόραση εμφανίζει ένα κανάλι του ίδιου διακομιστή."
-
 msgid "Settings"
 msgstr "Ρυθμίσεις"
-
-msgid "Settings > Parental control and a 4-digit PIN.\n\nAdult categories are locked by themselves; others with MENU on the category. The PIN is asked once, until you close the plugin. With parental control on, the settings ask for the PIN too."
-msgstr "Ρυθμίσεις > Γονικός έλεγχος και ένα τετραψήφιο PIN.\n\nΟι κατηγορίες ενηλίκων κλειδώνονται από μόνες τους. άλλα με MENU στην κατηγορία. Το PIN ζητείται μία φορά, μέχρι να κλείσετε το πρόσθετο. Με ενεργοποιημένο τον γονικό έλεγχο, οι ρυθμίσεις ζητούν και το PIN."
 
 msgid "sha256 check failed: damaged or different package"
 msgstr "Ο έλεγχος sha256 απέτυχε: κατεστραμμένο ή διαφορετικό πακέτο"
@@ -1225,9 +1165,6 @@ msgstr "Απρόσιτος"
 msgid "unreadable package: %s"
 msgstr "μη αναγνώσιμο πακέτο: %s"
 
-msgid "Up/Down: choose   OK or GREEN: open\nYELLOW: refresh account and EPG guide\nBLUE: settings   RED: exit\n\nOn the right: account state, expiry, connections in use, server time and EPG guide."
-msgstr "Επάνω/Κάτω: επιλέξτε OK ή ΠΡΑΣΙΝΟ: open\nYELLOW: ανανέωση λογαριασμού και οδηγός EPG\nΜΠΛΕ: ρυθμίσεις ΚΟΚΚΙΝΟ: exit\n\nΣτα δεξιά: κατάσταση λογαριασμού, λήξη, συνδέσεις σε χρήση, χρόνος διακομιστή και οδηγός EPG."
-
 msgid "Update failed:\n%s\n\nThe installed plugin was not touched."
 msgstr "Η ενημέρωση απέτυχε:\n%s\n\nΗ εγκατεστημένη προσθήκη δεν αγγίχθηκε."
 
@@ -1269,9 +1206,6 @@ msgstr "Αναμονή για την τρέχουσα λήψη"
 
 msgid "Waiting: the only connection of the account is in use (TV)"
 msgstr "Αναμονή: η μόνη σύνδεση του λογαριασμού είναι σε χρήση (τηλεόραση)"
-
-msgid "Web interface (phone/PC)"
-msgstr "Διασύνδεση Ιστού (τηλέφωνο/Η/Υ)"
 
 msgid "Web interface for the accounts (port 8765)"
 msgstr "Διεπαφή Ιστού για τους λογαριασμούς (θύρα 8765)"

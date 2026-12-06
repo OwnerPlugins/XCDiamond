@@ -14,34 +14,34 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "%+d hour"
-msgstr ""
+msgstr "%+d jam"
 
 msgid "%+d hours"
-msgstr ""
+msgstr "%+d jam"
 
 msgid "%d GB free"
-msgstr ""
+msgstr "%d GB gratis"
 
 msgid "%d categories"
-msgstr ""
+msgstr "%d kategori"
 
 msgid "%d categories chosen"
-msgstr ""
+msgstr "%d kategori dipilih"
 
 msgid "%d channel with archive"
-msgstr ""
+msgstr "%d saluran dengan arsip"
 
 msgid "%d channels, downloaded %s"
-msgstr ""
+msgstr "%d saluran, diunduh %s"
 
 msgid "%d chosen"
-msgstr ""
+msgstr "%d dipilih"
 
 msgid "%d day"
-msgstr ""
+msgstr "%d hari"
 
 msgid "%d ep."
-msgstr ""
+msgstr "%d hal."
 
 msgid "%d episode"
 msgstr ""
@@ -49,37 +49,37 @@ msgstr ""
 msgid ""
 "%d episodes added to the downloads.\n"
 "Open Home > Downloads to choose when."
-msgstr ""
+msgstr "%d episode ditambahkan ke unduhan.\nBuka Beranda > Unduhan untuk memilih waktu."
 
 msgid "%d in the list"
-msgstr ""
+msgstr "%d dalam daftar"
 
 msgid "%d lists, %d items, %d channels with guide"
-msgstr ""
+msgstr "%d daftar, %d item, %d saluran dengan panduan"
 
 msgid "%d min left"
-msgstr ""
+msgstr "%d mnt tersisa"
 
 msgid "%d of %d shown"
-msgstr ""
+msgstr "%d dari %d ditampilkan"
 
 msgid "%d results"
-msgstr ""
+msgstr "%d hasil"
 
 msgid "%d seas. • %d ep."
-msgstr ""
+msgstr "%d lautan. • %d hal."
 
 msgid "%d season"
-msgstr ""
+msgstr "%d musim"
 
 msgid "%d servers   •   %d online"
-msgstr ""
+msgstr "%d server • %d online"
 
 msgid "%d servers   •   checking %d/%d"
-msgstr ""
+msgstr "Server %d • memeriksa %d/%d"
 
 msgid "%d titles   •   %s  (MENU)"
-msgstr ""
+msgstr "%d judul • %s (MENU)"
 
 msgid ""
 "%s\n"
@@ -87,19 +87,19 @@ msgid ""
 "%s\n"
 "\n"
 "Choose another server from the Servers menu."
-msgstr ""
+msgstr "%s\n\n%s\n\nPilih server lain dari menu Server."
 
 msgid "%s: spaces and line breaks are not allowed"
-msgstr ""
+msgstr "%s: spasi dan jeda baris tidak diperbolehkan"
 
 msgid "(empty)"
-msgstr ""
+msgstr "(kosong)"
 
 msgid "(one sub-bouquet for each category)"
-msgstr ""
+msgstr "(satu sub-buket untuk setiap kategori)"
 
 msgid "(set the TMDB key)"
-msgstr ""
+msgstr "(atur kunci TMDB)"
 
 msgid ""
 "/etc/enigma2/xc/\n"
@@ -112,7 +112,7 @@ msgid ""
 "/etc/epgimport/xcd_*.xml  EPGImporter guide (one per account)\n"
 "/etc/enigma2/userbouquet.xcd_*.tv  bouquets (one per account)\n"
 "/media/hdd/movie  downloads (can be changed)"
-msgstr ""
+msgstr "/etc/enigma2/xc/\n server playlist.txt (dan .txt lainnya dari folder tersebut)\n tmdb.txt kunci TMDB Anda (opsional)\n favorit.json resume.json unduhan.json\n pencarian.json dilindungi.json server_cache.json\n kode antarmuka web webif.token\n\n/etc/epgimport/xcd_*.xml Panduan EPGImporter (satu per akun)\n/etc/enigma2/userbouquet.xcd_*.tv karangan bunga (satu per akun)\n/media/hdd/unduhan film (dapat diubah)"
 
 msgid ""
 "1. Add your server: Home > Servers > MENU > Add a server, or write it in the file /etc/enigma2/xc/playlist.txt (one per line).\n"
@@ -132,47 +132,47 @@ msgid ""
 "2. In Servers choose the server with OK.\n"
 "\n"
 "3. Movie and series details come from TMDB: a key is already included. You can use your own free key in Settings or in /etc/enigma2/xc/tmdb.txt."
-msgstr ""
+msgstr "1. Tambahkan server Anda: Home > Servers > MENU > Add a server, atau tulis di file /etc/enigma2/xc/playlist.txt (satu per baris).\n\nBaris yang diterima:\n http://server.com:8080/get.php?username=USER&password=PASS&type=m3u_plus\n http://server.com:8080 LULUS PENGGUNA\n Nama | http://server.com:8080 LULUS PENGGUNA\n\nPortal penguntit / MAG (URL + alamat MAC):\n http://portal.com:8080 00:1A:79:AA:BB:CC\n Nama | http://portal.com/c/ 00:1A:79:AA:BB:CC\nBaris yang “penggunanya” adalah MAC dibaca sebagai portal (lihat “Portal penguntit / MAG”).\n\nFile .txt lain dari folder tersebut juga dibaca, mis. xclink.txt dari XC lama. Folder dapat diubah di Pengaturan.\n\n2. Di Server pilih server dengan OK.\n\n3. Detail film dan serial berasal dari TMDB: kunci sudah disertakan. Anda dapat menggunakan kunci gratis Anda sendiri di Pengaturan atau di /etc/enigma2/xc/tmdb.txt."
 
 msgid "Access denied"
-msgstr ""
+msgstr "Akses ditolak"
 
 msgid "Account"
-msgstr ""
+msgstr "Akun"
 
 msgid "Active"
-msgstr ""
+msgstr "Aktif"
 
 msgid "Add a server"
-msgstr ""
+msgstr "Tambahkan server"
 
 msgid "Add the whole season %d to the downloads"
-msgstr ""
+msgstr "Tambahkan seluruh musim %d ke unduhan"
 
 msgid "Add this episode to the downloads"
-msgstr ""
+msgstr "Tambahkan episode ini ke unduhan"
 
 msgid "Add to downloads"
-msgstr ""
+msgstr "Tambahkan ke unduhan"
 
 msgid "Added to favorites"
-msgstr ""
+msgstr "Ditambahkan ke favorit"
 
 msgid ""
 "Added to the downloads:\n"
 "%s\n"
 "\n"
 "Open Home > Downloads to choose when."
-msgstr ""
+msgstr "Ditambahkan ke unduhan:\n%s\n\nBuka Beranda > Unduhan untuk memilih waktu."
 
 msgid "Adult categories lock by themselves; others are protected from the list with MENU. The PIN is asked once per session."
-msgstr ""
+msgstr "Kategori dewasa terkunci sendiri; yang lain dilindungi dari daftar dengan MENU. PIN diminta satu kali per sesi."
 
 msgid "All"
-msgstr ""
+msgstr "Semua"
 
 msgid "All / none"
-msgstr ""
+msgstr "Semua/tidak ada"
 
 msgid ""
 "All the servers of the playlist folder, checked in the background: Active, Banned, Disabled, Expired, Wrong credentials, Unreachable.\n"
@@ -183,391 +183,388 @@ msgid ""
 "On the right: address, code and QR to manage the accounts from a phone or computer (see “Web interface”).\n"
 "\n"
 "Lines of xclink.txt (old XC) stay in the XC format, so XC can still read them."
-msgstr ""
+msgstr "Semua server folder playlist, diperiksa di latar belakang: Aktif, Dilarang, Dinonaktifkan, Kedaluwarsa, Kredensial salah, Tidak dapat dijangkau.\n\nOK/HIJAU: gunakan server ini KUNING: periksa kembali semua BIRU: muat ulang file\nMENU: menambah, mengedit, mengganti nama, menghapus server, folder playlist.\n\nDi sebelah kanan: alamat, kode dan QR untuk mengelola akun dari ponsel atau komputer (lihat “Antarmuka web”).\n\nBaris xclink.txt (XC lama) tetap dalam format XC, sehingga XC masih dapat membacanya."
 
 msgid ""
 "Already in the downloads:\n"
 "%s"
-msgstr ""
+msgstr "Sudah di download:\n%s"
 
 msgid "At %s"
-msgstr ""
+msgstr "Pada %s"
 
 msgid "At the bottom"
-msgstr ""
+msgstr "Di bagian bawah"
 
 msgid "At the bottom of the list"
-msgstr ""
+msgstr "Di bagian bawah daftar"
 
 msgid "At the top"
-msgstr ""
+msgstr "Di atas"
 
 msgid "At the top of the list"
-msgstr ""
+msgstr "Di bagian atas daftar"
 
 msgid "Authorized"
-msgstr ""
+msgstr "Resmi"
 
 msgid "Automatic"
-msgstr ""
+msgstr "Otomatis"
 
 msgid "Automatic is right almost always. If programmes are a few hours ahead or behind, correct it here (or with 7/8/9 in the channel list)."
-msgstr ""
+msgstr "Otomatis hampir selalu benar. Jika programnya maju atau mundur beberapa jam, perbaiki di sini (atau dengan 7/8/9 di daftar saluran)."
 
 msgid "Automatic server check"
-msgstr ""
+msgstr "Pemeriksaan server otomatis"
 
 msgid "Automatic update"
-msgstr ""
+msgstr "Pembaruan otomatis"
 
 msgid "Automatic update of the bouquets"
-msgstr ""
+msgstr "Pembaruan otomatis karangan bunga"
 
 msgid "Automatic update: %s"
-msgstr ""
+msgstr "Pembaruan otomatis: %s"
 
 msgid "Back"
-msgstr ""
+msgstr "Kembali"
 
 msgid "Banned"
-msgstr ""
+msgstr "Dilarang"
 
 msgid "Bouquet export with EPGImporter guide and scheduled update"
-msgstr ""
+msgstr "Ekspor buket dengan panduan EPGImporter dan pembaruan terjadwal"
 
 msgid "Bouquet moved: %s."
-msgstr ""
+msgstr "Buket dipindahkan: %s."
 
 msgid "Bouquet options"
-msgstr ""
+msgstr "Pilihan buket"
 
 msgid "Bouquet: add Favorites"
-msgstr ""
+msgstr "Buket: tambahkan Favorit"
 
 msgid "Bouquet: automatic update"
-msgstr ""
+msgstr "Buket: pembaruan otomatis"
 
 msgid "Bouquet: create the EPGImporter guide"
-msgstr ""
+msgstr "Buket: buat panduan EPGImporter"
 
 msgid "Bouquet: position in the TV list"
-msgstr ""
+msgstr "Buket: posisi di daftar TV"
 
 msgid "Bouquet: update every"
-msgstr ""
+msgstr "Buket: perbarui setiap"
 
 msgid "Bouquet: update time"
-msgstr ""
+msgstr "Buket: waktu pembaruan"
 
 msgid "Bouquets"
-msgstr ""
+msgstr "karangan bunga"
 
 msgid "Bouquets and EPG guide"
-msgstr ""
+msgstr "Karangan bunga dan panduan EPG"
 
 msgid "Box authorization"
-msgstr ""
+msgstr "Otorisasi kotak"
 
 msgid "Box not recognized"
-msgstr ""
+msgstr "Kotak tidak dikenali"
 
 msgid "Cancel"
-msgstr ""
+msgstr "Membatalkan"
 
 msgid "Cancel registration"
-msgstr ""
+msgstr "Batalkan pendaftaran"
 
 msgid "Cannot load the details: %s"
-msgstr ""
+msgstr "Tidak dapat memuat detailnya: %s"
 
 msgid "Cannot load the series: %s"
-msgstr ""
+msgstr "Tidak dapat memuat seri: %s"
 
 msgid "Cannot play: %s"
-msgstr ""
+msgstr "Tidak dapat memutar: %s"
 
 msgid "Cannot read the MAC address"
-msgstr ""
+msgstr "Tidak dapat membaca alamat MAC"
 
 msgid "Cannot write the file: %s"
-msgstr ""
+msgstr "Tidak dapat menulis file: %s"
 
 msgid "Cast"
-msgstr ""
+msgstr "Pemeran"
 
 msgid "Cast:"
-msgstr ""
+msgstr "Pemeran:"
 
 msgid "Catch-up"
-msgstr ""
+msgstr "Mengejar"
 
 msgid "Catch-up and EPG now work on portals too"
-msgstr ""
+msgstr "Catch-up dan EPG sekarang juga berfungsi di portal"
 
 msgid "Catchup"
-msgstr ""
+msgstr "Saus tomat"
 
 msgid "Catchup (archive of %d days)"
-msgstr ""
+msgstr "Pengejaran (arsip %d hari)"
 
 msgid "Catchup: %d days of archive (MENU)"
-msgstr ""
+msgstr "Pengejaran: %d hari arsip (MENU)"
 
 msgid "Categories to show"
-msgstr ""
+msgstr "Kategori untuk ditampilkan"
 
 msgid "Channels"
-msgstr ""
+msgstr "Saluran"
 
 msgid "Check"
-msgstr ""
+msgstr "Memeriksa"
 
 msgid "Check all again"
-msgstr ""
+msgstr "Periksa semuanya lagi"
 
 msgid ""
 "Check failed:\n"
 "%s\n"
 "\n"
 "Try again later (GREEN)."
-msgstr ""
+msgstr "Pemeriksaan gagal:\n%s\n\nCoba lagi nanti (HIJAU)."
 
 msgid "Check now"
-msgstr ""
+msgstr "Periksa sekarang"
 
 msgid "Checked on %s."
-msgstr ""
+msgstr "Diperiksa pada %s."
 
 msgid "Checking GitHub..."
-msgstr ""
+msgstr "Memeriksa GitHub..."
 
 msgid "Checking..."
-msgstr ""
+msgstr "Memeriksa..."
 
 msgid "Choose at least one category (OK)."
-msgstr ""
+msgstr "Pilih setidaknya satu kategori (OK)."
 
 msgid "Choose categories to show..."
-msgstr ""
+msgstr "Pilih kategori untuk ditampilkan..."
 
 msgid "Choose which categories to show: select all / none, then save"
-msgstr ""
+msgstr "Pilih kategori mana yang ingin ditampilkan: pilih semua/tidak ada, lalu simpan"
 
 msgid "Completed"
-msgstr ""
+msgstr "Selesai"
 
 msgid "Configure the server first (BLUE key)."
-msgstr ""
+msgstr "Konfigurasikan server terlebih dahulu (tombol BIRU)."
 
 msgid "Connected: account %s, expires %s, connections %s"
-msgstr ""
+msgstr "Terhubung: akun %s, masa berlaku %s, koneksi %s"
 
 msgid "Connecting..."
-msgstr ""
+msgstr "Menghubungkan..."
 
 msgid "Connection failed: %s"
-msgstr ""
+msgstr "Koneksi gagal: %s"
 
 msgid "Connections"
-msgstr ""
+msgstr "Koneksi"
 
 msgid "Connections %s"
-msgstr ""
-
-msgid "Connections and bans"
-msgstr ""
+msgstr "Koneksi %s"
 
 msgid "Continue watching"
-msgstr ""
+msgstr "Lanjutkan menonton"
 
 msgid "Country"
-msgstr ""
+msgstr "Negara"
 
 msgid "Create bouquets"
-msgstr ""
+msgstr "Buat karangan bunga"
 
 msgid "Created by:"
-msgstr ""
+msgstr "Dibuat oleh:"
 
 msgid "Creating the bouquets: %d of %d"
-msgstr ""
+msgstr "Membuat karangan bunga: %d dari %d"
 
 msgid "DEMO   OK: enter the plugin   YELLOW: next state"
-msgstr ""
+msgstr "DEMO OK: masuk ke plugin KUNING: keadaan selanjutnya"
 
 msgid "DEMO: made-up data, no server"
-msgstr ""
+msgstr "DEMO: data buatan, tanpa server"
 
 msgid "Data: %s"
 msgstr ""
 
 msgid "Default (server)"
-msgstr ""
+msgstr "Bawaan (server)"
 
 msgid "Director"
-msgstr ""
+msgstr "Direktur"
 
 msgid "Director:"
-msgstr ""
+msgstr "Direktur:"
 
 msgid "Disabled"
-msgstr ""
+msgstr "Dengan disabilitas"
 
 msgid "Do you like XC Diamond? Buy me a coffee"
-msgstr ""
+msgstr "Apakah Anda suka XC Berlian? Belikan aku kopi"
 
 msgid "Download"
-msgstr ""
+msgstr "Unduh"
 
 msgid "Download all now (one after the other)"
-msgstr ""
+msgstr "Unduh semuanya sekarang (satu demi satu)"
 
 msgid "Download folder"
-msgstr ""
+msgstr "Unduh foldernya"
 
 msgid "Downloading"
-msgstr ""
+msgstr "Mengunduh"
 
 msgid "Downloading version %s..."
-msgstr ""
+msgstr "Mengunduh versi %s..."
 
 msgid "Downloads"
-msgstr ""
+msgstr "Unduhan"
 
 msgid "EPG guide"
-msgstr ""
+msgstr "panduan EPG"
 
 msgid "EPG time correction"
-msgstr ""
+msgstr "Koreksi waktu EPG"
 
 msgid "EPG time: %+d h"
-msgstr ""
+msgstr "Waktu EPG: %+d jam"
 
 msgid "EPG time: automatic"
-msgstr ""
+msgstr "Waktu EPG: otomatis"
 
 msgid "Edit address, username and password"
-msgstr ""
+msgstr "Edit alamat, nama pengguna dan kata sandi"
 
 msgid "Email"
-msgstr ""
+msgstr "E-mail"
 
 msgid "Enter the parental PIN"
-msgstr ""
+msgstr "Masukkan PIN orang tua"
 
 msgid "Episode %d"
 msgstr ""
 
 msgid "Error"
-msgstr ""
+msgstr "Kesalahan"
 
 msgid "Error while creating: %s"
-msgstr ""
+msgstr "Kesalahan saat membuat: %s"
 
 msgid "Error: %s"
-msgstr ""
+msgstr "Kesalahan: %s"
 
 msgid "Every %s hours"
-msgstr ""
+msgstr "Setiap %s jam"
 
 msgid "Every 6 hours"
-msgstr ""
+msgstr "Setiap 6 jam"
 
 msgid "Every day at %s"
-msgstr ""
+msgstr "Setiap hari di %s"
 
 msgid "Every day at a fixed time"
-msgstr ""
+msgstr "Setiap hari pada waktu yang tetap"
 
 msgid "Every few hours"
-msgstr ""
+msgstr "Setiap beberapa jam"
 
 msgid "Every hour"
-msgstr ""
+msgstr "Setiap jam"
 
 msgid "Exit"
-msgstr ""
+msgstr "KELUAR"
 
 msgid "Expired"
-msgstr ""
+msgstr "Kedaluwarsa"
 
 msgid "Expires"
-msgstr ""
+msgstr "Kedaluwarsa"
 
 msgid "Expires %s"
-msgstr ""
+msgstr "Kedaluwarsa %s"
 
 msgid "FROM YOUR PHONE OR COMPUTER"
-msgstr ""
+msgstr "DARI PONSEL ATAU KOMPUTER ANDA"
 
 msgid "Fast"
-msgstr ""
+msgstr "Cepat"
 
 msgid "Favorite"
-msgstr ""
+msgstr "Favorit"
 
 msgid "Favorites"
-msgstr ""
+msgstr "Favorit"
 
 msgid "Favorites in the bouquet: %s"
-msgstr ""
+msgstr "Favorit dalam buket: %s"
 
 msgid "Files"
-msgstr ""
+msgstr "File"
 
 msgid "First enable parental control and choose a PIN in Settings."
-msgstr ""
+msgstr "Pertama-tama aktifkan kontrol orang tua dan pilih PIN di Pengaturan."
 
 msgid "Fixes: posters, QR code and portal playback; debug off by default"
-msgstr ""
+msgstr "Perbaikan: poster, kode QR, dan pemutaran portal; debug dinonaktifkan secara default"
 
 msgid "Folder of playlist.txt"
-msgstr ""
+msgstr "Folder playlist.txt"
 
 msgid "Folder with playlist.txt (servers added from the plugin) and the other .txt lists, e.g. xclink.txt of XC. OK: choose the folder."
-msgstr ""
+msgstr "Folder dengan playlist.txt (server ditambahkan dari plugin) dan daftar .txt lainnya, mis. xclink.txt dari XC. Oke: pilih foldernya."
 
 msgid "Folder: %s"
-msgstr ""
+msgstr "Map: %s"
 
 msgid "Format:"
 msgstr ""
 
 msgid "Fri"
-msgstr ""
+msgstr "Jumat"
 
 msgid "Full EPG guide in the lists and in the player"
-msgstr ""
+msgstr "Panduan EPG lengkap di daftar dan di pemutar"
 
 msgid ""
 "GREEN or OK: play   YELLOW: favorite   BLUE: trailer (needs yt-dlp)\n"
 "MENU: add the movie, the episode or the whole season to the downloads\n"
 "\n"
 "Series: Left/Right switches between seasons and episodes. ▶ 12 min on an episode = you stopped there."
-msgstr ""
+msgstr "HIJAU atau OK: mainkan KUNING: BIRU favorit: trailer (perlu yt-dlp)\nMENU: tambahkan film, episode, atau keseluruhan musim ke unduhan\n\nSeri: Kiri/Kanan beralih antara musim dan episode. ▶ 12 menit dalam satu episode = Anda berhenti di situ."
 
 msgid "GREEN: create/update the XC Diamond bouquet"
-msgstr ""
+msgstr "HIJAU: membuat/memperbarui buket XC Diamond"
 
 msgid "Getting started"
-msgstr ""
+msgstr "Memulai"
 
 msgid "Guide for EPGImporter: %s"
-msgstr ""
+msgstr "Panduan untuk Importir EPG: %s"
 
 msgid ""
 "Guide: %d channels linked.\n"
 "In EPGImporter enable the source “XC Diamond”."
-msgstr ""
+msgstr "Panduan: %d saluran tertaut.\nDi EPGImporter aktifkan sumber \"XC Diamond\"."
 
 msgid "Guide: in EPGImporter enable the source"
-msgstr ""
+msgstr "Panduan: di EPGImporter aktifkan sumbernya"
 
 msgid "Help"
-msgstr ""
+msgstr "Membantu"
 
 msgid "Home"
-msgstr ""
+msgstr "Rumah"
 
 msgid ""
 "Home > Bouquets: OK ticks the categories, GREEN creates the bouquet of the active account (named after it, one sub-bouquet per category) in the TV list. BLUE removes it. Each account keeps its own bouquet, so several servers do not overwrite each other.\n"
@@ -575,7 +572,7 @@ msgid ""
 "MENU: position in the TV list (top, bottom, leave where it is) and automatic update (every day at a time or every few hours).\n"
 "\n"
 "Guide: in EPGImporter enable the source “XC Diamond” and start the import."
-msgstr ""
+msgstr "Beranda > Karangan Bunga: OK mencentang kategori, HIJAU membuat karangan bunga dari akun yang aktif (dinamai menurut namanya, satu sub-buket per kategori) di daftar TV. BIRU menghapusnya. Setiap akun menyimpan buketnya sendiri, sehingga beberapa server tidak saling menimpa.\n\nMENU: posisi dalam daftar TV (atas, bawah, biarkan di tempatnya) dan pembaruan otomatis (setiap hari atau setiap beberapa jam).\n\nPanduan: di EPGImporter aktifkan sumber \"XC Diamond\" dan mulai impor."
 
 msgid ""
 "Home > Catchup shows only the categories and channels the server keeps in the archive (the number of days is on the right).\n"
@@ -583,28 +580,28 @@ msgid ""
 "OK on a channel: days and programmes. Bright programmes are in the archive and play with OK; dim ones are not recorded.\n"
 "\n"
 "From the channel list: MENU on a channel with archive."
-msgstr ""
+msgstr "Beranda > Catchup hanya menampilkan kategori dan saluran yang disimpan server dalam arsip (jumlah hari ada di sebelah kanan).\n\nOK di saluran: hari dan program. Program yang cerah ada di arsip dan diputar dengan OK; yang redup tidak dicatat.\n\nDari daftar saluran: MENU pada saluran dengan arsip."
 
 msgid "How fast the lists are fetched. Safe keeps the servers happy; Fast and Turbo are quicker but a strict server may answer 'too many requests' and pause for a while."
-msgstr ""
+msgstr "Seberapa cepat daftar diambil. Aman membuat server senang; Cepat dan Turbo lebih cepat tetapi server yang ketat mungkin menjawab 'terlalu banyak permintaan' dan berhenti sejenak."
 
 msgid "INFO: details   1/3: ±1 min   4/6: ±5 min   7/9: ±10 min   EXIT: exit"
-msgstr ""
+msgstr "INFO: detail 1/3: ±1 mnt 4/6: ±5 mnt 7/9: ±10 mnt EXIT: keluar"
 
 msgid ""
 "INFO: details panel (channels: guide)   EXIT: close\n"
 "Channels: CH+/CH- or Up/Down change channel. If the stream stops, the player reconnects by itself.\n"
 "Movies and episodes: 1/3 = 1 minute back/forward, 4/6 = 5 minutes, 7/9 = 10 minutes. When you close, the position is saved: next time you can resume from there."
-msgstr ""
+msgstr "INFO: panel detail (saluran: panduan) KELUAR: tutup\nSaluran: CH+/CH- atau saluran ganti Atas/Bawah. Jika streaming berhenti, pemutar akan menyambung kembali dengan sendirinya.\nFilm dan episode: 1/3 = 1 menit mundur/maju, 4/6 = 5 menit, 7/9 = 10 menit. Ketika Anda menutup, posisi tersebut disimpan: lain kali Anda dapat melanjutkan dari sana."
 
 msgid "INFO: guide   CH+/CH- or ▲▼: channel   EXIT: exit"
-msgstr ""
+msgstr "INFO: panduan CH+/CH- atau ▲▼: saluran EXIT: keluar"
 
 msgid "IPTV server"
-msgstr ""
+msgstr "server IPTV"
 
 msgid "In %d hours"
-msgstr ""
+msgstr "Dalam %d jam"
 
 msgid ""
 "In a movie or series page press MENU > Add to downloads: the title goes into the panel (Home > Downloads) and you decide there.\n"
@@ -615,42 +612,42 @@ msgid ""
 "MENU: download all, stop all, clear completed, folder\n"
 "\n"
 "One download at a time, also with the plugin closed. A stopped download restarts where it stopped."
-msgstr ""
+msgstr "Di halaman film atau serial, tekan MENU > Tambahkan ke unduhan: judul masuk ke panel (Beranda > Unduhan) dan Anda memutuskan di sana.\n\nHIJAU: unduh sekarang / hentikan / mainkan setelah selesai\nKUNING : jadwal (malam hari atau beberapa jam lagi)\nBIRU: hapus dari daftar (juga filenya, jika Anda mau)\nMENU: unduh semua, hentikan semua, hapus selesai, folder\n\nUnduh satu per satu, juga dengan plugin ditutup. Pengunduhan yang dihentikan akan dimulai ulang di tempat berhentinya."
 
 msgid "In the list"
-msgstr ""
+msgstr "Dalam daftar"
 
 msgid "Info"
-msgstr ""
+msgstr "Informasi"
 
 msgid "Install %s"
-msgstr ""
+msgstr "Pasang %s"
 
 msgid ""
 "Install XC Diamond %s?\n"
 "The GUI restarts at the end."
-msgstr ""
+msgstr "Instal XC Berlian %s?\nGUI dimulai ulang di akhir."
 
 msgid "Installed: %s"
-msgstr ""
+msgstr "Terpasang: %s"
 
 msgid "Installing..."
-msgstr ""
+msgstr "Menginstal..."
 
 msgid "Invalid reply from the server"
-msgstr ""
+msgstr "Balasan dari server tidak valid"
 
 msgid "LIVE CHANNELS"
-msgstr ""
+msgstr "SALURAN LANGSUNG"
 
 msgid "Last bouquet created:"
-msgstr ""
+msgstr "Buket terakhir dibuat:"
 
 msgid "Leave where it is"
-msgstr ""
+msgstr "Tinggalkan tempatnya"
 
 msgid "Leave where it is (if you move it by hand)"
-msgstr ""
+msgstr "Tinggalkan di tempatnya (jika Anda memindahkannya dengan tangan)"
 
 msgid ""
 "Left: categories. Right: titles. Stopping half a second on a category opens it.\n"
@@ -658,65 +655,68 @@ msgid ""
 "OK: details (channels: play)   GREEN: play\n"
 "YELLOW: search in this category   TEXT: search everywhere\n"
 "BLUE: add to / remove from favorites\n"
-"MENU: choose which categories to show (tick them, with all / none), sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\n"
+"MENU: sort the list, protect a category with the PIN, catchup of a channel, add a movie to the downloads, remove from Continue watching\n"
 "CH+ / CH-: page up / down\n"
 "7 / 8 / 9: EPG time one hour back / automatic / one hour forward (channels)\n"
 "\n"
 "♥ Favorites and ▶ Continue watching are at the top of the categories. ▶ 43% on a title means you stopped there."
-msgstr ""
+msgstr "Kiri: kategori. Benar: judul. Menghentikan setengah detik pada suatu kategori akan membukanya.\n\nOK: detail (saluran: putar) HIJAU: putar\nKUNING: cari di kategori ini TEKS: cari dimana-mana\nBIRU: menambah/menghapus dari favorit\nMENU: mengurutkan daftar, melindungi kategori dengan PIN, mengejar saluran, menambahkan film ke unduhan, menghapus dari Lanjutkan menonton\nCH+ / CH-: halaman atas / bawah\n7/8/9: Waktu EPG satu jam mundur / otomatis / satu jam maju (saluran)\n\n♥ Favorit dan ▶ Lanjutkan menonton berada di kategori teratas. ▶ 43% pada sebuah judul berarti Anda berhenti di situ."
 
 msgid "License server unreachable"
-msgstr ""
+msgstr "Server lisensi tidak dapat dijangkau"
+
+msgid "Limits and bans"
+msgstr "Batasan dan larangan"
 
 msgid "Lists: live, movies, series"
-msgstr ""
+msgstr "Daftar: siaran langsung, film, serial"
 
 msgid ""
 "Live  •  Movies  •  TV series\n"
 "TMDB details  •  v%s"
-msgstr ""
+msgstr "Siaran Langsung • Film • Serial TV\nDetail TMDB • v%s"
 
 msgid "Live channel format"
-msgstr ""
+msgstr "Format saluran langsung"
 
 msgid "Live channel order"
-msgstr ""
+msgstr "Urutan saluran langsung"
 
 msgid "Live channels"
-msgstr ""
+msgstr "Saluran langsung"
 
 msgid "Live channels, movies and series from Xtream servers, with TMDB details"
-msgstr ""
+msgstr "Saluran langsung, film dan serial dari server Xtream, dengan detail TMDB"
 
 msgid "Loading categories..."
-msgstr ""
+msgstr "Memuat kategori..."
 
 msgid "Loading details..."
-msgstr ""
+msgstr "Memuat detail..."
 
 msgid "Loading the archive..."
-msgstr ""
+msgstr "Memuat arsip..."
 
 msgid "Loading the channels with archive..."
-msgstr ""
+msgstr "Memuat saluran dengan arsip..."
 
 msgid "Loading the guide..."
-msgstr ""
+msgstr "Memuat panduan..."
 
 msgid "Loading..."
-msgstr ""
+msgstr "Memuat..."
 
 msgid "Looking up the details..."
-msgstr ""
+msgstr "Mencari detailnya..."
 
 msgid "MENU: position and automatic update"
-msgstr ""
+msgstr "MENU: posisi dan pembaruan otomatis"
 
 msgid "MOVIES"
-msgstr ""
+msgstr "FILM"
 
 msgid "Manage the accounts from a phone or computer on the same network (Home > Servers shows the QR). Switch it off if you do not use it."
-msgstr ""
+msgstr "Kelola akun dari ponsel atau komputer di jaringan yang sama (Beranda > Server menampilkan QR). Matikan jika Anda tidak menggunakannya."
 
 msgid ""
 "Manage your accounts from a browser on the same network, without the remote.\n"
@@ -726,19 +726,17 @@ msgid ""
 "On the phone: scan the QR with the camera.\n"
 "By hand: in the browser type  IP:8765/?t=CODE  (for example 192.168.1.50:8765/?t=a1b2c3d4).\n"
 "\n"
-"From there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown.\n"
-"\n"
-"Settings > Web interface security chooses the code type: Simple is a short 6-digit code, easy to type by hand (the panel then shows the full address to type); Strong is a long token, safer but too long to type, so use the QR. The page also shows how many accounts there are and the state of each (from the last check on the Servers screen)."
-msgstr ""
+"From there you can add, edit, delete and activate accounts. The code is required: without it nobody on the network can read or change anything, and passwords are never shown."
+msgstr "Kelola akun Anda dari browser di jaringan yang sama, tanpa remote.\n\nBuka Beranda > Server: panel di sebelah kanan menunjukkan alamat dan kode 8 karakter, dengan QR.\n\nDi telepon: pindai QR dengan kamera.\nSecara manual: di browser ketik IP:8765/?t=CODE (misalnya 192.168.1.50:8765/?t=a1b2c3d4).\n\nDari sana Anda dapat menambah, mengedit, menghapus, dan mengaktifkan akun. Kode ini diperlukan: tanpanya, tidak seorang pun di jaringan dapat membaca atau mengubah apa pun, dan kata sandi tidak akan pernah ditampilkan."
 
 msgid "Manually only (YELLOW)"
-msgstr ""
+msgstr "Hanya secara manual (KUNING)"
 
 msgid "Message"
-msgstr ""
+msgstr "Pesan"
 
 msgid "Mon"
-msgstr ""
+msgstr "Senin"
 
 msgid ""
 "Movie and series details: TMDB (themoviedb.org).\n"
@@ -746,83 +744,83 @@ msgid ""
 "endorsed or certified by TMDB.\n"
 "No lists included: servers and accounts\n"
 "are entered by the user."
-msgstr ""
+msgstr "Detail film dan serial: TMDB (themoviedb.org).\nProduk ini menggunakan API TMDB tetapi tidak\ndidukung atau disertifikasi oleh TMDB.\nTidak ada daftar yang disertakan: server dan akun\ndimasukkan oleh pengguna."
 
 msgid "Movie and series pages"
-msgstr ""
+msgstr "Halaman film dan serial"
 
 msgid "Movie order"
-msgstr ""
+msgstr "Urutan film"
 
 msgid "Movies"
-msgstr ""
+msgstr "Film"
 
 msgid "Name: line breaks are not allowed"
-msgstr ""
+msgstr "Nama: jeda baris tidak diperbolehkan"
 
 msgid "Network speed"
-msgstr ""
+msgstr "Kecepatan jaringan"
 
 msgid "Network speed option (safe / fast / turbo) to tune list loading"
-msgstr ""
+msgstr "Opsi kecepatan jaringan (aman / cepat / turbo) untuk menyetel pemuatan daftar"
 
 msgid "New search..."
-msgstr ""
+msgstr "Pencarian baru..."
 
 msgid "New version: %s"
-msgstr ""
+msgstr "Versi baru: %s"
 
 msgid "Next"
-msgstr ""
+msgstr "Berikutnya"
 
 msgid "Next state"
-msgstr ""
+msgstr "Keadaan selanjutnya"
 
 msgid "Next update: %s"
-msgstr ""
+msgstr "Pembaruan selanjutnya: %s"
 
 msgid "Next:"
-msgstr ""
+msgstr "Berikutnya:"
 
 msgid "No bouquet created."
-msgstr ""
+msgstr "Tidak ada karangan bunga yang dibuat."
 
 msgid "No categories"
-msgstr ""
+msgstr "Tidak ada kategori"
 
 msgid ""
 "No channel with catchup (archive) on this server.\n"
 "\n"
 "Checked: %d live channels of %s\n"
 "Only the server in use is checked: choose another one in Servers."
-msgstr ""
+msgstr "Tidak ada saluran dengan catchup (arsip) di server ini.\n\nDicentang: %d saluran langsung dari %s\nHanya server yang digunakan yang dicentang: pilih server lain di Server."
 
 msgid ""
 "No check done yet.\n"
 "GREEN: check now."
-msgstr ""
+msgstr "Belum ada pemeriksaan yang dilakukan.\nHIJAU: periksa sekarang."
 
 msgid "No content"
-msgstr ""
+msgstr "Tidak ada konten"
 
 msgid ""
 "No downloads.\n"
 "\n"
 "In a movie or series page press MENU\n"
 "and choose “Add to downloads”."
-msgstr ""
+msgstr "Tidak ada unduhan.\n\nDi halaman film atau serial tekan MENU\ndan pilih “Tambahkan ke unduhan”."
 
 msgid "No episodes"
-msgstr ""
+msgstr "Tidak ada episode"
 
 msgid "No guide for this channel."
-msgstr ""
+msgstr "Tidak ada panduan untuk saluran ini."
 
 msgid "No results"
-msgstr ""
+msgstr "Tidak ada hasil"
 
 msgid "No results for “%s”"
-msgstr ""
+msgstr "Tidak ada hasil untuk “%s”"
 
 msgid ""
 "No server configured.\n"
@@ -830,7 +828,7 @@ msgid ""
 "Choose Servers in the menu,\n"
 "or write it in the file\n"
 "%s"
-msgstr ""
+msgstr "Tidak ada server yang dikonfigurasi.\n\nPilih Server di menu,\natau tulis di file\n%s"
 
 msgid ""
 "No servers in %s\n"
@@ -838,151 +836,151 @@ msgid ""
 "MENU: add a server with the remote,\n"
 "or write one per line in %s\n"
 "and press BLUE to reload."
-msgstr ""
+msgstr "Tidak ada server di %s\n\nMENU: tambahkan server dengan remote,\natau tulis satu per baris dalam %s\ndan tekan BIRU untuk memuat ulang."
 
 msgid ""
 "No version published on GitHub yet.\n"
 "\n"
 "You have %s."
-msgstr ""
+msgstr "Belum ada versi yang dipublikasikan di GitHub.\n\nAnda punya %s."
 
 msgid "Not in the archive."
-msgstr ""
+msgstr "Tidak ada di arsip."
 
 msgid "Now (after the current one)"
-msgstr ""
+msgstr "Sekarang (setelah yang sekarang)"
 
 msgid "OK: choose the categories"
-msgstr ""
+msgstr "Oke: pilih kategori"
 
 msgid "OK: continue   MENU: remove from the list"
-msgstr ""
+msgstr "OK: lanjutkan MENU: hapus dari daftar"
 
 msgid "OK: keyboard for text fields.  Left/Right: change value.  BLUE: choose a server from %s"
-msgstr ""
+msgstr "OK: keyboard untuk bidang teks. Kiri/Kanan: mengubah nilai. BIRU: pilih server dari %s"
 
 msgid "OK: tick / untick   YELLOW: all / none   GREEN: save   RED: cancel"
-msgstr ""
+msgstr "OK : centang / hapus centang KUNING : semua / tidak ada HIJAU : simpan MERAH : batal"
 
 msgid "Off"
-msgstr ""
+msgstr "Mati"
 
 msgid "Offer to resume movies and episodes"
-msgstr ""
+msgstr "Tawarkan untuk melanjutkan film dan episode"
 
 msgid "On air:"
-msgstr ""
+msgstr "Di udara:"
 
 msgid "Once a day"
-msgstr ""
+msgstr "Sekali sehari"
 
 msgid "Once a day it checks GitHub (OwnerPlugins/XCDiamond) for a new version. Install it from Home > Info."
-msgstr ""
+msgstr "Sekali sehari ia memeriksa GitHub (OwnerPlugins/XCDiamond) untuk versi baru. Instal dari Beranda > Info."
 
 msgid "Open"
-msgstr ""
+msgstr "Membuka"
 
 msgid "Order the lists open with. It can also be changed from the list with the MENU key (and is remembered)."
-msgstr ""
+msgstr "Pesan daftar terbuka dengan. Itu juga dapat diubah dari daftar dengan tombol MENU (dan diingat)."
 
 msgid "Original title:"
-msgstr ""
+msgstr "Judul asli:"
 
 msgid "Other channels"
-msgstr ""
+msgstr "Saluran lainnya"
 
 msgid "PIN for the settings"
-msgstr ""
+msgstr "PIN untuk pengaturan"
 
 msgid "PIN too easy (0000, 1234...): choose another one."
-msgstr ""
+msgstr "PIN terlalu mudah (0000, 1234...): pilih yang lain."
 
 msgid "Page down"
-msgstr ""
+msgstr "Halaman ke bawah"
 
 msgid "Page up"
-msgstr ""
+msgstr "Halaman ke atas"
 
 msgid "Parental PIN (4 digits)"
-msgstr ""
+msgstr "PIN Orang Tua (4 digit)"
 
 msgid "Parental control"
-msgstr ""
+msgstr "Kontrol orang tua"
 
 msgid "Password"
-msgstr ""
+msgstr "Kata sandi"
 
 msgid "Password: at least 6 characters"
-msgstr ""
+msgstr "Kata sandi: minimal 6 karakter"
 
 msgid "Play"
-msgstr ""
+msgstr "Bermain"
 
 msgid "Play next episode automatically"
-msgstr ""
+msgstr "Putar episode berikutnya secara otomatis"
 
 msgid "Player"
-msgstr ""
+msgstr "Pemain"
 
 msgid "Playlist folder"
-msgstr ""
+msgstr "Folder daftar putar"
 
 msgid "Playlist folder (playlist.txt)"
-msgstr ""
+msgstr "Folder daftar putar (playlist.txt)"
 
 msgid "Please wait..."
-msgstr ""
+msgstr "Harap tunggu..."
 
 msgid "Plot not available."
-msgstr ""
+msgstr "Plot tidak tersedia."
 
 msgid "Position in the TV list"
-msgstr ""
+msgstr "Posisikan dalam daftar TV"
 
 msgid "Position in the list: %s"
-msgstr ""
+msgstr "Posisi dalam daftar: %s"
 
 msgid "Position of the XC Diamond bouquet"
-msgstr ""
+msgstr "Posisi buket XC Diamond"
 
 msgid "Preparing the bouquets..."
-msgstr ""
+msgstr "Mempersiapkan karangan bunga..."
 
 msgid "Preparing the update..."
-msgstr ""
+msgstr "Mempersiapkan pembaruan..."
 
 msgid "Protect this category with the PIN"
-msgstr ""
+msgstr "Lindungi kategori ini dengan PIN"
 
 msgid "Protected category: press OK and enter the PIN"
-msgstr ""
+msgstr "Kategori dilindungi: tekan OK dan masukkan PIN"
 
 msgid "Provider header"
-msgstr ""
+msgstr "Tajuk penyedia"
 
 msgid "Receiver model"
-msgstr ""
+msgstr "Model penerima"
 
 msgid "Recently added"
-msgstr ""
+msgstr "Baru-baru ini ditambahkan"
 
 msgid "Recover or cancel a box registration without the author"
-msgstr ""
+msgstr "Pulihkan atau batalkan pendaftaran kotak tanpa penulis"
 
 msgid "Recover this box"
-msgstr ""
+msgstr "Pulihkan kotak ini"
 
 msgid "Refresh"
-msgstr ""
+msgstr "Menyegarkan"
 
 msgid "Register"
-msgstr ""
+msgstr "Daftar"
 
 msgid "Registered"
-msgstr ""
+msgstr "Terdaftar"
 
 msgid "Registration"
-msgstr ""
+msgstr "Pendaftaran"
 
 msgid ""
 "Registration received.\n"
@@ -992,311 +990,309 @@ msgid ""
 "This screen checks again by itself every 30 seconds; GREEN checks now.\n"
 "\n"
 "%s"
-msgstr ""
+msgstr "Pendaftaran diterima.\n\nKotak tersebut akan diaktifkan oleh pengembang%s.\n\nLayar ini memeriksa kembali dengan sendirinya setiap 30 detik; HIJAU memeriksa sekarang.\n\n%S"
 
 msgid "Relevance"
-msgstr ""
+msgstr "Relevansi"
 
 msgid "Reload files"
-msgstr ""
+msgstr "Muat ulang file"
 
 msgid "Remove"
-msgstr ""
+msgstr "Menghapus"
 
 msgid "Remove all XC Diamond bouquets and the EPGImporter guide?"
-msgstr ""
+msgstr "Hapus semua karangan bunga XC Diamond dan panduan EPGIImporter?"
 
 msgid "Remove bouquets"
-msgstr ""
+msgstr "Hapus karangan bunga"
 
 msgid "Remove completed from the list"
-msgstr ""
+msgstr "Hapus selesai dari daftar"
 
 msgid "Remove from Continue watching"
-msgstr ""
+msgstr "Hapus dari Lanjutkan menonton"
 
 msgid "Remove from the list"
-msgstr ""
+msgstr "Hapus dari daftar"
 
 msgid "Remove from the list and delete the file"
-msgstr ""
+msgstr "Hapus dari daftar dan hapus file"
 
 msgid "Remove the PIN protection"
-msgstr ""
+msgstr "Hapus perlindungan PIN"
 
 msgid "Remove the registration of this box (MAC %s) from the server?"
-msgstr ""
+msgstr "Hapus registrasi kotak ini (MAC %s) dari server?"
 
 msgid "Remove the server %s from %s?"
-msgstr ""
+msgstr "Hapus server %s dari %s?"
 
 msgid "Removed from favorites"
-msgstr ""
+msgstr "Dihapus dari favorit"
 
 msgid "Rename"
-msgstr ""
+msgstr "Ganti nama"
 
 msgid "Required field: %s"
-msgstr ""
+msgstr "Bidang yang wajib diisi: %s"
 
 msgid "Resume from %s?"
-msgstr ""
+msgstr "Lanjutkan dari %s?"
 
 msgid "Safe (recommended)"
-msgstr ""
+msgstr "Aman (disarankan)"
 
 msgid "Sat"
-msgstr ""
+msgstr "Duduk"
 
 msgid "Save"
-msgstr ""
+msgstr "Menyimpan"
 
 msgid "Saving to: %s"
-msgstr ""
+msgstr "Menyimpan ke: %s"
 
 msgid "Scan the QR with your phone to open the page. The code is too long to type by hand; for a short 6-digit code, set the web interface security to Simple."
-msgstr ""
+msgstr "Pindai QR dengan ponsel Anda untuk membuka halaman. Kode ini terlalu panjang untuk diketik dengan tangan; untuk kode pendek 6 digit, atur keamanan antarmuka web ke Sederhana."
 
 msgid "Schedule"
-msgstr ""
+msgstr "Jadwal"
 
 msgid "Scheduled"
-msgstr ""
+msgstr "Dijadwalkan"
 
 msgid "Search"
-msgstr ""
+msgstr "Mencari"
 
 msgid "Search channels, movies and series"
-msgstr ""
+msgstr "Cari saluran, film, dan serial"
 
 msgid "Search everywhere, favorites, resume, parental control with PIN"
-msgstr ""
+msgstr "Cari di mana saja, favorit, lanjutkan, kontrol orang tua dengan PIN"
 
 msgid "Search in the title"
-msgstr ""
+msgstr "Cari di judul"
 
 msgid "Searching"
-msgstr ""
+msgstr "Mencari"
 
 msgid "Season %d"
-msgstr ""
+msgstr "Musim %d"
 
 msgid "Security code too long to type."
-msgstr ""
+msgstr "Kode keamanan terlalu panjang untuk diketik."
 
 msgid "Series hidden inside movie lists are grouped by season"
-msgstr ""
+msgstr "Serial yang tersembunyi di dalam daftar film dikelompokkan berdasarkan musim"
 
 msgid "Series order"
-msgstr ""
+msgstr "Urutan seri"
 
 msgid "Server"
-msgstr ""
+msgstr "pelayan"
 
 msgid "Server address (e.g. http://myserver.com:8080) or full get.php link"
-msgstr ""
+msgstr "Alamat server (mis. http://myserver.com:8080) atau tautan get.php lengkap"
 
 msgid "Server address, e.g. http://myserver.com:8080  (for testing: http://PC-IP:8080)"
-msgstr ""
+msgstr "Alamat server, mis. http://myserver.com:8080 (untuk pengujian: http://PC-IP:8080)"
 
 msgid "Server from file"
-msgstr ""
+msgstr "Server dari file"
 
 msgid "Server list with background checks; updates from GitHub"
-msgstr ""
+msgstr "Daftar server dengan pemeriksaan latar belakang; pembaruan dari GitHub"
 
 msgid "Server name"
-msgstr ""
+msgstr "Nama server"
 
 msgid "Server name (optional)"
-msgstr ""
+msgstr "Nama server (opsional)"
 
 msgid "Server not configured"
-msgstr ""
+msgstr "Server tidak dikonfigurasi"
 
 msgid "Server unreachable"
-msgstr ""
+msgstr "Server tidak dapat dijangkau"
 
 msgid "Server unreachable: %s"
-msgstr ""
+msgstr "Server tidak dapat dijangkau: %s"
 
 msgid "Servers"
-msgstr ""
+msgstr "Server"
 
 msgid ""
 "Servers block accounts that make too many requests or use more connections than allowed.\n"
 "\n"
 "XC Diamond asks one thing at a time per server, keeps the answers for a while, and stops for two minutes when the server says “too many requests”.\n"
 "\n"
-"Settings > Network speed sets the pause between requests: Safe is gentle (recommended), Fast and Turbo load the lists quicker but a strict server may answer “too many requests” more often.\n"
-"\n"
 "With a one-connection account: watching pauses the running download (it restarts when you close the player), and scheduled downloads wait while the TV shows a channel of the same server."
-msgstr ""
+msgstr "Server memblokir akun yang membuat terlalu banyak permintaan atau menggunakan koneksi lebih dari yang diizinkan.\n\nXC Diamond menanyakan satu hal pada satu waktu per server, menyimpan jawaban untuk sementara waktu, dan berhenti selama dua menit ketika server mengatakan “terlalu banyak permintaan”.\n\nDengan akun satu koneksi: menonton menjeda unduhan yang sedang berjalan (dimulai ulang saat Anda menutup pemutar), dan unduhan terjadwal menunggu sementara TV menayangkan saluran dari server yang sama."
 
 msgid "Settings"
-msgstr ""
+msgstr "Pengaturan"
 
 msgid ""
 "Settings > Parental control and a 4-digit PIN.\n"
 "\n"
 "Adult categories are locked by themselves; others with MENU on the category. The PIN is asked once, until you close the plugin. With parental control on, the settings ask for the PIN too."
-msgstr ""
+msgstr "Pengaturan > Kontrol orang tua dan PIN 4 digit.\n\nKategori dewasa dikunci sendiri; lainnya dengan MENU pada kategori tersebut. PIN diminta satu kali, hingga Anda menutup plugin. Dengan kontrol orang tua aktif, pengaturan juga meminta PIN."
 
 msgid "Signal lost: reconnecting..."
-msgstr ""
+msgstr "Sinyal hilang: menyambung kembali..."
 
 msgid "Simple (6-digit code)"
-msgstr ""
+msgstr "Sederhana (kode 6 digit)"
 
 msgid "Simple = a short 6-digit code, easy to type in the browser (fine on your home network). Strong = a long token, harder to type but safer. Changing this makes a new code/QR."
-msgstr ""
+msgstr "Sederhana = kode pendek 6 digit, mudah diketik di browser (baik di jaringan rumah Anda). Kuat = token yang panjang, lebih sulit diketik tetapi lebih aman. Mengubah ini membuat kode/QR baru."
 
 msgid "Sort by"
-msgstr ""
+msgstr "Urutkan berdasarkan"
 
 msgid "Sort the list..."
-msgstr ""
+msgstr "Urutkan daftarnya..."
 
 msgid "Specials"
-msgstr ""
+msgstr "Spesial"
 
 msgid "Stalker / MAG portal support: live, movies and series"
-msgstr ""
+msgstr "Dukungan portal Stalker / MAG: siaran langsung, film, dan serial"
 
 msgid "Starts %s"
-msgstr ""
+msgstr "Mulai %s"
 
 msgid "Status"
 msgstr ""
 
 msgid "Stop"
-msgstr ""
+msgstr "Berhenti"
 
 msgid "Stop all"
-msgstr ""
+msgstr "Hentikan semuanya"
 
 msgid "Stopped"
-msgstr ""
+msgstr "Berhenti"
 
 msgid "Stopped at %d min"
-msgstr ""
+msgstr "Berhenti pada %d mnt"
 
 msgid "Strong (long token)"
-msgstr ""
+msgstr "Kuat (token panjang)"
 
 msgid "Sun"
-msgstr ""
+msgstr "Matahari"
 
 msgid "TMDB details language"
-msgstr ""
+msgstr "Bahasa detail TMDB"
 
 msgid "TMDB has no trailer for this title."
-msgstr ""
+msgstr "TMDB tidak memiliki cuplikan untuk judul ini."
 
 msgid "TMDB key"
-msgstr ""
+msgstr "Kunci TMDB"
 
 msgid "TMDB rating"
-msgstr ""
+msgstr "Peringkat TMDB"
 
 msgid "TV series"
-msgstr ""
+msgstr "Serial TV"
 
 msgid "Tell me about new versions"
-msgstr ""
+msgstr "Ceritakan tentang versi baru"
 
 msgid "Test connection"
-msgstr ""
+msgstr "Uji koneksi"
 
 msgid "Testing the connection..."
-msgstr ""
+msgstr "Menguji koneksi..."
 
 msgid "The PIN must have 4 digits."
-msgstr ""
+msgstr "PIN harus terdiri dari 4 digit."
 
 msgid "The categories for the bouquets are chosen in Home > Bouquets. The automatic update works while the receiver is on."
-msgstr ""
+msgstr "Kategori karangan bunga dipilih di Beranda > Karangan Bunga. Pembaruan otomatis berfungsi saat receiver hidup."
 
 msgid "The channel keeps stopping: try another channel or the m3u8 format in Settings."
-msgstr ""
+msgstr "Saluran terus berhenti: coba saluran lain atau format m3u8 di Pengaturan."
 
 msgid "The download in progress is paused: your account allows only one connection. It restarts when you close the player."
-msgstr ""
+msgstr "Pengunduhan yang sedang berlangsung dijeda: akun Anda hanya mengizinkan satu koneksi. Ini dimulai ulang ketika Anda menutup pemutar."
 
 msgid "The download in progress keeps its folder; the next ones use the new one."
-msgstr ""
+msgstr "Pengunduhan yang sedang berlangsung menyimpan foldernya; yang berikutnya menggunakan yang baru."
 
 msgid "The first time it downloads the full server lists:"
-msgstr ""
+msgstr "Pertama kali mengunduh daftar server lengkap:"
 
 msgid "The key built into XC Diamond is already set. You can replace it with your own free key from themoviedb.org, or empty it and write yours in /etc/enigma2/xc/tmdb.txt"
-msgstr ""
+msgstr "Kunci yang terpasang di XC Diamond sudah disetel. Anda dapat menggantinya dengan kunci gratis Anda sendiri dari themoviedb.org, atau mengosongkannya dan menulis milik Anda di /etc/enigma2/xc/tmdb.txt"
 
 msgid "The licence check failed: %s"
-msgstr ""
+msgstr "Pemeriksaan lisensi gagal: %s"
 
 msgid ""
 "The license server cannot be reached.\n"
 "Check the internet connection.\n"
 "\n"
 "GREEN: try again"
-msgstr ""
+msgstr "Server lisensi tidak dapat dijangkau.\nPeriksa koneksi internet.\n\nHIJAU: coba lagi"
 
 msgid ""
 "The license server sent an unexpected reply.\n"
 "\n"
 "GREEN: try again"
-msgstr ""
+msgstr "Server lisensi mengirimkan balasan yang tidak terduga.\n\nHIJAU: coba lagi"
 
 msgid "The portal refused the handshake (check URL and MAC)"
-msgstr ""
+msgstr "Portal menolak jabat tangan (periksa URL dan MAC)"
 
 msgid "The portal refused the session (check URL and MAC)"
-msgstr ""
+msgstr "Portal menolak sesi tersebut (periksa URL dan MAC)"
 
 msgid "The server asked to slow down: try again in %d seconds."
-msgstr ""
+msgstr "Server meminta untuk memperlambat: coba lagi dalam %d detik."
 
 msgid "The server gave no address for this channel."
-msgstr ""
+msgstr "Server tidak memberikan alamat untuk saluran ini."
 
 msgid "The server has no archive for this channel."
-msgstr ""
+msgstr "Server tidak memiliki arsip untuk saluran ini."
 
 msgid "The server is no longer in the file %s"
-msgstr ""
+msgstr "Server tidak lagi ada di file %s"
 
 msgid ""
 "This MAC is registered, but the key saved on this box is missing or different (for example after reinstalling the image).\n"
 "\n"
 "GREEN: recover this box (MAC %s) - a new key is issued and you keep your registration. If it stays blocked, contact:\n"
 "%s"
-msgstr ""
+msgstr "MAC ini terdaftar, tetapi kunci yang disimpan di kotak ini hilang atau berbeda (misalnya setelah menginstal ulang image).\n\nHIJAU: pulihkan kotak ini (MAC %s) - kunci baru dikeluarkan dan Anda tetap menyimpan registrasi Anda. Jika tetap diblokir, hubungi:\n%s"
 
 msgid ""
 "This box has been blocked.\n"
 "\n"
 "For information:\n"
 "%s"
-msgstr ""
+msgstr "Kotak ini telah diblokir.\n\nUntuk informasi:\n%s"
 
 msgid ""
 "This box is authorized.\n"
 "\n"
 "OK: open XC Diamond"
-msgstr ""
+msgstr "Kotak ini diotorisasi.\n\nOke: buka XC Diamond"
 
 msgid "This does not look like an Xtream server"
-msgstr ""
+msgstr "Ini tidak terlihat seperti server Xtream"
 
 msgid "This programme is not in the archive."
-msgstr ""
+msgstr "Program ini tidak ada dalam arsip."
 
 msgid "Thu"
-msgstr ""
+msgstr "Kam"
 
 msgid "Time zone"
-msgstr ""
+msgstr "Zona waktu"
 
 msgid ""
 "To use XC Diamond this box must be registered once.\n"
@@ -1305,56 +1301,56 @@ msgid ""
 "GREEN: send the registration\n"
 "\n"
 "* = optional. The password is not sent in clear: only its fingerprint (SHA-256)."
-msgstr ""
+msgstr "Untuk menggunakan XC Diamond, kotak ini harus didaftarkan satu kali.\n\nAtas/Bawah: pilih bidang OK: tulis\nHIJAU: kirim pendaftaran\n\n* = opsional. Kata sandi tidak dikirimkan dengan jelas: hanya sidik jarinya (SHA-256)."
 
 msgid "Today"
-msgstr ""
+msgstr "Hari ini"
 
 msgid "Tomorrow"
-msgstr ""
+msgstr "Besok"
 
 msgid "Too many requests: the server asked to wait"
-msgstr ""
+msgstr "Terlalu banyak permintaan: server meminta menunggu"
 
 msgid "Trailer"
-msgstr ""
+msgstr "Cuplikan"
 
 msgid "Trailer not available."
-msgstr ""
+msgstr "Cuplikan tidak tersedia."
 
 msgid "Trailer: please wait..."
-msgstr ""
+msgstr "Cuplikan: harap tunggu..."
 
 msgid ""
 "Trailers need yt-dlp.\n"
 "\n"
 "From Telnet:\n"
 "opkg update && opkg install python3-yt-dlp"
-msgstr ""
+msgstr "Cuplikan memerlukan yt-dlp.\n\nDari Telnet:\npembaruan opkg && opkg instal python3-yt-dlp"
 
 msgid "Try again"
-msgstr ""
+msgstr "Coba lagi"
 
 msgid "Tue"
-msgstr ""
+msgstr "Selasa"
 
 msgid "Turbo (risk of ban)"
-msgstr ""
+msgstr "Turbo (risiko larangan)"
 
 msgid "Type the full address above in the browser, or scan the QR, to add, edit or activate accounts."
-msgstr ""
+msgstr "Ketik alamat lengkap di atas di browser, atau pindai QR, untuk menambah, mengedit, atau mengaktifkan akun."
 
 msgid "Unexpected reply"
-msgstr ""
+msgstr "Balasan yang tidak terduga"
 
 msgid "Unknown"
-msgstr ""
+msgstr "Tidak dikenal"
 
 msgid "Unlimited"
-msgstr ""
+msgstr "Tak terbatas"
 
 msgid "Unreachable"
-msgstr ""
+msgstr "Tidak dapat dijangkau"
 
 msgid ""
 "Up/Down: choose   OK or GREEN: open\n"
@@ -1362,246 +1358,246 @@ msgid ""
 "BLUE: settings   RED: exit\n"
 "\n"
 "On the right: account state, expiry, connections in use, server time and EPG guide."
-msgstr ""
+msgstr "Atas/Bawah: pilih OK atau HIJAU: terbuka\nKUNING: segarkan akun dan panduan EPG\nBIRU: pengaturan MERAH: keluar\n\nDi sebelah kanan: status akun, masa berlaku, koneksi yang digunakan, waktu server, dan panduan EPG."
 
 msgid ""
 "Update failed:\n"
 "%s\n"
 "\n"
 "The installed plugin was not touched."
-msgstr ""
+msgstr "Pembaruan gagal:\n%s\n\nPlugin yang diinstal tidak disentuh."
 
 msgid "Updates"
-msgstr ""
+msgstr "Pembaruan"
 
 msgid "Use this one"
-msgstr ""
+msgstr "Gunakan yang ini"
 
 msgid "User %s"
-msgstr ""
+msgstr "Pengguna %s"
 
 msgid "Username"
-msgstr ""
+msgstr "Nama belakang"
 
 msgid "Username: at least 3 characters"
-msgstr ""
+msgstr "Nama pengguna: minimal 3 karakter"
 
 msgid "Version %s"
-msgstr ""
+msgstr "Versi %s"
 
 msgid "Version %s installed."
-msgstr ""
+msgstr "Versi %s diinstal."
 
 msgid "Video player"
-msgstr ""
+msgstr "Pemutar video"
 
 msgid "Waiting for approval"
-msgstr ""
+msgstr "Menunggu persetujuan"
 
 msgid "Waiting for the current download"
-msgstr ""
+msgstr "Menunggu unduhan saat ini"
 
 msgid "Waiting: the only connection of the account is in use (TV)"
-msgstr ""
+msgstr "Menunggu: satu-satunya koneksi akun sedang digunakan (TV)"
 
 msgid "Web interface (phone/PC)"
-msgstr ""
+msgstr "Antarmuka web (telepon/PC)"
 
 msgid "Web interface for the accounts (port 8765)"
-msgstr ""
+msgstr "Antarmuka web untuk akun (port 8765)"
 
 msgid "Web interface not available."
-msgstr ""
+msgstr "Antarmuka web tidak tersedia."
 
 msgid "Web interface security"
-msgstr ""
+msgstr "Keamanan antarmuka web"
 
 msgid "Web interface switched off (Settings)."
-msgstr ""
+msgstr "Antarmuka web dimatikan (Pengaturan)."
 
 msgid "Web interface: server count and status, plus a security choice (6-digit code or long token)"
-msgstr ""
+msgstr "Antarmuka web: jumlah dan status server, ditambah pilihan keamanan (kode 6 digit atau token panjang)"
 
 msgid "Wed"
-msgstr ""
+msgstr "Menikahi"
 
 msgid "What's new"
-msgstr ""
+msgstr "Apa yang baru"
 
 msgid "When to download"
-msgstr ""
+msgstr "Kapan mengunduh"
 
 msgid "Where the download panel saves movies and episodes. Empty = /media/hdd/movie. OK: choose the folder."
-msgstr ""
+msgstr "Dimana panel download menyimpan film dan episode. Kosong = /media/hdd/movie. Oke: pilih foldernya."
 
 msgid "Wrong PIN."
-msgstr ""
+msgstr "PIN salah."
 
 msgid "Wrong credentials"
-msgstr ""
+msgstr "Kredensial yang salah"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Nama pengguna atau kata sandi salah"
 
 msgid "XC Diamond"
-msgstr ""
+msgstr "XC Berlian"
 
 msgid ""
 "XC Diamond %s installed.\n"
 "Restart the GUI now?"
-msgstr ""
+msgstr "XC Berlian %s terpasang.\nMulai ulang GUI sekarang?"
 
 msgid ""
 "XC Diamond %s is available.\n"
 "Open XC Diamond → Info to install it."
-msgstr ""
+msgstr "XC Berlian %s tersedia.\nBuka XC Diamond → Info untuk menginstalnya."
 
 msgid "XC Diamond bouquet created: %d lists, %d items."
-msgstr ""
+msgstr "Buket Berlian XC dibuat: %d daftar, %d item."
 
 msgid "XC Diamond bouquets removed (%d files). The other bouquets were not touched."
-msgstr ""
+msgstr "Karangan bunga XC Diamond dihapus (%d file). Karangan bunga lainnya tidak disentuh."
 
 msgid "Xtream IPTV with TMDB details"
-msgstr ""
+msgstr "Xtream IPTV dengan detail TMDB"
 
 msgid "YELLOW: install"
-msgstr ""
+msgstr "KUNING: instal"
 
 msgid "Year (newest)"
-msgstr ""
+msgstr "Tahun (terbaru)"
 
 msgid "Yesterday"
-msgstr ""
+msgstr "Kemarin"
 
 msgid "You have the latest version (%s)."
-msgstr ""
+msgstr "Anda memiliki versi terbaru (%s)."
 
 msgid "active"
-msgstr ""
+msgstr "aktif"
 
 msgid "all %d shown"
-msgstr ""
+msgstr "semua %d ditampilkan"
 
 msgid "built-in key"
-msgstr ""
+msgstr "kunci bawaan"
 
 msgid "by %s"
-msgstr ""
+msgstr "oleh %s"
 
 msgid "checked %s"
-msgstr ""
+msgstr "memeriksa %s"
 
 msgid "download interrupted at %d%%"
-msgstr ""
+msgstr "unduhan terhenti pada %d%%"
 
 msgid "downloading..."
-msgstr ""
+msgstr "mengunduh..."
 
 msgid "empty download"
-msgstr ""
+msgstr "unduhan kosong"
 
 msgid "empty reply from GitHub"
-msgstr ""
+msgstr "balasan kosong dari GitHub"
 
 msgid "error: %s"
-msgstr ""
+msgstr "kesalahan: %s"
 
 msgid "every %s hours"
-msgstr ""
+msgstr "setiap %s jam"
 
 msgid "every day at %s"
-msgstr ""
+msgstr "setiap hari di %s"
 
 msgid "in use"
-msgstr ""
+msgstr "sedang digunakan"
 
 msgid "invalid file name"
-msgstr ""
+msgstr "nama file tidak valid"
 
 msgid "invalid package address"
-msgstr ""
+msgstr "alamat paket tidak valid"
 
 msgid "invalid version.json"
-msgstr ""
+msgstr "versi.json tidak valid"
 
 msgid "key not set"
-msgstr ""
+msgstr "kunci tidak disetel"
 
 msgid "new %s"
-msgstr ""
+msgstr "%s baru"
 
 msgid "no"
-msgstr ""
+msgstr "TIDAK"
 
 msgid "not downloaded yet"
-msgstr ""
+msgstr "belum diunduh"
 
 msgid "not enough free space (%d MB free)"
-msgstr ""
+msgstr "tidak cukup ruang kosong (gratis %d MB)"
 
 msgid "off"
-msgstr ""
+msgstr "mati"
 
 msgid "on air"
-msgstr ""
+msgstr "di udara"
 
 msgid "per-channel guide (from the portal)"
-msgstr ""
+msgstr "panduan per saluran (dari portal)"
 
 msgid "server time %s"
-msgstr ""
+msgstr "waktu server %s"
 
 msgid "sha256 check failed: damaged or different package"
-msgstr ""
+msgstr "pemeriksaan sha256 gagal: paket rusak atau berbeda"
 
 msgid "the GitHub certificate cannot be checked on this receiver (install the package ca-certificates): %s"
-msgstr ""
+msgstr "sertifikat GitHub tidak dapat diperiksa pada receiver ini (instal paket ca-certificates): %s"
 
 msgid "the package contains a misplaced file: %s"
-msgstr ""
+msgstr "paket berisi file yang salah tempat: %s"
 
 msgid "the server gave no address for this video"
-msgstr ""
+msgstr "server tidak memberikan alamat untuk video ini"
 
 msgid "the server has no full guide (using the per-channel one)"
-msgstr ""
+msgstr "server tidak memiliki panduan lengkap (menggunakan yang per saluran)"
 
 msgid "the update is not signed by the developer: not installed"
-msgstr ""
+msgstr "pembaruan tidak ditandatangani oleh pengembang: tidak diinstal"
 
 msgid "today %s"
-msgstr ""
+msgstr "hari ini %s"
 
 msgid "tomorrow %s"
-msgstr ""
+msgstr "besok %s"
 
 msgid "trial"
-msgstr ""
+msgstr "uji coba"
 
 msgid "unexpected package size"
-msgstr ""
+msgstr "ukuran paket yang tidak terduga"
 
 msgid "unreadable package: %s"
-msgstr ""
+msgstr "paket tidak terbaca: %s"
 
 msgid "updates are reserved for authorized boxes"
-msgstr ""
+msgstr "pembaruan dicadangkan untuk kotak resmi"
 
 msgid "version.json without a version"
-msgstr ""
+msgstr "version.json tanpa versi"
 
 msgid "with many titles it takes a few seconds."
-msgstr ""
+msgstr "dengan banyak judul dibutuhkan beberapa detik."
 
 msgid "yes"
-msgstr ""
+msgstr "Ya"
 
 msgid "yesterday %s"
-msgstr ""
+msgstr "kemarin %s"
 
 msgid "your key"
-msgstr ""
+msgstr "kuncimu"
 
 msgid "“XC Diamond” and start the import."
-msgstr ""
+msgstr "“XC Diamond” dan mulai impor."
