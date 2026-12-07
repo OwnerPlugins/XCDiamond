@@ -43,12 +43,14 @@ def locale_init():
     gettext.bindtextdomain(PLUGIN_DOMAIN, LOCALE_DIR)
 
 
-_FMT_SPEC = re.compile(r"%(?:\([^)]*\))?[-+ #0]*\d*(?:\.\d+)?[diouxXeEfFgGcrs%]")
+_FMT_SPEC = re.compile(
+    r"%(?:\([^)]*\))?[-+ #0]*\d*(?:\.\d+)?[diouxXeEfFgGcrs%]")
 
 
 def _fmt_specs(s):
     # multiset of %-conversions, ignoring the literal %%
-    return sorted(m.group(0) for m in _FMT_SPEC.finditer(s) if m.group(0) != "%%")
+    return sorted(m.group(0)
+                  for m in _FMT_SPEC.finditer(s) if m.group(0) != "%%")
 
 
 def _(text):
@@ -59,7 +61,8 @@ def _(text):
         translated = gettext.gettext(text)
     # Safety net: if a translation lost or changed its %-placeholders it would crash at
     # "translated % args" (e.g. German "User %s" -> "Benutzer"). Fall back to English.
-    if translated != text and "%" in text and _fmt_specs(translated) != _fmt_specs(text):
+    if translated != text and "%" in text and _fmt_specs(
+            translated) != _fmt_specs(text):
         return text
     return translated
 
