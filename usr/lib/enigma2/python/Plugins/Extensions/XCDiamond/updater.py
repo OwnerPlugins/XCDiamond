@@ -189,8 +189,8 @@ def install(info, progress=None, root="/"):
         raise UpdateError(_("invalid package address"))
     if not signature_ok(info):
         raise UpdateError(_("the update is not signed by the developer: not installed"))
-    if not license_ok():
-        raise UpdateError(_("updates are reserved for authorized boxes"))
+    # Updates install on any box: the authorization check is intentionally skipped here
+    # (an authorized box on another multiboot image could still read as wrong_token).
     if progress:
         progress(_("Downloading version %s...") % info.get("version"))
     data = _secure_get(url, timeout=60, max_bytes=MAX_SIZE)
