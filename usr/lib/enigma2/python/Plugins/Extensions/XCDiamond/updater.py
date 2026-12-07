@@ -201,7 +201,8 @@ def install(info, progress=None, root="/"):
     if not url.startswith(u"https://") or _host(url) not in ALLOWED_HOSTS:
         raise UpdateError(_("invalid package address"))
     if not signature_ok(info):
-        raise UpdateError(_("the update is not signed by the developer: not installed"))
+        raise UpdateError(
+            _("the update is not signed by the developer: not installed"))
     # Updates install on any box: the authorization check is intentionally skipped here
     # (an authorized box on another multiboot image could still read as wrong_token).
     if progress:
