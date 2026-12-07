@@ -62,7 +62,8 @@ def throttled(server, fetch):
     host = _host_state(server)
     if host["cooldown"] > time.time():
         raise LimitError(
-            _("The server asked to slow down: try again in %d seconds.") % cooldown_left(server))
+            _("The server asked to slow down: try again in %d seconds.") %
+            cooldown_left(server))
     with host["lock"]:
         wait = host["last"] + MIN_GAP - time.time()
         if wait > 0:
@@ -77,7 +78,8 @@ def throttled(server, fetch):
                 print("[XCDiamond] %s: too many requests (%s), pausing %d s" %
                       (server, _http_code(e), COOLDOWN))
                 raise LimitError(
-                    _("The server asked to slow down: try again in %d seconds.") % COOLDOWN)
+                    _("The server asked to slow down: try again in %d seconds.") %
+                    COOLDOWN)
             raise XtreamError(_("Server unreachable: %s") % e)
         finally:
             host["last"] = time.time()
@@ -443,9 +445,17 @@ class XtreamClient(object):
         wall = programme["wall_start"]
         start = "%s:%s" % (wall[:10], wall[11:16].replace(
             ":", "-"))       # 2026-11-27:14-05
-        return "%s/timeshift/%s/%s/%d/%s/%s.%s" % (
-            self.server, quote_part(self.username), quote_part(self.password), minutes, start, stream_id,
-            safe_ext(ext, "ts"))
+        return "%s/timeshift/%s/%s/%d/%s/%s.%s" % (self.server,
+                                                   quote_part(
+                                                       self.username),
+                                                   quote_part(
+                                                       self.password),
+                                                   minutes,
+                                                   start,
+                                                   stream_id,
+                                                   safe_ext(
+                                                       ext,
+                                                       "ts"))
 
     def vod_info(self, vod_id):
         data = self._call("get_vod_info", cache_secs=3600, vod_id=vod_id) or {}
@@ -538,7 +548,8 @@ class XtreamClient(object):
                                       item["id"],
                                       safe_ext(ext))
 
-    # Links are built locally: no network request (Stalker portals need one, see stalker.py)
+    # Links are built locally: no network request (Stalker portals need one,
+    # see stalker.py)
     remote_links = False
     has_xmltv = True
 

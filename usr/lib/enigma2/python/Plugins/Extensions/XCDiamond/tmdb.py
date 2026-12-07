@@ -178,7 +178,8 @@ class TMDB(object):
             with open(tmp, "w") as f:
                 f.write(text)
             os.rename(tmp, cache_file)
-            note_cached(len(text))          # the cache in /tmp is trimmed now and then
+            # the cache in /tmp is trimmed now and then
+            note_cached(len(text))
         except (OSError, IOError, TypeError, ValueError):
             pass
         return data

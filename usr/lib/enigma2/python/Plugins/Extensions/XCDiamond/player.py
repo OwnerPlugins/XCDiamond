@@ -183,13 +183,17 @@ class XCDPlayer(
 
     def play(self):
         it = self.item
-        if it.get("direct_url"):                       # trailer, catchup, downloaded file
+        if it.get("direct_url"):  # trailer, catchup, downloaded file
             return self._play_url(it.get("direct_url"))
         c = core.client()
-        if not getattr(c, "remote_links", False):      # Xtream: the link is built locally
+        if not getattr(
+            c,
+            "remote_links",
+                False):      # Xtream: the link is built locally
             return self._play_url(c.stream_url(it, core.cfg.live_format.value))
         # Stalker portal: create_link is a network request (and may need a new session):
-        # made in a thread, so the GUI does not freeze while the portal answers.
+        # made in a thread, so the GUI does not freeze while the portal
+        # answers.
         self.link_request = request = getattr(self, "link_request", 0) + 1
         index = self.index
         self["title"].setText(T(it.get("name", "")))
@@ -201,12 +205,14 @@ class XCDPlayer(
                 if url:
                     self._play_url(url)
                 else:
-                    self["line3"].setText(T(_("The server gave no address for this channel.")))
+                    self["line3"].setText(
+                        T(_("The server gave no address for this channel.")))
 
         def failed(err):
             if self.alive and request == self.link_request:
                 self["line3"].setText(T(_("Cannot play: %s") % err))
-        run_async(c.stream_url, (it, core.cfg.live_format.value), callback=got, errback=failed)
+        run_async(c.stream_url, (it, core.cfg.live_format.value),
+                  callback=got, errback=failed)
 
     def _play_url(self, url):
         it = self.item

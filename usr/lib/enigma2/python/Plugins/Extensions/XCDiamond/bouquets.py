@@ -140,7 +140,13 @@ class Exporter(object):
         return os.path.join(self.enigma_dir, name)
 
     # ------------------------------------------------------------------
-    def export(self, selection, favorites=None, epgimport=True, progress=None, reload_lists=True):
+    def export(
+            self,
+            selection,
+            favorites=None,
+            epgimport=True,
+            progress=None,
+            reload_lists=True):
         """selection: {"live": [categories], "vod": [categories]} (dicts with id and name).
         favorites: items for the "Favorites" sub-bouquet.
         Runs in a thread. Returns a summary.
@@ -149,7 +155,10 @@ class Exporter(object):
         self._remove_legacy()
         self.remove(reload_lists=False, keep_main_line=True)
         subs, channels, epg_map, skipped = [], 0, [], 0
-        link = getattr(self.client, "bouquet_url", None) or self.client.stream_url
+        link = getattr(
+            self.client,
+            "bouquet_url",
+            None) or self.client.stream_url
         jobs = [("live", c) for c in selection.get("live", [])] + \
             [("vod", c) for c in selection.get("vod", [])]
         if favorites:
