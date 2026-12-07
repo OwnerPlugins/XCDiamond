@@ -11,6 +11,7 @@ Enigma2 domain, so common words ("Yes", "No", "Cancel") use the image translatio
 
 import gettext
 import os
+import re
 
 __author__ = "Lululla"
 __email__ = "ekekaz@gmail.com"
@@ -42,12 +43,24 @@ def locale_init():
     gettext.bindtextdomain(PLUGIN_DOMAIN, LOCALE_DIR)
 
 
+_FMT_SPEC = re.compile(r"%(?:\([^)]*\))?[-+ #0]*\d*(?:\.\d+)?[diouxXeEfFgGcrs%]")
+
+
+def _fmt_specs(s):
+    # multiset of %-conversions, ignoring the literal %%
+    return sorted(m.group(0) for m in _FMT_SPEC.finditer(s) if m.group(0) != "%%")
+
+
 def _(text):
     if not text:
         return text
     translated = gettext.dgettext(PLUGIN_DOMAIN, text)
     if translated == text:
         translated = gettext.gettext(text)
+    # Safety net: if a translation lost or changed its %-placeholders it would crash at
+    # "translated % args" (e.g. German "User %s" -> "Benutzer"). Fall back to English.
+    if translated != text and "%" in text and _fmt_specs(translated) != _fmt_specs(text):
+        return text
     return translated
 
 
