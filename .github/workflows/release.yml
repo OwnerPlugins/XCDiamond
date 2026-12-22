@@ -4,10 +4,10 @@ name: Release (tar.gz + ipk + version.json)
 # package, publishes a GitHub Release and commits version.json — which is exactly what the
 # in-app updater reads (updater.py -> raw main/version.json -> release .tar.gz).
 on:
-  push:
-    branches: [main, master]
-    paths:
-      - 'usr/lib/enigma2/python/Plugins/Extensions/XCDiamond/__init__.py'
+  # push:
+    # branches: [main, master]
+    # paths:
+      # - 'usr/lib/enigma2/python/Plugins/Extensions/XCDiamond/__init__.py'
   workflow_dispatch:
 
 permissions:
@@ -20,7 +20,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Read version from __init__.py
         id: v
