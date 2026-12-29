@@ -474,7 +474,8 @@ class ImageLoader(object):
         transparent: for PNGs with transparency (logos). on_show: called when the image is on screen.
         bg: explicit letterbox fill colour (e.g. the panel colour) so non-poster-shaped
         images (square channel logos) don't get black bars top and bottom."""
-        # veil: PNG blended once into the image (needs pillow), so the screen has one opaque layer
+        # veil: PNG blended once into the image (needs pillow), so the screen
+        # has one opaque layer
         self.veil = veil if flatart.AVAILABLE else None
         self.screen = screen
         self.widget = widget
@@ -543,7 +544,8 @@ class ImageLoader(object):
         if not path:
             return path
         return flatart.compose(
-            path, size, [(self.veil, 0, 0, size[0], size[1])], "/tmp/xcdiamond_flat")
+            path, size, [
+                (self.veil, 0, 0, size[0], size[1])], "/tmp/xcdiamond_flat")
 
     def _show(self, path, token, url=""):
         if token != self.token or not self._alive():

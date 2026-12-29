@@ -36,7 +36,9 @@ def compose(source, size, layers, folder):
         return None
     try:
         key = "%s|%s|%s|%s" % (source, os.path.getmtime(source), size, layers)
-        target = os.path.join(folder, md5(key.encode("utf-8")).hexdigest() + ".jpg")
+        target = os.path.join(
+            folder, md5(
+                key.encode("utf-8")).hexdigest() + ".jpg")
         if os.path.isfile(target):
             return target
         if not os.path.isdir(folder):
