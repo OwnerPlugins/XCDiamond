@@ -326,7 +326,7 @@ msgid "Catch-up and EPG now work on portals too"
 msgstr "Catch-up y EPG ahora también funcionan en portales"
 
 msgid "Catchup"
-msgstr "Ketchup"
+msgstr "Catch-up"
 
 msgid "Catchup (archive of %d days)"
 msgstr "Actualización (archivo de %d días)"
@@ -508,7 +508,7 @@ msgid "Every hour"
 msgstr "Cada hora"
 
 msgid "Exit"
-msgstr "Salida"
+msgstr "Salir"
 
 msgid "Expired"
 msgstr "Venció"
@@ -942,7 +942,7 @@ msgid "Once a day it checks GitHub (OwnerPlugins/XCDiamond) for a new version. I
 msgstr "Una vez al día busca en GitHub (OwnerPlugins/XCDiamond) una nueva versión. Instálalo desde Inicio > Información."
 
 msgid "Open"
-msgstr "Abierto"
+msgstr "Abrir"
 
 msgid "Order the lists open with. It can also be changed from the list with the MENU key (and is remembered)."
 msgstr "Ordene las listas abiertas con. También se puede cambiar desde la lista con la tecla MENÚ (y se recuerda)."
@@ -978,7 +978,7 @@ msgid "Password: at least 6 characters"
 msgstr "Contraseña: al menos 6 caracteres"
 
 msgid "Play"
-msgstr "Jugar"
+msgstr "Reproducir"
 
 msgid "Play next episode automatically"
 msgstr "Reproducir el siguiente episodio automáticamente"
@@ -1120,7 +1120,7 @@ msgid "Sat"
 msgstr "Estado"
 
 msgid "Save"
-msgstr "Ahorrar"
+msgstr "Guardar"
 
 msgid "Saving to: %s"
 msgstr "Guardando en: %s"
@@ -1638,7 +1638,7 @@ msgid "key not set"
 msgstr "clave no configurada"
 
 msgid "new %s"
-msgstr "noticias"
+msgstr ""
 
 msgid "no"
 msgstr "no"

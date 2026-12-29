@@ -1525,7 +1525,7 @@ msgid "key not set"
 msgstr "ไม่ได้ตั้งค่าคีย์"
 
 msgid "new %s"
-msgstr "ข่าว"
+msgstr ""
 
 msgid "no"
 msgstr "เลขที่"

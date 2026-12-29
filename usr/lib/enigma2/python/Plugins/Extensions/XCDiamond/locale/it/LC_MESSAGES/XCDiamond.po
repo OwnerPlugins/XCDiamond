@@ -314,19 +314,19 @@ msgid "Cannot write the file: %s"
 msgstr "Impossibile scrivere il file: %s"
 
 msgid "Cast"
-msgstr "Lancio"
+msgstr "Cast"
 
 msgid "Cast:"
-msgstr "Lancio:"
+msgstr "Cast:"
 
 msgid "Catch-up"
-msgstr "Aumento"
+msgstr "Catch-up"
 
 msgid "Catch-up and EPG now work on portals too"
 msgstr "Il recupero e l'EPG ora funzionano anche sui portali"
 
 msgid "Catchup"
-msgstr "Ketchup"
+msgstr "Catch-up"
 
 msgid "Catchup (archive of %d days)"
 msgstr "Catchup (archivio di %d giorni)"
@@ -1411,7 +1411,7 @@ msgid "Too many requests: the server asked to wait"
 msgstr "Troppe richieste: il server chiede di aspettare"
 
 msgid "Trailer"
-msgstr "Rimorchio"
+msgstr "Trailer"
 
 msgid "Trailer not available."
 msgstr "Trailer non disponibile."

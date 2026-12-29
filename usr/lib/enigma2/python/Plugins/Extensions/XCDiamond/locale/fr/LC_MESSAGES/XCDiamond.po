@@ -246,7 +246,7 @@ msgid "Automatic update: %s"
 msgstr "Mise à jour automatique : %s"
 
 msgid "Back"
-msgstr "Dos"
+msgstr "Retour"
 
 msgid "Banned"
 msgstr "Interdit"
@@ -326,7 +326,7 @@ msgid "Catch-up and EPG now work on portals too"
 msgstr "Catch-up et EPG fonctionnent désormais également sur les portails"
 
 msgid "Catchup"
-msgstr "Ketchup"
+msgstr "Catch-up"
 
 msgid "Catchup (archive of %d days)"
 msgstr "Rattrapage (archive de %d jours)"
@@ -508,7 +508,7 @@ msgid "Every hour"
 msgstr "Toutes les heures"
 
 msgid "Exit"
-msgstr "Sortie"
+msgstr "Quitter"
 
 msgid "Expired"
 msgstr "Expiré"
@@ -979,7 +979,7 @@ msgid "Password: at least 6 characters"
 msgstr "Mot de passe : au moins 6 caractères"
 
 msgid "Play"
-msgstr "Jouer"
+msgstr "Lire"
 
 msgid "Play next episode automatically"
 msgstr "Lire automatiquement l'épisode suivant"
@@ -1121,7 +1121,7 @@ msgid "Sat"
 msgstr "Statut"
 
 msgid "Save"
-msgstr "Sauvegarder"
+msgstr "Enregistrer"
 
 msgid "Saving to: %s"
 msgstr "Sauvegarder sur : %s"
@@ -1639,7 +1639,7 @@ msgid "key not set"
 msgstr "clé non réglée"
 
 msgid "new %s"
-msgstr "nouvelles"
+msgstr ""
 
 msgid "no"
 msgstr "non"

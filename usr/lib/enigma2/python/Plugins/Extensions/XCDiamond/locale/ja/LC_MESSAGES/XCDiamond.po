@@ -794,7 +794,7 @@ msgid ""
 "\n"
 "Checked: %d live channels of %s\n"
 "Only the server in use is checked: choose another one in Servers."
-msgstr "このサーバーにはキャッチアップ (アーカイブ) のあるチャンネルがありません。\n\nチェック済み: %s の %d ライブ チャンネル\n使用中のサーバーのみがチェックされます。サーバーで別のサーバーを選択します。"
+msgstr ""
 
 msgid ""
 "No check done yet.\n"
@@ -1526,7 +1526,7 @@ msgid "key not set"
 msgstr "キーが設定されていません"
 
 msgid "new %s"
-msgstr "ニュース"
+msgstr ""
 
 msgid "no"
 msgstr "いいえ"

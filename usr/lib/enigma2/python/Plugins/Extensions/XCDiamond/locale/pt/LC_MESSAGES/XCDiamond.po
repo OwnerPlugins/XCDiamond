@@ -508,7 +508,7 @@ msgid "Every hour"
 msgstr "A cada hora"
 
 msgid "Exit"
-msgstr "Saída"
+msgstr "Sair"
 
 msgid "Expired"
 msgstr "Expirado"
@@ -979,7 +979,7 @@ msgid "Password: at least 6 characters"
 msgstr "Senha: pelo menos 6 caracteres"
 
 msgid "Play"
-msgstr "Jogar"
+msgstr "Reproduzir"
 
 msgid "Play next episode automatically"
 msgstr "Reproduzir o próximo episódio automaticamente"
@@ -1121,7 +1121,7 @@ msgid "Sat"
 msgstr "Status"
 
 msgid "Save"
-msgstr "Salvar"
+msgstr "Guardar"
 
 msgid "Saving to: %s"
 msgstr "Salvando em: %s"
@@ -1411,7 +1411,7 @@ msgid "Too many requests: the server asked to wait"
 msgstr "Muitas solicitações: o servidor pediu para esperar"
 
 msgid "Trailer"
-msgstr "Reboque"
+msgstr "Trailer"
 
 msgid "Trailer not available."
 msgstr "Trailer não disponível."
@@ -1480,7 +1480,7 @@ msgid "Use this one"
 msgstr "Use este"
 
 msgid "User %s"
-msgstr "Usuários"
+msgstr ""
 
 msgid "Username"
 msgstr "Nome de usuário"
@@ -1637,7 +1637,7 @@ msgid "key not set"
 msgstr "chave não definida"
 
 msgid "new %s"
-msgstr "notícias"
+msgstr ""
 
 msgid "no"
 msgstr "não"

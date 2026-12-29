@@ -793,7 +793,7 @@ msgid ""
 "\n"
 "Checked: %d live channels of %s\n"
 "Only the server in use is checked: choose another one in Servers."
-msgstr "此服务器上没有具有追赶（存档）功能的频道。\n\n已检查：%s 的 %d 个直播频道\n仅检查正在使用的服务器：在服务器中选择另一台服务器。"
+msgstr ""
 
 msgid ""
 "No check done yet.\n"
@@ -1525,7 +1525,7 @@ msgid "key not set"
 msgstr "未设置密钥"
 
 msgid "new %s"
-msgstr "消息"
+msgstr ""
 
 msgid "no"
 msgstr "不"

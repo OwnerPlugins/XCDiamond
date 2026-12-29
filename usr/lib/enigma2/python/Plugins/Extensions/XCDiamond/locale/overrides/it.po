@@ -1,0 +1,20 @@
+# Reviewed translations for "it": applied at every run of update_translations.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: it\n"
+
+msgid "Cast"
+msgstr "Cast"
+
+msgid "Cast:"
+msgstr "Cast:"
+
+msgid "Catch-up"
+msgstr "Catch-up"
+
+msgid "Catchup"
+msgstr "Catch-up"
+
+msgid "Trailer"
+msgstr "Trailer"

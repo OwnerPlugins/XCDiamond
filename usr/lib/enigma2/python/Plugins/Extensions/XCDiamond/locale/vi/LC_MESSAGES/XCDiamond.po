@@ -991,7 +991,7 @@ msgid ""
 "This screen checks again by itself every 30 seconds; GREEN checks now.\n"
 "\n"
 "%s"
-msgstr "Đã nhận được đăng ký.\n\nHộp sẽ được kích hoạt bởi nhà phát triển%s.\n\nMàn hình này tự kiểm tra lại sau mỗi 30 giây; XANH kiểm tra ngay bây giờ.\n\n%S"
+msgstr "Đã nhận được đăng ký.\n\nHộp sẽ được kích hoạt bởi nhà phát triển%s.\n\nMàn hình này tự kiểm tra lại sau mỗi 30 giây; XANH kiểm tra ngay bây giờ.\n\n%s"
 
 msgid "Relevance"
 msgstr "Mức độ liên quan"

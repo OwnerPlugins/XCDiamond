@@ -990,7 +990,7 @@ msgid ""
 "This screen checks again by itself every 30 seconds; GREEN checks now.\n"
 "\n"
 "%s"
-msgstr "Pendaftaran diterima.\n\nKotak tersebut akan diaktifkan oleh pengembang%s.\n\nLayar ini memeriksa kembali dengan sendirinya setiap 30 detik; HIJAU memeriksa sekarang.\n\n%S"
+msgstr "Pendaftaran diterima.\n\nKotak tersebut akan diaktifkan oleh pengembang%s.\n\nLayar ini memeriksa kembali dengan sendirinya setiap 30 detik; HIJAU memeriksa sekarang.\n\n%s"
 
 msgid "Relevance"
 msgstr "Relevansi"

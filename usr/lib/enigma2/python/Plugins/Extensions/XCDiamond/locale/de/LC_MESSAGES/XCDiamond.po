@@ -293,7 +293,7 @@ msgid "Box not recognized"
 msgstr "Box nicht erkannt"
 
 msgid "Cancel"
-msgstr "Stornieren"
+msgstr "Abbrechen"
 
 msgid "Cancel registration"
 msgstr "Anmeldung"
@@ -326,7 +326,7 @@ msgid "Catch-up and EPG now work on portals too"
 msgstr "Catch-up und EPG funktionieren jetzt auch auf Portalen"
 
 msgid "Catchup"
-msgstr "Ketchup"
+msgstr "Catch-up"
 
 msgid "Catchup (archive of %d days)"
 msgstr "Catchup (Archiv von %d Tagen)"
@@ -508,7 +508,7 @@ msgid "Every hour"
 msgstr "Stündlich"
 
 msgid "Exit"
-msgstr "Ausfahrt"
+msgstr "Beenden"
 
 msgid "Expired"
 msgstr "Abgelaufen"
@@ -943,7 +943,7 @@ msgid "Once a day it checks GitHub (OwnerPlugins/XCDiamond) for a new version. I
 msgstr "Einmal am Tag wird auf GitHub (OwnerPlugins/XCDiamond) nach einer neuen Version gesucht. Installieren Sie es über „Startseite“ > „Info“."
 
 msgid "Open"
-msgstr "Offen"
+msgstr "Öffnen"
 
 msgid "Order the lists open with. It can also be changed from the list with the MENU key (and is remembered)."
 msgstr "Ordnen Sie die Listen, die mit geöffnet sind. Es kann auch aus der Liste heraus mit der MENÜ-Taste geändert werden (und wird gespeichert)."
@@ -979,7 +979,7 @@ msgid "Password: at least 6 characters"
 msgstr "Passwort: mindestens 6 Zeichen"
 
 msgid "Play"
-msgstr "Spielen"
+msgstr "Abspielen"
 
 msgid "Play next episode automatically"
 msgstr "Nächste Folge automatisch abspielen"
@@ -1413,7 +1413,7 @@ msgid "Too many requests: the server asked to wait"
 msgstr "Zu viele Anfragen: Der Server hat zum Warten aufgefordert"
 
 msgid "Trailer"
-msgstr "Anhänger"
+msgstr "Trailer"
 
 msgid "Trailer not available."
 msgstr "Anhänger nicht verfügbar."
@@ -1639,7 +1639,7 @@ msgid "key not set"
 msgstr "Schlüssel nicht gesetzt"
 
 msgid "new %s"
-msgstr "Nachricht"
+msgstr ""
 
 msgid "no"
 msgstr "NEIN"
