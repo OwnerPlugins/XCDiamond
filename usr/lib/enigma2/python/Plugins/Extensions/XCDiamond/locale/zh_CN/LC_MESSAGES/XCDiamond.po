@@ -623,7 +623,7 @@ msgid "Network speed"
 msgstr "网络速度"
 
 msgid "new %s"
-msgstr "消息"
+msgstr ""
 
 msgid "New search..."
 msgstr "新搜索..."
@@ -653,7 +653,7 @@ msgid "No categories"
 msgstr "没有类别"
 
 msgid "No channel with catchup (archive) on this server.\n\nChecked: %d live channels of %s\nOnly the server in use is checked: choose another one in Servers."
-msgstr "此服务器上没有可追赶（存档）的频道。\n\n已检查：%s\n的 %d 个实时频道仅检查正在使用的服务器：在服务器中选择另一台。"
+msgstr ""
 
 msgid "No check done yet.\nGREEN: check now."
 msgstr "尚未完成检查。\nGREEN：立即检查。"
@@ -1278,4 +1278,3 @@ msgstr "您拥有最新版本 (%s)。"
 
 msgid "your key"
 msgstr "你的钥匙"
-

@@ -246,7 +246,7 @@ msgid "Automatic update: %s"
 msgstr "Automatyczna aktualizacja: %s"
 
 msgid "Back"
-msgstr "Z powrotem"
+msgstr "Wstecz"
 
 msgid "Banned"
 msgstr "Zakazany"
@@ -326,7 +326,7 @@ msgid "Catch-up and EPG now work on portals too"
 msgstr "Catch-up i EPG działają teraz także na portalach"
 
 msgid "Catchup"
-msgstr "Ketchup"
+msgstr "Catch-up"
 
 msgid "Catchup (archive of %d days)"
 msgstr "Nadrobienie zaległości (archiwum %d dni)"
@@ -508,7 +508,7 @@ msgid "Every hour"
 msgstr "Co godzinę"
 
 msgid "Exit"
-msgstr "Wyjście"
+msgstr "Wyjdź"
 
 msgid "Expired"
 msgstr "Wygasły"
@@ -943,7 +943,7 @@ msgid "Once a day it checks GitHub (OwnerPlugins/XCDiamond) for a new version. I
 msgstr "Raz dziennie sprawdza GitHub (OwnerPlugins/XCDiamond) pod kątem nowej wersji. Zainstaluj go ze strony głównej > Informacje."
 
 msgid "Open"
-msgstr "Otwarte"
+msgstr "Otwórz"
 
 msgid "Order the lists open with. It can also be changed from the list with the MENU key (and is remembered)."
 msgstr "Zamów listy otwarte za pomocą. Można go także zmienić z listy klawiszem MENU (i zostaje zapamiętany)."
@@ -979,7 +979,7 @@ msgid "Password: at least 6 characters"
 msgstr "Hasło: co najmniej 6 znaków"
 
 msgid "Play"
-msgstr "Grać"
+msgstr "Odtwórz"
 
 msgid "Play next episode automatically"
 msgstr "Odtwórz następny odcinek automatycznie"
@@ -1121,7 +1121,7 @@ msgid "Sat"
 msgstr "Status"
 
 msgid "Save"
-msgstr "Ratować"
+msgstr "Zapisz"
 
 msgid "Saving to: %s"
 msgstr "Zapisywanie w: %s"
@@ -1411,7 +1411,7 @@ msgid "Too many requests: the server asked to wait"
 msgstr "Zbyt wiele żądań: serwer poprosił o poczekanie"
 
 msgid "Trailer"
-msgstr "Przyczepa"
+msgstr "Zwiastun"
 
 msgid "Trailer not available."
 msgstr "Przyczepa niedostępna."

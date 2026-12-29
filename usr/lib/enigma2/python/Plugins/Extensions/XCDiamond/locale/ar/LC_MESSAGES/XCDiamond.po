@@ -14,10 +14,10 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "%+d hour"
-msgstr "%+د ساعة"
+msgstr ""
 
 msgid "%+d hours"
-msgstr "%+د ساعة"
+msgstr ""
 
 msgid "%d GB free"
 msgstr "%d غيغابايت مجانًا"
@@ -39,7 +39,7 @@ msgid "%d chosen"
 msgstr "تم اختيار %d"
 
 msgid "%d day"
-msgstr "يوم واحد"
+msgstr ""
 
 msgid "%d ep."
 msgstr "%d حلقة."
@@ -478,7 +478,7 @@ msgid "Enter the parental PIN"
 msgstr "أدخل رقم التعريف الشخصي الخاص بالوالدين"
 
 msgid "Episode %d"
-msgstr "الحلقة %د"
+msgstr "الحلقة %d"
 
 msgid "Error"
 msgstr "خطأ"
@@ -1638,7 +1638,7 @@ msgid "key not set"
 msgstr "لم يتم تعيين المفتاح"
 
 msgid "new %s"
-msgstr "أخبار"
+msgstr ""
 
 msgid "no"
 msgstr "لا"

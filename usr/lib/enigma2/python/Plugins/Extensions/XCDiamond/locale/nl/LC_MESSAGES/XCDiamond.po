@@ -167,7 +167,7 @@ msgid "Automatic update: %s"
 msgstr "Automatische update: %s"
 
 msgid "Back"
-msgstr "Rug"
+msgstr "Terug"
 
 msgid "Banned"
 msgstr "Verboden"
@@ -242,7 +242,7 @@ msgid "Catch-up"
 msgstr "Inhalen"
 
 msgid "Catchup"
-msgstr "Ketchup"
+msgstr "Catch-up"
 
 msgid "Catchup (archive of %d days)"
 msgstr "Catchup (archief van %d dagen)"
@@ -437,7 +437,7 @@ msgid "Every hour"
 msgstr "Elk uur"
 
 msgid "Exit"
-msgstr "Uitgang"
+msgstr "Afsluiten"
 
 msgid "Expired"
 msgstr "Verlopen"
@@ -623,7 +623,7 @@ msgid "Network speed"
 msgstr "Netwerk snelheid"
 
 msgid "new %s"
-msgstr "nieuws"
+msgstr ""
 
 msgid "New search..."
 msgstr "Nieuwe zoekopdracht..."
@@ -770,7 +770,7 @@ msgid "PIN too easy (0000, 1234...): choose another one."
 msgstr "PIN te gemakkelijk (0000, 1234...): kies een andere."
 
 msgid "Play"
-msgstr "Toneelstuk"
+msgstr "Afspelen"
 
 msgid "Play next episode automatically"
 msgstr "Speel de volgende aflevering automatisch af"
@@ -887,7 +887,7 @@ msgid "Safe (recommended)"
 msgstr "Veilig (aanbevolen)"
 
 msgid "Save"
-msgstr "Redden"
+msgstr "Opslaan"
 
 msgid "Saving to: %s"
 msgstr "Opslaan naar: %s"
@@ -902,7 +902,7 @@ msgid "Scheduled"
 msgstr "Gepland"
 
 msgid "Search"
-msgstr "Zoekopdracht"
+msgstr "Zoeken"
 
 msgid "Search channels, movies and series"
 msgstr "Zoek kanalen, films en series"
@@ -1121,7 +1121,7 @@ msgid "Too many requests: the server asked to wait"
 msgstr "Te veel verzoeken: de server heeft gevraagd om te wachten"
 
 msgid "Trailer"
-msgstr "Aanhangwagen"
+msgstr "Trailer"
 
 msgid "Trailer not available."
 msgstr "Aanhangwagen niet beschikbaar."
@@ -1278,4 +1278,3 @@ msgstr "Je hebt de nieuwste versie (%s)."
 
 msgid "your key"
 msgstr "jouw sleutel"
-

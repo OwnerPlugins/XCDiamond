@@ -1,0 +1,26 @@
+# Reviewed translations for "pl": applied at every run of update_translations.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pl\n"
+
+msgid "Back"
+msgstr "Wstecz"
+
+msgid "Catchup"
+msgstr "Catch-up"
+
+msgid "Exit"
+msgstr "Wyjdź"
+
+msgid "Open"
+msgstr "Otwórz"
+
+msgid "Play"
+msgstr "Odtwórz"
+
+msgid "Save"
+msgstr "Zapisz"
+
+msgid "Trailer"
+msgstr "Zwiastun"
