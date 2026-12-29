@@ -1,5 +1,6 @@
 Package: enigma2-plugin-extensions-xcdiamond
-Version: 1.1
+Version: 1.2
+Recommends: python3-pillow
 Section: extra
 Priority: optional
 Architecture: all

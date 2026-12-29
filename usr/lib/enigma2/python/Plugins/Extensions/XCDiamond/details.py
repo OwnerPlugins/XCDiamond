@@ -12,6 +12,7 @@ from .help import open_help
 from . import _, ngettext, core
 from .net import run_async
 from .vodseries import GROUP, seasons_of, parse_episode
+from . import flatart
 from .ui import (
     T,
     XCDList,
@@ -38,9 +39,11 @@ def _backdrop_skin():
     # through to the TV video. A PNG with alphatest="blend" really blends with
     # the background.
     return (
-        '<widget name="backdrop" position="0,0" size="1920,1080" zPosition="-2" />'
-        '<ePixmap pixmap="%s" position="0,0" size="1920,1080" alphatest="blend" zPosition="-1" />' %
-        veil_path())
+        '<widget name="backdrop" position="0,0" size="1920,1080" zPosition="-2" />' +
+        # with pillow the veil is already inside the backdrop: one opaque layer
+        ("" if flatart.AVAILABLE else
+         '<ePixmap pixmap="%s" position="0,0" size="1920,1080" alphatest="blend" zPosition="-1" />' %
+         veil_path()))
 
 
 class _InfoScreen(Screen):
@@ -61,7 +64,7 @@ class _InfoScreen(Screen):
             "logo",
             transparent=True,
             on_show=self._logo_shown)
-        self.backdrop = ImageLoader(self, "backdrop")
+        self.backdrop = ImageLoader(self, "backdrop", veil=veil_path())
         self.poster = ImageLoader(self, "poster", fallback="poster")
         self.onClose.append(self._closed)
 

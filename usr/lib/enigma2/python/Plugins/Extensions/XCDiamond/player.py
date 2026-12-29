@@ -104,7 +104,8 @@ class XCDPlayer(
         self["info_text"] = Label("")
         self.thumb = ImageLoader(self, "thumb", fallback="poster")
         self.info_poster = ImageLoader(self, "info_poster", fallback="poster")
-        self.info_backdrop = ImageLoader(self, "info_backdrop")
+        self.info_backdrop = ImageLoader(
+            self, "info_backdrop", veil=veil_path("veil_info"), on_show=self._veil_done)
         self.info_open = False
         self.epg_now = self.epg_next = None
 
@@ -418,6 +419,11 @@ class XCDPlayer(
         if not visible:
             self.info_poster.clear()
             self.info_backdrop.clear()
+
+    def _veil_done(self):
+        # with pillow the veil is already inside the backdrop
+        if self.info_backdrop.veil:
+            self["info_veil"].hide()
 
     def toggle_info(self):
         if self.info_open:

@@ -6,7 +6,7 @@
 OWNER='OwnerPlugins'
 REPO='XCDiamond'
 BRANCH='main'
-version='1.1'
+version='1.2'
 changelog = 'First release: Stalker/MAG portal support, Live TV, Movies, Series with seasons and episodes, Catch-up and EPG. Xtream and Portal account support with automatic protocol detection. Category filtering, optimized loading speeds, and web interface with account status and secure access. Added licence self-service recovery and unregistration. Fixed playback, EPG, logo display, and portal stability issues.'
 
 

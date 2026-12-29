@@ -23,7 +23,7 @@ try:
 except ImportError:
     LoadPixmap = None
 
-from . import _
+from . import _, flatart
 from .net import download, run_async
 
 PY3 = sys.version_info[0] >= 3
@@ -468,11 +468,14 @@ class ImageLoader(object):
             fallback=None,
             transparent=False,
             on_show=None,
-            bg=None):
+            bg=None,
+            veil=None):
         """fallback: "poster" or "image" = XC Diamond placeholder when the real image is missing.
         transparent: for PNGs with transparency (logos). on_show: called when the image is on screen.
         bg: explicit letterbox fill colour (e.g. the panel colour) so non-poster-shaped
         images (square channel logos) don't get black bars top and bottom."""
+        # veil: PNG blended once into the image (needs pillow), so the screen has one opaque layer
+        self.veil = veil if flatart.AVAILABLE else None
         self.screen = screen
         self.widget = widget
         self.bg = bg or ("#FF000000" if transparent else "#00000000")
@@ -523,11 +526,24 @@ class ImageLoader(object):
         if url.startswith("/"):
             self._show(url, token)
             return
+        fetch, args = download, (url,)
+        if self.veil:
+            size = self.screen[self.widget].instance.size()
+            args = (url, (size.width(), size.height()))
+            fetch = self._veiled
         run_async(
-            download, (url,), callback=lambda path: self._show(
+            fetch, args, callback=lambda path: self._show(
                 path, token, url), errback=lambda e: debug(
                 "image not downloaded %s: %s" %
                 (url, e)))
+
+    def _veiled(self, url, size):
+        """In a thread: download and darken. Without the veil the text would be hard to read."""
+        path = download(url)
+        if not path:
+            return path
+        return flatart.compose(
+            path, size, [(self.veil, 0, 0, size[0], size[1])], "/tmp/xcdiamond_flat")
 
     def _show(self, path, token, url=""):
         if token != self.token or not self._alive():
