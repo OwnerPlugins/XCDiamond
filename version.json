@@ -1,10 +1,10 @@
 {
-  "version": "1.1",
-  "date": "2026-12-04",
-  "file": "https://github.com/OwnerPlugins/XCDiamond/releases/download/v1.1/XCDiamond-1.1.tar.gz",
-  "sha256": "a78292239cfcb0bd527124954d765d7f6c2a820f27b0af2e302479b323d618b9",
-  "size": 2514871,
+  "version": "1.2",
+  "date": "2026-12-29",
+  "file": "https://github.com/OwnerPlugins/XCDiamond/releases/download/v1.2/XCDiamond-1.2.tar.gz",
+  "sha256": "911d444e1881fdbbf43e2646b215a84f36a6d246d8084a346d5e5239285ff2bc",
+  "size": 2659642,
   "changes": [
-    "XC Diamond 1.1"
+    "XC Diamond 1.2"
   ]
 }
