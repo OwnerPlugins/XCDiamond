@@ -5,6 +5,9 @@
   "sha256": "911d444e1881fdbbf43e2646b215a84f36a6d246d8084a346d5e5239285ff2bc",
   "size": 2659642,
   "changes": [
-    "XC Diamond 1.2"
+    "Server QR codes now fit the screen, easier to scan",
+    "Updates install on any box (no authorization needed)",
+    "More stable with translated text (no crashes from broken placeholders)",
+    "Fixed flickering on OpenPLi"
   ]
 }

@@ -37,8 +37,8 @@ def N_(text):
     return text
 
 
-# Changes of the last versions (newest first). tools/make_release.py copies the
-# first entry into version.json.
+# Offline fallback for the "What's new" panel only. The live changelog comes from
+# the repo: CHANGES.txt -> release.yml -> version.json -> the updater (self.info).
 CHANGES = [
     ("1.1", [N_("Stalker / MAG portal support: live, movies and series"),
              N_("Catch-up and EPG now work on portals too"),
@@ -144,8 +144,22 @@ class AboutScreen(Screen):
             self.qr[1].load(os.path.join(PLUGIN_DIR, "icons", "qr_kofi.png"))
 
     # ------------------------------------------------------------------
-    @staticmethod
-    def _changes_text():
+    def _changes_text(self):
+        # "What's new" comes from the repo: version.json -> updater -> self.info,
+        # so it always matches the published release without editing the plugin.
+        # The hardcoded CHANGES below is only an offline fallback (before the first
+        # check, or when GitHub can't be reached).
+        info = self.info or {}
+        remote = info.get("changes") or []
+        if remote:
+            rows = [_("What's new")]
+            ver = info.get("version")
+            rows.append(u"")
+            if ver:
+                rows.append(_("Version %s") % ver)
+            # remote strings are already resolved at release time: show them as-is
+            rows += [u"  \u2022  %s" % c for c in remote]
+            return u"\n".join(rows)
         rows = [_("What's new")]
         for version, items in CHANGES:
             rows.append(u"")
@@ -161,6 +175,8 @@ class AboutScreen(Screen):
         if not info:
             self["upd"].setText(T(_("No check done yet.\nGREEN: check now.")))
             return self._set_yellow(u"")
+        # refresh the left "What's new" with the changelog just fetched from the repo
+        self["changes"].setText(T(self._changes_text()))
         when = time.strftime(
             "%d/%m %H:%M",
             time.localtime(
