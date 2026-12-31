@@ -1,0 +1,4 @@
+Server QR codes now fit the screen, easier to scan
+Updates install on any box (no authorization needed)
+More stable with translated text (no crashes from broken placeholders)
+Fixed flickering on OpenPLi
